@@ -35,6 +35,10 @@ npm test
 
 The archive retains the sibling directory layout expected by the builder. Rebuilding is offline and does not call paid APIs. Collection scripts are historical research utilities, not required to run the dashboard; some have their own external dependencies.
 
-This export excludes machine-specific hosting configuration, Git history from the earlier Site project, environment files, caches, raw HTML captures and verification screenshots. Saved source text, structured metadata and research evidence are retained. No hosting deployment is configured.
+This export excludes machine-specific hosting configuration, Git history from the earlier Site project, environment files, caches, raw HTML captures and verification screenshots. Saved source text, structured metadata and research evidence are retained.
+
+## Vercel
+
+Import this repository with the Root Directory set to the repository root (`.`). The tracked `vercel.json` selects the static-site preset, runs `npm run build`, and publishes `sites/founder-atlas/dist`. The build needs the sibling research archive, so do not change the Root Directory to the dashboard subfolder. No environment variables are required.
 
 Sources retain their attribution and original links. This repository does not grant a license to third-party source material.
