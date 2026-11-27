@@ -1,0 +1,326 @@
+{
+  "id": "story-i-built-a-tool-that-helps-blur-sensitive-information-with-just-5",
+  "business_name": "Blurweb App",
+  "business_domain": "blurweb.app",
+  "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5",
+  "content_sha256": "67610834c099187f7ccfd73d02b2dc124d979c43b2f8f52c11fb666a274e820a",
+  "source_published_at": "2021-12-08T00:00:00+00:00",
+  "source_word_count": 2452,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:41:43.701498+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 601,
+      "support_sha256": "a56e3826531665c99f54c6af8926f25e9021a1cef5444cad37564543a9707d9c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5",
+    "content_sha256": "67610834c099187f7ccfd73d02b2dc124d979c43b2f8f52c11fb666a274e820a",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Firebase",
+        "role": "Hosting",
+        "context": "Initial site hosting and free subdomain.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 551,
+            "char_end": 567,
+            "support_sha256": "a0be108e413bbb73dbf133538d57fa7d3fe65dafa9a24edd08808d049c1b3cb1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML/CSS/JavaScript",
+        "role": "Website implementation",
+        "context": "Founder built the launch website directly.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 507,
+            "char_end": 529,
+            "support_sha256": "57b81c6a267568003f740111404a5e16e2960c8f6e545dff588c8058f9ffdd99"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PayPal",
+        "role": "Payments",
+        "context": "Launch payment buttons, before current Gumroad checkout.",
+        "status": "former",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 64,
+            "char_end": 84,
+            "support_sha256": "89db42a034cf1bf3a147a0c8f29449c235b6d27e38960d5f8283733271543ac5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gumroad",
+        "role": "Payments",
+        "context": "Checkout delivers access after payment.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 151,
+            "char_end": 167,
+            "support_sha256": "30e12efb358b6192b51b6c4a3ea32c60eab95d046c6272827d8f4ec8ed8018f2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MailerLite",
+        "role": "Email",
+        "context": "Customer emails.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 96,
+            "char_end": 106,
+            "support_sha256": "911f41dff5e9d3926da9a246d49a2d695024da636ad0a1364c241bc59b05232a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "context": "Free backlink and keyword research.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1493,
+            "char_end": 1512,
+            "support_sha256": "c3468b2119575e7337b7b28781b37e23d27d355f628e6bb94f8db52053c22a54"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "Research",
+        "context": "Customer conversations.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1610,
+            "char_end": 1620,
+            "support_sha256": "07219c88502d9818bb6447a281e9f5d57a341a9b04fc617e7565e1dee0eaec30"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Blurweb is a browser extension that hides sensitive screen information before recording or sharing, avoiding manual video editing.",
+  "customer": "Teachers, YouTubers and other screen-recording creators.",
+  "problem": "Emails, API keys and other private information otherwise require time-consuming editing or careful screen preparation.",
+  "business_model": "Paid extension licenses, initially annual and later distributed through lifetime deals; complementary Blurscreen product and affiliate program.",
+  "pricing_at_source_date": "Initially $12/year; later lifetime licenses were distributed through deal groups and AppSumo. Current plan mix is not stated.",
+  "acquisition": [
+    {
+      "channel": "Communities",
+      "tactic": "Shared giveaways across teacher, marketing and SaaS Facebook groups; many posts received no response, while lifetime-deal groups worked best.",
+      "status": "used",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2682,
+        "support_sha256": "432bccb4bfc5fecb43fe048ea5f993362602bae72828a84ad1cd27054bc90aea"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Marketplace",
+      "tactic": "AppSumo supplied sales but introduced price pressure and several similar competitors.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "b6012bb1c7ea991b781a644e431cd9033dc95652fbfd56050210205b933f8d17"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Launch platforms",
+      "tactic": "Product Hunt and Hacker News provided exposure; the Hacker News sales sentence is ambiguous.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "b6012bb1c7ea991b781a644e431cd9033dc95652fbfd56050210205b933f8d17"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "tactic": "Founder explicitly reports no ads or promotions.",
+      "status": "not_used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "b6012bb1c7ea991b781a644e431cd9033dc95652fbfd56050210205b933f8d17"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO/content",
+      "tactic": "Publishes YouTube/blog content and plans to expand organic traffic; uses free Ahrefs research.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "b6012bb1c7ea991b781a644e431cd9033dc95652fbfd56050210205b933f8d17"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliates",
+      "tactic": "Added an affiliate program; no attributed sales disclosed.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "b6012bb1c7ea991b781a644e431cd9033dc95652fbfd56050210205b933f8d17"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported monthly receipts",
+      "value": 1000,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At December 2021 interview",
+      "qualifier": "Lower bound; annual/lifetime license mix means this is not established MRR",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 520,
+        "char_end": 543,
+        "support_sha256": "60c48e9b3ad6d30b5f34a07cf29a326350ccf8da250b508935ce22a593dd94ff"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-12-08T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customers",
+      "value": 2000,
+      "unit": "customers",
+      "currency": null,
+      "period": "Cumulative at source date",
+      "qualifier": "Lower bound; active and paying definitions unspecified",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 565,
+        "char_end": 588,
+        "support_sha256": "d391edda3eb5bd90302556b91dc9ddc532eca90c9a6a4dc6293212dc03531107"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-12-08T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial cash cost",
+      "value": 5,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "Initial launch",
+      "qualifier": "Explicitly excludes founder labor; an existing store account was counted",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2613,
+        "char_end": 2682,
+        "support_sha256": "6c329f1730dd80d2312d8f19927a7c9a63c97f93c44715eac33486376a9ee7e5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-12-08T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Coding founder built a minimal click-to-blur extension in two to three weeks. A basic HTML/CSS/JavaScript website ran on Firebase; rapid customer feedback shaped later features. Safari and other store expansion remained plans.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-tool-that-helps-blur-sensitive-information-with-just-5#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2682,
+      "support_sha256": "432bccb4bfc5fecb43fe048ea5f993362602bae72828a84ad1cd27054bc90aea"
+    }
+  },
+  "advantages": [
+    "Founder personally encountered the problem while teaching code and had extension development experience.",
+    "Low overhead and quick customer calls supported rapid iteration."
+  ],
+  "replication_notes": [
+    "A narrow browser utility can launch cheaply when the founder supplies development labor.",
+    "Lifetime marketplaces provide distribution but constrain pricing and expose the idea to imitators; recurring revenue cannot be inferred from monthly sales."
+  ],
+  "evidence_gaps": [
+    "Profitability is claimed without costs or margin. No CAC, affiliate attribution, refund rates or license renewal cohorts.",
+    "The customer goal refers to inconsistent calendar years; excluded from achieved metrics."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

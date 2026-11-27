@@ -1,0 +1,390 @@
+[
+  {
+    "slug": "how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+    "description": "Scheduling and operations software specialized for residential cleaning companies, coordinating cleaners, customers, recurring visits and appointment communications.",
+    "customer": "Owners and office teams at growing maid services.",
+    "problem": "General scheduling systems did not handle the recurring-service workflow and communications with enough simplicity.",
+    "business_model": "Vertical SaaS; a few early lifetime sales transitioned to monthly subscriptions that expand with customer size.",
+    "pricing_at_source_date": "Monthly plans started at $49 in June 2019. First customer paid $1,000 for lifetime access over four months; this was an early exception.",
+    "acquisition": [
+      {
+        "channel": "Direct sales",
+        "status": "used",
+        "tactic": "Founder phoned cleaning operators during development and recontacted them at launch; the first sale came before any substantial audience.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid search/social/listings",
+        "status": "used",
+        "tactic": "Google, Capterra, LinkedIn and Facebook supplied leads; early AdWords spending was small. Later Facebook retargeting nurtured leads with educational content, but campaign profitability was not disclosed.",
+        "section_index": 4
+      },
+      {
+        "channel": "Lead magnet / email / community",
+        "status": "used",
+        "tactic": "A gated cleaning-keyword spreadsheet led into roughly two years of educational email. The Facebook group evolved from a failed paid membership into a free community, generating feedback, consultant relationships and speaking opportunities.",
+        "section_index": 4
+      },
+      {
+        "channel": "Press release",
+        "status": "used",
+        "tactic": "Paid launch press release reportedly produced little impact.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual business revenue",
+        "value": 500000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Annual at June 2019 source; not explicitly ARR",
+        "section_index": 0,
+        "support": "more than half a million dollars a year",
+        "qualifier": "More than; founder report"
+      },
+      {
+        "metric": "Early monthly Google AdWords spend",
+        "value": {
+          "min": 100,
+          "max": 200
+        },
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Monthly after initial product launch",
+        "section_index": 2,
+        "support": "~$100-$200 per month for Google AdWords"
+      },
+      {
+        "metric": "Approximate monthly customer loss",
+        "value": 5,
+        "unit": "percent",
+        "currency": null,
+        "period": "Monthly at source; cohort and customer/revenue denominator not fully defined",
+        "section_index": 5,
+        "support": "lose ~5% of them each month"
+      },
+      {
+        "metric": "Revenue lost after poorly tested update",
+        "value": 30,
+        "unit": "percent",
+        "currency": null,
+        "period": "About two years before interview",
+        "section_index": 6,
+        "support": "lost almost 30% of our revenue",
+        "qualifier": "Almost; operational failure, not normal churn"
+      }
+    ],
+    "build": {
+      "summary": "Technical cofounder learned Ruby and used Rails after reviewing libraries. Prototype took almost six months around a PhD and founder employment; both kept full-time commitments for over two years. Narrow recurring appointments and automated communications preceded broader features.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder had operated a maid service and sold software by phone; cofounder could build without agency fees.",
+      "Industry-owner employees and years of consultant relationships supported credible service and distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: combine a narrow operational workflow with repeated customer conversations and useful industry education.",
+      "Budget sales/content labor and support, not just software hosting; the low stated cash startup cost excludes founders’ work."
+    ],
+    "evidence_gaps": [
+      "Negative net churn and immediate ad-cost recovery through a $97/$197 information product were goals, not achieved economics.",
+      "CAC, LTV, actual margin and a controlled link between repricing and retention are absent; later million-dollar revenue was a forecast."
+    ],
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Ruby on Rails was the right way"
+      },
+      {
+        "name": "Ruby",
+        "role": "language",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "taught himself Ruby"
+      },
+      {
+        "name": "LaunchRock",
+        "role": "landing page",
+        "status": "former",
+        "context": "Initial prelaunch page before WordPress.",
+        "section_index": 3,
+        "support": "initially used a tool called LaunchRock"
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "moved to WordPress with a theme"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "look up in Stripe"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack - for chatting"
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "email automation",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "ActiveCampaign - Email marketing and automation"
+      },
+      {
+        "name": "Intercom",
+        "role": "support/customer dashboard",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Intercom - I hate their pricing"
+      }
+    ]
+  },
+  {
+    "slug": "how-zenmaid-hit-1-000-paying-customers",
+    "description_section": 1,
+    "description": "A July 2020 update on ZenMaid’s cleaning-company scheduling SaaS, focused on recovering from pandemic-related customer disruption.",
+    "customer": "Maid-service owners and their operational teams.",
+    "problem": "Manage cleaning schedules while preserving customer relationships as the software vendor scales.",
+    "business_model": "Recurring software subscriptions with early information products added alongside them.",
+    "pricing_at_source_date": "No current plan prices stated. Group demonstrations replaced individual demos to serve more prospects.",
+    "acquisition": [
+      {
+        "channel": "Industry partnerships / virtual summit",
+        "status": "used",
+        "tactic": "The prior Maid Summit attracted 2,800 operators; all 44 talks were repurposed across social channels. A second summit with roughly 50 experts was planned.",
+        "section_index": 2
+      },
+      {
+        "channel": "Community / YouTube",
+        "status": "used",
+        "tactic": "The company reported a growing Facebook community and a small but focused YouTube audience; no channel-level paid conversion is given.",
+        "section_index": 2
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "used",
+        "tactic": "Continued heavy investment despite COVID disruption; founder considered this a scaling opportunity but supplied no spend or return figures.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 66000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "July 2020 update; recurring context",
+        "section_index": 1,
+        "support": "currently at $66,000 per month"
+      },
+      {
+        "metric": "Paying customer milestone",
+        "value": 1000,
+        "unit": "count",
+        "currency": null,
+        "period": "At source date",
+        "section_index": 2,
+        "support": "broke the 1000 customer mark"
+      },
+      {
+        "metric": "MRR decline during COVID",
+        "value": 30,
+        "unit": "percent",
+        "currency": null,
+        "period": "March 2020",
+        "section_index": 2,
+        "support": "lost about 30% of our MRR"
+      },
+      {
+        "metric": "Prior virtual summit attendees",
+        "value": 2800,
+        "unit": "count",
+        "currency": null,
+        "period": "2019 event",
+        "section_index": 2,
+        "support": "Last year we had 2800 maid service owners attend"
+      }
+    ],
+    "build": {
+      "summary": "Update emphasizes operating systems, group demos and preserving personal service while scaling, rather than a new technical build. Borrowing before and after the pandemic supported cash availability and growth.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Established industry audience, expert partners and reusable summit content.",
+      "Existing customer relationships and operating systems supplied a recovery base after a demand shock."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: treat niche education as a reusable acquisition asset and stress-test a vertical SaaS against its customers’ operating risks.",
+      "Borrowed capital is financing, not profit; a recovery growth rate should not be projected indefinitely."
+    ],
+    "evidence_gaps": [
+      "No pricing, current stack, debt terms, CAC, churn cohorts or margins disclosed.",
+      "The million-dollar ARR and 5,000-customer milestones were future aims.",
+      "BurnChurn.io was a separately acquired business seeking affiliates, not established ZenMaid retention technology."
+    ],
+    "tools": []
+  },
+  {
+    "slug": "how-we-grew-120k-mrr-in-2021",
+    "description_section": 1,
+    "description": "ZenMaid’s update describes a recovery to more than $120K MRR, adding a free tier while concentrating product development on stability and cleaning schedules.",
+    "customer": "Maid-service owners; approximately 1,500 paying customers plus a growing free-user group.",
+    "problem": "Coordinate recurring cleaning work while providing an accessible entry point for smaller operators.",
+    "business_model": "Freemium vertical SaaS; paid subscriptions alongside a free-for-life plan and a separately monetized industry event.",
+    "pricing_at_source_date": "A free-for-life plan launched in January 2021. Paid tier amounts and upgrade conditions are not restated.",
+    "acquisition": [
+      {
+        "channel": "Freemium",
+        "status": "used",
+        "tactic": "A new free tier expanded the user base; nearly 1,000 free users were reported, but their interest in paid options was not a measured conversion rate.",
+        "section_index": 2
+      },
+      {
+        "channel": "Virtual summit / partnerships",
+        "status": "used",
+        "tactic": "The third Maid Summit expanded expert content, added sponsors and some paid tickets, and had collected five-figure revenue before the event. Attendance above 3,000 was still expected, not completed.",
+        "section_index": 2
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "used",
+        "tactic": "Founder began scaling spend after improving the funnel; no CAC, payback or attributed profits are supplied.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 120000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "July 2021 explicitly, despite February 2022 publication",
+        "section_index": 1,
+        "support": "In July 2021, we’re over $120k MRR",
+        "qualifier": "Over; dated founder claim"
+      },
+      {
+        "metric": "Paying customers",
+        "value": 1500,
+        "unit": "count",
+        "currency": null,
+        "period": "At update measurement period",
+        "section_index": 2,
+        "support": "1500 paying customers"
+      },
+      {
+        "metric": "Pandemic MRR decline",
+        "value": 40,
+        "unit": "percent",
+        "currency": null,
+        "period": "Twelve-week downturn before recovery",
+        "section_index": 2,
+        "support": "we dropped ~40% of our MRR during 12 weeks"
+      },
+      {
+        "metric": "ARR milestone",
+        "value": 1000000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "October 2020; run rate, not cash collected",
+        "section_index": 2,
+        "support": "broke the $1m ARR mark in October 2020"
+      }
+    ],
+    "build": {
+      "summary": "Prioritized bug fixes and infrastructure stability over visible features. Announced a Gusto partnership to avoid building all payroll functionality internally; a mobile rebuild was planned, while the current mobile stack remained React Native and Expo.",
+      "section_index": 4
+    },
+    "advantages": [
+      "A large existing niche customer base and established annual summit supported new offers.",
+      "Revenue reportedly rose without comparable cost increases during recovery, though the source provides no profit calculation."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: freemium can widen distribution but creates service obligations; measure upgrades and support costs before copying it.",
+      "Specialize in the core scheduling workflow and partner for adjacent payroll rather than assuming every feature needs an internal build."
+    ],
+    "evidence_gaps": [
+      "Publication and measurement dates differ; July 2021 numbers must not be labeled February 2022 or current.",
+      "No cohort conversion, retention, pricing, ad spend or operating margin data; $2M ARR and mobile rebuild were prospective."
+    ],
+    "tools": [
+      {
+        "name": "React Native",
+        "role": "mobile framework",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Current mobile stack is React Native + Expo."
+      },
+      {
+        "name": "Expo",
+        "role": "mobile framework",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Current mobile stack is React Native + Expo."
+      },
+      {
+        "name": "Gusto",
+        "role": "payroll integration",
+        "status": "planned",
+        "context": "Partnership announced; rollout and actual adoption not established.",
+        "section_index": 4,
+        "support": "announced a big partnership with Gusto"
+      }
+    ]
+  },
+  {
+    "slug": "zenmaid",
+    "description_section": 1,
+    "description": "A brief October 2024 ZenMaid update reports continued feature development, cleaning-industry education and team expansion.",
+    "customer": "Maid-service owners.",
+    "problem": "Support more successful cleaning-service operations; this short update does not specify individual workflows.",
+    "business_model": "Software business with recurring-revenue ambitions; billing structure is not detailed here.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [
+      {
+        "channel": "Industry education",
+        "status": "used",
+        "tactic": "Continues educational and training materials for the wider cleaning industry; the source does not quantify leads or attribute revenue to them.",
+        "section_index": 1
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Features and team were expanded; no implementation details, timing or tool names supplied.",
+      "section_index": 1
+    },
+    "advantages": [
+      "An existing product and industry-education presence underpin the update."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this thin update supports continuity, not a reproducible acquisition or development playbook."
+    ],
+    "evidence_gaps": [
+      "The $237K/month title is not repeated or defined in the body; no dated revenue metric is extracted.",
+      "$5M ARR is explicitly the next goal, not an achieved result.",
+      "Prices, conversion, costs, churn, team size and tech stack are absent."
+    ],
+    "tools": []
+  }
+]

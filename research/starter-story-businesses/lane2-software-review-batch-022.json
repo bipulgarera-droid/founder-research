@@ -1,0 +1,479 @@
+[
+  {
+    "slug": "how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app",
+    "business_type": "software_product",
+    "description": "Card Curator helps travelers choose cards and rewards strategies around a stated goal. This November 2021 account describes a funded, pre-revenue app preparing paid subscriptions, rather than an established profitable rewards business.",
+    "customer": "Primarily people aged 20–40 who travel internationally at least annually and want to optimize card rewards.",
+    "problem": "Tracking changing rewards rules, choosing cards and coordinating sign-up bonuses requires substantial expertise and manual work.",
+    "business_model": "Planned freemium consumer subscription. The founder explicitly says there is no issuer, referral, application or activation revenue.",
+    "pricing_at_source_date": "Premium subscription planned at $5.99/month; no revenue at interview time. Availability by publication was a stated launch expectation.",
+    "acquisition": [
+      {
+        "channel": "Organic social",
+        "status": "used",
+        "tactic": "Travel photos, personal stories, Instagram Reels and bonus-offer updates outperformed generic user-generated content. Social accounts preceded launch; no paid social ran March–June 2021.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid search and influencers",
+        "status": "used",
+        "tactic": "July combined influencer, social, Apple and Google advertising increased users, but the stated 200% increase versus 300% growth wording is inconsistent. Google Ads, organic content and influencers were retained as the preferred mix; no channel-level paid conversion economics.",
+        "section_index": 4
+      },
+      {
+        "channel": "Public relations",
+        "status": "used",
+        "tactic": "Founder finance expertise secured CNET and industry-blog exposure.",
+        "section_index": 4
+      },
+      {
+        "channel": "Product Hunt",
+        "status": "used",
+        "tactic": "Category first place despite weak launch preparation; no subscriber result reported.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Revenue at interview",
+        "value": 0,
+        "unit": "money",
+        "currency": null,
+        "period": "at November 2021 interview",
+        "section_index": 0,
+        "support": "we are not making any revenue"
+      },
+      {
+        "metric": "Founder capital invested",
+        "value": 200000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "before December 2020 pre-seed",
+        "section_index": 3,
+        "support": "spent about $200K"
+      },
+      {
+        "metric": "Pre-seed funding",
+        "value": 475000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "December 2020 round",
+        "section_index": 3,
+        "support": "raise around $475K"
+      },
+      {
+        "metric": "App users surpassed",
+        "value": 5000,
+        "unit": "users",
+        "currency": null,
+        "period": "August 2021",
+        "section_index": 5,
+        "support": "passed 5,000 app users in August"
+      }
+    ],
+    "build": {
+      "summary": "A 2018 web prototype with a friend became mobile after feedback. Family-and-friend alpha testing began November 2019; three beta versions culminated in a March 2021 public launch. Offshore developers received cash and equity. MX integration replaced manual transactions; onboarding and Flutter frontend were subsequently rebuilt.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Flutter 2.0",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "written in Flutter 2.0"
+      },
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "back end is written in Python"
+      },
+      {
+        "name": "Google Firebase",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Google Firebase as our analytic hooks"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "former",
+        "context": "",
+        "section_index": 6,
+        "support": "we first used Google Analytics"
+      },
+      {
+        "name": "Amplitude",
+        "role": "analytics",
+        "status": "planned",
+        "context": "Migration described in progress.",
+        "section_index": 6,
+        "support": "now moving to Amplitude"
+      },
+      {
+        "name": "Segment",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "we use Segment"
+      },
+      {
+        "name": "AppsFlyer",
+        "role": "marketing attribution",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "we use AppsFlyer"
+      },
+      {
+        "name": "HubSpot",
+        "role": "marketing",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "we use HubSpot"
+      },
+      {
+        "name": "MX",
+        "role": "bank integration",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "we added MX integration"
+      }
+    ],
+    "advantages": [
+      "Founder had deep rewards expertise, Wall Street experience and Wharton MBA contacts; family, friends and angels supplied testing access and capital."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this case supports testing rewards demand and onboarding, but substantial pre-revenue financing and a specialized algorithm make it a poor low-cost paid-ad profitability benchmark."
+    ],
+    "evidence_gaps": [
+      "Subscription conversion, CAC, retention and profit unknown; user growth does not establish paid success.",
+      "Reward earnings and risk-free descriptions are founder promotional claims, not validated financial outcomes."
+    ]
+  },
+  {
+    "slug": "i-built-an-84k-year-app-that-helps-pregnant-moms-hypnobirth",
+    "business_type": "software_product",
+    "description": "Christian Hypnobirthing is Tara Menzies’s faith-specific relaxation audio app, complemented by a childbirth education course and printable affirmation cards. Growth took years; the business combines content expertise, mobile delivery and a narrowly defined audience.",
+    "customer": "Christian expecting mothers seeking faith-compatible relaxation resources; expecting parents buying childbirth education.",
+    "problem": "The founder found conventional hypnobirthing language did not match her beliefs and could not find the scripture-based resources she wanted.",
+    "business_model": "Paid app/subscription access plus a separate education course bundling unlimited app access and affirmation cards; cards also sold separately.",
+    "pricing_at_source_date": "Exact app, course and card prices are absent. Historical initial downloads and later subscription access are described without a complete pricing timeline.",
+    "acquisition": [
+      {
+        "channel": "Word of mouth",
+        "status": "used",
+        "tactic": "Founder identifies recommendations as the strongest driver after slow initial growth.",
+        "section_index": 4
+      },
+      {
+        "channel": "Influencer gifting",
+        "status": "used",
+        "tactic": "Offered pregnant creators free downloads without requiring promotion. Hannah Bower’s testimonial coincided with sales quadrupling for several days; another creator’s birth video generated awareness.",
+        "section_index": 4
+      },
+      {
+        "channel": "Organic Instagram",
+        "status": "used",
+        "tactic": "Regular educational posts and customers’ birth photos/videos built the audience; founder posted once or twice daily.",
+        "section_index": 4
+      },
+      {
+        "channel": "Boosted social posts",
+        "status": "used_unprofitable",
+        "tactic": "Founder saw no real results from boosting posts and could not afford substantial advertising when revenue was small. No spend or CAC disclosed.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly app revenue",
+        "value": 10000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "at February 2022 interview",
+        "section_index": 0,
+        "support": "average revenue of US$10K a month"
+      },
+      {
+        "metric": "Monthly downloads",
+        "value": 5000,
+        "unit": "downloads",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 0,
+        "support": "around 5000 downloads a month"
+      },
+      {
+        "metric": "Historical monthly revenue",
+        "value": 800,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "two years after app creation",
+        "section_index": 4,
+        "support": "only generating about $800 a month"
+      },
+      {
+        "metric": "Initial VPS cost",
+        "value": 15,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "per month during initial build",
+        "section_index": 3,
+        "support": "costs about $15 a month"
+      },
+      {
+        "metric": "Initial logo cost",
+        "value": 40,
+        "unit": "money",
+        "currency": "GBP",
+        "period": "one-time initial design",
+        "section_index": 3,
+        "support": "logo for about £40"
+      }
+    ],
+    "build": {
+      "summary": "With no software background, the founder wrote and recorded tracks during childcare, using a podcast microphone and GarageBand. She built the original app with Siberian CMS on a paid VPS, assembled store builds in Xcode/Android Studio, and added content after Apple rejection. Launched Easter 2018; later hired a developer to overcome download/offline limitations.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "Siberian CMS",
+        "role": "app framework",
+        "status": "former",
+        "context": "Initial build; later developer-built replacement described.",
+        "section_index": 3,
+        "support": "Siberian CMS Software"
+      },
+      {
+        "name": "Xcode",
+        "role": "iOS build",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "use Xcode to build"
+      },
+      {
+        "name": "Android Studio",
+        "role": "Android build",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "Android Studio for the Google Play app"
+      },
+      {
+        "name": "GarageBand",
+        "role": "audio editing",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "GarageBand on my Mac to edit"
+      },
+      {
+        "name": "mastermind.com",
+        "role": "course hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "mastermind.com to build and host"
+      },
+      {
+        "name": "Etsy",
+        "role": "commerce",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "I use Etsy"
+      },
+      {
+        "name": "Wix",
+        "role": "website and email",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "I used Wix to build our website"
+      }
+    ],
+    "advantages": [
+      "Founder combined lived audience experience, creative audio skills and hypnobirthing teacher training; household income supported a slow start."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a narrow content need can support a simple initial product, but trusted creator recommendations and years of iteration matter more here than proven scalable advertising."
+    ],
+    "evidence_gaps": [
+      "No churn, margins, paid acquisition costs or revenue split across app/course/cards.",
+      "Testimonials and physiological or childbirth claims are founder assertions, not evidence of clinical efficacy."
+    ]
+  },
+  {
+    "slug": "i-launched-a-16-5k-month-budgeting-app-with-just-15",
+    "business_type": "software_product",
+    "description": "ClearCheckbook is a budgeting and account-reconciliation web app with iOS and Android companions. Brandon reports a long-lived, profitable freemium business built from his personal tool, with organic discovery and modest operational staffing.",
+    "customer": "People wanting direct control over budgets, spending reports and reconciliation, including users who prefer manual transactions to linked bank accounts.",
+    "problem": "Existing financial software felt excessive for the founder’s student needs; customers wanted straightforward control without mandatory bank linking.",
+    "business_model": "Freemium financial-management software with premium feature subscriptions; self-funded, with no external investment.",
+    "pricing_at_source_date": "Premium launched December 22, 2008 at $4/month. The source does not establish whether that historical price remained current in 2021.",
+    "acquisition": [
+      {
+        "channel": "Organic search and referrals",
+        "status": "used",
+        "tactic": "First users were friends; word of mouth, natural links and useful frontend content drove acquisition. Meta tags and page copy were periodically updated.",
+        "section_index": 4
+      },
+      {
+        "channel": "Freemium conversion",
+        "status": "used",
+        "tactic": "Making locked premium tools visible instead of hiding their links increased upgrades; magnitude not quantified.",
+        "section_index": 4
+      },
+      {
+        "channel": "Google Ads",
+        "status": "used",
+        "tactic": "Light holiday campaigns cost $900 in 2020; founder observed better longevity from organic customers but supplies no comparable cohorts or CAC.",
+        "section_index": 5
+      },
+      {
+        "channel": "Platform featuring",
+        "status": "used",
+        "tactic": "An early mobile web version was featured on Apple’s web-app portal, bringing substantial unquantified exposure.",
+        "section_index": 6
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 18000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "at September 2021 interview",
+        "section_index": 0,
+        "support": "about $18,000USD per month"
+      },
+      {
+        "metric": "Hosting expense",
+        "value": 10500,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "2020 annual cost",
+        "section_index": 5,
+        "support": "$10,500 in 2020"
+      },
+      {
+        "metric": "Credit card fees",
+        "value": 12700,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "2020 annual cost",
+        "section_index": 5,
+        "support": "$12,700 in 2020"
+      },
+      {
+        "metric": "Advertising expense",
+        "value": 900,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "2020 annual cost",
+        "section_index": 5,
+        "support": "$900 in 2020"
+      },
+      {
+        "metric": "App redevelopment expense",
+        "value": 24500,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "2020 annual cost",
+        "section_index": 5,
+        "support": "$24,500 in 2020"
+      }
+    ],
+    "build": {
+      "summary": "Founder’s design/programming experience enabled a one-week conversion of his already year-old personal tool into a multi-user website in May 2006. The service earned nothing until late 2008 while he covered hosting. He now handles support, web development and design, contracting mobile app work; simultaneous mobile releases caused a costly support incident.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "PHP",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "a PHP app"
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "PostgreSQL backend"
+      },
+      {
+        "name": "Heroku",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "hosted with Heroku"
+      },
+      {
+        "name": "Sublime Text",
+        "role": "development",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "I use Sublime Text"
+      },
+      {
+        "name": "Bitbucket",
+        "role": "source control",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "I use Bitbucket"
+      },
+      {
+        "name": "Laravel Homestead",
+        "role": "development environment",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Laravel Homestead running locally"
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "servers, AWS and Cloudflare"
+      },
+      {
+        "name": "Cloudflare",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "servers, AWS and Cloudflare"
+      }
+    ],
+    "advantages": [
+      "Existing programming skill, early web/mobile timing, Apple exposure and a year of personal savings supported the transition to full time."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: low staffing can sustain a mature utility, but the one-week build excludes a prior year of use, and the $15 headline does not represent the years of hosting or later mobile development."
+    ],
+    "evidence_gaps": [
+      "Profitable for over ten years is qualitative; complete expenses, founder compensation and margin absent.",
+      "No churn, CAC, retention cohorts or current premium price; annual costs and current monthly revenue belong to different periods."
+    ]
+  }
+]

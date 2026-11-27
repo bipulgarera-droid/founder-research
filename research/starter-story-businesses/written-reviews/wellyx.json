@@ -1,0 +1,349 @@
+{
+  "id": "story-wellyx",
+  "business_name": "Wellyx",
+  "business_domain": "wellyx.com",
+  "source_url": "https://www.starterstory.com/stories/wellyx",
+  "content_sha256": "23dcc48c686ee48bd27dbb8d31a3cc3bb753e0fb1699a12400ea77e4b087827b",
+  "source_published_at": "2023-12-06T00:00:00+00:00",
+  "source_word_count": 2409,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:12:18.042998+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/wellyx#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 526,
+      "support_sha256": "d409bddb74e60c722b3dfc86ca4b75e9d2fe62b3d49a5c50eb711a5292c75136"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/wellyx",
+    "content_sha256": "23dcc48c686ee48bd27dbb8d31a3cc3bb753e0fb1699a12400ea77e4b087827b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "WordPress",
+        "role": "Marketing website CMS",
+        "status": "used",
+        "context": "Marketing website CMS",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 9,
+            "support_sha256": "712297890c221ff0492423f14d5df9faf5f9171813c32428c07c196b335d6fc9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Adobe",
+        "role": "Custom website design tooling; specific product unnamed",
+        "status": "used",
+        "context": "Custom website design tooling; specific product unnamed",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 143,
+            "char_end": 148,
+            "support_sha256": "72fd3ae07d96f18c795566182bb4c13a90f62031237746e6a3a8637639d253be"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Azure",
+        "role": "Cloud infrastructure",
+        "status": "used",
+        "context": "Cloud infrastructure",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 208,
+            "char_end": 223,
+            "support_sha256": "9b480cc1f9f0e31cac4beacd9d80903745386ae0ad03dd4852cba02615e1295f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare",
+        "role": "Performance and security",
+        "status": "used",
+        "context": "Performance and security",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 327,
+            "char_end": 337,
+            "support_sha256": "f9191531404c401686ab9b96e57d6a30825f3487b3375c8b90a2245b65f40551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Angular",
+        "role": "Frontend framework",
+        "status": "used",
+        "context": "Frontend framework",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 390,
+            "char_end": 397,
+            "support_sha256": "e790528b387973d01ebab781a9b2c6417cd16e82ecd06b4e40b9f1508b92a3f7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": ".NET",
+        "role": "Backend framework",
+        "status": "used",
+        "context": "Backend framework",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 525,
+            "char_end": 529,
+            "support_sha256": "357e7188a643a3f15aa4c5829ab5dc22a0c4d8391d399e1ec0b9f225858c2581"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email marketing",
+        "status": "used",
+        "context": "Email marketing",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 600,
+            "char_end": 608,
+            "support_sha256": "b889d0027874d63e4685c3a67e8dc1631d4c9533e66687fbbb66109562c4414f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "Email marketing",
+        "status": "used",
+        "context": "Email marketing",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/wellyx#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 613,
+            "char_end": 622,
+            "support_sha256": "9ddaab184c1403cce202b648f1acabfc37d6f9919aa9ec36734b1415802b4803"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "Development management",
+        "status": "used",
+        "context": "Development management",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product",
+          "source_url": "https://www.starterstory.com/stories/wellyx#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 950,
+            "char_end": 954,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Team workflow",
+        "status": "used",
+        "context": "Team workflow",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product",
+          "source_url": "https://www.starterstory.com/stories/wellyx#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 960,
+            "char_end": 976,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Vertical business-management software for gyms and wellness businesses, combining memberships, booking, inventory and marketing features.",
+  "customer": "Gym, spa, salon, dance and yoga operators",
+  "problem": "Fragmented tools and manual operations across bookings, memberships and customer management.",
+  "business_model": "Cloud subscription software with three feature-based plans and industry-specific configurations.",
+  "pricing_at_source_date": "Amounts not disclosed; one-month trial offered at launch.",
+  "build": {
+    "summary": "Founder used her fitness center to test the product. Development expanded from five people to a reported eighty before the first release after one year; scope was reduced when costs ran high.",
+    "section": "Take us through the process of building the first version of your product",
+    "source_url": "https://www.starterstory.com/stories/wellyx#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1656,
+      "support_sha256": "667f6274e1ed087dc67f0b4123166b1511ce935fe9bb7ca0974e3af6783cdb8b"
+    }
+  },
+  "advantages": [
+    "Health-club operations experience, industry contacts and personal savings.",
+    "Experienced lead developer, large product team and later dedicated marketing staff."
+  ],
+  "replication_notes": [
+    "The domain-specific workflow and first-customer network are useful lessons, but the build is not an example of a small solo SaaS. The reported prelaunch team expansion implies substantial resources.",
+    "Local contacts validated the product before broader search advertising. Marketing includes SEO, PPC and personalized email; no numeric channel economics establish profitability.",
+    "The $150,000 monthly figure is a target, separate from the $60,000 current self-report."
+  ],
+  "evidence_gaps": [
+    "No disclosed acquisition cost, churn, gross margin, salaries or total development spending.",
+    "Monthly $60,000 is described as making money, without explicit revenue-versus-profit accounting.",
+    "Technical claims comparing framework security/performance are founder opinions, not verified facts."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Industry network",
+      "status": "used",
+      "tactic": "Contacted 35 fitness centers; about twelve tried the software and eleven reportedly remained.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/wellyx#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1580,
+        "support_sha256": "12bf5b0b9e3d807a1023fd08de77b71c9f6522fa5f9fd6b6aeb58600cab74d78"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and PPC",
+      "status": "used",
+      "tactic": "Organic search and search ads generated leads; conversion described positively without a denominator.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/wellyx#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1889,
+        "support_sha256": "c38aa743027f868037877185542c1529fc9ee0665d4b91f78b4b835c3ee9a6bd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personalized email",
+      "status": "used",
+      "tactic": "Cold email and action-based followups; generic automation had spam and low-engagement problems.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/wellyx#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1889,
+        "support_sha256": "c38aa743027f868037877185542c1529fc9ee0665d4b91f78b4b835c3ee9a6bd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Meta ads and influencers",
+      "status": "used",
+      "tactic": "Facebook/Instagram ads and influencer activity aimed at gym and studio decision makers.",
+      "section": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "source_url": "https://www.starterstory.com/stories/wellyx#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 0,
+        "char_end": 1622,
+        "support_sha256": "2dbafd3113ff0a16165d2e571862e47c155b1ab66528d634bc2acdc86547a11f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported monthly business income",
+      "value": 60000,
+      "unit": "money",
+      "period": "Monthly at interview; accounting basis unspecified",
+      "currency": "unspecified_dollar",
+      "qualifier": "Source does not distinguish revenue from profit in this sentence.",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/wellyx#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 445,
+        "char_end": 466,
+        "support_sha256": "e4558aced038cd46ea16ff4e73033f631d9d02f676fc5c6d3b962d37aac8cc17"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-06T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly organic visitors",
+      "value": 21000,
+      "unit": "visitors",
+      "period": "Monthly at interview",
+      "qualifier": "Approximate; separate from search impressions.",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/wellyx#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 419,
+        "char_end": 429,
+        "support_sha256": "9c651efd7f860008242d502a349e6e6cb24d6b295dfe3f64eea1f485cec62a5f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-06T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "First-version duration",
+      "value": 1,
+      "unit": "years",
+      "period": "Initial development",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/wellyx#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 38,
+        "char_end": 52,
+        "support_sha256": "72629d3f3e1cfa15eae4a9e808ed926630929cf1febbec06dc446142e0425ec0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-12-06T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

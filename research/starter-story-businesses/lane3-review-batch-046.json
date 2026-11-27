@@ -1,0 +1,390 @@
+[
+  {
+    "slug": "planndu",
+    "business_type": "software_product",
+    "description": "Planndu is an Android productivity app combining tasks, notes, deadlines and a focus timer.",
+    "customer": "Individuals managing work and personal tasks who want fewer separate productivity tools.",
+    "problem": "Existing tools can be difficult to adopt and force frequent context switching.",
+    "business_model": "Freemium consumer app with monthly and annual subscriptions.",
+    "pricing_at_source_date": "$5.95 monthly, or an advertised $2.95 monthly equivalent when billed annually. Advanced features require payment.",
+    "acquisition": [
+      {
+        "channel": "productivity content and SEO",
+        "tactic": "Weekly educational articles, backlinks and keyword work supplied most traffic and customers.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Product Hunt and social launch",
+        "tactic": "Launched publicly in May 2022 using social media and free advertising credits after an April beta.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "paid social and email",
+        "tactic": "Tried Facebook, Twitter, LinkedIn and Instagram advertising plus email. Founders say ads were not optimized enough to be worthwhile; no quantified profit or loss.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "free trial campaigns",
+        "tactic": "Fourteen-day trials reportedly converted many users, but no cohort size or conversion percentage disclosed.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly subscription revenue",
+        "value": 700,
+        "unit": "monthly_revenue",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "$700 a month on average",
+        "period": "at September 2022 interview",
+        "qualifier": "Most buyers paid annually; normalized MRR treatment unclear"
+      },
+      {
+        "metric": "New users",
+        "value": 851,
+        "unit": "users",
+        "currency": null,
+        "section_index": 0,
+        "support": "Last month 851 new users joined",
+        "period": "month before interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Organic-search share of new users",
+        "value": 65,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 0,
+        "support": "65% from organic search",
+        "period": "same prior month",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Monthly subscription revenue growth",
+        "value": 24,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 0,
+        "support": "grown by a 24% MoM",
+        "period": "reported month-over-month",
+        "qualifier": "No underlying monthly values or sustained period provided"
+      }
+    ],
+    "build": {
+      "summary": "Experienced engineer and designer left employment with savings, surveyed users and iterated the interface. Cash development spending was a few hundred dollars for domains and infrastructure, excluding their labor. A location-reminder feature was abandoned after platform restrictions made it unsuitable.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founders had built large apps professionally and brought complementary design/development skills.",
+      "Savings supported full-time work before the app could cover their living costs."
+    ],
+    "replication_notes": [
+      "Low cash build costs do not include opportunity cost or the runway the founders saved.",
+      "Validate platform permissions before investing in location or reminder features.",
+      "Reported early profitability did not mean enough income to support the founders; retention remained a priority."
+    ],
+    "evidence_gaps": [
+      "No paying-user count, CAC, measured retention, net margin or annual-revenue recognition detail.",
+      "The title’s exact 62-day/$300 build claim is more precise than the narrative.",
+      "The source’s security and productivity-effect claims are not independently tested."
+    ],
+    "tools": [
+      {
+        "name": "Sketch",
+        "role": "design",
+        "context": "Prototyping and illustrations.",
+        "section_index": 7,
+        "support": "Sketch",
+        "status": "used"
+      },
+      {
+        "name": "Zeplin",
+        "role": "design handoff",
+        "context": "Exports design resources and implementation measurements.",
+        "section_index": 7,
+        "support": "Zeplin",
+        "status": "used"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "Used to locate retention and usage problems.",
+        "section_index": 3,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Planndu",
+        "role": "task management",
+        "context": "Founders use their own app for daily tasks.",
+        "section_index": 6,
+        "support": "used Planndu",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "how-we-ve-grown-from-4k-to-38k-mrr",
+    "description_section": 1,
+    "business_type": "software_product",
+    "description": "This follow-up documents Plausible Analytics scaling its privacy-focused, open-source website analytics service.",
+    "customer": "Website owners and businesses wanting a lighter, privacy-oriented alternative to Google Analytics.",
+    "problem": "Users seek clear website insights without the tracking approach and complexity associated with the incumbent.",
+    "business_model": "Bootstrapped paid hosted analytics alongside open-source software; two full-time cofounders plus part-time support.",
+    "pricing_at_source_date": "No subscription tiers disclosed in this follow-up.",
+    "acquisition": [
+      {
+        "channel": "content and search",
+        "tactic": "Fewer than twenty posts over the previous year included several Hacker News front-page stories and increased organic search traffic.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "customer recommendations",
+        "tactic": "Unsolicited recommendations and social mentions, including a prominent customer endorsement, supported discovery.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "paid marketing",
+        "tactic": "Explicitly reports no paid ads or other paid marketing and no payments for recommendations.",
+        "section_index": 2,
+        "status": "not_used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 38865,
+        "unit": "MRR",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "$38,865 MRR at the time of writing (September 28th, 2021)",
+        "period": "September 28, 2021",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Paying subscribers",
+        "value": 4500,
+        "unit": "subscribers",
+        "currency": null,
+        "section_index": 1,
+        "support": "4,500+ paying subscribers",
+        "period": "at writing in 2021",
+        "qualifier": "More than 4,500"
+      },
+      {
+        "metric": "Tracked websites",
+        "value": 25000,
+        "unit": "websites",
+        "currency": null,
+        "section_index": 2,
+        "support": "about 25,000 websites",
+        "period": "at writing",
+        "qualifier": "Approximate websites, not distinct paying customers"
+      },
+      {
+        "metric": "Monthly processed pageviews",
+        "value": 500000000,
+        "unit": "pageviews",
+        "currency": null,
+        "section_index": 2,
+        "support": "more than half a billion page views per month",
+        "period": "monthly at writing",
+        "qualifier": "More than half a billion across customer sites"
+      }
+    ],
+    "build": {
+      "summary": "Original development started in December 2018. A marketing cofounder joined after roughly a year, splitting product engineering from marketing/support. This update focuses on infrastructure scaling and additional analytics features; no fresh original build budget is provided.",
+      "section_index": 6
+    },
+    "advantages": [
+      "Complementary cofounder roles and clear privacy positioning supported consistent product and marketing effort.",
+      "Existing users supplied voluntary recommendations and feedback."
+    ],
+    "replication_notes": [
+      "Date the metrics to September 2021 despite the January 2022 publication date.",
+      "Infrastructure and technical support costs grow with tracked traffic, not just subscriber count.",
+      "The team changed its open-source license after concerns about resale without contribution; licensing strategy is part of this model."
+    ],
+    "evidence_gaps": [
+      "No net margin, CAC, churn or subscription price.",
+      "No proof that this organic approach generalizes to a different product or audience.",
+      "Current profile revenue may refer to a later period and must not replace this update’s dated MRR."
+    ],
+    "tools": [
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "context": "Payment processor supplying the MRR chart.",
+        "section_index": 1,
+        "support": "Paddle",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "context": "Hosts source, roadmap and development activity.",
+        "section_index": 8,
+        "support": "GitHub",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "postaga",
+    "business_type": "software_product",
+    "description": "Postaga combines prospect discovery, contact research and personalized email sequences for link building, sales and digital PR.",
+    "customer": "Marketers, agencies, business owners and sales teams.",
+    "problem": "Outreach workflows require manual research and multiple tools, making relevant personalized campaigns time-consuming.",
+    "business_model": "SaaS plus a done-for-you outreach service; initially financed by a previous agency sale, then accepted TinySeed investment.",
+    "pricing_at_source_date": "No software plans or service prices disclosed. TinySeed’s typical investment range is general program information, not the exact amount Postaga raised.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt",
+        "tactic": "Prepared for months and launched in May 2020; generated a large initial signup cohort and press/investor interest.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "SEO and content",
+        "tactic": "Researched relevant topics, published content and built links.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "cold outreach",
+        "tactic": "Used its own tool for direct sales, blogger/podcast coverage and partnerships.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Facebook community",
+        "tactic": "Built a free cold-outreach discussion group with more than 1,500 members.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Users",
+        "value": 20000,
+        "unit": "users",
+        "currency": null,
+        "section_index": 5,
+        "support": "over 20,000 users",
+        "period": "at July 2022 interview",
+        "qualifier": "More than 20,000; not identified as active paying subscribers"
+      },
+      {
+        "metric": "First-week launch signups",
+        "value": 1000,
+        "unit": "signups",
+        "currency": null,
+        "section_index": 3,
+        "support": "1,000 new sign-ups",
+        "period": "first week after May 2020 Product Hunt launch",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Team",
+        "value": 9,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "team of 9 people",
+        "period": "at interview",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Former agency cofounders validated the need with other agency owners and built a link-building MVP. Beta interviews and screen recordings exposed onboarding problems, then customer usage broadened the product into PR and sales outreach. Took TinySeed funding and mentorship in May 2021.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Prior agency experience, an exit-funded runway and a relevant founder network.",
+      "The founders could use the tool in their own acquisition workflow."
+    ],
+    "replication_notes": [
+      "Budget for contact research quality, deliverability and onboarding, not just sequence generation.",
+      "Keep software economics separate from labor-intensive managed outreach.",
+      "A major launch can produce registrations without proving durable paid subscriptions."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, CAC, subscriber retention or paid-user count.",
+      "No attributable paid advertising result.",
+      "Technical infrastructure is not described; the listed tools primarily support operations and marketing."
+    ],
+    "tools": [
+      {
+        "name": "ClickUp",
+        "role": "project management",
+        "context": "Marketing and operations projects.",
+        "section_index": 7,
+        "support": "ClickUp",
+        "status": "used"
+      },
+      {
+        "name": "Postaga",
+        "role": "outreach",
+        "context": "Own sales, PR and partnership outreach.",
+        "section_index": 7,
+        "support": "Postaga",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Internal communication.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "context": "Research.",
+        "section_index": 7,
+        "support": "Ahrefs",
+        "status": "used"
+      },
+      {
+        "name": "SavvyCal",
+        "role": "scheduling",
+        "context": "Appointment scheduling.",
+        "section_index": 7,
+        "support": "SavvyCal",
+        "status": "used"
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "CRM and automation",
+        "context": "Sales CRM and marketing automation.",
+        "section_index": 7,
+        "support": "ActiveCampaign",
+        "status": "used"
+      },
+      {
+        "name": "Zoom",
+        "role": "meetings",
+        "context": "Meetings and webinars.",
+        "section_index": 7,
+        "support": "Zoom",
+        "status": "used"
+      },
+      {
+        "name": "Google Meet",
+        "role": "meetings",
+        "context": "Earlier meeting tool replaced after issues.",
+        "section_index": 7,
+        "support": "Google Meet",
+        "status": "former"
+      }
+    ]
+  }
+]

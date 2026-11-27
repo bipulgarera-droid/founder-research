@@ -1,0 +1,247 @@
+{
+  "id": "story-permit-io",
+  "business_name": "Permit.io",
+  "business_domain": "permit.io",
+  "source_url": "https://www.starterstory.com/stories/permit-io",
+  "content_sha256": "715276088db1025a4de2846cc07eabb5f33cf1ea4c8456b45e4ab91a188b6643",
+  "source_published_at": "2022-08-05T00:00:00+00:00",
+  "source_word_count": 1671,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:11:20.267442+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/permit-io#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 999,
+      "support_sha256": "61b069290f7e2df781c7400d903c5237255e0029ee2e6dd471ba189ce63210d0"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/permit-io",
+    "content_sha256": "715276088db1025a4de2846cc07eabb5f33cf1ea4c8456b45e4ab91a188b6643",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "OPA",
+        "role": "authorization",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/permit-io#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 91,
+            "char_end": 114,
+            "support_sha256": "03a88e6479bc8ece77def1812a113ecaf56ec3c090399ddd49d3e2dd4b05fc4e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OPAL",
+        "role": "authorization",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/permit-io#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 296,
+            "char_end": 337,
+            "support_sha256": "3a9167093040fd3cbd05a081537213ef2ba0a26d9e31871d0c34ffa580e77434"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Linear.app",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/permit-io#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 10,
+            "support_sha256": "7c046208527367e7eb2772506a160d3c10775994d8329acf9396ad8bfdec1bef"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Logrocket",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/permit-io#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 35,
+            "char_end": 44,
+            "support_sha256": "c381f588b9f704e7c7dea9e58d7af508ef0f3fc3be569e20d605b9deaa4ed82b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pendo",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/permit-io#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 49,
+            "char_end": 54,
+            "support_sha256": "6a9e24a59421c94edbbcd18a421a789f46a7f1b3ef8b35d172f827742b23a803"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Permit.io is Or and Asaf’s developer-focused permissions service built on open-source authorization tools. The 2022 account describes venture-backed product-led growth, not a small self-funded app with established ad economics.",
+  "customer": "Developers implementing and maintaining application access-control policies.",
+  "problem": "Repeatedly rebuilding permissions consumes engineering effort and makes evolving policies difficult.",
+  "business_model": "Self-service SaaS layered over OPA and the founders’ open-source OPAL project.",
+  "pricing_at_source_date": "No prices or usage tiers. Body says it is looking at a few hundred thousand dollars in ARR without a precise booked amount.",
+  "acquisition": [
+    {
+      "channel": "Open source and developer community",
+      "status": "used",
+      "tactic": "OPAL adoption, Slack discussions and word of mouth brought developers into the commercial product. Early design partners helped product maturity.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1573,
+        "support_sha256": "19b72d63e53294a7e84516ee23cd8f15a8d3b51102bdde93a0623f283d816eaa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product-led self-service",
+      "status": "used",
+      "tactic": "Low-touch onboarding and developer value were emphasized; founder reports no salespeople.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/permit-io#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 870,
+        "support_sha256": "74463e810ee21aeff23cf52b49b6e59cc56b32bec6d37ccc0220b866a1d88c49"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "used",
+      "tactic": "Founder says spending was very small; no channel results or acquisition cost.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/permit-io#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 870,
+        "support_sha256": "74463e810ee21aeff23cf52b49b6e59cc56b32bec6d37ccc0220b866a1d88c49"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Seed investment",
+      "value": 6000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "raised after initial bootstrapping",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 590,
+        "char_end": 604,
+        "support_sha256": "e238e2c27e3bff1feeada7427781828721621ff74db8b81dc923ef8cb6335ba9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 17,
+      "unit": "people",
+      "currency": null,
+      "period": "after seed raise",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1355,
+        "char_end": 1369,
+        "support_sha256": "4d4b81789cd98d56140291f5818f1c3c9f64568961428b489e4420f02e4ad0f7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial SaaS users",
+      "value": 12,
+      "unit": "users",
+      "currency": null,
+      "period": "before seed raise, approximate",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 452,
+        "char_end": 465,
+        "support_sha256": "e726f488419c19f036038040c57f45ceb243308a5b3cbdb018cf8c0b79cab169"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founders combined security/enterprise experience with repeated access-control problems at a previous venture. Interviewed dozens of developers and security managers, discovering developers often made buying decisions. Built OPAL to support scalable/event-driven OPA, then commercial SaaS with design partners.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/permit-io#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 783,
+      "support_sha256": "58f30d0c0e66bc1978197ecc1a690fc8f3e706861664c42b6b37163f9dde1090"
+    }
+  },
+  "advantages": [
+    "Prior devtools entrepreneurship, security engineering, Meta experience, industry networks and six-million-dollar seed capital supported execution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: an open-source wedge can build trust, but authorization requires substantial reliability and security work. Validate paid conversion and maintenance costs; low-touch sales does not prove high net margins after engineering payroll."
+  ],
+  "evidence_gaps": [
+    "No precise body ARR, prices, profitability, paid conversion, churn or acquisition economics. Broad-margin and low-COGS claims are qualitative founder assertions, not audited costs."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

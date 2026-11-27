@@ -1,0 +1,163 @@
+{
+  "id": "story-resumeup-ai",
+  "business_name": "ResumeUp.AI",
+  "business_domain": "resumeup.ai",
+  "source_url": "https://www.starterstory.com/stories/resumeup-ai",
+  "content_sha256": "42ffa760672eee6395928be0229bf2765e2caf76b88b38be1ef4a6a54219aa5f",
+  "source_published_at": "2025-11-21T00:00:00+00:00",
+  "source_word_count": 782,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:14:26.578211+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/resumeup-ai#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 699,
+      "support_sha256": "99b2c2f20c1b8c8498781f4e22c3119d700941416d2eb2f4d67971385d3e7b98"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/resumeup-ai",
+    "content_sha256": "42ffa760672eee6395928be0229bf2765e2caf76b88b38be1ef4a6a54219aa5f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "LemonSqueezy",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did you launch ResumeUp.AI and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/resumeup-ai#how-did-you-launch-resumeup-ai-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 624,
+            "char_end": 646,
+            "support_sha256": "7f0a3d6def08f552268b57596685f72865e63b40bd5853c7beccd60e96bd8e4e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ResumeUp.AI is Hareesh Vemasani and Rohith’s AI resume and job-search toolkit. The 2025 interview reports $4k MRR and separates recurring subscriptions from an AppSumo lifetime-deal acquisition push.",
+  "customer": "Job seekers improving resumes, LinkedIn profiles and application organization.",
+  "problem": "Candidates struggle with resume presentation and understanding automated screening expectations.",
+  "business_model": "SaaS resume editing, suggestions, compatibility checks and job tracking; lifetime deals also sold through AppSumo.",
+  "pricing_at_source_date": "No subscription or lifetime-deal prices.",
+  "acquisition": [
+    {
+      "channel": "Product Hunt launch",
+      "status": "used",
+      "tactic": "Prepared for a month with demos and supporter coordination; reached reported number-one Product of the Day and first sale within about three days.",
+      "section": "How did you launch ResumeUp.AI and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/resumeup-ai#how-did-you-launch-resumeup-ai-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 798,
+        "support_sha256": "f7adebfe27b039ccf369de57ca1aff3565bc835f3e09270e7a0452133f68714a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO content",
+      "status": "used",
+      "tactic": "Hired freelance writers for posts and landing pages that gradually ranked and attracted organic visitors.",
+      "section": "What was the growth strategy for ResumeUp.AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/resumeup-ai#what-was-the-growth-strategy-for-resumeup-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 787,
+        "support_sha256": "ed6c1e3fac8e2f3c8f9ce991f24b7857402d7ca8afa8216747cf8a75cdab00ca"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "AppSumo lifetime deal",
+      "status": "used",
+      "tactic": "Sold to hundreds of customers and gathered feedback/reviews. One-time deal revenue is not separately quantified.",
+      "section": "What was the growth strategy for ResumeUp.AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/resumeup-ai#what-was-the-growth-strategy-for-resumeup-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 787,
+        "support_sha256": "ed6c1e3fac8e2f3c8f9ce991f24b7857402d7ca8afa8216747cf8a75cdab00ca"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 4000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "around at November 2025 interview",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/resumeup-ai#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 597,
+        "char_end": 614,
+        "support_sha256": "b2ecb1754bcf8919b66801c6bfd6a88933caafe3403c0746968e7c599419049a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-11-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP development time",
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "unit": "months",
+      "currency": null,
+      "period": "before internal testing and public launch",
+      "section": "How did you launch ResumeUp.AI and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/resumeup-ai#how-did-you-launch-resumeup-ai-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 50,
+        "char_end": 77,
+        "support_sha256": "1c68664095c898c57ab3fe01748b242f4c3326eb305be687d9b448180d09fddd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-11-21T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founders had about a decade of software-development experience. Built and tested internally before a month of launch preparation; later recognized distribution needed as much attention as feature work. Specific models and infrastructure are not supplied.",
+    "section": "How did you launch ResumeUp.AI and get initial traction?",
+    "source_url": "https://www.starterstory.com/stories/resumeup-ai#how-did-you-launch-resumeup-ai-and-get-initial-traction",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 798,
+      "support_sha256": "f7adebfe27b039ccf369de57ca1aff3565bc835f3e09270e7a0452133f68714a"
+    }
+  },
+  "advantages": [
+    "Technical and SEO experience plus writer support aided building and organic distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: job-search needs can be episodic, so verify paid retention and ongoing value before assuming recurring revenue is durable. Price lifetime commitments against AI usage and distinguish launch attention from repeatable acquisition."
+  ],
+  "evidence_gaps": [
+    "No churn, margins, paid advertising result, acquisition costs, model costs or stack. Resume/ATS effectiveness and claimed first-mover status are unverified. No breakdown establishes how lifetime deals affect reported MRR."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

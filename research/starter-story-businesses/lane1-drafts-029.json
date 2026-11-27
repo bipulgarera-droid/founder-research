@@ -1,0 +1,477 @@
+[
+  {
+    "slug": "travis-chappell",
+    "business_type": "marketplace",
+    "description": "Guestio connects podcast hosts and potential guests through profiles, pitching and messaging. A parallel agency books appearances for clients on a done-for-you basis, creating a mixed software-and-service business.",
+    "customer": "Podcast hosts seeking guests and founders or creators seeking relevant interview exposure; agency clients are established business owners.",
+    "problem": "Getting suitable podcast guests or appearances is difficult without connections and a repeatable pitching process.",
+    "business_model": "Software subscriptions and marketplace features, with a higher-ticket booking agency. Founder attributes company profitability to agency services rather than software alone.",
+    "pricing_at_source_date": "Acquisition funnel offered a $1 two-week trial, $27 order bump, $497 annual subscription or $197 quarterly alternative. Agency services started around $4,000 monthly; dollar currency unspecified.",
+    "acquisition": [
+      {
+        "channel": "Existing podcast audience",
+        "status": "used",
+        "tactic": "A warm audience and recommendations produced early organic users and feedback.",
+        "section_index": 1
+      },
+      {
+        "channel": "Paid funnel with service upsell",
+        "status": "used",
+        "tactic": "Trial, order bump and annual/quarterly offers lifted initial order value; qualified buyers were then offered agency services. Paid platform and complete cost accounting are absent.",
+        "section_index": 3
+      },
+      {
+        "channel": "Press coverage",
+        "status": "used",
+        "tactic": "Founder reports additional traction from Bloomberg coverage, without attributed sales figures.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Software MRR after initial paid funnel",
+        "value": 15000,
+        "unit": "money per month",
+        "period": "Within 60 days of Q1 2022 paid launch",
+        "section_index": 3,
+        "support": "$15k in software MRR",
+        "currency": "unspecified_dollar",
+        "qualifier": "Software separated from agency retainers"
+      },
+      {
+        "metric": "Agency recurring monthly revenue from funnel",
+        "value": 50000,
+        "unit": "money per month",
+        "period": "Initial 2022 paid funnel period",
+        "section_index": 3,
+        "support": "over $50k in agency MRR",
+        "currency": "unspecified_dollar",
+        "qualifier": "Greater than 50k service retainers, not SaaS MRR"
+      },
+      {
+        "metric": "Initial funnel average order value",
+        "value": 100,
+        "unit": "money per order",
+        "period": "Initial paid-funnel period",
+        "section_index": 3,
+        "support": "AOV was around $100",
+        "currency": "unspecified_dollar",
+        "qualifier": "Founder says almost equal to CPA/CAC; not an exact disclosed CAC or net-profit measure"
+      },
+      {
+        "metric": "Initial product development cost",
+        "value": 90000,
+        "unit": "money",
+        "period": "Six-month first build",
+        "section_index": 2,
+        "support": "6 months and $90,000",
+        "currency": "unspecified_dollar",
+        "qualifier": "Financed on introductory-interest credit cards; included overbuilt features"
+      },
+      {
+        "metric": "August 2022 monthly business revenue",
+        "value": 220000,
+        "unit": "money per month",
+        "period": "August 2022",
+        "section_index": 0,
+        "support": "$220k month in August of 2022",
+        "currency": "unspecified_dollar",
+        "qualifier": "Mixed software and agency revenue, not software MRR"
+      }
+    ],
+    "build": {
+      "summary": "A nontechnical founder hired a trusted development firm and initially built too many features. A scheduling feature was discarded after users rejected its workflow. Demand shifted the marketplace from hosts paying for guests toward people paying for promotional appearances.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Podcasting experience, an established audience and sales skills supported validation and lead generation."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: the paid funnel depended on higher-ticket service fulfillment and prepaid software offers, not merely cheap trial subscriptions.",
+      "Compare cash collected with delivery costs, renewal and refunds before treating near-equal AOV and acquisition cost as profitable SaaS ads."
+    ],
+    "evidence_gaps": [
+      "No standalone software profit, margin, actual CAC breakdown, LTV or churn.",
+      "Projected year-end revenue is a forecast; cumulative business revenue is not ARR."
+    ],
+    "tools": [
+      {
+        "name": "ClickUp",
+        "role": "productivity",
+        "status": "used",
+        "context": "Task management.",
+        "section_index": 6,
+        "support": "ClickUp"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Team productivity.",
+        "section_index": 6,
+        "support": "Slack"
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "marketing automation",
+        "status": "used",
+        "context": "Marketing.",
+        "section_index": 6,
+        "support": "Active Campaign"
+      },
+      {
+        "name": "ClickFunnels",
+        "role": "marketing funnels",
+        "status": "used",
+        "context": "Acquisition funnels.",
+        "section_index": 6,
+        "support": "ClickFunnels"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "collaboration",
+        "status": "used",
+        "context": "Docs, slides and sheets.",
+        "section_index": 6,
+        "support": "Google docs"
+      },
+      {
+        "name": "Descript",
+        "role": "podcast production",
+        "status": "used",
+        "context": "Audio/video production.",
+        "section_index": 6,
+        "support": "Descript"
+      },
+      {
+        "name": "RedCircle",
+        "role": "podcast production",
+        "status": "used",
+        "context": "Podcast operations.",
+        "section_index": 6,
+        "support": "RedCircle"
+      }
+    ],
+    "stack_note": "No core marketplace implementation stack identified."
+  },
+  {
+    "slug": "gummysearch",
+    "business_type": "software_product",
+    "description": "GummySearch analyzes Reddit conversations to help founders research audiences, validate ideas, find content topics and discover relevant customer discussions. It grew from an internal social-listening tool used to promote the separate Hive Index directory.",
+    "customer": "Initially early-stage founders researching and promoting products; later aiming at teams, agencies and venture studios.",
+    "problem": "Useful customer conversations are scattered across communities and difficult to find with standard search or manual monitoring.",
+    "business_model": "Monthly subscriptions plus lifetime deals introduced after a customer explained their research use was episodic. First-year revenue is largely influenced by one-time sales.",
+    "pricing_at_source_date": "No exact subscription or lifetime price supplied. A free trial is mentioned; no inference-cost or data-access pricing is disclosed.",
+    "acquisition": [
+      {
+        "channel": "Community conversations and public building",
+        "status": "used",
+        "tactic": "Twitter and Reddit discussions supplied the first customers; relevant responses and progress updates continued discovery.",
+        "section_index": 3
+      },
+      {
+        "channel": "Educational content",
+        "status": "used",
+        "tactic": "Use-case tutorials and guides help customers apply the tool while attracting prospects.",
+        "section_index": 4
+      },
+      {
+        "channel": "Lifetime-offer word of mouth",
+        "status": "used",
+        "tactic": "An offer suited to occasional research needs spread rapidly, increasing both one-time sales and reported MRR.",
+        "section_index": 3
+      },
+      {
+        "channel": "Affiliates",
+        "status": "used",
+        "tactic": "Selected enthusiastic customers earned referral commissions; one generated material sales in the first month.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "First-year revenue",
+        "value": 60000,
+        "unit": "money",
+        "period": "First operating year through August 2022 interview",
+        "section_index": 0,
+        "support": "$60k in revenue in its first year",
+        "currency": "unspecified_dollar",
+        "qualifier": "Total revenue, not ARR or recurring run rate"
+      },
+      {
+        "metric": "Lifetime-deal sales",
+        "value": 50000,
+        "unit": "money",
+        "period": "Two-month promotion",
+        "section_index": 3,
+        "support": "$50k of LTD sales in 2 months",
+        "currency": "unspecified_dollar",
+        "qualifier": "One-time receipts with ongoing product obligations, not MRR"
+      },
+      {
+        "metric": "Sales attributed to one affiliate",
+        "value": 3000,
+        "unit": "money",
+        "period": "First month of affiliate program",
+        "section_index": 4,
+        "support": "brought in $3k of new business",
+        "currency": "unspecified_dollar",
+        "qualifier": "Attributed sales, not net profit or commission paid"
+      }
+    ],
+    "build": {
+      "summary": "Rough internal search scripts became a product after validation interviews. Beta feedback led to login, saved data and alerts; a churn conversation revealed a broader research use case. The founder uses Render hosting and third-party monitoring, email and billing, with some custom activation and analytics tooling.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Engineering experience, savings from prior employment and active community participation supported solo development and an initial distribution path."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: episodic research can fit one-time purchases better than monthly subscriptions, but lifetime receipts require funding future service costs.",
+      "The tool depends on third-party community data and access. Historical product success does not establish current platform access or a profitable paid-ad strategy."
+    ],
+    "evidence_gaps": [
+      "No price, recurring revenue amount, margin, CAC, LTV, churn or paid-ad outcome.",
+      "Hive Index traffic and revenue belong to another product; source says profitable but gives no cost basis."
+    ],
+    "tools": [
+      {
+        "name": "Plausible",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website/product analytics.",
+        "section_index": 7,
+        "support": "Plausible"
+      },
+      {
+        "name": "LogSnag",
+        "role": "event tracking",
+        "status": "used",
+        "context": "Events.",
+        "section_index": 7,
+        "support": "LogSnag"
+      },
+      {
+        "name": "New Relic",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Application monitoring.",
+        "section_index": 7,
+        "support": "NewRelic"
+      },
+      {
+        "name": "Mailgun",
+        "role": "email",
+        "status": "used",
+        "context": "Email delivery.",
+        "section_index": 7,
+        "support": "MailGun"
+      },
+      {
+        "name": "Render",
+        "role": "hosting",
+        "status": "used",
+        "context": "Application hosting.",
+        "section_index": 7,
+        "support": "Render"
+      },
+      {
+        "name": "Stripe",
+        "role": "billing",
+        "status": "used",
+        "context": "Payments.",
+        "section_index": 7,
+        "support": "Stripe"
+      },
+      {
+        "name": "Tailwind UI",
+        "role": "frontend design",
+        "status": "used",
+        "context": "Purchased starter interface components.",
+        "section_index": 7,
+        "support": "TailwindUI"
+      }
+    ]
+  },
+  {
+    "slug": "heartstring",
+    "business_type": "software_product",
+    "description": "Heartstring combines local and global messaging, social search and news to help people discover nearby activity and connect around topics. The account describes a newly launched consumer app with no revenue yet.",
+    "customer": "People seeking local conversations and connections, initially friends and expat communities in Barcelona.",
+    "problem": "Finding local contacts and current activity required searching fragmented Facebook, Reddit and private messaging groups.",
+    "business_model": "Freemium consumer app with future monetization unspecified. Founder hoped sharing and community activity would support low-cost growth.",
+    "pricing_at_source_date": "Free download; no paid feature, subscription price or actual paying customers established.",
+    "acquisition": [
+      {
+        "channel": "Friends and expat groups",
+        "status": "used",
+        "tactic": "Initial users came from personal contacts and local communities, followed by word of mouth and social sharing.",
+        "section_index": 3
+      },
+      {
+        "channel": "Feedback-driven soft launches",
+        "status": "used",
+        "tactic": "Small releases collected bugs and usability feedback instead of relying on one major launch.",
+        "section_index": 3
+      },
+      {
+        "channel": "Local events and social video",
+        "status": "planned",
+        "tactic": "Planned further event promotion and YouTube/TikTok content.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "not_used",
+        "tactic": "Founder explicitly built the model without paid acquisition; zero future acquisition cost was a hypothesis, not measured economics.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Product revenue",
+        "value": 0,
+        "unit": "money",
+        "period": "At September 2022 interview shortly after launch",
+        "section_index": 5,
+        "support": "not making money with it yet",
+        "qualifier": "Pre-revenue"
+      },
+      {
+        "metric": "Development duration",
+        "value": 6,
+        "unit": "months",
+        "period": "Initial self-built version",
+        "section_index": 1,
+        "support": "about 6 months from start to finish",
+        "qualifier": "Approximate, while consulting on the side"
+      },
+      {
+        "metric": "Reported daily app openings",
+        "value": {
+          "min": 6,
+          "max": 8
+        },
+        "unit": "opens per day",
+        "period": "Early small user cohort",
+        "section_index": 5,
+        "support": "people open the app 6-8 times a day",
+        "qualifier": "Sample and active-user denominator undefined; not retention"
+      }
+    ],
+    "build": {
+      "summary": "The founder learned enough full-stack work to build the app while consulting for income. Repeated prototypes, user pilots and simple usability checks shaped the interface. Flutter, JavaScript, Node and Firebase are named, alongside FlutterFlow for interface development.",
+      "section_index": 7
+    },
+    "advantages": [
+      "Consumer-app marketing experience and personal exposure to the problem informed UX and early community choices."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a functioning consumer app and frequent use among early testers do not establish a sustainable business model.",
+      "The founder’s claim of no marketing/development costs excludes substantial personal labor and does not reconcile paid tooling or infrastructure. Network density and repeat use remain unproven at scale."
+    ],
+    "evidence_gaps": [
+      "No prices, paying users, profit, CAC, LTV or cohort retention.",
+      "Zero-cost sharing, self-sustaining communities and eventual mass adoption are hypotheses, not outcomes."
+    ],
+    "tools": [
+      {
+        "name": "Visual Studio Code",
+        "role": "development",
+        "status": "used",
+        "context": "Code editor.",
+        "section_index": 7,
+        "support": "Visual Studio Code"
+      },
+      {
+        "name": "Xcode",
+        "role": "development",
+        "status": "used",
+        "context": "Apple development tooling.",
+        "section_index": 7,
+        "support": "Xcode"
+      },
+      {
+        "name": "Firebase",
+        "role": "backend services",
+        "status": "used",
+        "context": "Development backend platform.",
+        "section_index": 7,
+        "support": "Firebase"
+      },
+      {
+        "name": "FlutterFlow",
+        "role": "UI builder",
+        "status": "used",
+        "context": "UI/UX app building.",
+        "section_index": 7,
+        "support": "Flutterflow"
+      },
+      {
+        "name": "Flutter",
+        "role": "frontend",
+        "status": "used",
+        "context": "Application framework.",
+        "section_index": 7,
+        "support": "made with flutter"
+      },
+      {
+        "name": "JavaScript",
+        "role": "application language",
+        "status": "used",
+        "context": "Named app technology.",
+        "section_index": 7,
+        "support": "javascript"
+      },
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "used",
+        "context": "Source says node.",
+        "section_index": 7,
+        "support": "javascript, and node"
+      },
+      {
+        "name": "Pollfish",
+        "role": "user research",
+        "status": "used",
+        "context": "Quantitative UX feedback.",
+        "section_index": 7,
+        "support": "Pollfish"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Marketing site.",
+        "section_index": 7,
+        "support": "Webflow"
+      },
+      {
+        "name": "VEED",
+        "role": "video production",
+        "status": "used",
+        "context": "Promotional videos.",
+        "section_index": 7,
+        "support": "Veed"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Design work.",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "Process management.",
+        "section_index": 7,
+        "support": "Notion"
+      }
+    ]
+  }
+]

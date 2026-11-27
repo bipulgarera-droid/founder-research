@@ -1,0 +1,347 @@
+{
+  "id": "story-fuelblock",
+  "business_name": "Fuelblock leads",
+  "business_domain": "fuelblock.io",
+  "source_url": "https://www.starterstory.com/stories/fuelblock",
+  "content_sha256": "2a2bca59ec2056c51d8684041c3c852d127f341ba3c2c439114f3846d84c3aec",
+  "source_published_at": "2023-05-19T00:00:00+00:00",
+  "source_word_count": 2389,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:50:30.734783+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/fuelblock#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 745,
+      "support_sha256": "b22dc844dae61994da63bfa6612dd12176a0b9a4ce671c5b694fb084ea20cdcb"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/fuelblock",
+    "content_sha256": "2a2bca59ec2056c51d8684041c3c852d127f341ba3c2c439114f3846d84c3aec",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Softr",
+        "role": "Website",
+        "context": "No-code site.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2468,
+            "char_end": 2473,
+            "support_sha256": "928e0ab13481ad7210fedec771cabe4daa1157f7a97c019344a3d959371814af"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "Database",
+        "context": "Lead data model/storage.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2475,
+            "char_end": 2483,
+            "support_sha256": "61a463ae2530e7960c35f1ac06b8bf310d3b587de79ef9da386289ed3782089d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "Data processing",
+        "context": "Cleaning and transformations.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 3101,
+            "char_end": 3114,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ConvertKit",
+        "role": "Email",
+        "context": "Email workflows.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2498,
+            "char_end": 2508,
+            "support_sha256": "4b17fff11bf18d7d35c28215516f347419eaa4856b86402e78fcd57565355ba1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "Automation",
+        "context": "Connects workflow tools.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2510,
+            "char_end": 2516,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gmail",
+        "role": "Communication",
+        "context": "Email workflows.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2522,
+            "char_end": 2527,
+            "support_sha256": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Octoparse",
+        "role": "Data collection",
+        "context": "Web scraping.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2739,
+            "char_end": 2748,
+            "support_sha256": "2a6d137e9ac8b8e927550a3449e8b1d900e3010c5416ce065b5e16c1dd320019"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Data Fetcher",
+        "role": "Data collection",
+        "context": "API-based collection.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2753,
+            "char_end": 2768,
+            "support_sha256": "c01ee41cd656c3bbe1e8d7effada622316f8dadc234c4ff4b3fd264226b205be"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Lemlist",
+        "role": "Outreach",
+        "context": "Cold email tooling.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/fuelblock#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 47,
+            "char_end": 54,
+            "support_sha256": "a4393b730fd3b3dde847009a6506100dd96134bf7c25938a5a415a7cc7fc497e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Fuelblock sold regularly refreshed leads for newly funded startups. A later publisher annotation says the business closed in 2025.",
+  "customer": "Digital agencies and B2B sales teams seeking funded startups likely to buy services or software.",
+  "problem": "Finding timely funding events and relevant contacts requires data collection, cleaning and curation.",
+  "business_model": "Monthly subscription delivering lead datasets, supported by automation and contractor/manual work.",
+  "pricing_at_source_date": "Monthly plans stated; price per customer not disclosed.",
+  "acquisition": [
+    {
+      "channel": "LinkedIn/cold outreach",
+      "tactic": "Best-performing channel was targeted LinkedIn outreach, but uptake was slow and business had plateaued.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 893,
+        "support_sha256": "954b15d905f8330d22ded5bbb0b253e629c3fd705ceeae5a1bf72f7b3dd15d88"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Newsletter sponsorship/networking",
+      "tactic": "Tried both without useful results; spend and profit impact not quantified.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 893,
+        "support_sha256": "954b15d905f8330d22ded5bbb0b253e629c3fd705ceeae5a1bf72f7b3dd15d88"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reddit",
+      "tactic": "Early posts helped feedback more than acquisition.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 893,
+        "support_sha256": "954b15d905f8330d22ded5bbb0b253e629c3fd705ceeae5a1bf72f7b3dd15d88"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "tactic": "Explicitly did not prioritize or use ads; newsletter sponsorship is a separate paid promotion experiment.",
+      "status": "not_used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 893,
+        "support_sha256": "954b15d905f8330d22ded5bbb0b253e629c3fd705ceeae5a1bf72f7b3dd15d88"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO/content",
+      "tactic": "Plans to increase long-term SEO/content and social efforts alongside outbound.",
+      "status": "planned",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 493,
+        "support_sha256": "ef970f7b28bcd710c6be671281c2ce9e1a8190b9c9798c43eb6cf78d5a67638f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 2500,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "May 2023",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 550,
+        "char_end": 566,
+        "support_sha256": "4aee39925cc1a38b2caf62c1fe3697dbedd965181be6ff9b30fbe89fcea5146b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Contractor monthly cost",
+      "value": 300,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At source date",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 2298,
+        "char_end": 2315,
+        "support_sha256": "2132bba4bba72e81d4c33e3ebd1c52b97bd9a9b104570be1ad06cbe53796b172"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Marketing monthly cost",
+      "value": 300,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At source date",
+      "qualifier": "Current spending; doubling was planned, not achieved",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/fuelblock#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 2392,
+        "char_end": 2430,
+        "support_sha256": "b8db85a76228530a24a22a6d10febecf82400d764218ddc9ac2039f0df89ab91"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Product director reused data-platform expertise, launching a no-code landing page in days. Pivoted from investor research toward sales leads, then expanded beyond Web3. Scraping/APIs/manual curation feed Google Sheets cleaning and Airtable storage; contractors assist maintenance.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/fuelblock#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 4329,
+      "support_sha256": "575080a970f5838c1661bddba5ae0a18e0856fd2dcfcbf5a8d53909234fe2c13"
+    }
+  },
+  "advantages": [
+    "Relevant healthcare data-product experience and a full-time salary funding the side project.",
+    "Niche messaging improved response after generic positioning failed."
+  ],
+  "replication_notes": [
+    "No-code delivery still required recurring manual data work and evenings/weekends.",
+    "Historical profitability and low-churn claims did not prevent a later shutdown; reason beyond generic closure is absent.",
+    "First VC customer was described as a one-off, not proof of the ultimately chosen market."
+  ],
+  "evidence_gaps": [
+    "No actual profit amount, customer count, price, numeric churn or complete CAC.",
+    "Funding-data rights, accuracy, contact verification and closure cause are not detailed."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

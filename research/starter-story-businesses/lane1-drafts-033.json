@@ -1,0 +1,324 @@
+[
+  {
+    "slug": "speedy-squirrel-meticulously-engineered-shopify-apps",
+    "business_type": "software_product",
+    "description": "Speedy Squirrel operates Shopify apps led by ShipMagic, a shipping-rate calculator with configurable rules and carrier connections. It helps merchants charge more appropriate shipping at checkout.",
+    "customer": "Shopify merchants with shipping requirements that standard settings do not cover well.",
+    "problem": "Merchants need rates reflecting their business rules and available carriers rather than inaccurate flat assumptions.",
+    "business_model": "Flat monthly subscriptions with feature-based tiers. The company has several apps, and the reported business revenue is not explicitly isolated to ShipMagic.",
+    "pricing_at_source_date": "No tier prices supplied. The app was free during its first three months, then charged subscriptions; prices subsequently increased.",
+    "acquisition": [
+      {
+        "channel": "Research through a free app",
+        "status": "used",
+        "tactic": "Offered a separate free tool in exchange for merchant conversations, uncovering shipping pain and potential early users.",
+        "section_index": 2
+      },
+      {
+        "channel": "Shopify marketplace discovery",
+        "status": "used",
+        "tactic": "Optimized listing text and keywords; the founder attributes early visibility partly to installs and reviews during the free period.",
+        "section_index": 3
+      },
+      {
+        "channel": "Relevant search results and forums",
+        "status": "used",
+        "tactic": "Contributed to pages and discussions around shipping problems and participated in Shopify forums.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "Founder favors organic channels; no actual paid test or measured outcome is supplied.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly business revenue",
+        "value": 11000,
+        "unit": "money per month",
+        "period": "At December 2024 source date",
+        "section_index": 0,
+        "support": "about $11,000 per month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate company revenue across app portfolio, not explicitly ShipMagic-only MRR"
+      },
+      {
+        "metric": "Initial launch cost",
+        "value": 200,
+        "unit": "money",
+        "period": "Initial ShipMagic launch",
+        "section_index": 2,
+        "support": "approximately $200",
+        "currency": "unspecified_dollar",
+        "qualifier": "Reported developer-account and design/asset costs, excluding founder labor and ongoing infrastructure"
+      },
+      {
+        "metric": "Reported new daily installs",
+        "value": 15,
+        "unit": "installs per day",
+        "period": "At source date",
+        "section_index": 3,
+        "support": "over 15 new installs daily",
+        "qualifier": "Greater than 15; not paid conversion or retained customers"
+      }
+    ],
+    "build": {
+      "summary": "An experienced developer/product manager identified requirements through merchant interviews, then time-boxed a small first version. Carrier integrations and subsequent user-requested features extended the app. The source does not name languages, frameworks, hosting or database.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Relevant development experience and a marketplace containing buyers with explicit shipping problems supported a narrow product scope."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: an app-store niche can concentrate demand, but visibility depends on the platform and competition; historical launch tactics are not a durable ranking guarantee.",
+      "The rapid MVP relied on prior skills and intense work. Validate carrier coverage, support burden and paid retention rather than assuming low launch cash implies low full cost."
+    ],
+    "evidence_gaps": [
+      "No plan prices, profit, CAC, LTV, churn or paid-ad result.",
+      "Ranking explanations are founder interpretations; free installs and reviews do not establish unit economics."
+    ],
+    "tools": [
+      {
+        "name": "Shopify",
+        "role": "platform",
+        "status": "used",
+        "context": "Host application marketplace and commerce platform.",
+        "section_index": 0,
+        "support": "plugins for Shopify"
+      }
+    ],
+    "stack_note": "No implementation stack supplied; carriers are integration endpoints rather than infrastructure."
+  },
+  {
+    "slug": "igloohome",
+    "business_type": "commerce",
+    "description": "Igloohome sells smart locks and lockboxes managed through a mobile app. Property owners issue time-limited PIN codes or Bluetooth keys, including integrations with short-stay booking workflows.",
+    "customer": "Vacation-rental hosts and other property owners who need remote guest access without physical key exchanges.",
+    "problem": "Late arrivals and guest turnover make manual key handoffs inconvenient, while unreliable internet can undermine connected locks.",
+    "business_model": "Hardware sales supported by software, distribution partners and hospitality integrations. No recurring software charge is established in this 2018 interview.",
+    "pricing_at_source_date": "No device prices, distributor margins or software fees supplied.",
+    "acquisition": [
+      {
+        "channel": "Hospitality partnerships",
+        "status": "used",
+        "tactic": "Airbnb and other booking-related relationships introduced hosts and supported integrations.",
+        "section_index": 4
+      },
+      {
+        "channel": "Distributors and reseller marketplaces",
+        "status": "used",
+        "tactic": "Regional distributors handled reach and marketing; a US reseller managed Amazon.",
+        "section_index": 4
+      },
+      {
+        "channel": "Facebook advertising",
+        "status": "used",
+        "tactic": "Regular campaigns supported global awareness, with analytics used to refine efforts. No spend or sales return supplied.",
+        "section_index": 4
+      },
+      {
+        "channel": "Reviews and service recovery",
+        "status": "used",
+        "tactic": "Monitored feedback across commerce sites and forums and worked to resolve problems, sometimes resulting in revised reviews.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Early funding round",
+        "value": 1000000,
+        "unit": "money",
+        "period": "About six months after starting",
+        "section_index": 3,
+        "support": "first USD$1mil",
+        "currency": "USD",
+        "qualifier": "Financing, not sales"
+      },
+      {
+        "metric": "Devices sold",
+        "value": 30000,
+        "unit": "devices",
+        "period": "Cumulative through October 2018",
+        "section_index": 5,
+        "support": "sold over 30,000 devices",
+        "qualifier": "Greater than 30k cumulative units, not subscribers"
+      },
+      {
+        "metric": "Global distributors",
+        "value": 40,
+        "unit": "distributors",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "over 40 distributors globally",
+        "qualifier": "Greater than 40; distinct from countries delivered to"
+      }
+    ],
+    "build": {
+      "summary": "The founders manually assembled and sometimes 3D-printed prototypes with beta hosts, then moved to Chinese manufacturers. An earlier Wi-Fi-dependent design prompted offline access research. Manufacturing lead times and insufficient parts caused delayed deliveries during commercial launch.",
+      "section_index": 2
+    },
+    "advantages": [
+      "The founders were rental hosts, giving direct insight into guest-access problems; major hospitality partnerships and distribution relationships supported adoption."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is a hardware, security and supply-chain business with software, so it requires more than reproducing an app.",
+      "Offline operation addresses connectivity dependence but the article’s broad security claims are not an independent security assessment. Advertising awareness is not demonstrated profitable acquisition."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, manufacturing cost, retail price, CAC, LTV or ad ROI.",
+      "All scale figures are historical to 2018; recurring revenue and current product status are not established."
+    ],
+    "tools": [
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Used with advertising decisions.",
+        "section_index": 4,
+        "support": "use Google Analytics"
+      },
+      {
+        "name": "Shopify",
+        "role": "commerce",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "section_index": 7,
+        "support": "Shopify"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "section_index": 7,
+        "support": "Mailchimp"
+      },
+      {
+        "name": "Affiliate.ly",
+        "role": "affiliate operations",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "section_index": 7,
+        "support": "Affiliate.ly"
+      },
+      {
+        "name": "Upwork",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "section_index": 7,
+        "support": "Upwork"
+      }
+    ],
+    "stack_note": "No firmware, app framework, database or hosting stack named."
+  },
+  {
+    "slug": "immediation",
+    "business_type": "software_product",
+    "description": "Immediation provides digital environments for courts, tribunals, mediation and arbitration, alongside dispute-resolution services and access to specialists. It supports structured legal interactions online.",
+    "customer": "Courts, legal practitioners, dispute-resolution bodies and organizations seeking facilitated dispute resolution.",
+    "problem": "Traditional processes can be slow, expensive and difficult to access, while ordinary video tools may not fit complex legal workflows.",
+    "business_model": "Legal technology platform plus service delivery. The service offer uses fixed fees related to dispute value, but the split between software and professional-service revenue is absent.",
+    "pricing_at_source_date": "No fee schedule, enterprise contract price or licensing model supplied.",
+    "acquisition": [
+      {
+        "channel": "Professional pilots and institutional partnerships",
+        "status": "used",
+        "tactic": "General counsel participated in development and trial mediations, followed by court and agency partnerships as demand for remote processes rose.",
+        "section_index": 2
+      },
+      {
+        "channel": "Professional networking",
+        "status": "used",
+        "tactic": "Used LinkedIn to connect with legal colleagues and share work; no attributed customer figures supplied.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid campaign or acquisition-cost result is established.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Year-on-year revenue multiple",
+        "value": 6,
+        "unit": "multiple",
+        "period": "Last 12 months before April 2022 interview",
+        "section_index": 0,
+        "support": "increased its revenue by 6x year-on-year",
+        "qualifier": "Absolute revenue and software/services split absent"
+      },
+      {
+        "metric": "User growth",
+        "value": 2000,
+        "unit": "percent",
+        "period": "Last 12 months before source date",
+        "section_index": 0,
+        "support": "user growth increase by 2,000%",
+        "qualifier": "Base, user definition and paid status unspecified"
+      },
+      {
+        "metric": "Staff",
+        "value": 40,
+        "unit": "people",
+        "period": "At source date",
+        "section_index": 2,
+        "support": "more than 40 staff in 5 countries",
+        "qualifier": "More than 40 staff, not a solo software operation"
+      }
+    ],
+    "build": {
+      "summary": "A legally experienced founder engaged engineers and industry specialists for several years of development. General-counsel pilots and actual mediations refined product, positioning and business model. The source identifies operations tools but no legal-platform implementation stack.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Deep legal expertise, institutional relationships and specialist input helped translate complex real-world processes into product requirements."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: domain trust, procedural fit and professional expertise are material barriers beyond building a video interface.",
+      "Pandemic demand accelerated adoption; the reported growth cannot be assumed to repeat under ordinary conditions or purchased traffic."
+    ],
+    "evidence_gaps": [
+      "No revenue amount, margin, pricing, CAC, LTV, retention or paid-ad economics.",
+      "Claims about speed, affordability and outcomes lack comparable case-level measurements; not legal guidance or independently verified efficacy."
+    ],
+    "tools": [
+      {
+        "name": "Monday.com",
+        "role": "project management",
+        "status": "used",
+        "context": "Cross-team tasks and workflows.",
+        "section_index": 4,
+        "support": "use Monday.com"
+      },
+      {
+        "name": "Jira",
+        "role": "service desk",
+        "status": "used",
+        "context": "Service-desk operation.",
+        "section_index": 4,
+        "support": "also use Jira"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Email and documents; source says Gmail and GSuite.",
+        "section_index": 4,
+        "support": "Gmail and GSuite"
+      },
+      {
+        "name": "LinkedIn",
+        "role": "networking",
+        "status": "used",
+        "context": "Professional networking and visibility.",
+        "section_index": 4,
+        "support": "networking purposes is LinkedIn"
+      }
+    ]
+  }
+]

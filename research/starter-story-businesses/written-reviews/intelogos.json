@@ -1,0 +1,242 @@
+{
+  "id": "story-intelogos",
+  "business_name": "Intelogos",
+  "business_domain": "intelogos.com",
+  "source_url": "https://www.starterstory.com/stories/intelogos",
+  "content_sha256": "3abacd714c257690a841da6cb802f9bbc5c2b36c653195d84e2f7c0d393adb3b",
+  "source_published_at": "2024-01-27T00:00:00+00:00",
+  "source_word_count": 1983,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:59:50.401894+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/intelogos#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 378,
+      "support_sha256": "64caa864199ec535f74a5d53e8da326715d0cae7457cc374d7664ede396b471f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/intelogos",
+    "content_sha256": "3abacd714c257690a841da6cb802f9bbc5c2b36c653195d84e2f7c0d393adb3b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Sheets",
+        "role": "prototype",
+        "status": "used",
+        "context": "API-fed statistics prototype.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/intelogos#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 116,
+            "char_end": 144,
+            "support_sha256": "292ebc4adf7922c64fb2f73d314f4e833ab268353ca0549203321432c7d220af"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Launch site.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/intelogos#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 7,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Product design.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/intelogos#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 37,
+            "char_end": 42,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Team communication.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/intelogos#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 56,
+            "char_end": 61,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "task management",
+        "status": "former",
+        "context": "Replaced by Wrike.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/intelogos#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 93,
+            "char_end": 118,
+            "support_sha256": "d74fd31e867fee38ca3e971c7ced2c2e8787a8c44910561eb05130e3ee867502"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Wrike",
+        "role": "task management",
+        "status": "used",
+        "context": "Current replacement.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/intelogos#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 164,
+            "char_end": 181,
+            "support_sha256": "3de1cd9f4cb62353503d302f9d759c24919149b572db2d03d194c890e52113c9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Production database, hosting and AI provider not identified."
+  },
+  "business_type": "software_product",
+  "description": "Intelogos collects work-related performance information and offers AI suggestions for employee feedback, recognition and wellbeing. The founder sought more consistent insight into a dispersed team.",
+  "customer": "Managers and executives of distributed organizations who struggle to gather useful information and provide feedback.",
+  "problem": "Subjective or incomplete reports can make performance discussions inconsistent; raw statistics alone may also be misleading or unusable.",
+  "business_model": "Subscription people-analytics software following a free-trial/beta phase. Modular architecture was being introduced to support separate feature pricing.",
+  "pricing_at_source_date": "No subscription amount, seat pricing or module fees disclosed.",
+  "acquisition": [
+    {
+      "channel": "Waitlist and direct outreach",
+      "status": "used",
+      "tactic": "A Webflow site collected interested users while direct conversations helped identify suitable beta customers.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/intelogos#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3215,
+        "support_sha256": "cf9932a9454e9af4218c82cee87adcfe623bb5481c30033973be21aba231444d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Launch directories and publicity",
+      "status": "used",
+      "tactic": "Ads/listings on startup sites and Product Hunt visibility generated leads and newsletter coverage. No lead-to-paid conversion rate supplied.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/intelogos#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1516,
+        "support_sha256": "2dfdd9fb0aaa5f7661a8abb351bc6d98ec61c11d663cb06c414029de1f46b4b0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Developing organic content as a longer-term channel without expecting immediate results.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/intelogos#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1516,
+        "support_sha256": "2dfdd9fb0aaa5f7661a8abb351bc6d98ec61c11d663cb06c414029de1f46b4b0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PPC expansion",
+      "status": "planned",
+      "tactic": "Planned PPC after the next update; this is distinct from earlier directory advertising.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/intelogos#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1516,
+        "support_sha256": "2dfdd9fb0aaa5f7661a8abb351bc6d98ec61c11d663cb06c414029de1f46b4b0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Venture investment",
+      "value": 500000,
+      "unit": "money",
+      "period": "After Product Hunt attention, before January 2024 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Funding, not revenue or customer spend",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/intelogos#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 854,
+        "char_end": 885,
+        "support_sha256": "11efbb940543c6e73c9f3bef7707f9f09d0e5fc1d47522239fd8fe28ad43429f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-27T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An initial spreadsheet pulled third-party API data into Google Sheets and calculated statistics. External feedback exposed inaccurate or unhelpful measures. Developers rebuilt it as software, funded by proceeds from the founder’s earlier agency sale, then redesigned a confusing data-heavy interface. Server costs prompted further optimization.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/intelogos#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1664,
+      "support_sha256": "ac92cfabf46bf53303b86dc17e917ae25285ea783adec755f672a0da8e183fa6"
+    }
+  },
+  "advantages": [
+    "Remote-agency management experience, sale proceeds and access to peers supplied domain insight, financing and initial feedback."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: accurate, useful and understandable measures are essential; collecting more employee data does not automatically produce fair performance judgments.",
+    "Test data volume and infrastructure cost alongside buyer adoption. Investor interest and launch leads do not establish product profitability."
+  ],
+  "evidence_gaps": [
+    "No revenue, prices, paid-user count, margin, CAC, LTV or retention.",
+    "No model provider, data-validation methodology or measured wellbeing/performance improvement; waitlist chronology is inconsistent across sections."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

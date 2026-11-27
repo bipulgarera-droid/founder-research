@@ -1,0 +1,234 @@
+{
+  "id": "story-selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d",
+  "business_name": "SelfDecode",
+  "business_domain": "selfdecode.com",
+  "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d",
+  "content_sha256": "159c35ef67d839e9e212f3615526886372bb59e7bde453ea339666716974a981",
+  "source_published_at": "2024-02-08T00:00:00+00:00",
+  "source_word_count": 1528,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.634615+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1095,
+      "support_sha256": "3e730fdc03c96d7c900a1b7924038165aea14e1a19cca1e24b75792cdc5a1366"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d",
+    "content_sha256": "159c35ef67d839e9e212f3615526886372bb59e7bde453ea339666716974a981",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Amplitude",
+        "role": "product analytics",
+        "status": "used",
+        "context": "Used to improve onboarding and upsell flows.",
+        "evidence": {
+          "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+          "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 242,
+            "char_end": 280,
+            "support_sha256": "4ab4ef503983b4876824c062cbe140028e80c804658d34ff06306a97071404de"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PerfectlyHired",
+        "role": "hiring",
+        "status": "used",
+        "context": "Founder-owned separate company used to screen SelfDecode applicants.",
+        "evidence": {
+          "section": "Advice for other entrepreneurs who might be struggling to grow their business?",
+          "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 190,
+            "char_end": 263,
+            "support_sha256": "24e59e72d3b6e670d7e8032356f8eb44e0cc2b2a829b313cddca4de4aa07cff8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SelfDecode API",
+        "role": "integration",
+        "status": "used",
+        "context": "B2B customers connect genomic reporting to their own applications.",
+        "evidence": {
+          "section": "What have been your biggest lessons learned in the last year?",
+          "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#what-have-been-your-biggest-lessons-learned-in-the-last-year",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 689,
+            "char_end": 734,
+            "support_sha256": "ba063491ec519131302dae907cebe50985209ef388f53095d6580b1f4dabfeda"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "The February 2024 update follows SelfDecode’s expansion into practitioner subscriptions and technology licensing. It highlights segmented lead capture, revised consumer packaging and the delay between signing a B2B agreement and generating revenue.",
+  "customer": "Consumers, health practitioners and health businesses integrating genomic reporting into their own applications.",
+  "problem": "Different buyer groups need different onboarding and messaging. Enterprise integrations involve technical implementation and long decision processes before revenue begins.",
+  "business_model": "Consumer and practitioner memberships, upsells and B2B licensing/API integrations. Consumer revenue remains largest, while practitioner and B2B growth are described as faster.",
+  "pricing_at_source_date": "Direct-to-consumer prices increased, but exact plan fees are not listed. The reported order-value increase followed multiple simultaneous pricing, homepage and checkout changes.",
+  "acquisition": [
+    {
+      "channel": "SEO and segmented lead capture",
+      "status": "used",
+      "tactic": "Existing health content attracted visitors; popups separated practitioners from consumers and offered relevant email lead magnets.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2435,
+        "support_sha256": "ca139e6958cfb128a52f56722f799a26060bc8fe8f2078a4524496e6dd7c90e3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Health conferences and B2B prospecting",
+      "status": "used",
+      "tactic": "Conferences, outbound prospects and inbound search fed qualification, demos and contract negotiation.",
+      "section": "What have been your biggest lessons learned in the last year?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#what-have-been-your-biggest-lessons-learned-in-the-last-year",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1442,
+        "support_sha256": "c7b72d9c8868f966c9ec3bd5fcf07e90d0945aae144dafb8edda2dafb0f886e8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder social video",
+      "status": "used",
+      "tactic": "A controversial video received attention, but views are not a measured acquisition return.",
+      "section": "What have been your biggest challenges in the last year?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#what-have-been-your-biggest-challenges-in-the-last-year",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1272,
+        "support_sha256": "6001cfdcab78bad18b12fb8df2c98511d352b6e30905ee88d002f589a5f4067a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "unclear",
+      "tactic": "No campaign costs or outcomes are established in this update.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2435,
+        "support_sha256": "ca139e6958cfb128a52f56722f799a26060bc8fe8f2078a4524496e6dd7c90e3"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average order value",
+      "value": {
+        "before": 215,
+        "after": 390
+      },
+      "unit": "money",
+      "period": "After late-2023 packaging and pricing changes",
+      "currency": "unspecified_dollar",
+      "qualifier": "Order value, not LTV or profit; changes bundled",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1043,
+        "char_end": 1094,
+        "support_sha256": "792d0d442442fcb97ec221177e43e38731779a71e1b376ad2d6e77ffd20a95a5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-08T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Health practitioners",
+      "value": {
+        "before": 500,
+        "after": 2000
+      },
+      "unit": "practitioners",
+      "period": "During 2023",
+      "qualifier": "Approximate starting count and more-than ending count; stated percentage growth cannot be checked exactly",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 158,
+        "char_end": 186,
+        "support_sha256": "3c82e4025c0716147090e5107646adeb147e4bb793f2cf8ca56a21c425664bca"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-08T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "B2B contracts",
+      "value": 40,
+      "unit": "contracts",
+      "period": "Year discussed in February 2024 update",
+      "qualifier": "More than; not recognized revenue or completed integrations",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2140,
+        "char_end": 2177,
+        "support_sha256": "53bd20f49fa39e2017a9a27c0dd4573a6ff173a62ca3d38c243a7d07061e3a12"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-08T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Most B2B customers connect through the company API, then implement interfaces and reporting in their own apps. Customer-side integration delays are partly outside SelfDecode’s control. Amplitude was integrated to inspect journeys, feature use and upsell flows.",
+    "section": "What have been your biggest lessons learned in the last year?",
+    "source_url": "https://www.starterstory.com/stories/selfdecode-c2a59b73-d588-40f3-b461-36735e01b01d#what-have-been-your-biggest-lessons-learned-in-the-last-year",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 1442,
+      "support_sha256": "c7b72d9c8868f966c9ec3bd5fcf07e90d0945aae144dafb8edda2dafb0f886e8"
+    }
+  },
+  "advantages": [
+    "Existing content traffic can be segmented into a higher-value professional audience.",
+    "Licensable infrastructure extends the product beyond direct consumer sales."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: budget for integration support and slow time-to-revenue, not merely signed contracts.",
+    "The order-value change does not isolate which pricing or checkout intervention caused improvement."
+  ],
+  "evidence_gaps": [
+    "No annual revenue, current profit, CAC, LTV or churn in this update.",
+    "Health efficacy and clinical claims remain outside what this business interview establishes."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

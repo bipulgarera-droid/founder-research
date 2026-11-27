@@ -1,0 +1,165 @@
+{
+  "id": "story-how-i-built-a-data-analytics-solution-with-100-side-hustle",
+  "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle",
+  "retrieved_at": "2026-11-16T22:20:16.732292+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "How I Built A Data Analytics Solution With $100 [Side Hustle]",
+  "business_name": "GraphJSON",
+  "business_url": "https://graphjson.com",
+  "business_domain": "graphjson.com",
+  "founder": "JR Builder",
+  "published_at": "2022-03-16T00:00:00+00:00",
+  "modified_at": "2025-04-15T19:16:03+00:00",
+  "displayed_date": null,
+  "location": "San Francisco, CA, USA",
+  "started": "June 2021",
+  "current_profile_revenue_usd_month": 150.0,
+  "current_profile_revenue_raw": "$150",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 2,
+  "category": "other",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about GraphJSON.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "Hi, my name is JR and I'm the founder of GraphJSON . I’ve been building side projects for the past decade and actively participate in the #buildinpublic movement.\n\nGraphJSON is an analytics solution that enables companies to do more with their data. Our user base primarily consists of small to mid-sized companies that use our platform to perform all sorts of tasks ranging from monitoring servers, fighting spam and abuse, to powering end-user analytics dashboards. Currently, we are making $184 MRR, doubling month over month.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I've been building projects over the past decade; some examples include an assistant basketball AI to help you improve your shooting form, a social job search engine, and an ephemeral photo-sharing app. When building these products, I've always wanted a flexible analytics solution that allowed me to create embeddable graphs from custom queries, but never found one that met my needs. In the past, I would simply give up. However, for my other company Flurly , a marketplace for digital products, quality seller dashboards is a core offering that couldn’t be easily overlooked. Therefore when I was building out Flurly last year, I decided enough was enough and took the dive to build the analytics solution I believe all builders would want - one where I make the common things easy, and the complex things possible.\n\nAfter discussing with a few of my builder friends, I discovered that this wasn't a niche problem. And given my years of experience building distributed systems, I figured it would be possible to create a fully verticalized analytics solution.\n\nIt took me a month to build out the first version. Luckily I was able to use cloud credits from Digital Ocean, Render and Vercel to get GraphJSON off the ground with very minimal costs (<$100 total).",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "anchor": "take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "text": "I knew from day one that the most important axes to compete on was flexibility. Many analytics solutions trick customers into using their products with fancy visuals. But then users would quickly realize how constrained and limited these platforms are. Thus I had to architect a flexible data platform from the ground up.\n\nI like to work backward from first principles. For this product to work I needed\n\nA scalable analytics infrastructure A payments solution A versatile web framework A powerful documentation framework A beautiful charting/graphing solution\n\nI went through each of these requirements and did user research to figure out the best option.\n\nFor scalable analytics infrastructure, my friend Jason Bosco from Typesense recommended Clickhouse. After comparing Clickhouse with other solutions including TimescaleDB, Elasticsearch, Postgres, etc. I concluded that it was the right option for me due to its speed and scalability.\n\nFor payments, I used Stripe since it's never let me down in the past.\n\nFor a versatile web framework, I used Next.js. It is reliable and I've become quite competent with it given my experience building Flurly.\n\nFor documentation, I chose Docusarus. It worked out of the box and has a sleek look. I was able to spin up the site in less than an hour.\n\nFor charts, I used Recharts - a powerful React charting library. This was key in enabling me to launch in under a month.\n\nI've found it's more productive to ask yourself the question \"How is my product better than it was last week?\". If you can continually answer that question with 3-4 bullet points every week, you're on the right track.\n\nI already had an existing LLC for my other side projects. Therefore I simply re-used it and didn't have to incur additional legal/operational costs.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "I used to immediately launch on Hacker News, Reddit, Product Hunt, etc. the moment I finished my side projects. The problem I found with this approach is;\n\nOftentimes the product is a leaky bucket, and you experience a massive spike in traffic and very quickly see your growth asymptotically approach zero. These platforms are often filled with people waiting to abuse your platform. For Flurly, all of my original fraud problems originated from my Product Hunt launch.\n\nThus for GraphJSON, I went with a different approach. I shared my progress on my Twitter account and mostly had my builder friends use the product. Over the past 6 months, the product has continually improved due to the constant feedback of this community. Word naturally spreads and so does growth. Here’s an example tweet that resulted in very useful product feedback.\n\nembed:tweet\n\nIn short, there was no official launch. It was more of a soft launch. Maybe sometime in the next 6 months, I'll do an official launch when the product is more mature.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "To be honest, this is my weakest area. The primary thing I've done is build in public. Every feature I build, every challenge I run into, I tweet about it.\n\nThe problem with launching on Hacker News, Reddit, Product Hunt, etc. is that oftentimes the product is a leaky bucket, and you experience a massive spike in traffic and very quickly see your growth asymptotically approach zero.\n\nThis has enabled a steady stream of builders to sign up for the product. Since they've already seen many tweets about the product, they come in with some initial context and can often get the most out of GraphJSON without any help.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "Overall the product is doing very well. It's doubling revenue month over month. Revenue retention is at 100%.\n\nRecently I've been doubling down on partnerships. You can see below the huge inflection point shift after GraphJSON is listed on the vercel integration page .\n\nI have Segment, Zapier, Slack, Discord, and Github integrations in the pipeline. I hope to see step-function increases in growth from each one of them.\n\nAs for goals, I hope to continue doubling month over month. However, my main focus is serving my current customers. I'm a big believer that great products produce word-of-mouth growth, which is the best form of growth!",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "The key thing I learned is the importance of constant improvement. Early on it's hard to measure yourself based on business metrics since the numbers are so small and volatile. I've found it's more productive to ask yourself the question \"How is my product better than it was last week?\". If you can continually answer that question with 3-4 bullet points every week, you're on the right track.\n\nOptimize for learning. Every day, ask yourself the question \"What did I learn today?\". If every day you can answer with 2-3 novel things, then you're on the right track.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "Stripe for payments. They think through all of the payments edge cases and their API is fantastic.\n\nVercel for hosting. They created Next.js and have built a ton of infrastructure to make your web apps fast.\n\nClickhouse for analytics infrastructure. Originally built within Yandex, it's one of the fastest and most scalable data infrastructure solutions out there.\n\nDocusaurus for documentation. Built by engineers at Meta, it's a simple way to write nice-looking documentation pages.\n\nRecharts for graphs/charts. A comprehensive library that made it easy to make beautiful charts.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I love podcasts. Here are some of my favorites:\n\nLex Friedman. Great interviewer with great guests.\n\nInvest Like The Best . Helpful in understanding the mind of an investor.\n\nAcquired . Provides insights into how companies are created, scaled, and sold.\n\nIndie Hackers Podcast . Powerful stories on how companies stay independent while thriving.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "When starting, the only thing you know for certain is that you don't know much at all. Optimize for learning. Every day, ask yourself the question \"What did I learn today?\". If every day you can answer with 2-3 novel things, then you're on the right track.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Company Twiter Personal Twitter",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1377,
+  "content_sha256": "7fa4a2fac83578a06dae68e428490e17c1e7e17165190fbaed3927001cdf4257",
+  "raw_text_path": "articles/how-i-built-a-data-analytics-solution-with-100-side-hustle.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "GraphJSON is an analytics solution that enables companies to do more with their data. Our user base primarily consists of small to mid-sized companies that use our platform to perform all sorts of tasks ranging from monitoring servers, fighting spam and abuse, to powering end-user analytics dashboards. Currently, we are making $184 MRR, doubling month over month.",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Twitter",
+      "excerpt": "I shared my progress on my Twitter account and mostly had my builder friends use the product.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#describe-the-process-of-launching-the-business",
+      "match_start": 552,
+      "match_end": 559
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "Hacker News",
+      "excerpt": " used to immediately launch on Hacker News, Reddit, Product Hunt, etc.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#describe-the-process-of-launching-the-business",
+      "match_start": 32,
+      "match_end": 43
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Product Hunt",
+      "excerpt": " used to immediately launch on Hacker News, Reddit, Product Hunt, etc.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#describe-the-process-of-launching-the-business",
+      "match_start": 53,
+      "match_end": 65
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "I used to immediately launch on Hacker News, Reddit, Product Hunt, etc. the moment I finished my side projects. The problem I found with",
+    "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-a-data-analytics-solution-with-100-side-hustle#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://graphjson.com",
+  "business_link_status": "unverified_source_link"
+}

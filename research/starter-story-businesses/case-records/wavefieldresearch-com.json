@@ -1,0 +1,125 @@
+{
+  "id": "story-wavefieldresearch-com",
+  "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com",
+  "retrieved_at": "2026-11-16T21:25:52.721215+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "My AI Survey Tool Makes $1,500/Month With No Subscriptions",
+  "business_name": "Wavefield Research",
+  "business_url": "https://wavefieldresearch.com",
+  "business_domain": "wavefieldresearch.com",
+  "founder": "Wei Tao",
+  "published_at": "2026-11-12T00:00:00+00:00",
+  "modified_at": "2026-11-13T09:01:13+00:00",
+  "displayed_date": "November 12th, 2026",
+  "location": "Toronto",
+  "started": "July 2026",
+  "current_profile_revenue_usd_month": 1500.0,
+  "current_profile_revenue_raw": "$1,500",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 0,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Wavefield Research.",
+  "sections": [
+    {
+      "heading": "Who are you and what business did you start?",
+      "anchor": "who-are-you-and-what-business-did-you-start",
+      "text": "Hi, I'm Wei Tao, the founder of Wavefield Research, based in Toronto.\n\nWavefield is a survey platform for people who need one properly run study and do not want a year-long software contract to get it. You describe the study in plain language or upload a brief, and an AI agent builds the questionnaire, including the skip logic, quotas and screening questions. You send it to your own contacts or to panel respondents. The results come back weighted and tested for statistical significance, with crosstabs and SPSS exports.\n\nMy customers are small research teams, consultants and political campaigns. Two things set it apart. Building a survey is free and a project costs $99 to $299, with no subscription. And every report shows its real sample sizes and margins of error, including when they are unflattering.\n\nWe launched in August 2026. We are early: about $5,000 in revenue in the first three months, nearly all of it from one client's two-wave study.",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "How do you come up with the idea for Wavefield Research?",
+      "anchor": "how-do-you-come-up-with-the-idea-for-wavefield-research",
+      "text": "I was working at a research company, and I watched the same three problems repeat on almost every project.\n\nThe first was time. Building a research survey took our clients days. Someone wrote the questionnaire in a document, and then someone else programmed it by hand, question by question, with all the skip logic.\n\nThe second was fieldwork. Once the survey was live, it took more days of follow-up to keep the quotas on track and to check the data quality. People were watching counts in spreadsheets and removing bad responses one at a time.\n\nThe third was the numbers. When the results came back, clients sometimes got lost in the statistics. They could not tell which differences were real and which were noise, so they either trusted everything or trusted nothing.\n\nSo I decided to build the tool that I wished those clients had. In Wavefield, an AI agent builds the survey from a brief in minutes. Quotas and quality checks run automatically while the survey is in the field. The report marks which differences are statistically significant in plain terms.\n\nI did not trust it until I had checked it. Before launch I took a full-length political poll, had the agent build it, collected test responses, and compared the weighted numbers in the report against a hand calculation from the raw data file. They matched.",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-do-you-come-up-with-the-idea-for-wavefield-research"
+    },
+    {
+      "heading": "How did you build the initial version of Wavefield Research?",
+      "anchor": "how-did-you-build-the-initial-version-of-wavefield-research",
+      "text": "Wavefield is a web-based survey platform where an AI agent turns a plain-language description or uploaded brief into a full questionnaire with skip logic, quotas, and screening questions. It replaces the question-by-question manual programming Wei Tao saw repeatedly at his previous research job. Results come back weighted and tested for statistical significance, with crosstabs and SPSS exports, and quotas and data-quality checks run automatically while the survey is in the field. Before launch, he tested the core output by building a full-length political poll, collecting test responses, and checking the weighted numbers against a hand calculation from the raw data file, which matched. The sources don't say how long the first version took or which tools, languages, or AI models were used to build it.",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-build-the-initial-version-of-wavefield-research"
+    },
+    {
+      "heading": "How did you launch Wavefield Research and get initial traction?",
+      "anchor": "how-did-you-launch-wavefield-research-and-get-initial-traction",
+      "text": "I launched in August 2026 the way the playbook says: Product Hunt, listings on G2 and Capterra, and a Google Ads campaign. None of it produced a paying customer. I ran the ads for about ten weeks, could not trace a single signup to them, and switched them off on the date I had set in advance for that decision.\n\nThe first real customer signed up on September 24. He was a political consultant in the United States who needed a voter study in a hurry. He built the survey himself, asked a few pointed questions by email, and four days later wrote back one word: \"go.\" The survey was in the field the next day. My first invoice went out on October 6 for $2,376 and was paid within the week.\n\nLater I asked how he had found us. I expected him to say Google. His answer was: \"I found you through using Claude. It recommended to check you out.\" An AI assistant had sent me my first customer, and nothing in my marketing plan had accounted for that.",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-launch-wavefield-research-and-get-initial-traction"
+    },
+    {
+      "heading": "What was the growth strategy for Wavefield Research and how did you scale?",
+      "anchor": "what-was-the-growth-strategy-for-wavefield-research-and-how-did-you-scale",
+      "text": "It is early, so here is what has worked so far and what has not.\n\nWhat did not work: paid search. Ten weeks, no customers, turned off.\n\nWhat worked first: being easy for AI assistants to recommend. I cannot buy that placement, and I only have one data point, so I treat it as a habit and not a formula. The site has a page for nearly every question a survey buyer asks, and each page says plainly what the product does not do. There is also a plain-text index of the site written for AI systems. When an assistant looks for a research-grade survey tool with no subscription, there is something specific and honest for it to quote.\n\nSearch is the long game. I have published 81 pages in about four months. Each one starts with a teardown of what already ranks, and each one gets a written prediction with a date on which I will call it a failure. The pages that earn attention fastest are the free tools: calculators for sample size, Net Promoter Score, CSAT and statistical significance. A working tool gets used and linked where an article gets skimmed.\n\nLinks I earn by asking, never by paying. Most \"best survey tools\" lists turn out to be paid placements. One publisher answered my pitch by offering to send their rates. I pass on those and pitch research directories and university resource pages, where a real person decides what is useful.",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#what-was-the-growth-strategy-for-wavefield-research-and-how-did-you-scale"
+    },
+    {
+      "heading": "What were the biggest lessons learned from building Wavefield Research?",
+      "anchor": "what-were-the-biggest-lessons-learned-from-building-wavefield-research",
+      "text": "Ask every customer how they found you. I had a theory, a tracking setup and an ad budget built around it, and one sentence from my first customer showed all three were wrong.\n\nSet the kill date before you start. I decided up front when I would judge the ad campaign and what would count as failure. When the date came, the decision took five minutes and I felt no urge to give it one more month. I now do this for everything: each page, each outreach batch, each experiment gets a written prediction and a deadline.\n\nCheck your own product the hard way. My buyers are people whose numbers get challenged in public. Before launch I verified the statistics by hand, and it is the reason I can answer a methodology question without flinching.",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#what-were-the-biggest-lessons-learned-from-building-wavefield-research"
+    }
+  ],
+  "word_count": 1135,
+  "content_sha256": "fa594792fdf4f6d4da8e4a237b5b00454f954059c87f6be79cf6d73cfe8cca5d",
+  "raw_text_path": "articles/wavefieldresearch-com.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "We launched in August 2026. We are early: about $5,000 in revenue in the first three months, nearly all of it from one client's two-wave study.",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Search ads",
+      "classification": "mention_only",
+      "matched_text": "Google Ads",
+      "excerpt": " launched in August 2026 the way the playbook says: Product Hunt, listings on G2 and Capterra, and a Google Ads campaign.",
+      "section": "How did you launch Wavefield Research and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-launch-wavefield-research-and-get-initial-traction",
+      "match_start": 102,
+      "match_end": 112
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Product Hunt",
+      "excerpt": " launched in August 2026 the way the playbook says: Product Hunt, listings on G2 and Capterra, and a Google Ads campaign.",
+      "section": "How did you launch Wavefield Research and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-launch-wavefield-research-and-get-initial-traction",
+      "match_start": 53,
+      "match_end": 65
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "I launched in August 2026 the way the playbook says: Product Hunt, listings on G2 and Capterra, and a Google Ads campaign. None of",
+    "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-launch-wavefield-research-and-get-initial-traction",
+    "section": "How did you launch Wavefield Research and get initial traction?",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "How did you launch Wavefield Research and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-launch-wavefield-research-and-get-initial-traction"
+    },
+    {
+      "heading": "What was the growth strategy for Wavefield Research and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#what-was-the-growth-strategy-for-wavefield-research-and-how-did-you-scale"
+    }
+  ],
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "business_url_raw": "https://wavefieldresearch.com",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

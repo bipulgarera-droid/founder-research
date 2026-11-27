@@ -1,0 +1,440 @@
+[
+  {
+    "slug": "on-creating-an-ai-powered-content-strategy-with-3x-growth-in-three-years",
+    "business_type": "software_product",
+    "description": "MarketMuse supplies content research, planning, optimization and draft-generation tools. At the 2021 interview it emphasized proprietary topic modeling and language-generation research rather than relying on GPT-3.",
+    "customer": "Content marketers at small businesses, publishers, technology companies and larger enterprises.",
+    "problem": "Teams struggle to identify useful topics, content gaps and research priorities while coordinating production.",
+    "business_model": "B2B software with enterprise and newer self-service product lines; some free access and promotional trials broadened adoption.",
+    "pricing_at_source_date": "No plan prices or average contract values supplied. A pandemic promotion offered Pro free for three months; this was not paid revenue.",
+    "acquisition": [
+      {
+        "channel": "Inbound content, referrals and events",
+        "status": "used",
+        "tactic": "Business was built on organic demand, referrals, educational events, podcasts and webinars.",
+        "section_index": 2
+      },
+      {
+        "channel": "Paid marketing outside events",
+        "status": "not_used",
+        "tactic": "Founder explicitly says historically no paid marketing outside events; no ad ROAS available.",
+        "section_index": 2
+      },
+      {
+        "channel": "Community and free promotion",
+        "status": "used",
+        "tactic": "Slack/Facebook communities and a temporary free Pro offer expanded audience and users; conversion to paid is unspecified.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Website conversion rate",
+        "value": 10,
+        "unit": "percent",
+        "period": "At September 2021 interview",
+        "section_index": 2,
+        "support": "around 10%",
+        "qualifier": "Conversion event and cohort not defined; do not interpret as purchase conversion"
+      },
+      {
+        "metric": "Free promotion users added",
+        "value": 10000,
+        "unit": "users",
+        "period": "Pandemic three-month Pro offer",
+        "section_index": 3,
+        "support": "added over 10k users",
+        "qualifier": "Greater than 10,000 promotional users, not paying customers"
+      }
+    ],
+    "build": {
+      "summary": "Built proprietary topic-modeling and generation systems with an internal data-science team. Content briefs structured generated drafts, and inventory/planning features extended the original optimization product. The article describes substantial engineering and research but no deployable framework or hosting recipe.",
+      "section_index": 0
+    },
+    "advantages": [
+      "Founder search-industry experience, practitioner relationships and educational visibility supported validation and distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: proprietary research and existing industry authority make this different from a simple API wrapper.",
+      "The founder’s 2021 superiority claims about competing models and predictable search outcomes are promotional claims, not independent benchmarks or current facts. Unspecified threefold and 20% growth figures lack an identified financial measure and are not revenue metrics."
+    ],
+    "evidence_gaps": [
+      "No actual revenue, profit, pricing, CAC, LTV or churn.",
+      "Self-service customer totals and opening company counts use differing scopes; no precise reconciliation. Event revenue met goals but amount and margin are withheld."
+    ],
+    "tools": [
+      {
+        "name": "CoSchedule",
+        "role": "social scheduling",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "CoSchedule"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Figma"
+      },
+      {
+        "name": "Pardot",
+        "role": "marketing automation",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Pardot"
+      },
+      {
+        "name": "Salesforce",
+        "role": "CRM",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Salesforce"
+      },
+      {
+        "name": "Trello",
+        "role": "planning",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Trello"
+      },
+      {
+        "name": "Mutiny",
+        "role": "website personalization",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Mutiny"
+      },
+      {
+        "name": "Descript",
+        "role": "transcription",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Descript"
+      },
+      {
+        "name": "MadKudu",
+        "role": "lead analysis",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "MadKudu"
+      },
+      {
+        "name": "Gong",
+        "role": "call analysis",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Gong"
+      },
+      {
+        "name": "Scribe",
+        "role": "email signatures",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Scribe"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Slack"
+      },
+      {
+        "name": "Zoom",
+        "role": "meetings",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "Zoom"
+      },
+      {
+        "name": "MarketMuse",
+        "role": "content strategy",
+        "status": "used",
+        "context": "Explicit internal tool use.",
+        "section_index": 4,
+        "support": "MarketMuse"
+      }
+    ],
+    "stack_note": "GPT-3 is a competitor comparison, not product usage."
+  },
+  {
+    "slug": "messenger-for-desktop",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Messenger for Desktop was a Mac and Windows client for Facebook Messenger. This follow-up describes the founder selling the application after marketing and advertising monetization became difficult.",
+    "customer": "Desktop users wanting access to Facebook Messenger through a separate application.",
+    "problem": "The application packaged messaging access on desktop; this update focuses on business ownership and monetization challenges rather than initial product validation.",
+    "business_model": "Advertising and a pay-per-install model funded the application. The founder exited through an asset/business sale; the final price is not disclosed.",
+    "pricing_at_source_date": "No user price or ad payout rates provided. A potential buyer’s low rejected offer is not the completed sale value.",
+    "acquisition": [
+      {
+        "channel": "Marketing consultation",
+        "status": "used",
+        "tactic": "Hired a consultant to design growth strategy but found limited expertise in this particular monetization model; no successful new funnel documented.",
+        "section_index": 2
+      },
+      {
+        "channel": "Business-sale marketplace",
+        "status": "used",
+        "tactic": "MicroAcquire listing generated buyer inquiries and ultimately a negotiated sale. This is buyer acquisition for an exit, not user acquisition.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Marketing consultant rate",
+        "value": 100,
+        "unit": "money per hour",
+        "period": "During attempt to improve growth before sale",
+        "section_index": 2,
+        "support": "paid $100/hour",
+        "currency": "unspecified_dollar",
+        "qualifier": "Hourly fee; total engagement cost not disclosed"
+      },
+      {
+        "metric": "Sale inquiries",
+        "value": 50,
+        "unit": "inquiries",
+        "period": "Over approximately two to three months",
+        "section_index": 2,
+        "support": "around 50 inquiries over 2–3 months",
+        "qualifier": "Approximate buyer inquiries, not customer leads or completed offers"
+      }
+    ],
+    "build": {
+      "summary": "No implementation details are added in this update. Work described includes documenting the business, preparing a pitch deck, handling buyer questions and negotiating an acquisition. The founder subsequently moved to separate crypto and Proptee projects.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Ability to wait without forced-sale pressure helped the founder reject an unattractive offer and pursue a better buyer."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: dependence on advertising demand and platform-related distribution can leave an otherwise functioning app with weak growth economics.",
+      "An exit can be a founder outcome without demonstrating continued commercial success. The acquired application should not be labeled shut down solely because its original owner left."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, final sale price, CAC, LTV or user retention.",
+      "Consultant dissatisfaction does not establish ad-channel profitability; Proptee is a separate business."
+    ],
+    "source_status_note": "Founder reports a completed sale, not closure.",
+    "tools": [
+      {
+        "name": "UpWork",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "Sought marketing consultancy.",
+        "section_index": 2,
+        "support": "UpWork"
+      },
+      {
+        "name": "MicroAcquire",
+        "role": "business sale",
+        "status": "used",
+        "context": "Marketplace used to find acquirer.",
+        "section_index": 2,
+        "support": "MicroAcquire"
+      }
+    ],
+    "stack_note": "No application stack disclosed in this follow-up."
+  },
+  {
+    "slug": "we-solved-our-own-problem-and-built-an-app-that-helps-grow-your-social-media-following-72k-year",
+    "business_type": "software_product",
+    "description": "MiloTree operates a social-following/email pop-up application and a separate Easy Payments product that lets creators sell workshops, memberships, coaching and digital products using simple hosted sales pages.",
+    "customer": "Bloggers and creators who want audience growth or direct monetization without complex technical platforms.",
+    "problem": "The founders first needed Pinterest traffic for their publishing business, then observed creators struggling to sell expertise directly to audiences.",
+    "business_model": "Pop-up app subscriptions plus sales-based transaction fees for Easy Payments. Reported portfolio revenue combines both products and is mostly from the older pop-up app.",
+    "pricing_at_source_date": "Pop-up app offered a 30-day trial then $9/month. Easy Payments used transaction fees instead of monthly fees; fee percentage is not provided.",
+    "acquisition": [
+      {
+        "channel": "Existing email audience and podcast",
+        "status": "used",
+        "tactic": "Catch My Party’s newsletter supplied early pop-up users; weekly podcast/newsletter and workshops promoted both applications.",
+        "section_index": 3
+      },
+      {
+        "channel": "Embedded referral links",
+        "status": "used",
+        "tactic": "Customer pop-ups linked back to the product site, creating a distribution loop.",
+        "section_index": 5
+      },
+      {
+        "channel": "Google search ads",
+        "status": "used",
+        "tactic": "Testing paid search for Easy Payments only; exploratory stage without established return.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid ads for pop-up app",
+        "status": "not_used",
+        "tactic": "Explicitly not running paid ads for the older product at interview date.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Combined product revenue",
+        "value": 12000,
+        "unit": "money per month",
+        "period": "March 2022 interview",
+        "section_index": 5,
+        "support": "current revenue for our MiloTree pop-up app and MiloTree Easy Payments is $12k/month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Two-product total, mostly pop-up app; transaction-fee revenue not necessarily MRR"
+      },
+      {
+        "metric": "Pop-up customer LTV",
+        "value": 95,
+        "unit": "money per customer",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "LTV for our pop-up app is $95",
+        "currency": "unspecified_dollar",
+        "qualifier": "Founder-reported LTV; cohort, margin and calculation absent; not Easy Payments LTV"
+      },
+      {
+        "metric": "Early Easy Payments customers",
+        "value": 200,
+        "unit": "customers",
+        "period": "First two months",
+        "section_index": 0,
+        "support": "200+ customers",
+        "qualifier": "More than 200; active/payment-volume definition not given"
+      }
+    ],
+    "build": {
+      "summary": "Built Easy Payments in Ruby on Rails with frequent beta-user calls. Abandoned WordPress/Canva sales-page templates as too complicated and built a hosted page editor. Technical cofounder reused existing email integrations, reducing outside development needs.",
+      "section_index": 2
+    },
+    "advantages": [
+      "An established publishing audience, podcast, existing SaaS customers and an experienced technical cofounder supplied reusable distribution and infrastructure."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: prior audience and code explain why this launch was inexpensive for these founders; a newcomer cannot assume those assets.",
+      "Easy Payments growth and future ARR targets remain separate from the older application’s documented LTV. Ad-testing results cannot be inferred from combined revenue."
+    ],
+    "evidence_gaps": [
+      "No CAC, ad spend, ROAS, net profit or churn.",
+      "Easy Payments LTV explicitly unavailable; growth percentage lacks a fully specified measure and projections are not realized results."
+    ],
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "backend",
+        "status": "used",
+        "context": "Easy Payments custom application.",
+        "section_index": 2,
+        "support": "Ruby on Rails"
+      },
+      {
+        "name": "GSuite",
+        "role": "operations",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "GSuite"
+      },
+      {
+        "name": "Zoom",
+        "role": "meetings",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Zoom"
+      },
+      {
+        "name": "Canva",
+        "role": "design",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Canva"
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "ActiveCampaign"
+      },
+      {
+        "name": "Ecamm",
+        "role": "live video",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Ecamm"
+      },
+      {
+        "name": "Restream.io",
+        "role": "live video",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Restream.io"
+      },
+      {
+        "name": "Tailwind",
+        "role": "social scheduling",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Tailwind"
+      },
+      {
+        "name": "Buffer",
+        "role": "social scheduling",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Buffer"
+      },
+      {
+        "name": "Libsyn",
+        "role": "podcast hosting",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Libsyn"
+      },
+      {
+        "name": "Hindenburg",
+        "role": "audio editing",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Hindenburg"
+      },
+      {
+        "name": "Otter.ai",
+        "role": "transcription",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Otter.ai"
+      },
+      {
+        "name": "Descript",
+        "role": "media editing",
+        "status": "used",
+        "context": "Explicit regular operating tool.",
+        "section_index": 7,
+        "support": "Descript"
+      }
+    ]
+  }
+]

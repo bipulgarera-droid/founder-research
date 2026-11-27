@@ -1,0 +1,453 @@
+{
+  "id": "story-how-i-coded-a-website-plugin-making-600-per-month",
+  "business_name": "Wheely Sales",
+  "business_domain": "wheelysales.com",
+  "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month",
+  "content_sha256": "545ef9df6ed1c34fd358331a32f7d6b93885cf502636e54870c69f768556fdab",
+  "source_published_at": "2019-04-03T00:00:00+00:00",
+  "source_word_count": 2279,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:18:06.592476+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 703,
+      "support_sha256": "1e16ecef77a51bb06d70aeb0f8f14664e178059bd25c6dd667a6a9a0e94d837a"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month",
+    "content_sha256": "545ef9df6ed1c34fd358331a32f7d6b93885cf502636e54870c69f768556fdab",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "javascript",
+        "role": "Embedded widget",
+        "status": "used",
+        "context": "Embedded widget",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1068,
+            "char_end": 1078,
+            "support_sha256": "eda71746c01c3f465ffd02b6da15a6518e6fbc8f06f1ac525be193be5507069d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Express.js",
+        "role": "Backend",
+        "status": "used",
+        "context": "Backend",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1813,
+            "char_end": 1823,
+            "support_sha256": "e1dff125b6e4bcf108afadcd96e06f145f89bcd454157aee6b838e452164f66d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MongoDB",
+        "role": "Database",
+        "status": "used",
+        "context": "Database",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1833,
+            "char_end": 1840,
+            "support_sha256": "91231ff9ab6685fac02e3b2f8ec250c2c866b19be46ca7a195186b9c85e6fc69"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MeteorJS",
+        "role": "Dashboard",
+        "status": "used",
+        "context": "Dashboard",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1949,
+            "char_end": 1957,
+            "support_sha256": "3c0be85966c6ed0375b593fb3432a2b57715d4c14858912c3135ad00a2fc70ca"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "Dashboard",
+        "status": "used",
+        "context": "Dashboard",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1962,
+            "char_end": 1967,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Digital Ocean",
+        "role": "File storage",
+        "status": "used",
+        "context": "File storage",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 73,
+            "char_end": 86,
+            "support_sha256": "c3ecc6773b5c335703b0bc5c0a5bfbde165a852c72640c9825ec1f19a59448d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Analytics",
+        "status": "used",
+        "context": "Analytics",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 132,
+            "char_end": 148,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MailChimp",
+        "role": "Onboarding email",
+        "status": "used",
+        "context": "Onboarding email",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 162,
+            "char_end": 171,
+            "support_sha256": "ef67a5017c2375ba6b4fe5d211226bb2396d29c38cf1d49b71061366aea4b923"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "G Suite",
+        "role": "Files and email",
+        "status": "used",
+        "context": "Files and email",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 224,
+            "char_end": 231,
+            "support_sha256": "d17eaac85707d11f66d0561b3e1322450233123ca65614e7cd52e0c3b7dc62ce"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare",
+        "role": "Caching/CDN",
+        "status": "used",
+        "context": "Caching/CDN",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 250,
+            "char_end": 260,
+            "support_sha256": "f9191531404c401686ab9b96e57d6a30825f3487b3375c8b90a2245b65f40551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "Landing page",
+        "status": "used",
+        "context": "Landing page",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 287,
+            "char_end": 294,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "Support",
+        "status": "used",
+        "context": "Support",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 340,
+            "char_end": 348,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon S3",
+        "role": "Former direct static-asset serving",
+        "status": "former",
+        "context": "Former direct static-asset serving",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 293,
+            "char_end": 302,
+            "support_sha256": "a4f63529d272ecf5bba3d81a58b532085e4b93dab1f81bbc7cbd6519460a4a9d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "NerdyData",
+        "role": "Prospect technology research",
+        "status": "used",
+        "context": "Prospect technology research",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 745,
+            "char_end": 754,
+            "support_sha256": "3705b324a7ec52a8623d4ed3f413383092245442a7f83afbb7d619be76f6b891"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hunter.io",
+        "role": "Prospect email discovery",
+        "status": "used",
+        "context": "Prospect email discovery",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 883,
+            "char_end": 892,
+            "support_sha256": "441ef08049c68e2969435ea68b4d66a7ceed84952eabb0a09d462e87fd19a37b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "Product integration",
+        "status": "used",
+        "context": "Product integration",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 838,
+            "char_end": 844,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Cross-platform spin-wheel email opt-in widget for ecommerce sites, extending a format already popular in Shopify to other platforms.",
+  "customer": "Ecommerce merchants trying to grow email lists",
+  "problem": "Existing wheel plugins were limited to Shopify, leaving other site platforms underserved.",
+  "business_model": "Subscription priced by monthly widget views with a ten-day trial.",
+  "pricing_at_source_date": "At interview: $29 for up to 25,000 views, $99 for 100,000 and $299 for unlimited views per month.",
+  "build": {
+    "summary": "Freelance developer spent just over one full-time month. Plain JavaScript widget used purchased spin-physics code, then substantial customization and cross-browser work; Express/MongoDB backend and Meteor/React dashboard.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1969,
+      "support_sha256": "c029b0bcb972a863143849af0aa8b42a6c05d2408e354cf6cb0aeeb6a542b5ab"
+    }
+  },
+  "advantages": [
+    "Existing freelance development skills and a gap between contracts supplied build time.",
+    "Competitor reviews and customer use cases provided demand clues without inventing a new category."
+  ],
+  "replication_notes": [
+    "The useful product wedge was compatibility with underserved platforms. Installation support and browser testing were significant obligations.",
+    "Cost exposure rises with merchants’ visitor volume. A sudden $50 daily AWS cost prompted CDN changes, so low initial hosting bills did not guarantee durable margin.",
+    "Paid social was a future experiment; early acquisition came from focused outreach and helpful community participation."
+  ],
+  "evidence_gaps": [
+    "The approximately 12% opt-in claim lacks a controlled baseline and is not business paid-conversion rate.",
+    "No quantified churn, CAC, profit after founder labor or actual paid-ad results.",
+    "Reported views count end visitors, not merchant customers."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Cold outreach",
+      "status": "used",
+      "tactic": "Identified stores using adjacent conversion tools, researched prospects and sent tailored emails.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2164,
+        "support_sha256": "a98af36c74a175d49452a0bc0a81a0b99ccc65774a7a378d0b8fa98f8579b9e8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook groups and forums",
+      "status": "used",
+      "tactic": "Shared useful ecommerce information, then engaged interested people individually.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2164,
+        "support_sha256": "a98af36c74a175d49452a0bc0a81a0b99ccc65774a7a378d0b8fa98f8579b9e8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personal onboarding and support",
+      "status": "used",
+      "tactic": "Intercom helped install the widget and resolve browser issues, supporting retention.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2164,
+        "support_sha256": "a98af36c74a175d49452a0bc0a81a0b99ccc65774a7a378d0b8fa98f8579b9e8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook Ads",
+      "status": "planned",
+      "tactic": "Small experiments planned for coming months, not yet validated.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1155,
+        "support_sha256": "9c53fc6a276ba2cd3c0d00f7a62d21fcfd93d1f34deef0fb81b0c333b4bae1aa"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 600,
+      "unit": "money",
+      "period": "Monthly at interview, four months after start",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 566,
+        "char_end": 576,
+        "support_sha256": "95e3c1d2ad6d48989c61c4ad4275be2eba8d950edd92bb1e817302e48dc98da4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-04-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Unexpected AWS cost",
+      "value": 50,
+      "unit": "money",
+      "period": "Daily during large-customer traffic spike",
+      "currency": "unspecified_dollar",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 433,
+        "char_end": 450,
+        "support_sha256": "38241e50f2e5183a81022c3e8795061db272a9e6cf296f5fd95391d32f806ed5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-04-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Entry subscription price",
+      "value": 29,
+      "unit": "money",
+      "period": "Monthly; up to 25,000 wheel views",
+      "currency": "unspecified_dollar",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-coded-a-website-plugin-making-600-per-month#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1713,
+        "char_end": 1722,
+        "support_sha256": "17222f54a9a2ce250d911036b0bfed393adac7a14fd3f77cc149c31ccbf66bcd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-04-03T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

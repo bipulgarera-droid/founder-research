@@ -1,0 +1,143 @@
+{
+  "id": "story-warmly",
+  "business_name": "Warmly",
+  "business_domain": "warmly.ai",
+  "source_url": "https://www.starterstory.com/stories/warmly",
+  "content_sha256": "f561c45dc58dc78bb9977a4901672814e19dc2872abaeacde216facb61e1d647",
+  "source_published_at": "2026-10-02T00:00:00+00:00",
+  "source_word_count": 659,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:04:40.866578+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/warmly#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 234,
+      "support_sha256": "f5305b11916612c454e96e9b572c9a276c6e1221b508032d8cd208ffa4aabbb5"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/warmly",
+    "content_sha256": "f561c45dc58dc78bb9977a4901672814e19dc2872abaeacde216facb61e1d647",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Warmly",
+        "role": "Own lead identification platform",
+        "status": "used",
+        "context": "Own lead identification platform",
+        "evidence": {
+          "section": "What was the growth strategy for Warmly and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/warmly#what-was-the-growth-strategy-for-warmly-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1089,
+            "char_end": 1110,
+            "support_sha256": "204fc8a48e93428a68422e1e809ff290ce0934b7977ec48c2249064494d2f965"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "LinkedIn job tracking and Zoom name tags are former product concepts, not evidence of the current implementation stack."
+  },
+  "description": "Brief retrospective describing a B2B lead-generation company after repeated unsuccessful product pivots.",
+  "customer": "B2B revenue teams in the later product; earlier prototypes targeted founders and professionals",
+  "problem": "Identifying warm sales leads and proving willingness to pay after failed matching and productivity concepts.",
+  "business_model": "Revenue-generating B2B software; detailed commercial terms absent.",
+  "pricing_at_source_date": "Not disclosed.",
+  "build": {
+    "summary": "Small founding team tested multiple prototypes over three years. The article explicitly does not identify development frameworks.",
+    "section": "How did you build the initial version of Warmly?",
+    "source_url": "https://www.starterstory.com/stories/warmly#how-did-you-build-the-initial-version-of-warmly",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1045,
+      "support_sha256": "adc85d800201fd3fcfcc64d04b6a401642bbd6edd2475cab5f32853060a4e099"
+    }
+  },
+  "advantages": [
+    "Founders previously worked at Google; repeated customer interviews informed pivots.",
+    "Founder-led content and use of the product internally provided demonstrations."
+  ],
+  "replication_notes": [
+    "The useful lesson is testing actual budget-holder demand rather than treating enthusiastic users as paying customers.",
+    "Revenue attribution to the company’s own product is self-reported and lacks denominator, measurement period and methodology."
+  ],
+  "evidence_gaps": [
+    "No revenue amount, margins, CAC, churn, pricing or implementation stack.",
+    "Short editorial account has inconsistent founder names in introduction and growth section; identity spelling should not be inferred from it."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Outbound sales",
+      "status": "used",
+      "tactic": "Direct selling created revenue and customer feedback while the product evolved.",
+      "section": "What was the growth strategy for Warmly and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/warmly#what-was-the-growth-strategy-for-warmly-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1473,
+        "support_sha256": "50ac9b43cc3175285ffe2526aafc9114d1549dcbbee9903d491e300f540cf16c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn founder content",
+      "status": "used",
+      "tactic": "Monthly updates and a transparent founder series supported awareness and inbound interest.",
+      "section": "What was the growth strategy for Warmly and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/warmly#what-was-the-growth-strategy-for-warmly-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1473,
+        "support_sha256": "50ac9b43cc3175285ffe2526aafc9114d1549dcbbee9903d491e300f540cf16c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Own-product lead generation",
+      "status": "used",
+      "tactic": "Used its platform to identify warm leads; article attributes about 45% of revenue to this.",
+      "section": "What was the growth strategy for Warmly and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/warmly#what-was-the-growth-strategy-for-warmly-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1473,
+        "support_sha256": "50ac9b43cc3175285ffe2526aafc9114d1549dcbbee9903d491e300f540cf16c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Revenue attributed to own platform",
+      "value": 45,
+      "unit": "percent",
+      "period": "Unspecified period in retrospective",
+      "section": "What was the growth strategy for Warmly and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/warmly#what-was-the-growth-strategy-for-warmly-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1171,
+        "char_end": 1201,
+        "support_sha256": "2b9d1791c034335f6f4c75e32960f6489ce06ee06b59ff7e393d0a5e20e5411f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-10-02T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

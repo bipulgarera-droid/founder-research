@@ -1,0 +1,404 @@
+[
+  {
+    "slug": "the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "SparkToro aggregates public social and web-profile signals into audience research. Marketers search a group to discover the publications, podcasts, social accounts and other sources that attract its attention.",
+    "customer": "Marketers, agencies and researchers trying to identify where a particular audience can be reached.",
+    "problem": "Discovering influence sources manually is slow, while search demand often occurs after awareness has already formed elsewhere.",
+    "business_model": "Subscription audience-research software. Use can be episodic, so management accepts substantial cancellation and looks for customers to return when they need research again.",
+    "pricing_at_source_date": "No plan prices are supplied. Reported recurring revenue is at the interview date, not necessarily reached within six months as the headline may suggest.",
+    "acquisition": [
+      {
+        "channel": "Existing audience and waitlist",
+        "status": "used",
+        "tactic": "The founders built awareness and validated demand through interviews, manual-data demos and beta cohorts before public launch.",
+        "section_index": 3
+      },
+      {
+        "channel": "Niche influence sources",
+        "status": "used",
+        "tactic": "Podcasts, webinars, videos and publishers already reaching the target audience provided exposure through useful collaborations, generally without payment.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid media",
+        "status": "not_used",
+        "tactic": "Founder describes building the marketing engine without Google/Facebook; collaborations did not require incentives or payment.",
+        "section_index": 6
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 75000,
+        "unit": "money",
+        "period": "At October 2021 interview",
+        "section_index": 0,
+        "support": "are now ~$75K in MRR",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; not a six-month milestone"
+      },
+      {
+        "metric": "Angel financing",
+        "value": 1300000,
+        "unit": "money",
+        "period": "Before full-time product build",
+        "section_index": 1,
+        "support": "funding round ($1.3M from 36 angel investors)",
+        "currency": "unspecified_dollar",
+        "qualifier": "Financing, not revenue"
+      },
+      {
+        "metric": "Customers subscribing more than once",
+        "value": 10,
+        "unit": "percent",
+        "period": "First 15 months after launch",
+        "section_index": 4,
+        "support": "~10% of customers subscribe more than once in the 15 months since going live",
+        "qualifier": "Approximate repeat-subscription share, not retention rate"
+      },
+      {
+        "metric": "Team",
+        "value": 3,
+        "unit": "people",
+        "period": "At interview",
+        "section_index": 5,
+        "support": "There’s currently just three of us"
+      }
+    ],
+    "build": {
+      "summary": "A technical cofounder built the data product while Rand validated and developed distribution. The team spent a long prelaunch period on multiple versions and a redesign; public launch followed substantial validation rather than a weekend MVP.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Experienced marketing founders, an established network and financing reduced cold-start constraints."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: occasional-use research can support a different subscription pattern from daily workflow software. Model reacquisition and repeat use rather than assuming low churn.",
+      "The founders’ reputation is a material distribution asset unavailable to most new entrants."
+    ],
+    "evidence_gaps": [
+      "No exact churn, pricing, CAC, LTV or net margin.",
+      "Profitability is self-reported; audience-data quality and privacy claims are not independently audited here."
+    ],
+    "tools": [
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Subscription payments.",
+        "section_index": 7,
+        "support": "We’re on Stripe for payments"
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "Primary cloud platform.",
+        "section_index": 7,
+        "support": "We’re primarily on AWS for cloud"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Most marketing email.",
+        "section_index": 7,
+        "support": "most marketing on Mailchimp"
+      },
+      {
+        "name": "Mailgun",
+        "role": "transactional email",
+        "status": "used",
+        "context": "API and cost reasons.",
+        "section_index": 7,
+        "support": "transactional on Mailgun b/c of costs and their API"
+      },
+      {
+        "name": "WordPress",
+        "role": "CMS",
+        "status": "used",
+        "context": "Company website.",
+        "section_index": 7,
+        "support": "Wordpress as our CMS"
+      }
+    ]
+  },
+  {
+    "slug": "sparktoro",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "The December 2022 SparkToro update reports growth in audience-research subscriptions while exposing two important limits: dependence on public-platform data and a failed attempt to expand into German-language research.",
+    "customer": "Agency and in-house marketers researching audience behavior and sources of influence.",
+    "problem": "Marketers need usable audience insight beyond closed ad-platform dashboards, but many potential users still do not understand how to apply the output.",
+    "business_model": "Subscription software with free users at the top of the funnel. Product education and positioning remain ongoing commercial challenges.",
+    "pricing_at_source_date": "No current subscription prices are given.",
+    "acquisition": [
+      {
+        "channel": "Brand, content and partner audiences",
+        "status": "used",
+        "tactic": "Blogs, newsletters, podcasts, webinars and social accounts recommend the product. Most search traffic is branded or relates to free tools.",
+        "section_index": 2
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "not_used",
+        "tactic": "Founder explicitly reports no advertising or paid media because the team does not expect those channels to fit its business.",
+        "section_index": 2
+      },
+      {
+        "channel": "Social distribution migration",
+        "status": "used",
+        "tactic": "Founder shifted much activity from Twitter toward Mastodon and LinkedIn as platform conditions changed.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "ARR",
+        "value": 1500000,
+        "unit": "money",
+        "period": "At December 2022 update, first two years after launch",
+        "section_index": 1,
+        "support": ">$1.5M ARR",
+        "currency": "unspecified_dollar",
+        "qualifier": "More than; recurring-revenue run rate"
+      },
+      {
+        "metric": "Paying subscribers",
+        "value": 1500,
+        "unit": "subscribers",
+        "period": "At source date",
+        "section_index": 1,
+        "support": "1,500+ paying subscribers",
+        "qualifier": "More than"
+      },
+      {
+        "metric": "New free users per day",
+        "value": 200,
+        "unit": "users",
+        "period": "Average at source date",
+        "section_index": 2,
+        "support": "more than 200 new, free users every day",
+        "qualifier": "More than; free registrations, not paid conversions"
+      }
+    ],
+    "build": {
+      "summary": "Twitter helped connect public identities across data sources, so changes to that platform created an urgent redundancy project. German expansion was stopped after collection showed insufficient publicly observable activity; Spanish expansion remained a future attempt.",
+      "section_index": 3
+    },
+    "advantages": [
+      "A specialist data product and influential brand generate earned distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate data availability by geography and language before assuming a successful English product can be localized.",
+      "A small team can run significant SaaS revenue, but platform dependence and education costs remain material."
+    ],
+    "evidence_gaps": [
+      "No prices, margins, numerical churn, CAC, LTV or current retention.",
+      "Public-data sources named in the article are dependencies, not evidence of unrestricted or permanent access."
+    ],
+    "tools": [
+      {
+        "name": "Twitter",
+        "role": "data source and marketing",
+        "status": "used",
+        "context": "Used as a cross-platform identity connector; redundancy being developed.",
+        "section_index": 3,
+        "support": "Twitter is a primary connector network for us."
+      },
+      {
+        "name": "Mastodon",
+        "role": "marketing/community",
+        "status": "used",
+        "context": "Founder moved much activity here.",
+        "section_index": 3,
+        "support": "I’ve moved most of my activity to Mastodon and LinkedIn"
+      },
+      {
+        "name": "LinkedIn",
+        "role": "marketing/community",
+        "status": "used",
+        "context": "Founder distribution and connections.",
+        "section_index": 3,
+        "support": "I’ve moved most of my activity to Mastodon and LinkedIn"
+      }
+    ],
+    "stack_note": "Other named social networks are data sources; no new infrastructure stack is disclosed."
+  },
+  {
+    "slug": "i-m-a-drummer-turned-entrepreneur-earning-over-200k-year",
+    "business_type": "services",
+    "description_section": 0,
+    "description": "Sunlight Media is a web/app development and digital-marketing agency. Angelo Frisina developed design skills while touring as a musician, then expanded delivery through specialists and project management.",
+    "customer": "Clients across industries, with experience in media/entertainment, startups and government organizations.",
+    "problem": "Businesses need websites, apps and continuing marketing work, often without an internal team covering design, development and search.",
+    "business_model": "Custom service projects with follow-on SEO, marketing and consulting work. This is an agency, not a company selling one subscription software product.",
+    "pricing_at_source_date": "No project prices or retainer rates disclosed. Unlimited design revisions are described, without quantified delivery cost.",
+    "acquisition": [
+      {
+        "channel": "Organic search and content",
+        "status": "used",
+        "tactic": "Guest contributions, links, directory citations and website improvements attract prospects. Founder emphasizes current organic growth without PPC.",
+        "section_index": 3
+      },
+      {
+        "channel": "Repeat-client services",
+        "status": "used",
+        "tactic": "Completed website/app projects lead into further campaigns and advisory work based on client needs.",
+        "section_index": 3
+      },
+      {
+        "channel": "PPC",
+        "status": "used",
+        "tactic": "Earlier launch spending included advertising, while current growth is described as organic. Client PPC management is a separate service, not proof of the agency’s own ad return.",
+        "section_index": 2
+      },
+      {
+        "channel": "Paid directory placement",
+        "status": "used",
+        "tactic": "Small fees improve directory visibility; no attributable conversions or profitability supplied.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial setup expenses",
+        "value": 1000,
+        "unit": "money",
+        "period": "Initial business preparation",
+        "section_index": 2,
+        "support": "expenses settled below $1000 to prepare the business for operations",
+        "currency": "unspecified_dollar",
+        "qualifier": "Below; later personal-loan-funded expansion and labor not included"
+      },
+      {
+        "metric": "Monthly website visitors",
+        "value": 10000,
+        "unit": "visitors",
+        "period": "At September 2021 source",
+        "section_index": 5,
+        "support": "roughly 10,000 website visitors monthly",
+        "qualifier": "Approximate traffic, not leads or customers"
+      }
+    ],
+    "build": {
+      "summary": "A self-made site and outsourced specialists enabled a low-cash start, then a project manager freed founder time. Delivery proceeds through discovery, wireframes, design approval, frontend/backend implementation and testing.",
+      "section_index": 4
+    },
+    "advantages": [
+      "Existing creative-industry relationships and broader service skills support cross-selling."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: low initial setup cost does not represent the cost of a staffed agency or custom client software.",
+      "Separate the channels delivered for clients from the agency’s own acquisition evidence."
+    ],
+    "evidence_gaps": [
+      "No body-supported annual revenue amount, profit, project fee, CAC, LTV or retention.",
+      "Hosting changes and SEO improvement are associated in the founder account, without causal measurement."
+    ],
+    "tools": [
+      {
+        "name": "WordPress",
+        "role": "CMS",
+        "status": "used",
+        "context": "Current agency website.",
+        "section_index": 7,
+        "support": "our website is a custom WordPress site"
+      },
+      {
+        "name": "WP Engine",
+        "role": "former hosting",
+        "status": "former",
+        "context": "Replaced by AWS.",
+        "section_index": 7,
+        "support": "hosted by the WP Engine web hosting"
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "Current website hosting.",
+        "section_index": 7,
+        "support": "recently transitioned to AWS"
+      },
+      {
+        "name": "WP Rocket",
+        "role": "performance plugin",
+        "status": "used",
+        "context": "Website speed.",
+        "section_index": 7,
+        "support": "We integrated WP Rocket to boost website speed"
+      },
+      {
+        "name": "WebCEO",
+        "role": "SEO analytics",
+        "status": "used",
+        "context": "Rank and site monitoring.",
+        "section_index": 7,
+        "support": "With WebCEO , we may better monitor our SEO."
+      },
+      {
+        "name": "Google Ads",
+        "role": "client advertising",
+        "status": "used",
+        "context": "PPC service delivered for clients.",
+        "section_index": 4,
+        "support": "advertisements on platforms such as Google Ad Words",
+        "scope": "other_product"
+      },
+      {
+        "name": "Facebook Ads Manager",
+        "role": "client advertising",
+        "status": "used",
+        "context": "Social campaigns managed for clients.",
+        "section_index": 4,
+        "support": "most ads are run using the Facebook Ad manager",
+        "scope": "other_product"
+      }
+    ],
+    "stack_note": "Earlier learning technologies are historical skill background, not a definitive current client stack."
+  },
+  {
+    "slug": "sunlight-media-llc",
+    "business_type": "services",
+    "description_section": 1,
+    "description": "This September 2024 Sunlight Media update reports a second location, new client projects and a renewed SEO campaign after slower business growth earlier in the year.",
+    "customer": "Web/app and marketing clients, including additional businesses on Los Angeles’s west side.",
+    "problem": "The agency seeks a broader local reach and more leads after a weaker first half.",
+    "business_model": "Development and digital-marketing services; no change in commercial terms disclosed.",
+    "pricing_at_source_date": "No current prices or retainers supplied.",
+    "acquisition": [
+      {
+        "channel": "Local expansion",
+        "status": "used",
+        "tactic": "Opened a Santa Monica location and reports working with new west-side clients.",
+        "section_index": 1
+      },
+      {
+        "channel": "SEO and content refresh",
+        "status": "used",
+        "tactic": "Partnered with The Search Initiative and updated older posts plus new technology content. More future leads are hoped for, not already quantified.",
+        "section_index": 1
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Continued delivering websites and mobile apps and expanded physical operations. No implementation stack or project details supplied.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Additional local presence and existing service capability can broaden the client base."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: treat the SEO partnership as an ongoing investment, not demonstrated acquisition ROI."
+    ],
+    "evidence_gaps": [
+      "No revenue amount, margin, fees, lead counts, CAC, retention or ad results.",
+      "Founder explanation of economic headwinds is not an independently established causal finding."
+    ],
+    "tools": [],
+    "stack_note": "The Search Initiative is an external SEO provider, not an application stack component."
+  }
+]

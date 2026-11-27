@@ -1,0 +1,158 @@
+{
+  "id": "story-buttondown",
+  "source_url": "https://www.starterstory.com/stories/buttondown",
+  "retrieved_at": "2026-11-16T21:52:41.425707+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "Bootstrapping A [Profitable] $15K/Month Simple Newsletter SaaS With No Experience",
+  "business_name": "Buttondown",
+  "business_url": "https://buttondown.email",
+  "business_domain": "buttondown.email",
+  "founder": "Justin Duke",
+  "published_at": "2023-05-25T00:00:00+00:00",
+  "modified_at": "2026-11-03T13:27:55+00:00",
+  "displayed_date": "May 25th, 2023",
+  "location": "Richmond, VA, USA",
+  "started": "December 2016",
+  "current_profile_revenue_usd_month": 1000.0,
+  "current_profile_revenue_raw": "$1,000",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 1,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Buttondown.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "My name is Justin Duke! I run Buttondown , a newsletter software for the rest of us. I started Buttondown five years ago, while I was an engineer at Stripe, and grew it as a side project for many years until it became large enough for me to work on it full-time.\n\nI built it to scratch my itch — all of the other email tools out there were either super-heavy (like Mailchimp or ConvertKit) or wanted to own your entire blogging presence like Medium or Substack. There wasn’t anything that just let me drop in a <form> tag into my blog and automatically send out emails, so I built something just like that on a hunch that other people shared my use case.\n\nThere’s a lot of room in the world for incremental improvements to things, especially if you’re sufficiently opinionated about what those opinions should be.\n\nToday, tens of thousands of customers use Buttondown to power everything from niche blogs about French real estate to YC-backed pre-launch startups. It’s been a huge pleasure to see that, contrary to popular opinion, you can dig into a specific use case and build for yourself and see that resonates with others.\n\nWhat I thought would maybe cap out as a nice little $1,000/month side project has ballooned into a business that pays my salary and grew over $1,000/month last month alone!",
+      "source_url": "https://www.starterstory.com/stories/buttondown#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "The worst thing an engineer can say to themselves is “I bet I can build a better version of this in a weekend”....and that’s exactly how I started Buttondown because I was sick of using Tinyletter , a very similar product.\n\nI had no experience with sending emails or even running a SaaS, but it seemed like a fun experiment — and of course “one weekend” turned into a month, and then it turned into an entire career.\n\nBut I think the fact that I started building it not because I thought it was a smart product but because I wanted to use it was important. There’s a lot of room in the world for incremental improvements to things, especially if you’re sufficiently opinionated about what those opinions should be.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "Buttondown was very much a nights-and-weekends project for the first few years; it takes a lot of up-front effort to launch a SaaS, especially one in such a competitive space where there are a lot of table stakes.\n\nThankfully, I had a good selection of similar apps to understand what those table stakes were — there were a lot of evenings spent in my competitor’s workflows to understand what worked well and what worked poorly with their approaches. (This is something I still do!)\n\nEven then, there’s a huge swath of decisions you have to make in the early goings of a SaaS: branding and color scheme, technical stack, initial core features, voice, API contracts, the list goes on.\n\nBy default — a decision I still try to opt towards — is to do less and to be extremely surgical with what I built. (Two very influential essays for me as an engineer are Choose Boring Technology and Build Less .) I eschewed flavor-of-the-month frameworks in favor of ones that I was experienced with (Heroku, Django, Vue, Sass); I stuck with system default fonts instead of trying to find the perfect font face.\n\nThis is even reflected in the interface! Buttondown’s initial interface was very minimalist (see below), with an emphasis on what I cared about most: performance, Markdown, and “getting out of your way”. The app has grown much more powerful and complex since, but I’m still oddly proud of these initial screens even if they represented a much less mature vision.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "Before I launched Buttondown, I put a lot of stock into the idea of a “launch” — I felt like I had read a lot about how that was a make-or-break moment and a lot was riding on its success.\n\nThe reality was… not quite. I posted on HN and Product Hunt and hit the front page on both, but it wasn’t some meteoric success. I got around thirty thousand unique, out of which only came around five hundred registered users and maybe ten paying customers.\n\nI probably could have put a bit more time and consideration into those launches — there’s, for instance, a pretty well-worn playbook about launching on PH and coordinating with friends to get upvotes, having a bespoke welcome message, that sort of thing — but I don’t think it matters that much in the grand scheme of things. What mattered was getting some traffic & validation and expanding the sphere of visibility outside of the few people who followed me on Twitter.\n\nIt wasn’t an overnight success by any means, but it was enough — enough to validate that some people found the messaging and positioning resonant and that I could build on that initial traffic.\n\nI get to spend my days building interesting, opinionated software, and being compensated by users who find it valuable enough to pay me.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "I feel like Buttondown is slightly atypical in that it’s an inherently viral SaaS: almost every email and hosted web archive has a “powered by Buttondown” CTA in the footer, which means my customers do most of the attraction and retention.\n\nI also honestly haven’t figured out any sustainable marketing channels besides the traditional ones: Twitter, blogging, drip emails. I try to be very active and transparent across all three (you’ll notice on Buttondown’s blog that the tone is extremely playful and casual, which users love), but it took some time to get over what felt like the repetitive nature of marketing: it seems like you can be annoying when you’re tweeting, blogging, and emailing the same content, but the reality is that most users ignore all of the channels except one so you’re doing a disservice to them by not being repetitive!",
+      "source_url": "https://www.starterstory.com/stories/buttondown#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "We’re profitable and growing! I’m paying my salary and that of two part-time freelancers who help me with support and writing.\n\nOne of the funny things about organic growth is that all of the coefficients stay the same, but the raw numbers start to get much bigger: Buttondown has grown ~5% MoM almost every month for the past five years, and back in 2019 that was very unsatisfying (a “good month” was getting a single new customer) and now it means a “good month” is adding a thousand or so in MRR.\n\n2023 has been my first year working full-time on the product, and I’ve got two main goals:\n\nDevelop a mechanism for reinvesting cash back into the business to accelerate growth. This quarter I’m experimenting a bit with Google Ads; if that doesn’t work, I think there will be more creative options in store. Increase ARPU by moving slightly upmarket, adding support for automation and more workflow-heavy features like that.\n\nBeyond that, the joy of running an independent software business is that I don’t have any exogenous pressure to change things — I get to spend my days building interesting, opinionated software, and being compensated by users who find it valuable enough to pay me.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "The two biggest lessons I’ve learned are:\n\nDon’t get cute with pricing . When I first launched Buttondown, I had both a usage-based pricing model and a feature-based pricing model; this mapped cleanly onto my unit costs and I thought did a really good job representing the value to users, but people found it confusing and off-putting to the point where I eventually just shifted to a more conventional SaaS pricing model.\n\n(Here’s a pro tip: if customers email you because they don’t understand how much they’re going to have to pay, it’s a bad sign. )\n\nAgility is a superpower. The number of customers I’ve gained just through sheer speed and responsiveness has been a huge surprise to me. I’ve stolen users from Fortune 500 companies because they are so sick of the rot and friction that exists at companies that think they’ve won — if you can talk to a customer on Monday and have their feature implemented by Tuesday, you gain so much goodwill it’s ridiculous.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I think most of my go-to recommendations are somewhat cliche at this point — Patio11’s blog archives , The Mom Test , The Phoenix Project , and so on. I would honestly recommend reading and consuming less content as opposed to more: it’s hard to separate signal from the noise, and there’s just a huge amount of noise in the SaaS space (especially from people who make more money selling their advice than they do apply it.)",
+      "source_url": "https://www.starterstory.com/stories/buttondown#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "The three biggest pieces of advice I could give someone who’s on the verge of starting a software business are:\n\nBuild something that you’ll be happy with even if you’re the only user. Building out a complex piece of software is onerous, stressful, time-consuming, and even lonely. The thing that kept me toiling away on Buttondown even when there were only a handful of users and I had to spend my evenings on ‘grunt work’ like dealing with author weird edge cases in iCloud addresses was a real sense of pride and faith in the decisions I was making because even if it wasn’t a huge hit, I liked using it. This intrinsic motivation took me far! Be diligent about separating “one-way” decisions from “two-day” decisions. The conventional advice is not to worry too much about your choice in tech stack or initial pricing or things of that nature. That conventional advice is correct, but there are still some decisions that you end up making early on in a product — like the name, say, or patterns in an externally-facing API — that are pretty much set in stone. Those are the ones you should think hard and long about! Be patient. Everything takes more time and energy than you think it will. Success doesn’t happen overnight; it’s a marathon of marathons, not a sprint.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "I’m looking for technical writers! (If you’re a college undergrad or recent grad interested in working on your own time and learning more about the indie SaaS side of things, this may be a great fit for you!) You can check out the job description here .",
+      "source_url": "https://www.starterstory.com/stories/buttondown#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "You can learn more about Buttondown by checking out the main site or Twitter . And I’m at [email protected] if you ever want to talk shop.\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/buttondown#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1860,
+  "content_sha256": "5ba85c8e872ebcec464582083cad9f5224f0f70007226bf2ccd0de66e483a856",
+  "raw_text_path": "articles/buttondown.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "blogging",
+      "excerpt": " feel like Buttondown is slightly atypical in that it’s an inherently viral SaaS: almost every email and hosted web archive has a “powered by Buttondown” CTA in the footer, which means my customers do most of the attraction and retention.\n\nI also honestly haven’t figured out any sustainable marketing channels besides the traditional ones: Twitter, blogging, drip emails.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/buttondown#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 351,
+      "match_end": 359
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Twitter",
+      "excerpt": "What mattered was getting some traffic & validation and expanding the sphere of visibility outside of the few people who followed me on Twitter.\n\nIt wasn’t an overnight success by any means, but it was enough — enough to validate that some people found the messaging and positioning resonant and that I could build on that initial traffic.\n\nI get to spend my days building interestin",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business",
+      "match_start": 911,
+      "match_end": 918
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Product Hunt",
+      "excerpt": "I posted on HN and Product Hunt and hit the front page on both, but it wasn’t some meteoric success.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business",
+      "match_start": 237,
+      "match_end": 249
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "Before I launched Buttondown, I put a lot of stock into the idea of a “launch” — I felt like I had read a",
+    "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/buttondown#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://buttondown.email",
+  "business_link_status": "unverified_source_link"
+}

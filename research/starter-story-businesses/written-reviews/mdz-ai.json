@@ -1,0 +1,210 @@
+{
+  "id": "story-mdz-ai",
+  "business_name": "MDZ.AI",
+  "business_domain": "mdz.ai",
+  "source_url": "https://www.starterstory.com/stories/mdz-ai",
+  "content_sha256": "a1dcd919bc2e6a382ede6a5102cfd539190cd027baea72ca2827551a4dd93165",
+  "source_published_at": "2025-11-21T00:00:00+00:00",
+  "source_word_count": 880,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:03:40.644646+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/mdz-ai#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 719,
+      "support_sha256": "5977b1f6ca7f972fe78b1b0d28fc5c7f9586dd0580733ace0fcc9418dc992a71"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/mdz-ai",
+    "content_sha256": "a1dcd919bc2e6a382ede6a5102cfd539190cd027baea72ca2827551a4dd93165",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Zoom",
+        "role": "onboarding",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did you launch MDZ.AI and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/mdz-ai#how-did-you-launch-mdz-ai-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 562,
+            "char_end": 576,
+            "support_sha256": "2ae69c8c34410955e66852bdfeec378c817587e836291e0f37cdce3b227eeebc"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "MDZ.AI is Jimmy Su’s combined AI marketing workspace for ecommerce sellers. The interview gives pricing and early customer counts, but its $165k/month headline is not supported by a body revenue statement and must not be used as company income.",
+  "customer": "Shopify and Amazon sellers creating product photos, copy, videos and graphics.",
+  "problem": "Separate AI subscriptions and disconnected workflows make producing a product listing costly and awkward.",
+  "business_model": "Subscription aggregating access to third-party AI capabilities in an ecommerce workflow.",
+  "pricing_at_source_date": "$49/month stated; founder contrasts an earlier contemplated $99 price. Claimed customer savings exceed $165/month, which is not MDZ.AI revenue.",
+  "acquisition": [
+    {
+      "channel": "Reddit launch",
+      "status": "used",
+      "tactic": "Posted a simple landing page in ecommerce/Shopify communities, reporting five hundred beta signups in a day and the first $49 payment on day three.",
+      "section": "How did you launch MDZ.AI and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#how-did-you-launch-mdz-ai-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 752,
+        "support_sha256": "99a917c567e081d00d8fe1df64358dcef03f88d30b0e8221994407f1dcc721e1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer onboarding",
+      "status": "used",
+      "tactic": "Personally onboarded the first fifty customers through Zoom, learning which features mattered.",
+      "section": "How did you launch MDZ.AI and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#how-did-you-launch-mdz-ai-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 752,
+        "support_sha256": "99a917c567e081d00d8fe1df64358dcef03f88d30b0e8221994407f1dcc721e1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Comparison SEO",
+      "status": "used",
+      "tactic": "Guides comparing the bundle with separate AI tools reportedly supplied forty percent of organic traffic; no absolute search volume.",
+      "section": "What was the growth strategy for MDZ.AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#what-was-the-growth-strategy-for-mdz-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1241,
+        "support_sha256": "0a101e7b8218c0777f7ca2defc9b3c291bc6421c38f92933f84a4f517a8f5727"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community participation",
+      "status": "used",
+      "tactic": "Helpful Facebook/Slack engagement reportedly supplied thirty percent of early customers; before/after product-image posts drove additional signups.",
+      "section": "What was the growth strategy for MDZ.AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#what-was-the-growth-strategy-for-mdz-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1241,
+        "support_sha256": "0a101e7b8218c0777f7ca2defc9b3c291bc6421c38f92933f84a4f517a8f5727"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referral incentive",
+      "status": "used",
+      "tactic": "Offered a free month for each customer referral.",
+      "section": "What was the growth strategy for MDZ.AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#what-was-the-growth-strategy-for-mdz-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1241,
+        "support_sha256": "0a101e7b8218c0777f7ca2defc9b3c291bc6421c38f92933f84a4f517a8f5727"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Subscription price",
+      "value": 49,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "per month at November 2025 interview",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 302,
+        "char_end": 311,
+        "support_sha256": "f731245f05dbbf764e7dfa18dbf55e6552f1ebd9f69fe34856dca145849bbe98"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-11-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early paying customers",
+      "value": 100,
+      "unit": "customers",
+      "currency": null,
+      "period": "within two weeks of beta launch",
+      "section": "How do you come up with the idea for MDZ.AI?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#how-do-you-come-up-with-the-idea-for-mdz-ai",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 791,
+        "char_end": 811,
+        "support_sha256": "37aa9872026e5b91733984f8609ed463b453d496885bfdc7e018204dab5d7db4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-11-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Beta signups",
+      "value": 500,
+      "unit": "signups",
+      "currency": null,
+      "period": "first twenty-four hours",
+      "section": "How did you launch MDZ.AI and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/mdz-ai#how-did-you-launch-mdz-ai-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 163,
+        "char_end": 187,
+        "support_sha256": "d2211811ee48fef9907750147e8d39b89451567aaf0b8588734d62af9ac38aed"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-11-21T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder had software-development and ecommerce experience and says he interviewed more than fifty sellers. Initial launch integrated five AI models, later exceeding fifteen. He also says months were wasted trying to build proprietary models before using existing APIs; the editorial two-week build summary does not resolve this longer history.",
+    "section": "What were the biggest lessons learned from building MDZ.AI?",
+    "source_url": "https://www.starterstory.com/stories/mdz-ai#what-were-the-biggest-lessons-learned-from-building-mdz-ai",
+    "evidence_location": {
+      "section_index": 5,
+      "char_start": 0,
+      "char_end": 963,
+      "support_sha256": "1d3e178778e0f30f0be276080eaf77c52adb5a0ad2bac36bbadb87bf1e80cb1d"
+    }
+  },
+  "advantages": [
+    "Direct ecommerce workflow knowledge and development skills supplied both a problem definition and ability to integrate existing services."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: consolidating workflow can be valuable, but a low flat subscription requires careful usage limits and provider-cost modeling. Validate retained paid usage rather than assuming signups or claimed savings prove margins."
+  ],
+  "evidence_gaps": [
+    "No substantiated monthly revenue, profit, CAC, churn, API costs or detailed model providers.",
+    "The only $165 monthly figure in body is claimed customer savings; it does not substantiate the $165k headline.",
+    "ChatGPT Plus/Midjourney describe founder’s prior tools, not confirmed production integrations."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports.",
+  "profile_revenue_warning": "Headline and profile display $165,000 monthly business revenue, but the article body only states customer savings of over $165/month and does not substantiate the business-revenue figure."
+}

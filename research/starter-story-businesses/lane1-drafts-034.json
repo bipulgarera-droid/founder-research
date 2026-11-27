@@ -1,0 +1,470 @@
+[
+  {
+    "slug": "software-testing-project-management-tools",
+    "business_type": "software_product",
+    "description": "Inflectra provides requirements, project, test and quality-management software, led by SpiraPlan and complemented by Rapise automation. It targets organizations building mission-critical applications, including customers needing on-premise deployment.",
+    "customer": "Medium and large organizations in regulated or infrastructure-heavy sectors, including finance, transport, defense and life sciences.",
+    "problem": "Legacy tools were expensive and poorly suited to modern development practices; customers need integrated planning, testing and release controls.",
+    "business_model": "Annual subscriptions for both cloud and on-premise products since 2020. Technical account managers support sales, renewals and expansion; conferences also have their own revenue/cost activity.",
+    "pricing_at_source_date": "No current plan prices supplied. Early low pricing created difficulty raising renewal prices as the product matured.",
+    "acquisition": [
+      {
+        "channel": "Paid search and software directories",
+        "status": "used",
+        "tactic": "Early Google, Yahoo and Microsoft search ads drove trial traffic; later listings and review platforms broadened discovery.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO informed by paid-search queries",
+        "status": "used",
+        "tactic": "A partner translated effective search keywords into organic content and managed paid campaigns. No CAC or campaign profit disclosed.",
+        "section_index": 4
+      },
+      {
+        "channel": "In-person events and partners",
+        "status": "used",
+        "tactic": "Trade shows developed consulting/reseller relationships and brand recognition; virtual events were reported to provide little comparable value.",
+        "section_index": 4
+      },
+      {
+        "channel": "Technical presales and customer success",
+        "status": "used",
+        "tactic": "Industry/geography-aligned technical staff handled discovery, demos, proofs of concept, renewals and expansion.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "ARR",
+        "value": 10000000,
+        "unit": "money per year",
+        "period": "At September 2022 source date",
+        "section_index": 0,
+        "support": "about $10MM in ARR",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate across product business"
+      },
+      {
+        "metric": "Gross profit margin",
+        "value": 80,
+        "unit": "percent",
+        "period": "Typical at source date",
+        "section_index": 5,
+        "support": "80% gross profit margin",
+        "qualifier": "Founder-reported typical margin"
+      },
+      {
+        "metric": "Net profit margin",
+        "value": 10,
+        "unit": "percent",
+        "period": "Typical at source date",
+        "section_index": 5,
+        "support": "10% net profit margin",
+        "qualifier": "Distinguished explicitly from gross margin; reinvests in growth"
+      },
+      {
+        "metric": "Revenue from renewals",
+        "value": 60,
+        "unit": "percent",
+        "period": "Annual mix at source date",
+        "section_index": 5,
+        "support": "60% of our annual revenue comes from renewals",
+        "qualifier": "Revenue composition, not retention rate"
+      },
+      {
+        "metric": "Early monthly advertising spend",
+        "value": 500,
+        "unit": "money per month",
+        "period": "Initial bootstrapped phase",
+        "section_index": 3,
+        "support": "AdWords ($500/month in spend)",
+        "currency": "unspecified_dollar",
+        "qualifier": "Historical early spend, not current ad budget or CAC"
+      },
+      {
+        "metric": "Time to first sale",
+        "value": 9,
+        "unit": "months",
+        "period": "After first SpiraTest release",
+        "section_index": 3,
+        "support": "about nine months",
+        "qualifier": "Approximate; early trials preceded sufficient feature fit"
+      }
+    ],
+    "build": {
+      "summary": "The founder coded an on-premise MVP with familiar Visual Studio/.NET/SQL Server Express, reducing initial hosting needs. A website provided trials, payment and license keys. Customers required reporting and custom fields before purchasing; later architecture supported cloud and on-premise versions without duplicated development.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Domain experience, strong engineering skills, a spouse’s income and constrained expenses supported a slow early sales cycle; later specialist support and partners built trust."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: substantial ARR coexists with much lower net than gross margin because labor, infrastructure and acquisition cost money.",
+      "This is useful paid-search evidence, but early spend and mature profitability do not reveal ad-level payback. Long sales cycles and enterprise proofs require cash and technical selling capacity."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, churn rate, exact prices or campaign-level return.",
+      "The claim of profitability since inception sits alongside a pre-revenue launch and later cost coverage; timing is not reconciled."
+    ],
+    "tools": [
+      {
+        "name": "Visual Studio",
+        "role": "development",
+        "status": "used",
+        "context": "Initial product environment.",
+        "section_index": 2,
+        "support": "Visual Studio"
+      },
+      {
+        "name": ".NET",
+        "role": "backend",
+        "status": "used",
+        "context": "Initial product technology.",
+        "section_index": 2,
+        "support": ".NET"
+      },
+      {
+        "name": "SQL Server Express",
+        "role": "database",
+        "status": "used",
+        "context": "Initial product database.",
+        "section_index": 2,
+        "support": "SQL Server Express"
+      },
+      {
+        "name": "PayPal",
+        "role": "payments",
+        "status": "former",
+        "context": "Initial checkout replaced after card issues.",
+        "section_index": 3,
+        "support": "started out using PayPal"
+      },
+      {
+        "name": "Global Payments",
+        "role": "payments",
+        "status": "used",
+        "context": "Merchant processing after PayPal.",
+        "section_index": 3,
+        "support": "GlobalPayments Inc."
+      },
+      {
+        "name": "Authorize.Net",
+        "role": "payments",
+        "status": "used",
+        "context": "Gateway.",
+        "section_index": 3,
+        "support": "Authorize.Net"
+      },
+      {
+        "name": "QuickBooks Online",
+        "role": "accounting",
+        "status": "used",
+        "context": "General ledger.",
+        "section_index": 7,
+        "support": "QuickBooks Online"
+      },
+      {
+        "name": "Gusto",
+        "role": "payroll",
+        "status": "used",
+        "context": "US employees.",
+        "section_index": 7,
+        "support": "Gusto"
+      },
+      {
+        "name": "Papaya Global",
+        "role": "employment operations",
+        "status": "used",
+        "context": "Non-US EOR.",
+        "section_index": 7,
+        "support": "Papaya Global"
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud infrastructure.",
+        "section_index": 7,
+        "support": "Amazon Web Services"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "productivity",
+        "status": "used",
+        "context": "Business operations.",
+        "section_index": 7,
+        "support": "Google Workspace"
+      },
+      {
+        "name": "SpiraPlan",
+        "role": "project and quality management",
+        "status": "used",
+        "context": "Own product used internally.",
+        "section_index": 7,
+        "support": "SpiraPlan our own product"
+      },
+      {
+        "name": "Pipedrive",
+        "role": "CRM",
+        "status": "used",
+        "context": "Sales CRM.",
+        "section_index": 7,
+        "support": "Pipedrive"
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "marketing automation",
+        "status": "used",
+        "context": "Marketing.",
+        "section_index": 7,
+        "support": "ActiveCampaign"
+      },
+      {
+        "name": "PheedLoop",
+        "role": "conference management",
+        "status": "used",
+        "context": "Own events.",
+        "section_index": 7,
+        "support": "PheedLoop"
+      },
+      {
+        "name": "LearnWorlds",
+        "role": "education platform",
+        "status": "used",
+        "context": "Inflectra Campus.",
+        "section_index": 7,
+        "support": "LearnWorlds"
+      },
+      {
+        "name": "Canva",
+        "role": "design",
+        "status": "used",
+        "context": "Basic graphics.",
+        "section_index": 7,
+        "support": "Canva"
+      },
+      {
+        "name": "Hootsuite",
+        "role": "social marketing",
+        "status": "used",
+        "context": "Social management.",
+        "section_index": 7,
+        "support": "Hootsuite"
+      },
+      {
+        "name": "KronoDesk",
+        "role": "customer support",
+        "status": "used",
+        "context": "Own help desk.",
+        "section_index": 7,
+        "support": "KronoDesk"
+      },
+      {
+        "name": "Adobe Creative Suite",
+        "role": "design",
+        "status": "used",
+        "context": "Advanced design assets.",
+        "section_index": 7,
+        "support": "Adobe Creative Suite"
+      }
+    ]
+  },
+  {
+    "slug": "intch-professional-networking-app-for-the-future-of-work",
+    "business_type": "marketplace",
+    "description": "Intch connects professionals with part-time opportunities through networking and goal-based matching. It evolved from a general professional network toward more specific hiring and business-development needs.",
+    "customer": "Small businesses seeking specialized part-time help and professionals looking for flexible work or business connections.",
+    "problem": "Conventional networking relies on existing contacts, while full-time specialist hires can be unaffordable or unnecessary for a small team.",
+    "business_model": "Paid platform features are mentioned, but subscriptions, commissions and verification charges are not separated into a clear revenue model.",
+    "pricing_at_source_date": "No plan prices or placement fees. Small verification payments are described but not priced.",
+    "acquisition": [
+      {
+        "channel": "Warm network and PR",
+        "status": "used",
+        "tactic": "Personal contacts, Clubhouse introductions and word of mouth produced early adopters.",
+        "section_index": 4
+      },
+      {
+        "channel": "Facebook and Instagram performance tests",
+        "status": "used",
+        "tactic": "Short ad experiments tested which outcomes users would pay for, with underperforming ideas dropped quickly. Spend, acquisition cost and payback are not supplied.",
+        "section_index": 5
+      },
+      {
+        "channel": "Specialist part-time marketing hires",
+        "status": "used",
+        "tactic": "Hired experts for narrowly defined acquisition tasks using the platform itself.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 1000000,
+        "unit": "money per month",
+        "period": "At January 2025 source date",
+        "section_index": 0,
+        "support": "monthly revenue is approximately $1 million",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; not explicitly recurring revenue and cost basis absent"
+      },
+      {
+        "metric": "Reported active-user endpoint",
+        "value": 500000,
+        "unit": "users",
+        "period": "Period described as this year in source",
+        "section_index": 0,
+        "support": "grown from 65K to 500K active users",
+        "qualifier": "Active definition and date window unclear; not paid accounts"
+      },
+      {
+        "metric": "Initial product build duration",
+        "value": 3,
+        "unit": "months",
+        "period": "First version",
+        "section_index": 4,
+        "support": "built the first version of the product in just 3 months",
+        "qualifier": "Four-person team; not current platform rebuild estimate"
+      }
+    ],
+    "build": {
+      "summary": "A small team first launched a web networking product, then moved toward mobile and goal-specific matching. Verification and an algorithm combining experience with future goals support the intended trust and relevance. No programming language, model provider or infrastructure is identified.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Prior technical leadership, startup exits and professional connections supplied experience and an initial network."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: performance marketing appears central, but the claimed revenue growth cannot establish profit without spend and retention data.",
+      "A two-sided network needs both relevant professionals and employer demand; matching quality and active-user definitions matter more than headline signup totals."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, net margin, pricing, paid-user count or retention.",
+      "The 70x growth claim lacks a defined metric and is not equivalent to the separately stated active-user change; broad market-size and cost-saving assertions are unverified."
+    ],
+    "tools": [
+      {
+        "name": "Intch",
+        "role": "specialist hiring",
+        "status": "used",
+        "context": "Own platform used to recruit part-time experts.",
+        "section_index": 5,
+        "support": "part-time hiring through our own platform"
+      }
+    ],
+    "stack_note": "No production stack established; AI-powered branding is not a named model or implementation."
+  },
+  {
+    "slug": "intelogos",
+    "business_type": "software_product",
+    "description": "Intelogos collects work-related performance information and offers AI suggestions for employee feedback, recognition and wellbeing. The founder sought more consistent insight into a dispersed team.",
+    "customer": "Managers and executives of distributed organizations who struggle to gather useful information and provide feedback.",
+    "problem": "Subjective or incomplete reports can make performance discussions inconsistent; raw statistics alone may also be misleading or unusable.",
+    "business_model": "Subscription people-analytics software following a free-trial/beta phase. Modular architecture was being introduced to support separate feature pricing.",
+    "pricing_at_source_date": "No subscription amount, seat pricing or module fees disclosed.",
+    "acquisition": [
+      {
+        "channel": "Waitlist and direct outreach",
+        "status": "used",
+        "tactic": "A Webflow site collected interested users while direct conversations helped identify suitable beta customers.",
+        "section_index": 3
+      },
+      {
+        "channel": "Launch directories and publicity",
+        "status": "used",
+        "tactic": "Ads/listings on startup sites and Product Hunt visibility generated leads and newsletter coverage. No lead-to-paid conversion rate supplied.",
+        "section_index": 4
+      },
+      {
+        "channel": "SEO",
+        "status": "used",
+        "tactic": "Developing organic content as a longer-term channel without expecting immediate results.",
+        "section_index": 4
+      },
+      {
+        "channel": "PPC expansion",
+        "status": "planned",
+        "tactic": "Planned PPC after the next update; this is distinct from earlier directory advertising.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Venture investment",
+        "value": 500000,
+        "unit": "money",
+        "period": "After Product Hunt attention, before January 2024 source date",
+        "section_index": 4,
+        "support": "invested a substantial $500,000",
+        "currency": "unspecified_dollar",
+        "qualifier": "Funding, not revenue or customer spend"
+      }
+    ],
+    "build": {
+      "summary": "An initial spreadsheet pulled third-party API data into Google Sheets and calculated statistics. External feedback exposed inaccurate or unhelpful measures. Developers rebuilt it as software, funded by proceeds from the founder’s earlier agency sale, then redesigned a confusing data-heavy interface. Server costs prompted further optimization.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Remote-agency management experience, sale proceeds and access to peers supplied domain insight, financing and initial feedback."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: accurate, useful and understandable measures are essential; collecting more employee data does not automatically produce fair performance judgments.",
+      "Test data volume and infrastructure cost alongside buyer adoption. Investor interest and launch leads do not establish product profitability."
+    ],
+    "evidence_gaps": [
+      "No revenue, prices, paid-user count, margin, CAC, LTV or retention.",
+      "No model provider, data-validation methodology or measured wellbeing/performance improvement; waitlist chronology is inconsistent across sections."
+    ],
+    "tools": [
+      {
+        "name": "Google Sheets",
+        "role": "prototype",
+        "status": "used",
+        "context": "API-fed statistics prototype.",
+        "section_index": 2,
+        "support": "pull info into Google Sheets"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Launch site.",
+        "section_index": 7,
+        "support": "Webflow"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Product design.",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Team communication.",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Notion",
+        "role": "task management",
+        "status": "former",
+        "context": "Replaced by Wrike.",
+        "section_index": 7,
+        "support": "Notion was a task manager"
+      },
+      {
+        "name": "Wrike",
+        "role": "task management",
+        "status": "used",
+        "context": "Current replacement.",
+        "section_index": 7,
+        "support": "switched to Wrike"
+      }
+    ],
+    "stack_note": "Production database, hosting and AI provider not identified."
+  }
+]

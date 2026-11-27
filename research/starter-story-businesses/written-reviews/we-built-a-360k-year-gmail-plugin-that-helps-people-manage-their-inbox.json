@@ -1,0 +1,306 @@
+{
+  "id": "story-we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox",
+  "business_name": "Mailman",
+  "business_domain": "mailmanhq.com",
+  "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox",
+  "content_sha256": "46e20af43cafe0663ee498d4b90eaa160d8bcf9ea6e44c604c80a1b5eb0a5c32",
+  "source_published_at": "2021-12-14T00:00:00+00:00",
+  "source_word_count": 1727,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:03:40.640283+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 672,
+      "support_sha256": "672f3d391bc0309449858369b12b4440f232dccbd68e6153900dd4ae27f8c946"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox",
+    "content_sha256": "46e20af43cafe0663ee498d4b90eaa160d8bcf9ea6e44c604c80a1b5eb0a5c32",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 249,
+            "char_end": 265,
+            "support_sha256": "30b4e85b9e6b9664a60e3e3324abaa6ad1180591261c2196b0c6552d87413d3b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Laravel Forge",
+        "role": "deployment",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 276,
+            "char_end": 299,
+            "support_sha256": "5bba2a7b0985c14c83a001e263f9da980a090aa89127403f376230135792297c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 323,
+            "char_end": 339,
+            "support_sha256": "4f317ffb5a30ff5915b574959fbfa2bcbf7f8cedcec5c6379e6dde2224e542c5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ghost",
+        "role": "blog",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 357,
+            "char_end": 371,
+            "support_sha256": "025826516b41ecffe17817f97e5b7c7b4a6bfc4d19814c7914614e9993ed422d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Transistor.fm",
+        "role": "podcast",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 381,
+            "char_end": 403,
+            "support_sha256": "10d0763107f42d73a5a9b4e2a86547eeaa02b1685bb31832af0e9e74b226833c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Veed.io",
+        "role": "video content",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 416,
+            "char_end": 433,
+            "support_sha256": "fd44069d88b011bf0f5850ffd61e05f62422f13965be48b80c9956188fe7b346"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Crisp",
+        "role": "support and onboarding",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 448,
+            "char_end": 465,
+            "support_sha256": "b1a666e9168e46b0837452cb9d3714a792918169a5af1d81f529f593bc31cb62"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gmail",
+        "role": "email platform",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 233,
+            "char_end": 248,
+            "support_sha256": "aca97fcd6d3f55780a3c760139570c4856467eba3f55930dd2b0dce3a3f150f2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "customer interviews",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 205,
+            "char_end": 221,
+            "support_sha256": "3c599aeec6bae03b0e5b9b354d743a533a64d27a026fda36167fc0d2adc93275"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Mailman is Mohit Mamoria and Andrew Wilkinson’s inbox-control tool, batching and filtering incoming email. It reports $30k MRR after roughly a year, with major early distribution and agency support from the co-founder’s existing network.",
+  "customer": "Email-heavy professionals seeking uninterrupted work and more control over when messages arrive.",
+  "problem": "Anyone with an address can interrupt the inbox; users often normalize constant email checking rather than seeking a solution.",
+  "business_model": "Paid recurring email-management software; specific plan prices and trial terms absent.",
+  "pricing_at_source_date": "No price disclosed. Security/privacy assessment reportedly required tens of thousands of dollars before public Gmail-based access; source describes historical experience, not current requirements.",
+  "acquisition": [
+    {
+      "channel": "Co-founder audience",
+      "status": "used",
+      "tactic": "Andrew’s tweet to a roughly 160k audience built thousands of waitlist entries overnight.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1373,
+        "support_sha256": "c1d18c3051d724f781dafc55d9a8c7837306c894bc62b3e1a07dce189dbb46f2"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personal onboarding",
+      "status": "used",
+      "tactic": "Invited about fifty waitlist members daily, approximately half signing up, and held individual calls to inform features and encourage referrals.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1373,
+        "support_sha256": "c1d18c3051d724f781dafc55d9a8c7837306c894bc62b3e1a07dce189dbb46f2"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt and lifecycle email",
+      "status": "used",
+      "tactic": "Tiny-associated agency DoubleUp prepared drip campaigns that activated existing users for launch and paid upgrades.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1373,
+        "support_sha256": "c1d18c3051d724f781dafc55d9a8c7837306c894bc62b3e1a07dce189dbb46f2"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Search ads",
+      "status": "used_unprofitable",
+      "tactic": "Thousands spent exposed weak demand from users not actively searching for this inbox solution.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 732,
+        "support_sha256": "d3ef9c28c05ff39b8a43ba6e764dec97a49764043486a487b87a6f1d4ee0af9b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social/influencer awareness and SEO",
+      "status": "used",
+      "tactic": "Shifted toward explaining the problem through social/influencers, with SEO to capture subsequent solution searches.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 732,
+        "support_sha256": "d3ef9c28c05ff39b8a43ba6e764dec97a49764043486a487b87a6f1d4ee0af9b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly recurring revenue",
+      "value": 30000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "approximately at December 2021 interview",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 388,
+        "char_end": 405,
+        "support_sha256": "52e76f29eee75f786e1b651259a86cf78b65e8cc610a93cd6663f34b13c246ca"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-12-14T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced founder with a prior exit wrote a personal batching script, then partnered with Andrew after sharing a demo. Tiny’s Z1 agency supplied branding/UI within weeks; Mohit coded it over further weeks. Security assessment delayed rollout, followed by months of staged beta onboarding before October 2020 public launch.",
+    "section": "Take us through the process of designing Mailman.",
+    "source_url": "https://www.starterstory.com/stories/we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox#take-us-through-the-process-of-designing-mailman",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1084,
+      "support_sha256": "9619b73f41cf9f0c50105c01d0895e7ca8f2df5dab121290f948bce1230d70d5"
+    }
+  },
+  "advantages": [
+    "Prior founder experience and financial success, a high-profile co-founder audience, and access to design/marketing agencies materially accelerated validation and distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: confirm whether users already search for the problem before budgeting search ads. Plan for provider access/security work and avoid treating a large inherited audience as something a new founder automatically has."
+  ],
+  "evidence_gaps": [
+    "Profitability asserted without margin, CAC, churn, security bill or plan pricing.",
+    "Automation and newsletter-reading features were under development, not proven additional revenue."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

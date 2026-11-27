@@ -1,0 +1,424 @@
+{
+  "id": "story-materialize",
+  "business_name": "Materialize",
+  "business_domain": "materializelabs.com",
+  "source_url": "https://www.starterstory.com/stories/materialize",
+  "content_sha256": "bb6edd4e431c22d088d4f36b82d52105aa5e18dbc23dc746a7a9a4a017500059",
+  "source_published_at": "2022-11-30T00:00:00+00:00",
+  "source_word_count": 2763,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:06:03.289346+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/materialize#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1563,
+      "support_sha256": "77107f988133efae9591c01ddb8e464c7769081a7dfe8de6da3eab26ddbed9bd"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/materialize",
+    "content_sha256": "bb6edd4e431c22d088d4f36b82d52105aa5e18dbc23dc746a7a9a4a017500059",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Team and client communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 5,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Github",
+        "role": "version control",
+        "context": "Code hosting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 62,
+            "char_end": 68,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "context": "Delivery projects.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 104,
+            "char_end": 108,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ClickUp",
+        "role": "operations",
+        "context": "Operational tasks.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 130,
+            "char_end": 137,
+            "support_sha256": "95ce1ec7edce8dc7e69211f2bb0daa35a326683c4cb3ce6cc01c930f1d50be5c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "meetings",
+        "context": "Virtual meetings.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 168,
+            "char_end": 172,
+            "support_sha256": "509c517ede79fef060a5f3a109fd1f45951eef2c7970b25c20992011e36a4070"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Grain.co",
+        "role": "meeting records",
+        "context": "Recordings and transcripts.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 192,
+            "char_end": 200,
+            "support_sha256": "aa6f68def088ab53279b8d599ad6e5c75886fc6058868eb0da50b23146180625"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "productivity",
+        "context": "Documents and email.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 237,
+            "char_end": 253,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "documentation",
+        "context": "SOPs and client dashboards.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 288,
+            "char_end": 294,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn",
+        "role": "prospecting",
+        "context": "Prospecting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 365,
+            "char_end": 373,
+            "support_sha256": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "context": "UI/UX design.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 388,
+            "char_end": 393,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubstaff",
+        "role": "time tracking",
+        "context": "Time tracking and invoicing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 409,
+            "char_end": 417,
+            "support_sha256": "9eaf0068f9c17d89c20d2e74b69bb2fb415c914e1aecfb6de3f674ba4ab4d1c3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Quickbooks",
+        "role": "finance",
+        "context": "Bookkeeping and invoicing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 448,
+            "char_end": 458,
+            "support_sha256": "44db1c34e10757e61a8f669268bd8c63a34f10fc7f8928d645bf7524718ef57d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Upwork",
+        "role": "marketplace",
+        "context": "Recruitment and client acquisition.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 516,
+            "char_end": 522,
+            "support_sha256": "a4f19bc574254b85fad7db2154a6d891a1b675ad1cf1809437f4df6388b32306"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Todoist",
+        "role": "tasks",
+        "context": "Personal task list.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/materialize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 565,
+            "char_end": 572,
+            "support_sha256": "764d4c6d3e32933ab4e76ff66485d5c8eea280fb75bdfec87b77833bb1950907"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "Materialize is a custom web and mobile development studio supplying engineering teams and product delivery services.",
+  "customer": "Startups through large enterprises needing bespoke applications.",
+  "problem": "Clients need reliable engineering and stakeholder coordination without building the entire delivery capability themselves.",
+  "business_model": "Software development team services using engineers, many of them contractors. Initially charged a common low rate; current rates are undisclosed.",
+  "pricing_at_source_date": "No current project price or hourly rate. Reported monthly revenue represents services, not software subscriptions.",
+  "acquisition": [
+    {
+      "channel": "Upwork",
+      "tactic": "A principal source of clients that also seeded referrals; founder considers it unreliable and difficult to scale alone.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/materialize#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2802,
+        "support_sha256": "b3e418356d6ac4facb12229cd6535ddcf6cb6f8d08868dee37b12fc236bfa10a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "referrals and partnerships",
+      "tactic": "Relationships, authority and delivery reviews supplied business; attended conferences to broaden reach.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/materialize#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2620,
+        "support_sha256": "e264154ae7a39761388fc47c1b90f4d9a85bf62211605aecac75d08561a7a074"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "advertising and content",
+      "tactic": "A fractional CMO expanded advertising, sponsorships and content during 2022; no return observed yet and founder says no business currently comes from ad spending.",
+      "status": "used",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/materialize#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2008,
+        "support_sha256": "62f089fb071c4c7160641dfb6f4d2f42801dee551f636593433dbe634457779a"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly service revenue",
+      "value": 125000,
+      "unit": "monthly_revenue",
+      "currency": "unspecified_dollar",
+      "period": "at November 2022 interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/materialize#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1369,
+        "char_end": 1395,
+        "support_sha256": "0e9ad7b0d75a07c3e85ac995d3f7c1cf49d19b0bf6184c1cf07b554340da0792"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 18,
+      "unit": "people",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/materialize#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1342,
+        "char_end": 1359,
+        "support_sha256": "799315988c0b8e8f8c8049695ac6746584f1d0d35d96e18f93b09fc9d50895ef"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Annual revenue forecast",
+      "value": 1700000,
+      "unit": "revenue_forecast",
+      "currency": "unspecified_dollar",
+      "period": "2022 forecast",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/materialize#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1332,
+        "char_end": 1373,
+        "support_sha256": "95b34730aa234c283e250b2ca936d8d2b48157f4435467337e8ecf0e4c390124"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Proposal conversion",
+      "value": 33,
+      "unit": "percent",
+      "currency": null,
+      "period": "2022",
+      "qualifier": "Mainly warm, requested proposals; not all leads or website visitors",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/materialize#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 149,
+        "char_end": 211,
+        "support_sha256": "3f442b25a8bad863ba27714c68a96d98fca9283020241fc1a2ace689282dcf4f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-30T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Started with existing side projects, hired a contractor for a friend’s project and formalized the business after validating delivery. Had around $20,000 in the business account plus personal reserves when going full-time. Standardized project processes and later hired operational staff to reduce founder overload.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/materialize#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 2802,
+      "support_sha256": "b3e418356d6ac4facb12229cd6535ddcf6cb6f8d08868dee37b12fc236bfa10a"
+    }
+  },
+  "advantages": [
+    "Founder had substantial engineering management experience and existing project requests.",
+    "Reliable contractor channels and documented processes developed over years."
+  ],
+  "replication_notes": [
+    "Account for contractor costs and founder management time; monthly receipts do not show software-like margins.",
+    "Build a pipeline beyond one freelance marketplace and retain reserves for lost clients.",
+    "Delegation matters: the founder initially worked extreme hours while avoiding operational hires."
+  ],
+  "evidence_gaps": [
+    "No net profit, current pricing, CAC, retention or client concentration numbers.",
+    "Advertising activity has no demonstrated return at the interview date.",
+    "The annual revenue figure is a forecast; previous employment salary is not business income."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

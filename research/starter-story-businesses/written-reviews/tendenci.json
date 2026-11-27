@@ -1,0 +1,257 @@
+{
+  "id": "story-tendenci",
+  "business_name": "Tendenci - The Open Source AMS (Association Management Software",
+  "business_domain": "tendenci.com",
+  "source_url": "https://www.starterstory.com/stories/tendenci",
+  "content_sha256": "268240fc981205c39555d0adb7a69c8d41ddc24883b877d08c8cfde437bba8f1",
+  "source_published_at": "2022-04-14T00:00:00+00:00",
+  "source_word_count": 2481,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:53:57.199225+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/tendenci",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 712,
+      "support_sha256": "7fd8119aaf15ae1ead5b139bb8abf8a737d4031970e99fba34683842d4b835c4"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/tendenci",
+    "content_sha256": "268240fc981205c39555d0adb7a69c8d41ddc24883b877d08c8cfde437bba8f1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Python",
+        "role": "Application language.",
+        "status": "used",
+        "context": "Application language.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/tendenci#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 52,
+            "char_end": 58,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Django",
+        "role": "Application framework.",
+        "status": "used",
+        "context": "Application framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/tendenci#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 59,
+            "char_end": 65,
+            "support_sha256": "4445d918dfcf1af804b749eeee4835dccfd27c06b6828533be827473ff63439f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "Database.",
+        "status": "used",
+        "context": "Database.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/tendenci#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 66,
+            "char_end": 76,
+            "support_sha256": "cc52d03280b7034c8e3653d2748ebd489a873ef4bbc89cb187fbfcabfbbf6873"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailgun",
+        "role": "Chosen newsletter provider.",
+        "status": "used",
+        "context": "Chosen newsletter provider.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/tendenci#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 442,
+            "char_end": 449,
+            "support_sha256": "521022eba17e14b768c0eb73222ef24486a403e911cc989ee286f8a0028c8274"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Chosen payment processor.",
+        "status": "used",
+        "context": "Chosen payment processor.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/tendenci#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 454,
+            "char_end": 460,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Public code repository.",
+        "status": "used",
+        "context": "Public code repository.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/tendenci#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 661,
+            "char_end": 667,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Transifex",
+        "role": "Community localization project.",
+        "status": "used",
+        "context": "Community localization project.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/tendenci#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1787,
+            "char_end": 1796,
+            "support_sha256": "fccaeafefaaa33dd2971d200077a8d707341ddad948708dae9a49d44280eff85"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS Marketplace",
+        "role": "Deployment listing.",
+        "status": "used",
+        "context": "Deployment listing.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/tendenci#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 501,
+            "char_end": 516,
+            "support_sha256": "57b746b17393d2578da34e0845cc0c9cb89de4f40fc636f9213cb4fe433c0c64"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Other services listed as supported integrations are not assumed to be internally used by every deployment."
+  },
+  "description": "Open-source association-management software with hosted implementation and support services.",
+  "customer": "Associations, nonprofits, education groups, faith organizations and other membership communities.",
+  "problem": "Need integrated membership, events, donations, directories and website administration.",
+  "business_model": "Open-source software with paid development, hosting and support.",
+  "pricing_at_source_date": "No prices disclosed.",
+  "build": {
+    "summary": "Long-running web-services business developed a Python/Django/PostgreSQL platform, supported by an open-source community and client-specific implementation work.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/tendenci#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2249,
+      "support_sha256": "d5a6fb9242bb74feeb796d78f37866babb3d439f7e3087682108daae2da609e4"
+    }
+  },
+  "advantages": [
+    "Long history, international clients, domain expertise and community contributors."
+  ],
+  "replication_notes": [
+    "Open-source distribution can lead to paid services, but implementation is often months of collaborative work.",
+    "Separate hosting/service effort from self-serve software economics."
+  ],
+  "evidence_gaps": [
+    "No revenue, margin, CAC or active paying customer count.",
+    "Claimed 2001 Django rewrite chronology appears unreliable; exact history not independently established.",
+    "Privacy, security and market-ranking claims unverified."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Cold outreach",
+      "status": "used",
+      "tactic": "Early mailed letters/calls and local selling.",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/tendenci#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2249,
+        "support_sha256": "d5a6fb9242bb74feeb796d78f37866babb3d439f7e3087682108daae2da609e4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and reputation",
+      "status": "used",
+      "tactic": "Current sales described as inbound, driven by longstanding search/community presence.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/tendenci#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1621,
+        "support_sha256": "72839023411f2b66ddb3d6c83463bd6ddb505e43aee34dd14e940eeaec85b049"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Open-source community",
+      "status": "used",
+      "tactic": "GitHub code and community participation support adoption.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/tendenci#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2649,
+        "support_sha256": "12628f9faba558c2a89b08f8f88a2616ec76c62dd10ecc4ed360b4390b5f46e7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Cloud marketplaces",
+      "status": "used",
+      "tactic": "AWS AMI listing; additional providers part of expansion.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/tendenci#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1621,
+        "support_sha256": "72839023411f2b66ddb3d6c83463bd6ddb505e43aee34dd14e940eeaec85b049"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,467 @@
+{
+  "id": "story-repurposepie",
+  "business_name": "Repurpose Pie",
+  "business_domain": "repurposepie.io",
+  "source_url": "https://www.starterstory.com/stories/repurposepie",
+  "content_sha256": "4b959f412c6c54970880e2d8b70da5b186c03db2735e06b65e1e4ce73afda5b1",
+  "source_published_at": "2024-01-29T00:00:00+00:00",
+  "source_word_count": 6656,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:17:15.539149+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/repurposepie#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2840,
+      "support_sha256": "f9a37f52030aff9360c8ea26ff8934fdd7a0a96c60a8e1cd26c91903303b325f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/repurposepie",
+    "content_sha256": "4b959f412c6c54970880e2d8b70da5b186c03db2735e06b65e1e4ce73afda5b1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "ReactJS",
+        "role": "frontend",
+        "status": "used",
+        "context": "Initial interface.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 415,
+            "char_end": 422,
+            "support_sha256": "479397d40c89077d78c9de5cee8a8422f48be9ab1dcfb0e73ec914944f386013"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS Amplify",
+        "role": "frontend hosting",
+        "status": "used",
+        "context": "Initial frontend hosting.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 439,
+            "char_end": 450,
+            "support_sha256": "278fd52d1c5e571bb52c703e5a6d4975c8d85ffb71a685011cc827e3a94e06ae"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "S3",
+        "role": "media storage",
+        "status": "used",
+        "context": "Generated video storage.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 615,
+            "char_end": 617,
+            "support_sha256": "44d6a8a73eddb284d49799fdbfa2919a004ece6d2df3546eaa4e246048bcdf81"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Telegram",
+        "role": "customer feedback/delivery",
+        "status": "used",
+        "context": "Early manual delivery and feedback.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2556,
+            "char_end": 2564,
+            "support_sha256": "acdd1e734125f341604c0efbabdcc4c4b0597e8f6235d66c2445edd1812838c1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Carrd",
+        "role": "website",
+        "status": "used",
+        "context": "Waitlist landing page.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1627,
+            "char_end": 1632,
+            "support_sha256": "a042c18889692fc3f1f7e122967162edc3cb2cc625c625b8d6909b58fcfbf793"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Forms",
+        "role": "waitlist capture",
+        "status": "used",
+        "context": "Collected early interest.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1667,
+            "char_end": 1679,
+            "support_sha256": "805259086913e246645c6e41e82b38dcbee57eb4c2f2d8fd73bb1d631252a4a9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "waitlist storage",
+        "status": "used",
+        "context": "Stored form responses.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1717,
+            "char_end": 1730,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "product management",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 6,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LemonSqueezy",
+        "role": "payments/affiliates",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 238,
+            "char_end": 250,
+            "support_sha256": "a80b2d65082dc815269c4753a73699407fde6783421832346b1d6ca198c14ae1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "error alerts",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 673,
+            "char_end": 678,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ConvertKit",
+        "role": "marketing email",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 788,
+            "char_end": 798,
+            "support_sha256": "b805713b394ca98948859cabf6054dc3c30b60451d4491b35a1c63c125d2349a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailgun",
+        "role": "transactional email",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1048,
+            "char_end": 1055,
+            "support_sha256": "521022eba17e14b768c0eb73222ef24486a403e911cc989ee286f8a0028c8274"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1177,
+            "char_end": 1180,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1438,
+            "char_end": 1444,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1530,
+            "char_end": 1536,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1582,
+            "char_end": 1587,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/repurposepie#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1592,
+            "char_end": 1602,
+            "support_sha256": "b27ad06d123c6145fba7e9217a4cfbf2488b4743810ed8c8ff14ad01a5bbe515"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "AI voice provider/model not named; payment methods supported by LemonSqueezy do not prove direct processor integrations."
+  },
+  "business_type": "software_product",
+  "description": "Repurpose Pie converts creators’ text posts into narrated videos and automates distribution to video platforms. At the source date, platform connections and video-background capabilities were still expanding.",
+  "customer": "X/Twitter creators wanting to reuse content on video channels without manual editing for every post.",
+  "problem": "Creators faced significant time or contractor expense maintaining several platforms and wanted to reduce reliance on a single audience channel.",
+  "business_model": "Basic and premium subscriptions, with higher-priced automation and annual options. Expensive voice generation and compute are material delivery costs.",
+  "pricing_at_source_date": "Basic $49 and premium $99; premium example establishes monthly billing. Early-adopter lifetime discount was 50%, launch discount 40% for an initial limited group. Annual cash receipts differ from normalized MRR.",
+  "acquisition": [
+    {
+      "channel": "Direct creator outreach",
+      "status": "used",
+      "tactic": "Pitched existing creators with samples and a steep early discount, delivering some work manually while collecting product feedback.",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/repurposepie#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 4447,
+        "support_sha256": "c57851ee4ebc27fd3af0d75edc9b1cf4751a8082bf495ae0182e82b3524b6460"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder audiences, testimonials and waitlist",
+      "status": "used",
+      "tactic": "A cofounder’s large X audience and early creators’ endorsements fed an active email waitlist and launch campaign.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/repurposepie#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 8523,
+        "support_sha256": "9e9a698dd076ee8104124e5f5e1b32c3ac56b46762084361e028ee721dc68a89"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliate program and SEO",
+      "status": "planned",
+      "tactic": "Planned commissions and search content expansion; outcome not established.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/repurposepie#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 5515,
+        "support_sha256": "7dd341060a96b0498a3a077755044c3fc1bdcfb283999026dc79f6ba73a639bb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid sponsorships and ads",
+      "status": "planned",
+      "tactic": "X ads and newsletter sponsorships were deferred until revenue grew.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/repurposepie#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 5515,
+        "support_sha256": "7dd341060a96b0498a3a077755044c3fc1bdcfb283999026dc79f6ba73a639bb"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported monthly recurring revenue",
+      "value": 6000,
+      "unit": "money per month recurring",
+      "period": "About one month after launch; January 2024 publication",
+      "currency": "unspecified_dollar",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/repurposepie#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 136,
+        "char_end": 174,
+        "support_sha256": "7a5852256e28b9359a9fad31b6d4952fed452f188a8d2713149bf93988dd2866"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-01-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early prelaunch MRR",
+      "value": 1000,
+      "unit": "money per month recurring",
+      "period": "Early-adopter version",
+      "currency": "unspecified_dollar",
+      "qualifier": "Greater than 1000, historical stage",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/repurposepie#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 872,
+        "char_end": 904,
+        "support_sha256": "eb4514d06446d37a0ddbcbe34bd050a8a498cdddba6ea369455eb6b8c5af0591"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Three-day MRR milestone",
+      "value": 5000,
+      "unit": "money per month recurring",
+      "period": "First three launch days",
+      "currency": "unspecified_dollar",
+      "qualifier": "Reported normalized MRR, distinct from almost 10k gross receipts including annual prepayments",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/repurposepie#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 8198,
+        "char_end": 8231,
+        "support_sha256": "c66a53059d972081d6bc7fb9a0902de2ff8b6190d325af2a819b777323549469"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-29T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "React frontend ran on AWS Amplify; Python backend rendered videos and stored them on S3. Backend MVP took weeks, then automation and polished delivery took months. Early videos were delivered through Telegram with staff assistance, exposing voice-quality and customization needs. Hosting credits reduced early cash cost.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/repurposepie#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 4447,
+      "support_sha256": "c57851ee4ebc27fd3af0d75edc9b1cf4751a8082bf495ae0182e82b3524b6460"
+    }
+  },
+  "advantages": [
+    "Complementary technical and marketing founders, an established creator audience and existing working relationships gave unusually strong launch access."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: the launch depended on warm distribution and large creator endorsements, so it is not evidence that cold paid ads will reproduce the outcome.",
+    "Hypothetical follower-to-sales math is a sales argument, not measured customer ROI. Recurring billing does not eliminate churn; lifetime discounts must be assessed against continuing compute costs."
+  ],
+  "evidence_gaps": [
+    "No actual gross/net margin, CAC, LTV or churn.",
+    "The 40% profit figure is advice, not measured company margin; malformed future MRR target is excluded. Introduction describes template randomization as available while roadmap calls it upcoming."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

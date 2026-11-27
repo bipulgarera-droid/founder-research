@@ -1,0 +1,591 @@
+{
+  "id": "story-thomas-frank",
+  "business_name": "Thomas Frank",
+  "business_domain": "thomasjfrank.com",
+  "source_url": "https://www.starterstory.com/stories/thomas-frank",
+  "content_sha256": "410eeb7fd76e83ebc6fc2e225f37d864bfb3b64a7b4a896fc4c14fd547893363",
+  "source_published_at": "2023-12-17T00:00:00+00:00",
+  "source_word_count": 4100,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:21:19.965964+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/thomas-frank#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1127,
+      "support_sha256": "afe19151764c7f829ecf777b50da86d4f336222dbe6b752bad90aef10de12723"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/thomas-frank",
+    "content_sha256": "410eeb7fd76e83ebc6fc2e225f37d864bfb3b64a7b4a896fc4c14fd547893363",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Lemon Squeezy",
+        "role": "Merchant of record payments",
+        "status": "used",
+        "context": "Merchant of record payments",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 13,
+            "support_sha256": "df2927213f1aa0936f18b7a1a16fbccfeb47ac55d361489e3a488acb3b41743c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Circle",
+        "role": "Distribution and community support",
+        "status": "used",
+        "context": "Distribution and community support",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 120,
+            "char_end": 126,
+            "support_sha256": "b93d3bcecff5d7493a58a41ea44f7196a46295f6512ebc06940510676a666384"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HelpKit",
+        "role": "Knowledge base",
+        "status": "used",
+        "context": "Knowledge base",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 234,
+            "char_end": 241,
+            "support_sha256": "e95d172cb883f7b722e9ff47e36a40f4406d1cd9a73bcec6460cdc8127493dc4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Wordpress",
+        "role": "Website",
+        "status": "used",
+        "context": "Website",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 263,
+            "char_end": 272,
+            "support_sha256": "c7f095a9daebecabd1b0f81b44e7c7733fad6f7d3700ae53315a0385f91d8f62"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Elementor",
+        "role": "Landing pages",
+        "status": "used",
+        "context": "Landing pages",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 322,
+            "char_end": 331,
+            "support_sha256": "99866b8889e984810d076f58ae1e3ff0ca69a1956ff2aeac2d5721ba648836c3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GridPane",
+        "role": "Hosting management",
+        "status": "used",
+        "context": "Hosting management",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 418,
+            "char_end": 426,
+            "support_sha256": "a0fb4bc1c651e2d60738375cb4dbdcbd9c704f2df9552ae05091f0fae7d154f6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vultr",
+        "role": "Hosting",
+        "status": "used",
+        "context": "Hosting",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 543,
+            "char_end": 548,
+            "support_sha256": "cbdfdc8fd290d8490805b4e8ea5b8293cc814f90724345394a76719b8eb3753e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ConvertKit",
+        "role": "Email marketing",
+        "status": "used",
+        "context": "Email marketing",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 550,
+            "char_end": 560,
+            "support_sha256": "b805713b394ca98948859cabf6054dc3c30b60451d4491b35a1c63c125d2349a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Testimonial",
+        "role": "Customer testimonials",
+        "status": "used",
+        "context": "Customer testimonials",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 592,
+            "char_end": 603,
+            "support_sha256": "871604f9dd4f102b8e526b1fc014abe67708666bd2e78bc5923b500930193958"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pipedream",
+        "role": "Automation",
+        "status": "used",
+        "context": "Automation",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 749,
+            "char_end": 758,
+            "support_sha256": "72facc5ab0c9147cc6ecb099d08c5646fe0aa589ae3352e05597464e066e2b15"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Productivity and template platform",
+        "status": "used",
+        "context": "Productivity and template platform",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 775,
+            "char_end": 781,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "status": "used",
+        "context": "Communication",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 914,
+            "char_end": 919,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Front",
+        "role": "Shared email support",
+        "status": "used",
+        "context": "Shared email support",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 937,
+            "char_end": 942,
+            "support_sha256": "a61759020289882109fa92ad765e1200b6a9069b98190891d2747c65474669e2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Dashlane",
+        "role": "Passwords",
+        "status": "used",
+        "context": "Passwords",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1070,
+            "char_end": 1078,
+            "support_sha256": "c2972152c26ea1259575a3a00f7324749abf77e8a248351532b33969cf4eb49e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "TextExpander",
+        "role": "Text snippets",
+        "status": "used",
+        "context": "Text snippets",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1106,
+            "char_end": 1118,
+            "support_sha256": "5183c7ab7fc671fb2237da651491880a55f887467bf2469fbf4d8bc65670f9d8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Frame.io",
+        "role": "Video collaboration",
+        "status": "used",
+        "context": "Video collaboration",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1140,
+            "char_end": 1148,
+            "support_sha256": "c265865f8899d3b0acecf472063b8f86154abf1bb6e0f1d78990f9b9e037122a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MacWhisper",
+        "role": "Caption creation",
+        "status": "used",
+        "context": "Caption creation",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1176,
+            "char_end": 1186,
+            "support_sha256": "f324ce9a2eed305e8cf9c1951bcb40d99f23ec880ccd2ba3de91af991c2c57a3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ThumbsUp",
+        "role": "Thumbnail/title previews",
+        "status": "used",
+        "context": "Thumbnail/title previews",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1236,
+            "char_end": 1244,
+            "support_sha256": "10482f3cf8e4fca2160a4b53abd504ff999083b51e64136934c64098b08d7c65"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OBS",
+        "role": "Recording and streaming",
+        "status": "used",
+        "context": "Recording and streaming",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1348,
+            "char_end": 1351,
+            "support_sha256": "f4726ecd396f63e284acd1984093a78fbdfe82cf24a2b290627b0248471e1a2e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cursor Pro",
+        "role": "Mouse highlighting for tutorials; not Cursor AI",
+        "status": "used",
+        "context": "Mouse highlighting for tutorials; not Cursor AI",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1415,
+            "char_end": 1425,
+            "support_sha256": "13eac233273a0c4da324f7a28028e15c730f6e976fca228b30608328f12dd4ef"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Keystroke Pro",
+        "role": "Keystroke display",
+        "status": "used",
+        "context": "Keystroke display",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1430,
+            "char_end": 1443,
+            "support_sha256": "9a6ff6439e25d890c67cd55f73fb31f5fd015477e0189dc56f144a18171d302b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flylighter",
+        "role": "Own capture tool used internally",
+        "status": "used",
+        "context": "Own capture tool used internally",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1517,
+            "char_end": 1527,
+            "support_sha256": "8308f22565d74495068e18387726f9a623c93e8e8124a7bd1bd6817c5f3c727f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gumroad",
+        "role": "Former launch payment checkout",
+        "status": "former",
+        "context": "Former launch payment checkout",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/thomas-frank#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 273,
+            "char_end": 280,
+            "support_sha256": "37afaf61a949c3d90710ae2d558d7d5e45513e42fc6fde019cf8e704c1ebe182"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Creator-led Notion education and premium templates, with a separate capture-tool SaaS under development.",
+  "customer": "Notion productivity users and content creators",
+  "problem": "Combining task, note, project and production workflows inside Notion.",
+  "business_model": "One-time template sales plus affiliate and advertising income; Flylighter is a distinct developing product.",
+  "pricing_at_source_date": "Template price list absent; launch and sales totals disclosed.",
+  "build": {
+    "summary": "Productized a content-planning system refined internally over years, then built Ultimate Brain atop an established free template. Notion bugs delayed launch; recurring-task automation required paid developer work.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/thomas-frank#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 4156,
+      "support_sha256": "bf2bd5fb382c8e273ab4e1ae251d76a70bf8e9d0a7599769a4235f73519876aa"
+    }
+  },
+  "advantages": [
+    "More than a decade publishing, millions of main-channel subscribers and a focused Notion audience.",
+    "Internal workflow expertise, an existing team and a 35,000-person niche email list before the larger launch."
+  ],
+  "replication_notes": [
+    "The distribution system is central: free tutorials/templates lead to email and paid templates. This is not a new SaaS launched from no audience.",
+    "An educational product walkthrough correlated with sustained higher daily sales, but it is not a controlled causal estimate.",
+    "Platform dependence caused a launch delay; content production slowed when founder shifted into coding, while new SaaS development created loss-making months."
+  ],
+  "evidence_gaps": [
+    "No exact net margin, refund rate, CAC or retention metric.",
+    "Current template sales, affiliate income and Flylighter spending must remain separate.",
+    "Cursor Pro here highlights the mouse in tutorials; it is not the Cursor AI coding tool."
+  ],
+  "business_type": "content_education",
+  "acquisition": [
+    {
+      "channel": "YouTube tutorials",
+      "status": "used",
+      "tactic": "Focused Notion channel and a 45-minute product walkthrough supported organic discovery and sales.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3959,
+        "support_sha256": "95aa4c451abff1d0989bda86685994b889acfb56bfec4efb86d81ec564bd2f62"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free templates and email",
+      "status": "used",
+      "tactic": "Free learning resources built a niche list; staged email launches converted existing interest.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2115,
+        "support_sha256": "d4af4059e771d3353c9b8fec0bdcaa6f26800d889ed8c91008955caee52c81f8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO documentation",
+      "status": "used",
+      "tactic": "Detailed written guides supplemented video distribution.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3959,
+        "support_sha256": "95aa4c451abff1d0989bda86685994b889acfb56bfec4efb86d81ec564bd2f62"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Black Friday offer",
+      "status": "used",
+      "tactic": "First discount campaign reportedly selling strongly; no isolated figure.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2272,
+        "support_sha256": "5a8809cd542e1ffd4e3cea1282e97884cb9014ce6a717c799bd6c2469319f999"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly template sales",
+      "value": 120000,
+      "unit": "money",
+      "period": "Average monthly at interview",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 694,
+        "char_end": 728,
+        "support_sha256": "8acaeedce0cbbf77c7a5a1deac1849b4c9caedb666bb64e156ea76d03c239d20"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-12-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Additional monthly income",
+      "value": 15000,
+      "unit": "money",
+      "period": "Monthly affiliate and AdSense income",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 758,
+        "char_end": 772,
+        "support_sha256": "93729c7bfd6f241fa0bf57222d67d3d2567d94cdec6f83cab37fce2fd0f3d347"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-12-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Cumulative template sales",
+      "value": 2100000,
+      "unit": "money",
+      "period": "About two years",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 636,
+        "char_end": 657,
+        "support_sha256": "8dc5b4a1656fe522b1ee3baae66f9cdfb9a69f00291ea8b47a77e0532878c439"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-12-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Flylighter development spending",
+      "value": 22000,
+      "unit": "money",
+      "period": "Monthly at interview",
+      "currency": "unspecified_dollar",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/thomas-frank#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1734,
+        "char_end": 1741,
+        "support_sha256": "707d5e83f738f795c465e621885874bbd650ef49fd3f86f06ef0566cc4b5bc05"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-12-17T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

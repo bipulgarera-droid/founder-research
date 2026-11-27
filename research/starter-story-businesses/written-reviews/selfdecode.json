@@ -1,0 +1,237 @@
+{
+  "id": "story-selfdecode",
+  "business_name": "SelfDecode",
+  "business_domain": "selfdecode.com",
+  "source_url": "https://www.starterstory.com/stories/selfdecode",
+  "content_sha256": "3beb24e2582cffc1bbed36f2244352953b41963a07dab0a479a381a08c9dd03d",
+  "source_published_at": "2023-03-09T00:00:00+00:00",
+  "source_word_count": 2079,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.632833+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/selfdecode#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1536,
+      "support_sha256": "4ebf5619868522eaca9f666b2abb74d41163ca167566194a1150c5543e01ca11"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/selfdecode",
+    "content_sha256": "3beb24e2582cffc1bbed36f2244352953b41963a07dab0a479a381a08c9dd03d",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Orchestra",
+        "role": "proprietary genetic analysis",
+        "status": "used",
+        "context": "SelfDecode ancestry-inference model; performance claims remain self-reported.",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 781,
+            "char_end": 814,
+            "support_sha256": "34600a561dbd3a9b8ce5cf9d474886d5fe76e95de7ae21c50008a575aa2f9f3b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Selphi",
+        "role": "proprietary genetic analysis",
+        "status": "used",
+        "context": "SelfDecode genotype-imputation model.",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 781,
+            "char_end": 814,
+            "support_sha256": "34600a561dbd3a9b8ce5cf9d474886d5fe76e95de7ae21c50008a575aa2f9f3b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Competing algorithms appear as benchmarks, not operational stack usage."
+  },
+  "business_type": "software_product",
+  "description": "The March 2023 update describes SelfDecode investing in its genomic analysis platform and expanding B2B licensing while consumer revenue stayed roughly flat. Subscriptions combine genetic reports, lab analysis and recommendations; the source promotes its science without independent verification here.",
+  "customer": "Consumers and practitioners, plus genetics, laboratory, supplement and health-app companies licensing the technology.",
+  "problem": "Health businesses need integrated genetic interpretation, while end users need understandable reports and support; communicating product quality remains a sales challenge.",
+  "business_model": "Subscriptions with premium practitioner support, lab-test and supplement upsells, plus licensing partnerships. Estimated partnership value is distinct from realized revenue.",
+  "pricing_at_source_date": "No subscription prices are given. Higher-tier support and targeted upsells reportedly increased lifetime value; its calculation is not explained.",
+  "acquisition": [
+    {
+      "channel": "B2B cold outreach",
+      "status": "used",
+      "tactic": "Founder attributes signed licensing partnerships primarily to targeted outbound contact with relevant businesses.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 5971,
+        "support_sha256": "83199e8a88a674578c2b9055f0a3dc21d031f4a6d9915ec9ae03a11913b30c7f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder content and affiliates",
+      "status": "used",
+      "tactic": "Renewed social activity and a founder podcast reportedly increased traffic and sales; guests became affiliates.",
+      "section": "What have been your biggest lessons learned in the last year?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#what-have-been-your-biggest-lessons-learned-in-the-last-year",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1007,
+        "support_sha256": "e85f64b489ab5ac9425f09fdc86c3ae75a02c617d0170a3fc5b005998dd9ce01"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Marketing spend",
+      "status": "used",
+      "tactic": "A reported aggregate marketing return is given, but it is not broken down by paid ads or defined as incremental profit.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 144,
+        "char_end": 222,
+        "support_sha256": "0c2f1b040c402383af54721fdadfa7f799a1343971a05592a2b7c36745673c11"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual revenue",
+      "value": 2600000,
+      "unit": "money",
+      "period": "Calendar 2022",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate revenue",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1391,
+        "char_end": 1442,
+        "support_sha256": "905ef4d5da62fb67c1d5e5b8373190ea98d41748d44c1efc9b2c39dee24c0640"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported marketing return",
+      "value": 13,
+      "unit": "ratio",
+      "period": "Calendar 2022",
+      "qualifier": "Founder-reported aggregate return; numerator, attribution and margin basis undefined; not proven ad ROAS",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 144,
+        "char_end": 222,
+        "support_sha256": "0c2f1b040c402383af54721fdadfa7f799a1343971a05592a2b7c36745673c11"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported average lifetime value",
+      "value": {
+        "before": 247,
+        "after": 447
+      },
+      "unit": "money",
+      "period": "Changes during 2022",
+      "currency": "unspecified_dollar",
+      "qualifier": "No cohort, gross-margin adjustment or calculation supplied",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 5450,
+        "char_end": 5510,
+        "support_sha256": "cf88c4fa6921243f37725fc90d7868765efa35d5d72e56fdb726a61b49bd58cb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Estimated partnership value",
+      "value": 69000000,
+      "unit": "money",
+      "period": "Projected over five years for 2022 partnerships",
+      "currency": "unspecified_dollar",
+      "qualifier": "Estimate, not booked or realized revenue",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 4981,
+        "char_end": 5046,
+        "support_sha256": "97aee7127220660a108b1985dd4d064ff2ca400c54d96b7c86524746a1c94ae9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Individual members",
+      "value": 18000,
+      "unit": "members",
+      "period": "At March 2023 source",
+      "qualifier": "More than; inconsistent with earlier active-subscriber total without supplied reconciliation",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 85,
+        "char_end": 141,
+        "support_sha256": "1f7cd25d508bce6904d6742bf7e61df07c9a764c67e074304c2439247c96fd57"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The team concentrated investment on ancestry inference, genotype imputation and integrated reports. Proprietary Orchestra and Selphi models are described as developed technology; comparator algorithms discussed in figures are not adopted tools. FDA approvals and clinical trials remain future plans.",
+    "section": "Tell us about what you’ve been up to. Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 5971,
+      "support_sha256": "83199e8a88a674578c2b9055f0a3dc21d031f4a6d9915ec9ae03a11913b30c7f"
+    }
+  },
+  "advantages": [
+    "A specialist scientific platform can support both direct customers and licensing."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: model sales, implementation and revenue recognition separately for B2B contracts.",
+    "Reported LTV growth includes expanded offers; it is not proof that retention improved or that ads are scalable."
+  ],
+  "evidence_gaps": [
+    "No net profit, CAC, current churn definition or channel-level spend.",
+    "The clinical superiority claims and projected contract values are not independently substantiated in this archive review."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

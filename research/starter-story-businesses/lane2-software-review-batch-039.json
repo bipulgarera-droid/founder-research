@@ -1,0 +1,348 @@
+[
+  {
+    "slug": "we-built-a-360k-year-gmail-plugin-that-helps-people-manage-their-inbox",
+    "business_type": "software_product",
+    "description": "Mailman is Mohit Mamoria and Andrew Wilkinson’s inbox-control tool, batching and filtering incoming email. It reports $30k MRR after roughly a year, with major early distribution and agency support from the co-founder’s existing network.",
+    "customer": "Email-heavy professionals seeking uninterrupted work and more control over when messages arrive.",
+    "problem": "Anyone with an address can interrupt the inbox; users often normalize constant email checking rather than seeking a solution.",
+    "business_model": "Paid recurring email-management software; specific plan prices and trial terms absent.",
+    "pricing_at_source_date": "No price disclosed. Security/privacy assessment reportedly required tens of thousands of dollars before public Gmail-based access; source describes historical experience, not current requirements.",
+    "acquisition": [
+      {
+        "channel": "Co-founder audience",
+        "status": "used",
+        "tactic": "Andrew’s tweet to a roughly 160k audience built thousands of waitlist entries overnight.",
+        "section_index": 3
+      },
+      {
+        "channel": "Personal onboarding",
+        "status": "used",
+        "tactic": "Invited about fifty waitlist members daily, approximately half signing up, and held individual calls to inform features and encourage referrals.",
+        "section_index": 3
+      },
+      {
+        "channel": "Product Hunt and lifecycle email",
+        "status": "used",
+        "tactic": "Tiny-associated agency DoubleUp prepared drip campaigns that activated existing users for launch and paid upgrades.",
+        "section_index": 3
+      },
+      {
+        "channel": "Search ads",
+        "status": "used_unprofitable",
+        "tactic": "Thousands spent exposed weak demand from users not actively searching for this inbox solution.",
+        "section_index": 4
+      },
+      {
+        "channel": "Social/influencer awareness and SEO",
+        "status": "used",
+        "tactic": "Shifted toward explaining the problem through social/influencers, with SEO to capture subsequent solution searches.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 30000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "approximately at December 2021 interview",
+        "section_index": 0,
+        "support": "about $30k in MRR"
+      }
+    ],
+    "build": {
+      "summary": "Experienced founder with a prior exit wrote a personal batching script, then partnered with Andrew after sharing a demo. Tiny’s Z1 agency supplied branding/UI within weeks; Mohit coded it over further weeks. Security assessment delayed rollout, followed by months of staged beta onboarding before October 2020 public launch.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "AWS as our cloud"
+      },
+      {
+        "name": "Laravel Forge",
+        "role": "deployment",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Laravel Forge to deploy"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Webflow to power"
+      },
+      {
+        "name": "Ghost",
+        "role": "blog",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Ghost to power"
+      },
+      {
+        "name": "Transistor.fm",
+        "role": "podcast",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Transistor.fm to power"
+      },
+      {
+        "name": "Veed.io",
+        "role": "video content",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Veed.io to create"
+      },
+      {
+        "name": "Crisp",
+        "role": "support and onboarding",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Crisp for support"
+      },
+      {
+        "name": "Gmail",
+        "role": "email platform",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Gmail (obvious)"
+      },
+      {
+        "name": "Zoom",
+        "role": "customer interviews",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "over a Zoom call"
+      }
+    ],
+    "advantages": [
+      "Prior founder experience and financial success, a high-profile co-founder audience, and access to design/marketing agencies materially accelerated validation and distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: confirm whether users already search for the problem before budgeting search ads. Plan for provider access/security work and avoid treating a large inherited audience as something a new founder automatically has."
+    ],
+    "evidence_gaps": [
+      "Profitability asserted without margin, CAC, churn, security bill or plan pricing.",
+      "Automation and newsletter-reading features were under development, not proven additional revenue."
+    ]
+  },
+  {
+    "slug": "marsx",
+    "business_type": "marketplace",
+    "description": "MarsX is an open-source low-code app platform based on reusable micro-apps, with commissions from developer services and component sales. The source describes a substantial multi-year technical effort and network-led adoption, not a simple subscription product.",
+    "customer": "Startup founders needing custom applications and developers willing to learn the platform or contribute reusable components.",
+    "problem": "Repeatedly rebuilding common functions wastes engineering time, while conventional no-code tools can constrain custom requirements.",
+    "business_model": "Commissions on developers hired through its marketplace and on paid micro-app components; open-source platform access itself is not described as subscription revenue.",
+    "pricing_at_source_date": "Developers set component prices; service commissions, platform charges and take rate absent. Early externally recruited projects received very low pricing/grant support.",
+    "acquisition": [
+      {
+        "channel": "Founder network and referrals",
+        "status": "used",
+        "tactic": "Persistently persuaded developer friends to try the platform; contributions increased ownership and they introduced further projects.",
+        "section_index": 3
+      },
+      {
+        "channel": "Discounted/grant-supported projects",
+        "status": "used",
+        "tactic": "Helped outside startups adopt an unknown system and validate finished projects.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid social",
+        "status": "stopped",
+        "tactic": "Experiments were judged too early for an unfamiliar brand with a hard-to-explain offer; no campaign metrics.",
+        "section_index": 4
+      },
+      {
+        "channel": "Credibility and public appearances",
+        "status": "used",
+        "tactic": "Shifted toward podcasts, conferences and expertise-led exposure while still narrowing its audience.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Projects on platform",
+        "value": 261,
+        "unit": "projects",
+        "currency": null,
+        "period": "at October 2022 interview",
+        "section_index": 0,
+        "support": "exactly 261 projects"
+      }
+    ],
+    "build": {
+      "summary": "Founder had fifteen years building startups. A basic version took three months, a second version nine more months, and a subsequent iteration about a year with fifteen people. Early developers became contributors, and the team later expanded product/marketing functions. The system is JavaScript-based but has a substantial learning curve.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "JavaScript",
+        "role": "platform language",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Mars is JavaScript based"
+      },
+      {
+        "name": "Mars",
+        "role": "own development platform",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Other than Mars?"
+      },
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "I love Notion"
+      },
+      {
+        "name": "Discord",
+        "role": "community",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "There is also Discord"
+      },
+      {
+        "name": "Google Meet",
+        "role": "calls",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "we use Google Meet or Zoom"
+      },
+      {
+        "name": "Zoom",
+        "role": "calls",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "we use Google Meet or Zoom"
+      }
+    ],
+    "advantages": [
+      "Existing developer/startup network, long engineering experience, contributors and an unspecified seed round supported a difficult platform build."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a component/services marketplace requires reliable developer supply and platform trust as well as software. Switching costs may retain users, but they do not establish satisfaction or profitable acquisition."
+    ],
+    "evidence_gaps": [
+      "The $1.2m headline is not substantiated as revenue, funding or valuation in the body.",
+      "No commission rates, revenue, profit, CAC or measured churn; ninety-percent time savings is an unsupported general claim."
+    ]
+  },
+  {
+    "slug": "mdz-ai",
+    "business_type": "software_product",
+    "description": "MDZ.AI is Jimmy Su’s combined AI marketing workspace for ecommerce sellers. The interview gives pricing and early customer counts, but its $165k/month headline is not supported by a body revenue statement and must not be used as company income.",
+    "customer": "Shopify and Amazon sellers creating product photos, copy, videos and graphics.",
+    "problem": "Separate AI subscriptions and disconnected workflows make producing a product listing costly and awkward.",
+    "business_model": "Subscription aggregating access to third-party AI capabilities in an ecommerce workflow.",
+    "pricing_at_source_date": "$49/month stated; founder contrasts an earlier contemplated $99 price. Claimed customer savings exceed $165/month, which is not MDZ.AI revenue.",
+    "acquisition": [
+      {
+        "channel": "Reddit launch",
+        "status": "used",
+        "tactic": "Posted a simple landing page in ecommerce/Shopify communities, reporting five hundred beta signups in a day and the first $49 payment on day three.",
+        "section_index": 3
+      },
+      {
+        "channel": "Customer onboarding",
+        "status": "used",
+        "tactic": "Personally onboarded the first fifty customers through Zoom, learning which features mattered.",
+        "section_index": 3
+      },
+      {
+        "channel": "Comparison SEO",
+        "status": "used",
+        "tactic": "Guides comparing the bundle with separate AI tools reportedly supplied forty percent of organic traffic; no absolute search volume.",
+        "section_index": 4
+      },
+      {
+        "channel": "Community participation",
+        "status": "used",
+        "tactic": "Helpful Facebook/Slack engagement reportedly supplied thirty percent of early customers; before/after product-image posts drove additional signups.",
+        "section_index": 4
+      },
+      {
+        "channel": "Referral incentive",
+        "status": "used",
+        "tactic": "Offered a free month for each customer referral.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Subscription price",
+        "value": 49,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "per month at November 2025 interview",
+        "section_index": 0,
+        "support": "$49/month"
+      },
+      {
+        "metric": "Early paying customers",
+        "value": 100,
+        "unit": "customers",
+        "currency": null,
+        "period": "within two weeks of beta launch",
+        "section_index": 1,
+        "support": "100 paying customers"
+      },
+      {
+        "metric": "Beta signups",
+        "value": 500,
+        "unit": "signups",
+        "currency": null,
+        "period": "first twenty-four hours",
+        "section_index": 3,
+        "support": "500 signups for the beta"
+      }
+    ],
+    "build": {
+      "summary": "Founder had software-development and ecommerce experience and says he interviewed more than fifty sellers. Initial launch integrated five AI models, later exceeding fifteen. He also says months were wasted trying to build proprietary models before using existing APIs; the editorial two-week build summary does not resolve this longer history.",
+      "section_index": 5
+    },
+    "tools": [
+      {
+        "name": "Zoom",
+        "role": "onboarding",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "via Zoom calls"
+      }
+    ],
+    "advantages": [
+      "Direct ecommerce workflow knowledge and development skills supplied both a problem definition and ability to integrate existing services."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: consolidating workflow can be valuable, but a low flat subscription requires careful usage limits and provider-cost modeling. Validate retained paid usage rather than assuming signups or claimed savings prove margins."
+    ],
+    "evidence_gaps": [
+      "No substantiated monthly revenue, profit, CAC, churn, API costs or detailed model providers.",
+      "The only $165 monthly figure in body is claimed customer savings; it does not substantiate the $165k headline.",
+      "ChatGPT Plus/Midjourney describe founder’s prior tools, not confirmed production integrations."
+    ],
+    "profile_revenue_warning": "Headline and profile display $165,000 monthly business revenue, but the article body only states customer savings of over $165/month and does not substantiate the business-revenue figure."
+  }
+]

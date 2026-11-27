@@ -1,0 +1,603 @@
+[
+  {
+    "slug": "eqvista",
+    "business_type": "software_product",
+    "description": "Eqvista combines equity and cap-table management software with business valuation services. Founders, investors and shareholders can track ownership records and obtain help with valuation and filing needs.",
+    "customer": "Companies from seed stage to pre-IPO, including founders struggling with equity administration.",
+    "problem": "Spreadsheet-based cap tables can contain inconsistent versions, incomplete information and calculation errors.",
+    "business_model": "Software plus valuation services; no breakdown of revenue between those activities is disclosed. Other corporate-services businesses helped finance development.",
+    "pricing_at_source_date": "No platform plan, valuation fee or pricing structure supplied.",
+    "acquisition": [
+      {
+        "channel": "SEO and educational content",
+        "status": "used",
+        "tactic": "Published equity, cap-table and valuation articles, researched keywords and built links. Founder describes organic search as the main growth channel.",
+        "section_index": 3
+      },
+      {
+        "channel": "Customer service and feedback",
+        "status": "used",
+        "tactic": "A small team handled customer support while learning to prioritize widely requested features rather than every individual request.",
+        "section_index": 6
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid campaign or profitable advertising outcome is established.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Companies served",
+        "value": 6500,
+        "unit": "companies",
+        "period": "At August 2022 source date",
+        "section_index": 0,
+        "support": "helped over 6,500 companies",
+        "qualifier": "Greater than 6,500 across cap-table, valuation and filing activities; not a count of paid software subscribers"
+      },
+      {
+        "metric": "Reported monthly website visitors",
+        "value": 50000,
+        "unit": "visitors per month",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "over 50,000 website visitors each month",
+        "qualifier": "Greater than 50k; another section inconsistently says about 2,000 weekly while also claiming 50k monthly"
+      }
+    ],
+    "build": {
+      "summary": "A single engineer began in late 2018 and produced a workable MVP in early 2020. Unanticipated cap-table complexity, bugs and feedback exceeded that person’s capacity, prompting more engineering hires. WordPress is the public website platform, not an established equity-application backend.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing corporate-service operations exposed repeated administrative problems and supplied financing and domain knowledge."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: the core difficulty includes reliable ownership calculations, service expertise and data maintenance, not merely a dashboard.",
+      "Allow for sustained support and engineering capacity. Search traffic and companies helped do not establish paid conversion or profitable customer acquisition."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, pricing, CAC, LTV or retention cohorts.",
+      "Traffic figures conflict; Cheqly is a separate alpha-stage neobank and must not be counted as Eqvista’s mature product or revenue."
+    ],
+    "tools": [
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Public website platform.",
+        "section_index": 7,
+        "support": "WordPress for our website"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website measurement.",
+        "section_index": 7,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Trello",
+        "role": "development operations",
+        "status": "used",
+        "context": "Bug tracking and communication to engineers.",
+        "section_index": 7,
+        "support": "use Trello"
+      },
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Client valuation and product calls.",
+        "section_index": 7,
+        "support": "use Calendly"
+      }
+    ]
+  },
+  {
+    "slug": "eventbookings",
+    "business_type": "software_product",
+    "description": "EventBookings combines online ticket sales with event registration, planning, promotion and management. It supports in-person, hybrid and virtual events, with integrated video functionality added during the pandemic.",
+    "customer": "Organizations hosting entertainment, sports, academic, business, community and charity events.",
+    "problem": "Organizers must coordinate registration, payments, communication and multiple stakeholders while managing high support demands.",
+    "business_model": "Event software with free signup and sample-event creation plus paid functionality. The precise subscription or ticket-fee revenue structure is not disclosed.",
+    "pricing_at_source_date": "No actual prices supplied; claims of low cost relative to competitors are not independently supported.",
+    "acquisition": [
+      {
+        "channel": "Paid digital campaigns",
+        "status": "used",
+        "tactic": "Following a soft launch, ran social, paid-search and display advertising; Google Ads continued. No campaign spend or return is supplied.",
+        "section_index": 3
+      },
+      {
+        "channel": "Search and content",
+        "status": "used",
+        "tactic": "Published event ideas and management advice on its own site and third-party sites, using keyword research to guide structure.",
+        "section_index": 4
+      },
+      {
+        "channel": "Free trial experience",
+        "status": "used",
+        "tactic": "Users can sign in and create a sample event without cost to explore the product.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer feedback and feature expansion",
+        "status": "used",
+        "tactic": "Lower-risk initial clients tested the platform; later virtual-event tools responded to changing needs.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Created events",
+        "value": 10000,
+        "unit": "events",
+        "period": "Cumulative through January 2023 source date",
+        "section_index": 2,
+        "support": "10,000+ events created by 1500",
+        "qualifier": "More than 10k cumulative events, not monthly volume"
+      },
+      {
+        "metric": "Event organizers",
+        "value": 1500,
+        "unit": "organizers",
+        "period": "Cumulative through source date",
+        "section_index": 2,
+        "support": "1500 delighted event organizers",
+        "qualifier": "Paid status and active period not specified"
+      },
+      {
+        "metric": "Monthly traffic",
+        "value": 20000,
+        "unit": "visits per month",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "20k average monthly traffic",
+        "qualifier": "Approximate traffic, not paying customers"
+      },
+      {
+        "metric": "Reported conversion rate",
+        "value": {
+          "min": 5,
+          "max": 10
+        },
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "5-10% conversion rate",
+        "qualifier": "Conversion event and denominator undefined; not established as visitor-to-paying customer conversion"
+      }
+    ],
+    "build": {
+      "summary": "An experienced engineering and product team worked with design, QA, analysts and customers to define a broad event workflow. Multiple revisions and testing preceded launch. The source lists WordPress, JavaScript and PHP without separating their roles across the public site and application.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Long exposure to educational events, existing organizational relationships and experienced technical leadership informed requirements."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: ticket sales processed for customers are not the platform’s revenue, and the next revenue milestone is explicitly a target.",
+      "A broad event product needs dependable payments, communications and support; reported profitability is qualitative and does not establish marginal ad profitability."
+    ],
+    "evidence_gaps": [
+      "No actual revenue, net margin, ticket-fee schedule, CAC, LTV or churn.",
+      "First-year ticket value lacks an explicit currency; excluded from comparable company revenue metrics."
+    ],
+    "tools": [
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Named among current technologies; exact application boundary unspecified.",
+        "section_index": 4,
+        "support": "technologies like WordPress"
+      },
+      {
+        "name": "JavaScript",
+        "role": "application technology",
+        "status": "used",
+        "context": "Source says JS, role unspecified.",
+        "section_index": 4,
+        "support": "WordPress , JS , and PHP"
+      },
+      {
+        "name": "PHP",
+        "role": "application technology",
+        "status": "used",
+        "context": "Named current technology.",
+        "section_index": 4,
+        "support": "JS , and PHP"
+      },
+      {
+        "name": "Semrush",
+        "role": "SEO",
+        "status": "used",
+        "context": "Early demand and keyword research.",
+        "section_index": 4,
+        "support": "such as SEMrush"
+      },
+      {
+        "name": "Zoho CRM",
+        "role": "CRM",
+        "status": "used",
+        "context": "Sales, marketing and organization.",
+        "section_index": 7,
+        "support": "Zoho CRM"
+      },
+      {
+        "name": "Zoho Desk",
+        "role": "support",
+        "status": "used",
+        "context": "Customer-support workflow.",
+        "section_index": 7,
+        "support": "Zoho desk"
+      },
+      {
+        "name": "Zoho SalesIQ",
+        "role": "customer engagement",
+        "status": "used",
+        "context": "Digital engagement.",
+        "section_index": 7,
+        "support": "Zoho Sales IQ"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Work tracking.",
+        "section_index": 7,
+        "support": "Jira/Confluence"
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "status": "used",
+        "context": "Collaborative information.",
+        "section_index": 7,
+        "support": "Jira/Confluence"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "Links and search analysis.",
+        "section_index": 7,
+        "support": "Ahrefs"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Customer payment processing.",
+        "section_index": 7,
+        "support": "Stripe"
+      },
+      {
+        "name": "SecurePay",
+        "role": "payments",
+        "status": "used",
+        "context": "Card and mobile payments.",
+        "section_index": 7,
+        "support": "Securepay"
+      },
+      {
+        "name": "Microsoft Teams",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "section_index": 7,
+        "support": "Teams"
+      }
+    ]
+  },
+  {
+    "slug": "i-made-an-ecommerce-app-that-generated-over-50m-of-extra-revenue-for-my-clients",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Exto.io focused on Recom.ai, an automated upsell and cross-sell app for online merchants. The archive later marks the business as ended in 2022 because it was acquired; the November 2021 interview describes its historical independent operation.",
+    "customer": "Shopify, Magento and BigCommerce merchants, from small shops to larger businesses, seeking relevant product recommendations.",
+    "problem": "Stores need effective recommendation placement and configuration to increase order value and customer engagement.",
+    "business_model": "Paid commerce application acquired from the founder’s earlier company and developed further. It already had revenue, customers and developers before relaunching under Exto.io.",
+    "pricing_at_source_date": "No app plan prices, usage fees or acquisition purchase price disclosed.",
+    "acquisition": [
+      {
+        "channel": "Marketplace advertising and Facebook Ads",
+        "status": "used",
+        "tactic": "Tested performance channels; Shopify App Ads supplied more than half of traffic. Traffic share is not a return-on-spend calculation.",
+        "section_index": 5
+      },
+      {
+        "channel": "Marketplace and Google organic search",
+        "status": "used",
+        "tactic": "Improved listings and tested internal search approaches to communicate product value and capture demand.",
+        "section_index": 5
+      },
+      {
+        "channel": "Support and community",
+        "status": "used",
+        "tactic": "Personalized support, merchant forums and assistance configuring recommendation widgets supported retention and win-back efforts.",
+        "section_index": 7
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Historical monthly turnover",
+        "value": 96000,
+        "unit": "money per month",
+        "period": "November 2021, before acquisition notice",
+        "section_index": 1,
+        "support": "$96K monthly turnover",
+        "currency": "unspecified_dollar",
+        "qualifier": "Reported business revenue, not profit; source does not explicitly define MRR"
+      },
+      {
+        "metric": "Early monthly developer cost per person",
+        "value": {
+          "min": 3000,
+          "max": 3500
+        },
+        "unit": "money per developer per month",
+        "period": "Original Aheadworks product development",
+        "section_index": 3,
+        "support": "$3-3.5K/month for each developer",
+        "currency": "unspecified_dollar",
+        "qualifier": "Three-developer team; historical salary cost, not whole startup budget"
+      },
+      {
+        "metric": "Shopify Ads traffic share",
+        "value": 50,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "Shopify Ads generate more than 50% of all traffic",
+        "qualifier": "Greater than 50%; not customer or revenue share"
+      }
+    ],
+    "build": {
+      "summary": "The first version used Shopify Polaris, which later hindered cross-platform expansion. The team moved to a platform-independent approach and identifies Python/Flask/Celery backend, JavaScript/React frontend, multiple databases, DigitalOcean/Kubernetes and monitoring services. Experienced developers transferred from the acquired product’s prior company.",
+      "section_index": 8
+    },
+    "advantages": [
+      "Discounted access to an existing revenue-producing asset, prior commerce experience, retained developers and exit capital materially reduced cold-start risk."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: the founder explicitly warns that simply listing a new app no longer reproduces the early marketplace launch.",
+      "Merchant sales attributed to recommendations are customer outcomes, not Recom.ai revenue or independently proven incremental lift. Include support costs when evaluating the advertised acquisition channels."
+    ],
+    "evidence_gaps": [
+      "No price, profit, CAC, LTV, numeric churn or ad ROI.",
+      "Attributed merchant sales are not backed by a counterfactual measurement method. Acquisition valuation and post-2022 operation are absent."
+    ],
+    "source_status_note": "Opening archive annotation says started 2018, ended 2022, reason: Acquired.",
+    "tools": [
+      {
+        "name": "Shopify Polaris",
+        "role": "frontend",
+        "status": "former",
+        "context": "Initial app framework, later replaced for cross-platform development.",
+        "section_index": 7,
+        "support": "choosing the Shopify Polaris framework"
+      },
+      {
+        "name": "Hotjar",
+        "role": "analytics",
+        "status": "used",
+        "context": "Session recordings for product behavior.",
+        "section_index": 5,
+        "support": "hotjar live session recordings"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "Product analytics and triggered emails.",
+        "section_index": 8,
+        "support": "Mixpanel"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website analytics.",
+        "section_index": 8,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Shopify Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Built-in product analytics.",
+        "section_index": 8,
+        "support": "Shopify Analytics"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "Search work.",
+        "section_index": 8,
+        "support": "Ahrefs"
+      },
+      {
+        "name": "HubSpot",
+        "role": "business operations",
+        "status": "used",
+        "context": "Source calls this ERP; no more precise role given.",
+        "section_index": 8,
+        "support": "HubSpot as our ERP"
+      },
+      {
+        "name": "Upwork",
+        "role": "contractors",
+        "status": "used",
+        "context": "Freelancers.",
+        "section_index": 8,
+        "support": "Upwork"
+      },
+      {
+        "name": "Fiverr",
+        "role": "contractors",
+        "status": "used",
+        "context": "Freelancers.",
+        "section_index": 8,
+        "support": "Fiverr"
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Website and blog.",
+        "section_index": 8,
+        "support": "WordPress"
+      },
+      {
+        "name": "Slack",
+        "role": "operations",
+        "status": "used",
+        "context": "Team collaboration.",
+        "section_index": 8,
+        "support": "Slack"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Task management.",
+        "section_index": 8,
+        "support": "Jira"
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "status": "used",
+        "context": "Team collaboration.",
+        "section_index": 8,
+        "support": "Confluence"
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "used",
+        "context": "Client assistance.",
+        "section_index": 8,
+        "support": "Intercom"
+      },
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "Product backend.",
+        "section_index": 8,
+        "support": "Python"
+      },
+      {
+        "name": "Flask",
+        "role": "backend",
+        "status": "used",
+        "context": "Product backend.",
+        "section_index": 8,
+        "support": "Flask"
+      },
+      {
+        "name": "Celery",
+        "role": "backend tasks",
+        "status": "used",
+        "context": "Product backend.",
+        "section_index": 8,
+        "support": "Celery"
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Product frontend.",
+        "section_index": 8,
+        "support": "JS, React"
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Product frontend.",
+        "section_index": 8,
+        "support": "JS, React"
+      },
+      {
+        "name": "MongoDB",
+        "role": "database",
+        "status": "used",
+        "context": "Product data.",
+        "section_index": 8,
+        "support": "MongoDB"
+      },
+      {
+        "name": "MySQL",
+        "role": "database",
+        "status": "used",
+        "context": "Product data.",
+        "section_index": 8,
+        "support": "MySQL"
+      },
+      {
+        "name": "Redis",
+        "role": "database/cache",
+        "status": "used",
+        "context": "Listed under databases.",
+        "section_index": 8,
+        "support": "Redis"
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud platform.",
+        "section_index": 8,
+        "support": "DigitalOcean"
+      },
+      {
+        "name": "Kubernetes",
+        "role": "deployment",
+        "status": "used",
+        "context": "Cloud orchestration.",
+        "section_index": 8,
+        "support": "Kubernetes"
+      },
+      {
+        "name": "KeyCDN",
+        "role": "content delivery",
+        "status": "used",
+        "context": "CDN.",
+        "section_index": 8,
+        "support": "KeyCDN"
+      },
+      {
+        "name": "Grafana",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Monitoring and logging.",
+        "section_index": 8,
+        "support": "Grafana"
+      },
+      {
+        "name": "Kibana",
+        "role": "logging",
+        "status": "used",
+        "context": "Monitoring and logging.",
+        "section_index": 8,
+        "support": "Kibana"
+      },
+      {
+        "name": "Raygun",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Monitoring and logging.",
+        "section_index": 8,
+        "support": "Raygun"
+      }
+    ]
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "slug": "fleet-tracking",
+    "business_type": "software_product",
+    "description": "One Step GPS combines fleet tracking software, devices, reports and mobile apps with customer support.",
+    "customer": "Businesses managing vehicles and employees working away from an office.",
+    "problem": "Founders experienced unreliable tracking, inaccessible support, obsolete equipment and restrictive contracts at another provider.",
+    "business_model": "Commercial fleet monitoring platform with tracking hardware and support; interview emphasizes no contracts but does not disclose billing structure.",
+    "pricing_at_source_date": "No price, device cost, installation fee or contract-free cancellation details supplied.",
+    "acquisition": [
+      {
+        "channel": "customer referrals and reviews",
+        "tactic": "Founder links extra customer care to reviews and recommendations, but supplies no attributable referral count.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "sales and support",
+        "tactic": "Started with programmers and sales/support staff; specific prospecting channels are not described.",
+        "section_index": 2,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Companies served",
+        "value": 15000,
+        "unit": "companies",
+        "currency": null,
+        "section_index": 2,
+        "support": "over 15,000 companies",
+        "period": "at October 2022 interview",
+        "qualifier": "More than 15,000; active-paying definition absent"
+      },
+      {
+        "metric": "Reported growth",
+        "value": 2000,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 2,
+        "support": "grown over 2,000% over the last 4 years",
+        "period": "four years before interview",
+        "qualifier": "Underlying metric unspecified; title says three years, body says four"
+      }
+    ],
+    "build": {
+      "summary": "Built first for the founders’ own operational needs, then added reports, dashboards, alerts and device features from customer feedback. Expanded from a small technical and support team. Replaced WooCommerce billing with a custom system better suited to the business.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founders directly understood fleet-tracking failures as customers.",
+      "Interviewed cofounder had previously built and sold an insurance agency."
+    ],
+    "replication_notes": [
+      "Account for hardware, connectivity, installation and ongoing support rather than pricing only a software dashboard.",
+      "Reliability and responsive service are the stated differentiation, but no comparative performance test is supplied.",
+      "Contracts and equipment economics need evaluation before copying the no-contract offer."
+    ],
+    "evidence_gaps": [
+      "No revenue, margins, acquisition spend, CAC or churn disclosed.",
+      "Customer satisfaction and cost-saving claims are promotional and lack measured evidence here.",
+      "Growth timeframe differs between headline and body; growth denominator is not identified."
+    ],
+    "tools": [
+      {
+        "name": "WooCommerce",
+        "role": "billing",
+        "context": "Replaced by a custom billing system.",
+        "section_index": 5,
+        "support": "WooCommerce",
+        "status": "former"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Frequent team communication.",
+        "section_index": 5,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Teams",
+        "role": "communication",
+        "context": "Team collaboration.",
+        "section_index": 5,
+        "support": "Teams",
+        "status": "used"
+      },
+      {
+        "name": "Zoom",
+        "role": "meetings",
+        "context": "Meetings.",
+        "section_index": 5,
+        "support": "Zoom",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "context": "Programmer work tracking.",
+        "section_index": 5,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "cloud infrastructure",
+        "context": "Cloud services.",
+        "section_index": 5,
+        "support": "AWS",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "open-weaver",
+    "business_type": "software_product",
+    "description": "Open Weaver’s kandi helps developers find reusable open-source libraries, code snippets and project kits using natural-language search.",
+    "customer": "Developers and learners building digital applications, with messaging tailored to experience level.",
+    "problem": "Developers spend substantial effort finding suitable reusable code and evaluating licensing, security and installation requirements.",
+    "business_model": "Investor-funded developer platform. The interview describes user growth and partnerships but does not establish a paid plan or revenue model.",
+    "pricing_at_source_date": "No prices or paid/free customer split disclosed.",
+    "acquisition": [
+      {
+        "channel": "organic content",
+        "tactic": "Published application-focused technical topics and templates to generate search traffic after launching in March 2021.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "segmented onboarding",
+        "tactic": "Added short YouTube orientation messages and dedicated landing pages after users failed to follow intended workflows.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "developer community and partnerships",
+        "tactic": "Forums, mentors, boot camps and institutional partnerships supported user engagement and feedback.",
+        "section_index": 6,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly developers supported",
+        "value": 250000,
+        "unit": "developers",
+        "currency": null,
+        "section_index": 0,
+        "support": "over a quarter million developers monthly",
+        "period": "at January 2023 interview",
+        "qualifier": "More than 250,000 monthly; usage definition and paying status absent"
+      }
+    ],
+    "build": {
+      "summary": "Founders with enterprise technology experience secured investor funding and established US/India operations in 2020. Interviews with younger developers shaped an initial natural-language search MVP. Alpha and beta testing preceded the March 2021 launch, followed by code snippets, kits and community features.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Prior IT-services experience supported fundraising, international operations and recruiting.",
+      "A developer team and institutional partnerships supplied domain expertise and feedback."
+    ],
+    "replication_notes": [
+      "Validate repeated useful product actions, not just impressions or library-index size.",
+      "Budget for indexing, quality assessment, license metadata and user education.",
+      "The technical breadth and institutional relationships differ from a solo founder launching a small search UI."
+    ],
+    "evidence_gaps": [
+      "No revenue, paid customers, funding amount, CAC, profit or retention.",
+      "Digital marketing is discussed broadly; this does not establish a specific paid ad channel.",
+      "Later reference to millions of developers has no period or definition and should not replace the monthly count.",
+      "Internal cloud and bookkeeping tools are unnamed; technology examples are not an internal stack inventory."
+    ],
+    "tools": []
+  },
+  {
+    "slug": "originality-ai",
+    "business_type": "software_product",
+    "description": "Originality.AI sells AI-content detection, plagiarism and readability tools for professional publishing workflows.",
+    "customer": "Writers, publishers and content agencies publishing at scale; the founder explicitly avoided academia.",
+    "problem": "Content teams wanted shared workflows, scan histories and automation, then faced new uncertainty about AI-written submissions.",
+    "business_model": "Premium paid SaaS, self-funded by an experienced content entrepreneur.",
+    "pricing_at_source_date": "No plan prices, credit rates or billing intervals are supplied.",
+    "acquisition": [
+      {
+        "channel": "affiliate partnerships",
+        "tactic": "Used an existing digital-marketing affiliate network to reach first customers and compensate promotion by commission.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Facebook and Google ads",
+        "tactic": "Hired a specialist advertising team and spent a substantial but undisclosed budget; no attributable return or CAC supplied.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "SEO and content",
+        "tactic": "Created topical clusters, backlinks, releases and explanatory studies, drawing on previous content-agency expertise.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "email and community",
+        "tactic": "Email educated users, promoted features and attempted win-backs; Facebook discussions and social listening captured feedback.",
+        "section_index": 3,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Affiliates",
+        "value": 2000,
+        "unit": "affiliates",
+        "currency": null,
+        "section_index": 4,
+        "support": "over 2000+ affiliates right now",
+        "period": "at July 2023 interview",
+        "qualifier": "Over 2,000 registered affiliates; active or revenue-producing count unknown"
+      }
+    ],
+    "build": {
+      "summary": "Originally developed a better agency-focused plagiarism checker, then hired researchers and engineers to train an AI detector before ChatGPT launched. Used supervised examples of human and generated writing, discarded weaker model iterations and continued refinement. The November 2022 launch benefited from timing around widespread AI adoption.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder had content publishing experience, an audience and an affiliate network before this product.",
+      "Self-funding and specialist researchers supported model development."
+    ],
+    "replication_notes": [
+      "Distribution and technical validation both matter; a generic detector UI would not recreate the training work or affiliate reach.",
+      "False positives are explicitly acknowledged. Claims of best accuracy are founder claims and not verified by this saved interview.",
+      "Evaluate model maintenance, false-positive handling and customer use cases before pursuing this niche."
+    ],
+    "evidence_gaps": [
+      "No company revenue, gross margin, CAC, churn or paid acquisition return disclosed.",
+      "A prior agency’s seven-figure exit is not Originality.AI revenue.",
+      "Source links to studies but their full results were not part of this case review; no independent accuracy conclusion follows."
+    ],
+    "tools": [
+      {
+        "name": "Wordpress",
+        "role": "website",
+        "context": "Former marketing website.",
+        "section_index": 4,
+        "support": "Wordpress",
+        "status": "former"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "context": "Replacement marketing website.",
+        "section_index": 4,
+        "support": "Webflow",
+        "status": "used"
+      },
+      {
+        "name": "LinkMink",
+        "role": "affiliate management",
+        "context": "Affiliate tracking, commissions and management.",
+        "section_index": 4,
+        "support": "LinkMink",
+        "status": "used"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "Traffic and conversions.",
+        "section_index": 4,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Google Looker Studio",
+        "role": "reporting",
+        "context": "Analytics reports and dashboards.",
+        "section_index": 4,
+        "support": "Google Looker Studio",
+        "status": "used"
+      },
+      {
+        "name": "Google Alerts",
+        "role": "social listening",
+        "context": "Monitors brand and topic mentions.",
+        "section_index": 3,
+        "support": "Google Alerts",
+        "status": "used"
+      }
+    ]
+  }
+]

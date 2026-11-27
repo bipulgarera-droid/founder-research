@@ -1,0 +1,377 @@
+{
+  "id": "story-dashly",
+  "business_name": "Dashly",
+  "business_domain": "dashly.io",
+  "source_url": "https://www.starterstory.com/stories/dashly",
+  "content_sha256": "81d4084835b8aebae645f18fc1fd710db928983b266798eb5e4a12bb138426b2",
+  "source_published_at": "2022-08-10T00:00:00+00:00",
+  "source_word_count": 1631,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:44:39.771210+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/dashly#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 533,
+      "support_sha256": "63c42dcee1323da1360ae787438f369d656e7042b258bb34c48522e1b27a300b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/dashly",
+    "content_sha256": "81d4084835b8aebae645f18fc1fd710db928983b266798eb5e4a12bb138426b2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Bootstrap",
+        "role": "frontend",
+        "status": "used",
+        "context": "Early admin panel.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/dashly#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1245,
+            "char_end": 1285,
+            "support_sha256": "f9c63c95febc1c44688584eb5097ac33e625a94becdebf6012a09be38df267f2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 54,
+            "char_end": 59,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 64,
+            "char_end": 68,
+            "support_sha256": "509c517ede79fef060a5f3a109fd1f45951eef2c7970b25c20992011e36a4070"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Favro",
+        "role": "project management",
+        "status": "used",
+        "context": "Task management.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 111,
+            "char_end": 116,
+            "support_sha256": "2281d8d6c1344cc59a40ef7463e6c96f65dd5edf2c822b7cba6db3a32b6b73b9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "documentation",
+        "status": "used",
+        "context": "Documentation and information.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 181,
+            "char_end": 187,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "sales",
+        "status": "used",
+        "context": "Lead generation.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 227,
+            "char_end": 251,
+            "support_sha256": "365a999adfce543cf7978a58da70eadafa16febcfb22c3799af4e24f6b2d95b1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Semrush",
+        "role": "SEO",
+        "status": "used",
+        "context": "Search research and visibility.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 280,
+            "char_end": 287,
+            "support_sha256": "54a11cd6462911483485f44678ffa994147f8fb28eebd0eacdc631e597fb5c52"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Product, landing-page and graphic work.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 417,
+            "char_end": 422,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Dashly",
+        "role": "customer communication",
+        "status": "used",
+        "context": "Own product used for support, sales and marketing.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 539,
+            "char_end": 568,
+            "support_sha256": "898daea2ae9a1c6cd613b3d419a33f0700bee93b682d54fd68dec62bd41d432b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Slides, Docs, Sheets and Gmail.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 729,
+            "char_end": 741,
+            "support_sha256": "15eac0184e254da72dbd0f9e93ee6636a4f501b16845655c4031fb3093f5e6cf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Analytics tool named in operations list.",
+        "evidence": {
+          "section": "What tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dashly#what-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 778,
+            "char_end": 794,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Dashly combines customer conversations from chat, email, social platforms and messengers with behavioral profiles. Sales, support and marketing teams share context when a person changes channels.",
+  "customer": "Sales, marketing and support leaders at e-commerce, SaaS and marketing-technology companies.",
+  "problem": "Disconnected channels and event data make one customer appear as separate people, preventing personalized and consistent communication.",
+  "business_model": "Conversational-marketing software with recurring revenue, initially funded by the founders’ agency and then product sales.",
+  "pricing_at_source_date": "No subscription plans, contact limits or usage charges supplied.",
+  "acquisition": [
+    {
+      "channel": "Existing agency network",
+      "status": "used",
+      "tactic": "Sold an early version to prior clients whose needs were already understood.",
+      "section": "Describe the process of launching the business",
+      "source_url": "https://www.starterstory.com/stories/dashly#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1165,
+        "support_sha256": "97457ad35879ec3f7f4b7d72c328701db3d92ee21d1a47ed593bb06f5dde8f1a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and search",
+      "status": "used",
+      "tactic": "Created role-specific landing pages, guides, case studies and educational material to reach potential users.",
+      "section": "Describe the process of launching the business",
+      "source_url": "https://www.starterstory.com/stories/dashly#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1165,
+        "support_sha256": "97457ad35879ec3f7f4b7d72c328701db3d92ee21d1a47ed593bb06f5dde8f1a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community distribution",
+      "status": "used",
+      "tactic": "Shared content through Reddit, Quora, Slack communities, LinkedIn groups and social media.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dashly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1765,
+        "support_sha256": "febd3ec0c72d078a417c518b99fdb8e445c7f02baa285ae9b288b72582b0cc10"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder demos and product feedback",
+      "status": "used",
+      "tactic": "Founder delivered new-client demos, while the team used its own software for customer communication and improvement.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dashly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1765,
+        "support_sha256": "febd3ec0c72d078a417c518b99fdb8e445c7f02baa285ae9b288b72582b0cc10"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "No paid campaign or acquisition-cost outcome is established.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dashly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1765,
+        "support_sha256": "febd3ec0c72d078a417c518b99fdb8e445c7f02baa285ae9b288b72582b0cc10"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly recurring revenue",
+      "value": 200000,
+      "unit": "money per month",
+      "period": "At August 2022 source date",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/dashly#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 480,
+        "char_end": 489,
+        "support_sha256": "9576577dade13903965b88085a9f9e76cdcb5a3a20b6897662209b0a9dfbb947"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Businesses using product",
+      "value": 1000,
+      "unit": "businesses",
+      "period": "At source date",
+      "qualifier": "More than 1,000; paid status of each business not separately specified",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/dashly#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 506,
+        "char_end": 532,
+        "support_sha256": "369f8ec519b5f485044ee7eb2de3953d6928ce7102327de81dfe6c7e28d08635"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 95,
+      "unit": "people",
+      "period": "At source date",
+      "qualifier": "Source later says 95+, approximate current size",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/dashly#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 273,
+        "char_end": 299,
+        "support_sha256": "1ba59dadfb08c6c109461a39a949bde5a9e946dfa6d8298e1072433aee6eaafc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-10T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An unsuccessful gamification idea yielded a useful behavior-tracking component. The agency tested it on client sites, then added shared conversations and profiles. A Bootstrap admin interface and some manually implemented features supported early sales before the broader platform evolved.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/dashly#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1408,
+      "support_sha256": "6ac2aa0b9c720106faaf4738cb7220d157b2cf3224d2da1538d37b6f160c29f7"
+    }
+  },
+  "advantages": [
+    "Prior client access, an existing agency revenue base, technical capabilities and a dedicated content team helped the transition to software."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: finding a useful component inside an unsuccessful product can be more valuable than preserving the original concept.",
+    "The claimed growth multiples vary across sections and sometimes refer to traffic or registrations; they should not be presented as consistent revenue growth."
+  ],
+  "evidence_gaps": [
+    "No profit, subscription prices, CAC, LTV, retention measure or paid-ad economics.",
+    "Chronology references a 2015 tracker and a team timeline starting in 2018 without clearly reconciling them."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

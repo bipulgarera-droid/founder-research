@@ -1,0 +1,115 @@
+{
+  "id": "story-chat-date-match-breakdown",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/chat-date-match-breakdown",
+  "content_sha256": "a8ee20431125aa90b0cc83d65068329ff09b102006bb0be523e59316165cc48b",
+  "source_published_at": "2023-11-13T00:00:00+00:00",
+  "source_word_count": 342,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:54:56.521681+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/chat-date-match-breakdown",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 129,
+      "support_sha256": "7f9e508e9f6799aabad9ce13326a68a571122fffb192c44ef9d368c5c5569986"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/chat-date-match-breakdown",
+    "content_sha256": "a8ee20431125aa90b0cc83d65068329ff09b102006bb0be523e59316165cc48b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "ASP.NET",
+        "role": "Web development",
+        "context": "Editorially reported original stack.",
+        "status": "used",
+        "evidence": {
+          "section": "How did Markus Frind build the initial version of Plenty of Fish?",
+          "source_url": "https://www.starterstory.com/stories/chat-date-match-breakdown#how-did-markus-frind-build-the-initial-version-of-plenty-of-fish",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 357,
+            "char_end": 375,
+            "support_sha256": "93175a241f4d9e306b6352dbbd518967e13ed0fb6d2a2956dc297897b2bcc185"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Technology is reported by a short editorial source, not an independently verified implementation audit."
+  },
+  "business_type": "software_product",
+  "description": "Plenty of Fish is an online dating platform. This saved source is a short editorial breakdown, not a detailed founder interview.",
+  "customer": "People seeking romantic partners.",
+  "problem": "Finding compatible partners with shared preferences and goals.",
+  "business_model": "Free dating service supported primarily by advertisements in this historical account.",
+  "pricing_at_source_date": "Free access; no advertising rates or paid tier terms.",
+  "acquisition": [
+    {
+      "channel": "Free product/word of mouth",
+      "tactic": "Editorial account attributes initial adoption to free access and product-led discovery, with a personality questionnaire supporting matching.",
+      "status": "used",
+      "section": "What was the growth strategy for Plenty of Fish and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/chat-date-match-breakdown#what-was-the-growth-strategy-for-plenty-of-fish-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 350,
+        "support_sha256": "93b6c42021a302a4bda674567029b37bf65f4a48267b7aef0cf665d35f83d3cf"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported acquisition price",
+      "value": 575000000,
+      "unit": "USD",
+      "currency": "USD",
+      "period": "2015",
+      "qualifier": "Approximate secondary-source exit claim; not annual revenue or founder take-home proceeds",
+      "section": "Who is Markus Frind?",
+      "source_url": "https://www.starterstory.com/stories/chat-date-match-breakdown#who-is-markus-frind",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 261,
+        "char_end": 289,
+        "support_sha256": "64b0b403780b9cc4ec4a7382b53acf2ca4344bf66fa2bc4423537aea6c3310b4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-11-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Editorial account says founder built the initial site in two weeks while learning ASP.NET, then operated Microsoft-based software and a small server setup. No original development artifact or cost account provided.",
+    "section": "How did Markus Frind build the initial version of Plenty of Fish?",
+    "source_url": "https://www.starterstory.com/stories/chat-date-match-breakdown#how-did-markus-frind-build-the-initial-version-of-plenty-of-fish",
+    "evidence_location": {
+      "section_index": 5,
+      "char_start": 0,
+      "char_end": 376,
+      "support_sha256": "ee635531573f829f108924582678c2f4eb7385b03a2e13e576e4d1ae6dd6c4d4"
+    }
+  },
+  "advantages": [
+    "Founder programming ability and historical free-access positioning."
+  ],
+  "replication_notes": [
+    "Advertising here is monetization, not evidence of buying customers through paid ads.",
+    "A historic exit does not establish present market opportunity or repeatable acquisition economics."
+  ],
+  "evidence_gaps": [
+    "Very thin secondary account: no revenue, CAC, costs, retention, profit or verified matching outcomes.",
+    "Some biographical/current-role wording is historical or imprecise; not verified beyond archive."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

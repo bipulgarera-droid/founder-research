@@ -1,0 +1,167 @@
+{
+  "id": "story-fini",
+  "business_name": "Fini AI",
+  "business_domain": "usefini.com",
+  "source_url": "https://www.starterstory.com/stories/fini",
+  "content_sha256": "0e12acde4d7ea095220d4f916106906161198f11e5fffcdbfc6be25d4afba888",
+  "source_published_at": "2025-07-18T00:00:00+00:00",
+  "source_word_count": 1072,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:40:42.756467+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/fini#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 863,
+      "support_sha256": "58a9a42cbe9650bda941186660e44575184d5bb5d2c4270a0a48693eca221724"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/fini",
+    "content_sha256": "0e12acde4d7ea095220d4f916106906161198f11e5fffcdbfc6be25d4afba888",
+    "review_status": "stack_passages_reviewed",
+    "tools": [],
+    "note": "Proprietary RAGless/agentic architecture claims are described, but no implementation vendors or model providers are identified."
+  },
+  "description": "Enterprise AI support platform handling chat/email queries and connected actions, built after an unsuccessful initial product.",
+  "customer": "Growth-stage and enterprise B2C support teams, especially fintech, ecommerce and healthcare",
+  "problem": "Repeated support work and knowledge gaps that make automation unreliable.",
+  "business_model": "B2B AI support software; current pricing model and revenue undisclosed.",
+  "pricing_at_source_date": "First customer paid $500 monthly; current enterprise prices absent.",
+  "build": {
+    "summary": "After roughly six months on the wrong product, founders embedded in a fintech support team for four weeks and rebuilt around an AI-oriented knowledge system and action execution.",
+    "section": "What were the biggest lessons learned from building Fini AI?",
+    "source_url": "https://www.starterstory.com/stories/fini#what-were-the-biggest-lessons-learned-from-building-fini-ai",
+    "evidence_location": {
+      "section_index": 5,
+      "char_start": 0,
+      "char_end": 1343,
+      "support_sha256": "cd78574e660d64e3d236a905b7ac259dac3136461341886238d7927e59197000"
+    }
+  },
+  "advantages": [
+    "Founder’s Uber customer-experience/product background.",
+    "Professional and YC-alumni network supplied early prospects and referrals."
+  ],
+  "replication_notes": [
+    "Embedded customer research and narrow problem-solving were decisive in the account. The initial paying pilot came only after about nine months.",
+    "Founder content and highly tailored outreach reached enterprise buyers; reply rates are not conversion rates or ad returns.",
+    "Automated refunds, identity-status checks and subscription changes require reliable permissions and controls; reported accuracy is not an independent safety audit."
+  ],
+  "evidence_gaps": [
+    "No current revenue, pricing, gross margin, model costs, churn or CAC.",
+    "Accuracy, resolution, savings and CSAT claims lack test population and methodology.",
+    "Architecture is described in proprietary terms without named models, languages or hosting."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Professional network and referrals",
+      "status": "used",
+      "tactic": "Friends, Uber and YC alumni supplied early prospects; satisfied customers brought further accounts.",
+      "section": "How did you launch Fini AI and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/fini#how-did-you-launch-fini-ai-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 680,
+        "support_sha256": "7fbf87c46bf5dcafadd9e9f58981f65c000a79fdb7c3db6379fa146b39ed1fd0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn founder content",
+      "status": "used",
+      "tactic": "Specific fintech support analysis generated four inbound leads; later repurposed into a blog and sales deck.",
+      "section": "What was the growth strategy for Fini AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/fini#what-was-the-growth-strategy-for-fini-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1798,
+        "support_sha256": "d943d59bd245117588b3dc8cab2ddc946c4e8e8feaacb15cb0af578a56e2f0be"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personalized outbound",
+      "status": "used",
+      "tactic": "Reviewed target help centers and sent concrete improvement suggestions; reported 7–10% reply rate.",
+      "section": "What was the growth strategy for Fini AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/fini#what-was-the-growth-strategy-for-fini-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1798,
+        "support_sha256": "d943d59bd245117588b3dc8cab2ddc946c4e8e8feaacb15cb0af578a56e2f0be"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "First-customer monthly price",
+      "value": 500,
+      "unit": "money",
+      "period": "Early pilot",
+      "currency": "unspecified_dollar",
+      "section": "How do you come up with the idea for Fini AI?",
+      "source_url": "https://www.starterstory.com/stories/fini#how-do-you-come-up-with-the-idea-for-fini-ai",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 574,
+        "char_end": 584,
+        "support_sha256": "8788c6ca7259b1fdcf3f2b93029351f370c36d65e6932dc590746837d6ed0ec3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-07-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Outbound reply rate",
+      "value": {
+        "min": 7,
+        "max": 10
+      },
+      "unit": "percent",
+      "period": "At interview; campaign window unspecified",
+      "qualifier": "Replies, not paid conversion.",
+      "section": "What was the growth strategy for Fini AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/fini#what-was-the-growth-strategy-for-fini-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1188,
+        "char_end": 1204,
+        "support_sha256": "526c80579b84fdfeffea2c2bcec879a680f012deaa6ed8fe995f133d4de50bdf"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-07-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly support tickets resolved",
+      "value": 500000,
+      "unit": "tickets",
+      "period": "Monthly at interview",
+      "qualifier": "Lower bound; source-reported usage, not revenue.",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/fini#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 817,
+        "char_end": 853,
+        "support_sha256": "799cd698e072c82e04fba264eaa5fc780b628c6e1a529445e6d98ba970e26510"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-07-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

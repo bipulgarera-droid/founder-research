@@ -1,0 +1,252 @@
+{
+  "id": "story-on-starting-an-all-in-one-agency-management-software",
+  "business_name": "ManyRequests",
+  "business_domain": "manyrequests.com",
+  "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software",
+  "content_sha256": "9ee44d919bf7ccfa4b553bc4c663bc61612024b2bc08a7ce3be2c3510cd57e13",
+  "source_published_at": "2021-08-14T00:00:00+00:00",
+  "source_word_count": 1134,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:04:45.008470+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 619,
+      "support_sha256": "45a10ec06cd96a732ab96790e86ab816a14d9770f190128b92b20600c682cd6e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software",
+    "content_sha256": "9ee44d919bf7ccfa4b553bc4c663bc61612024b2bc08a7ce3be2c3510cd57e13",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Postmark",
+        "role": "email delivery",
+        "context": "Application email delivery.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 0,
+            "char_end": 8,
+            "support_sha256": "7639684417e34fb4f84db9cc855cd8ef7918d1ad321117548cf152d33eb0005f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "context": "Hosting infrastructure.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 28,
+            "char_end": 31,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "hosting",
+        "context": "Hosting infrastructure.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 34,
+            "char_end": 46,
+            "support_sha256": "8db02fc979fdbbb60a4345d9937c7af92fb2c7e11a495f6b36d357edcb9ea2e3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Basecamp",
+        "role": "project management",
+        "context": "Internal project coordination.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 59,
+            "char_end": 67,
+            "support_sha256": "1c45fe4ccd8a65c2abfa503fb55d1625e1f5781ac5710b43e7c5b1cc039beaa1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Team communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 70,
+            "char_end": 75,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ManyRequests is an agency management application combining client requests, billing, files, checkout forms and a branded client portal.",
+  "customer": "Creative and marketing agencies and their client users.",
+  "problem": "Agencies need a coherent workflow for requests and administration instead of scattered systems.",
+  "business_model": "B2B SaaS; validated with presales and later received investment from Calm Company Fund.",
+  "pricing_at_source_date": "No actual ManyRequests plan prices are disclosed. The hourly and monthly examples in the advice section illustrate selling services, not this product’s pricing.",
+  "acquisition": [
+    {
+      "channel": "community",
+      "tactic": "Built a Facebook group before writing product code.",
+      "status": "used",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 757,
+        "support_sha256": "e286283f322b4f1718e15569169401064edc6f0fa8181b27b5ef4b734f099166"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and email audience",
+      "tactic": "Started search visibility and email list building before development; no channel-level conversion or spend supplied.",
+      "status": "used",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 757,
+        "support_sha256": "e286283f322b4f1718e15569169401064edc6f0fa8181b27b5ef4b734f099166"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "presales",
+      "tactic": "Presold the prototype to validate demand, then refined targeting after slow early growth.",
+      "status": "used",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1180,
+        "support_sha256": "3d6da18af38c7b6bcd2a41eb4e34fdf228dc9e8f43f3b569c20c9a8b9da2f836"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Agencies acquired",
+      "value": 1000,
+      "unit": "agencies",
+      "currency": null,
+      "period": "since early 2020 through August 2021",
+      "qualifier": "More than 1,000; no active-paying account definition",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 526,
+        "char_end": 549,
+        "support_sha256": "dd7d23dcb1a7c9fd0eba35ee2442bd71430fe648a7f74c5c096d42dfd7af8dbe"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Agency client users",
+      "value": 10000,
+      "unit": "client_users",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "More than 10,000 downstream agency clients, not 10,000 paying agencies",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 569,
+        "char_end": 618,
+        "support_sha256": "eeb31787b52829f67a65f72a54523fc687e077306f93bfbff00c99f5849b9197"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Presale receipts",
+      "value": 20000,
+      "unit": "presales",
+      "currency": "unspecified_dollar",
+      "period": "prototype validation in 2019",
+      "qualifier": "Approximate presales, not MRR",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 391,
+        "char_end": 426,
+        "support_sha256": "0923dd8d15452ca36cab065cc8a61e7b1be690efb6d33d8357dc0c4d1e6933c2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-08-14T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founders combined agency operating experience with B2B programming expertise. They spent the second half of 2019 on a prototype, then rebuilt it from scratch. The initial six months grew slowly because of both the rebuild and poor targeting.",
+    "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+    "source_url": "https://www.starterstory.com/stories/on-starting-an-all-in-one-agency-management-software#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1180,
+      "support_sha256": "3d6da18af38c7b6bcd2a41eb4e34fdf228dc9e8f43f3b569c20c9a8b9da2f836"
+    }
+  },
+  "advantages": [
+    "Earlier service businesses supplied a financial cushion and direct familiarity with agency workflows.",
+    "A technical cofounder already had B2B software experience."
+  ],
+  "replication_notes": [
+    "Choose a narrow agency niche in a crowded software market and validate willingness to pay before a large build.",
+    "Budget for rework and customer discovery; presales did not remove the need to rebuild.",
+    "The founder’s profitable student housing business is a separate historical business, not ManyRequests financial performance."
+  ],
+  "evidence_gaps": [
+    "Company profitability is asserted but revenue, margins, CAC and churn are omitted.",
+    "Seed funding amount and current product prices are unknown.",
+    "Advice to learn ads does not establish that ManyRequests used paid advertising."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

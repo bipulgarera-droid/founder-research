@@ -1,0 +1,374 @@
+{
+  "id": "story-i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year",
+  "business_name": "Live helper chat",
+  "business_domain": "livehelperchat.com",
+  "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year",
+  "content_sha256": "6917ce25202a52c3f1dbbc528a5c2ec9db582cb92d3a0e61c016a00acfdd110e",
+  "source_published_at": "2021-12-27T00:00:00+00:00",
+  "source_word_count": 2712,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:02:30.998463+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 755,
+      "support_sha256": "a0b252aee4cfd62bd0c5352e5d91a41660370747d04f22db72712246d67f1c58"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year",
+    "content_sha256": "6917ce25202a52c3f1dbbc528a5c2ec9db582cb92d3a0e61c016a00acfdd110e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "jQuery",
+        "role": "frontend",
+        "status": "former",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing your initial prototype",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#take-us-through-the-process-of-designing-your-initial-prototype",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 484,
+            "char_end": 508,
+            "support_sha256": "c19127abaf61c4520c95f2035a5715f1c38e8bb1a65fe1ec69ef3def0c50ef25"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Foundation CSS",
+        "role": "frontend framework",
+        "status": "former",
+        "context": "Initial version.",
+        "evidence": {
+          "section": "Take us through the process of designing your initial prototype",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#take-us-through-the-process-of-designing-your-initial-prototype",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 51,
+            "char_end": 75,
+            "support_sha256": "c1273751c7751b22b0ab44ed5cd494a3d5d4b1c2bffcefab01bf24d9e208f4a2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zeta Components",
+        "role": "application components",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing your initial prototype",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#take-us-through-the-process-of-designing-your-initial-prototype",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 80,
+            "char_end": 95,
+            "support_sha256": "887a17078af95e0eba211acdd8a2f923e91d9e34bb9add168f27264ac0836d94"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing your initial prototype",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#take-us-through-the-process-of-designing-your-initial-prototype",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 524,
+            "char_end": 544,
+            "support_sha256": "4b77f88e32da054e19c68a23cbefec644264643afd0a8660b1ccf6a4938a236e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AngularJS",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing your initial prototype",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#take-us-through-the-process-of-designing-your-initial-prototype",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 547,
+            "char_end": 561,
+            "support_sha256": "336d60f230f2fe717198f755c00d575ad1a881de0593f07c5a4b0c7880378df1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "VanilaJS",
+        "role": "frontend",
+        "status": "used",
+        "context": "Source spelling preserved.",
+        "evidence": {
+          "section": "Take us through the process of designing your initial prototype",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#take-us-through-the-process-of-designing-your-initial-prototype",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 583,
+            "char_end": 591,
+            "support_sha256": "b3cefc880b96b49fa33eacef61838f7a2daea476c31fc5e9f156e9035e8d40aa"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 112,
+            "char_end": 143,
+            "support_sha256": "15043e6d70f858791ee9935e646de2bcee714fd46c9f3597e422e00f73f2ea5e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Skype",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 85,
+            "char_end": 90,
+            "support_sha256": "d43101660ca2f1f54d0a2426dce6b4c44daf34e6d4fd6244807ad51162ab243f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google keep",
+        "role": "client records",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 573,
+            "char_end": 584,
+            "support_sha256": "fefebd2428552a470c9ce755a497cffd2f1fd162fe71017e2358fc0bf3f51c76"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Doc",
+        "role": "specifications",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 644,
+            "char_end": 654,
+            "support_sha256": "3f30a0fe22a5dd41ce67223ae1caee60d88d1b9e14ae35ca601393dc380f08dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Paypal",
+        "role": "invoicing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 998,
+            "char_end": 1004,
+            "support_sha256": "bd6d19f0e6a2e1045ae39b37271ebd7d3ba727770783690bc36126221441ff6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Github",
+        "role": "source control",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1201,
+            "char_end": 1207,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gitlab",
+        "role": "source control",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1208,
+            "char_end": 1214,
+            "support_sha256": "4ea3f09cfef421253fc81084e3530c8dc0020d3a088325bd2d8fd12c96883b6a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHPStorm",
+        "role": "development",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1298,
+            "char_end": 1318,
+            "support_sha256": "0e0ae5dade3240bd5f7cb21f624adc6e2b7880abe9846baebb32c259afec0504"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Eclipse",
+        "role": "development",
+        "status": "former",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1255,
+            "char_end": 1277,
+            "support_sha256": "8e78edf62c25a9714e5e128c42f35ccf4c77075c8d2ababe595ced51d34f25d9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "Live Helper Chat is a long-running open-source self-hosted support application maintained by an independent Lithuanian developer. The main business is personal integration and support work; hosted automation is a smaller opportunity rather than the dominant model.",
+  "customer": "Organizations wanting live support on their own infrastructure, including large operator teams and businesses that rebrand/resell the software.",
+  "problem": "Customers need adaptable self-hosted chat and integration support without relying entirely on a proprietary service.",
+  "business_model": "Free open-source software with donations, paid modifications/integrations and personal support, plus an automated hosting offer.",
+  "pricing_at_source_date": "No support rates, hosting plans or license fees stated.",
+  "acquisition": [
+    {
+      "channel": "Search and directories",
+      "status": "used",
+      "tactic": "Website and script-directory listings led to Google discovery; first clients paid for small modifications/installations.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2499,
+        "support_sha256": "38218b873bf6886ccc94f618f9c9ec6290bfb2c25b4cd9ece1be4e61bde48836"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Open-source maintenance",
+      "status": "used",
+      "tactic": "Visible ongoing releases, documentation and GitHub activity signaled reliability to buyers.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2173,
+        "support_sha256": "16b24daa83378614c5e463f5c167f2dd8ddc604992a22180ac9e71d583f2b24e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Direct support relationships",
+      "status": "used",
+      "tactic": "Accessible Skype/Discord support and long-term customer attention generated repeat work.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2173,
+        "support_sha256": "16b24daa83378614c5e463f5c167f2dd8ddc604992a22180ac9e71d583f2b24e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "not_used",
+      "tactic": "Founder explicitly says no ad campaigns were ordered; general remarks about buying ads are not own results.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2499,
+        "support_sha256": "38218b873bf6886ccc94f618f9c9ec6290bfb2c25b4cd9ece1be4e61bde48836"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "First version was built in two holiday weeks for an agency need, then neglected for years before renewed development. Six more months of unpaid work preceded meaningful donations/feedback; several years of paid spare-time work later justified leaving employment. Mixed legacy and newer UI frameworks remain because large clients need older functionality.",
+    "section": "What's your backstory and how did you come up with the idea?",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-live-chat-tool-in-my-spare-time-and-now-make-90k-year#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1492,
+      "support_sha256": "3d212eedea0afd23e8649444727d35f3995f34067dbeb276810548c5f1cd1986"
+    }
+  },
+  "advantages": [
+    "Existing agency problem, years of employment-supported engineering, early open-source timing and accumulated articles/community trust supported discovery."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: open-source adoption can generate consulting demand, but revenue remains constrained by personal hours when implementation/support dominate. Preserve reusable contributions rather than accumulating incompatible bespoke obligations."
+  ],
+  "evidence_gaps": [
+    "Headline $90k/year has no corresponding dated body financial claim.",
+    "No profit, rates, hosting share, CAC or quantitative retention; founder explicitly calls the current model not scalable."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

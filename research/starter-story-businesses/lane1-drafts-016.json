@@ -1,0 +1,421 @@
+[
+  {
+    "slug": "hammer-creations",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "This source describes Jan’s 3D AI Studio, a freemium tool generating 3D models from text or images. The archive slug is Hammer Creations, reflecting the founder’s earlier animation work; that service business is separate from the new software offer.",
+    "customer": "3D artists, animators, developers, hobbyists and people creating objects for 3D printing.",
+    "problem": "Finding or manually making suitable 3D assets takes time and money, even when an asset appears only briefly in a finished animation.",
+    "business_model": "Free limited generation plus one-time purchases and paid subscriptions for additional models/features.",
+    "pricing_at_source_date": "The popular Standard option costs $10 monthly for 35 generated models. The source does not disclose other plan prices or per-generation GPU cost.",
+    "acquisition": [
+      {
+        "channel": "Existing creative network and social",
+        "status": "used",
+        "tactic": "Twitter contacts from earlier animation work, short generated-model videos and Reddit engagement brought discovery and feedback.",
+        "section_index": 3
+      },
+      {
+        "channel": "Freemium and product iteration",
+        "status": "used",
+        "tactic": "Free trials and visible feature updates encouraged adoption. UI and CTA changes accompanied higher reported conversion, without a controlled test.",
+        "section_index": 5
+      },
+      {
+        "channel": "Email marketing",
+        "status": "used",
+        "tactic": "Early email effort had no major reported result yet.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid ads",
+        "status": "unclear",
+        "tactic": "No paid-acquisition campaign or return disclosed.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 3500,
+        "unit": "money",
+        "period": "About one month after launch, March 2024 source",
+        "section_index": 5,
+        "support": "bringing in about $3,500 each month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; mix includes subscriptions and one-time purchases, not established as MRR"
+      },
+      {
+        "metric": "Paying customers",
+        "value": 284,
+        "unit": "customers",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "I have 284 paying customers"
+      },
+      {
+        "metric": "Standard monthly price",
+        "value": 10,
+        "unit": "money",
+        "period": "At source date",
+        "section_index": 3,
+        "support": "“Standard Model” which costs $10 a Month",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Reported conversion rate",
+        "value": {
+          "before": 0.3,
+          "after": 1
+        },
+        "unit": "percent",
+        "period": "Early launch to preceding few weeks",
+        "section_index": 5,
+        "support": "At the start, my conversion rate was around 0.3%, which isn't great, but I was still pretty happy since it's my first product. I've been looking for ways to make it better, and it's working—the conversion rate has gone up to 1% in the last few weeks.",
+        "qualifier": "Denominator/cohort unspecified; multiple design changes, no causal isolation"
+      },
+      {
+        "metric": "Monthly running costs",
+        "value": 150,
+        "unit": "money",
+        "period": "After initial setup",
+        "section_index": 2,
+        "support": "monthly running costs settled at around $150",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate server/GPU costs; founder labor excluded"
+      }
+    ],
+    "build": {
+      "summary": "Prior animation and web skills plus software studies supported a short build, with friends helping backend work. Figma designs and community feedback shaped the interface. Model quality, remeshing and export formats remain important for usable output.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing artist relationships and firsthand workflow knowledge reduced discovery friction."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: verify usable generation quality and cost at realistic volume before scaling free access.",
+      "Early profitability is reported without owner labor or complete expense accounting."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, retention or paid-ad economics.",
+      "Launch signup claims differ between sections; no reconciled total is extracted."
+    ],
+    "tools": [
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Initial interface concepts.",
+        "section_index": 2,
+        "support": "I started designing with Figma"
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Website hosting during launch.",
+        "section_index": 2,
+        "support": "paying for Vercel"
+      },
+      {
+        "name": "Lemon Squeezy",
+        "role": "payments",
+        "status": "used",
+        "context": "Payment processor.",
+        "section_index": 7,
+        "support": "Payment Processor: Lemon Squeezy"
+      },
+      {
+        "name": "Microsoft Clarity",
+        "role": "behavior analytics",
+        "status": "used",
+        "context": "User behavior.",
+        "section_index": 7,
+        "support": "Microsoft Clarity for User Behavior"
+      },
+      {
+        "name": "Hugging Face",
+        "role": "AI models",
+        "status": "used",
+        "context": "Source spells Hugginface; specific model unspecified.",
+        "section_index": 7,
+        "support": "Hugginface for AI Models"
+      },
+      {
+        "name": "Fiverr",
+        "role": "design outsourcing",
+        "status": "used",
+        "context": "Logos/designs.",
+        "section_index": 7,
+        "support": "Fiverr for Logos/Designs"
+      },
+      {
+        "name": "Trello",
+        "role": "task management",
+        "status": "used",
+        "context": "To-do tracking.",
+        "section_index": 7,
+        "support": "Trello for To-Do’s"
+      },
+      {
+        "name": "Python",
+        "role": "backend language",
+        "status": "used",
+        "context": "Current implementation.",
+        "section_index": 10,
+        "support": "I’m using Python and Django at the moment!"
+      },
+      {
+        "name": "Django",
+        "role": "backend framework",
+        "status": "used",
+        "context": "Current implementation.",
+        "section_index": 10,
+        "support": "I’m using Python and Django at the moment!"
+      }
+    ]
+  },
+  {
+    "slug": "i-bootstrapped-a-120k-year-business-software-company-from-pakistan",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "Agiled combines client management, invoicing, projects, contracts, scheduling and other business administration in one SaaS. Asad Ali developed it after encountering fragmented tools while running his web agency.",
+    "customer": "Small service businesses, freelancers, agencies and solopreneurs seeking a central operating workspace.",
+    "problem": "Switching among separate sales, finance, team and project tools consumes time and fragments business information.",
+    "business_model": "SaaS subscriptions supplemented by an AppSumo lifetime-deal launch that supplied cash and users. Lifetime-deal receipts are separate from recurring revenue.",
+    "pricing_at_source_date": "No subscription or lifetime-deal price supplied. The future revenue goal is not an achieved outcome.",
+    "acquisition": [
+      {
+        "channel": "BetaList and directories",
+        "status": "used",
+        "tactic": "Initial directory submissions and founder contacts produced the first buyers but limited volume.",
+        "section_index": 3
+      },
+      {
+        "channel": "AppSumo partnership",
+        "status": "used",
+        "tactic": "The lifetime launch supplied a larger user base, feedback and cash for team expansion; obligations to lifetime users continue beyond initial receipts.",
+        "section_index": 3
+      },
+      {
+        "channel": "Search/content and YouTube",
+        "status": "used",
+        "tactic": "Invoice/contract templates and business resources attracted search traffic; founder feature walkthroughs supported discovery and education.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid ads",
+        "status": "not_used",
+        "tactic": "Founder explicitly says no ad money had been spent since launch.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 10000,
+        "unit": "money",
+        "period": "At January 2022 source",
+        "section_index": 5,
+        "support": "Right now our MRR is $10k",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Companies served",
+        "value": 5000,
+        "unit": "companies",
+        "period": "At source date",
+        "section_index": 0,
+        "support": "serving 5000+ companies",
+        "qualifier": "More than; not all established as recurring subscribers"
+      },
+      {
+        "metric": "MRR goal",
+        "value": 100000,
+        "unit": "money",
+        "period": "End of next year relative to source wording",
+        "section_index": 5,
+        "support": "our goal is to reach $100K MRR by the end of the next year",
+        "currency": "unspecified_dollar",
+        "qualifier": "Target; relative-date ambiguity preserved"
+      }
+    ],
+    "build": {
+      "summary": "Agency income, developers and servers funded the first product. The team began with core administrative functions and expanded from beta/customer feedback. The lifetime launch enabled hiring, while difficult onboarding taught them not to assume users would understand a developer-designed interface.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing agency resources and direct experience supplied both build capability and problem knowledge."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test a small coherent workflow before copying the full suite.",
+      "Lifetime deals can fund development but require support-capacity and long-term cost planning; the source does not quantify those economics."
+    ],
+    "evidence_gaps": [
+      "No price, profit, CAC, LTV, churn or paid-ad performance.",
+      "Recurring revenue, lifetime sales and companies served cannot be combined into one subscriber measure."
+    ],
+    "tools": [
+      {
+        "name": "Customer.io",
+        "role": "email/onboarding",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Customer.io for email marketing and customer onboarding"
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Active Campaign for email marketing"
+      },
+      {
+        "name": "Segment",
+        "role": "integrations",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Segment to integrate multiple tools"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Ahrefs for SEO"
+      },
+      {
+        "name": "Mailshake",
+        "role": "outreach",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Mailshake"
+      },
+      {
+        "name": "Clearbit",
+        "role": "customer data",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Clearbit"
+      },
+      {
+        "name": "Help Scout",
+        "role": "support/knowledge base",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Helpscout for customer support and knowledge base"
+      },
+      {
+        "name": "ProfitWell",
+        "role": "subscription analytics",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Profitwell Stripe Chartmogul"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Profitwell Stripe Chartmogul"
+      },
+      {
+        "name": "ChartMogul",
+        "role": "subscription analytics",
+        "status": "used",
+        "context": "Named day-to-day tool; unelaborated roles use conventional category only.",
+        "section_index": 7,
+        "support": "Profitwell Stripe Chartmogul"
+      }
+    ]
+  },
+  {
+    "slug": "airtulip",
+    "business_type": "commerce",
+    "description_section": 0,
+    "description": "AirTulip develops physical air-purification systems for shared indoor spaces and a headboard product for sleep environments. It combines hardware and software, but the business described is equipment sales/leasing rather than a standalone SaaS.",
+    "customer": "Clinics, dental offices, restaurants, venues and other building operators, with a planned consumer product for bedrooms.",
+    "problem": "The founder aims to create localized controlled clean airflow without permanent full-building cleanroom installations.",
+    "business_model": "Commercial purification equipment with full-service leases, plus an upcoming consumer crowdfunding launch. The lease includes responsibility for keeping systems operating.",
+    "pricing_at_source_date": "No equipment prices, lease fees, manufacturing costs or consumer campaign tiers disclosed.",
+    "acquisition": [
+      {
+        "channel": "Direct sales and dental events",
+        "status": "used",
+        "tactic": "Early conversations and referrals led to dental-industry traction; a conference booth reportedly helped, without quantified sales return.",
+        "section_index": 3
+      },
+      {
+        "channel": "PR and networking",
+        "status": "used",
+        "tactic": "Engineering and news coverage generated exposure. LinkedIn and personal contacts developed possible business and athlete-test opportunities.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "used",
+        "tactic": "Testing multiple platforms ahead of the consumer campaign; no established profitable channel yet.",
+        "section_index": 4
+      },
+      {
+        "channel": "Kickstarter",
+        "status": "planned",
+        "tactic": "AirTulip Sleep launch was scheduled after this interview; a prior campaign’s receipts are not proof of this product’s sales.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "An aerospace-engineering founder and team tested rough physical prototypes in real venues, improved noise and form, and developed multiple critical-component suppliers. Assembly used their own capabilities and a manufacturing network; scaling production remained an open task.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Specialist cleanroom and aeroacoustic knowledge plus real-world pilots informed design.",
+      "Multiple supplier relationships reduce reliance on a single component source."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: evaluate manufacturing, maintenance and demonstrated customer value before comparing this with a low-cost software opportunity.",
+      "Performance and health-related claims require evidence beyond this founder interview; athlete tests were exploratory."
+    ],
+    "evidence_gaps": [
+      "No current revenue, profit, pricing, CAC, LTV, retention or paid-ad return.",
+      "No detailed manufacturing budget or independently reviewed test results in this analysis."
+    ],
+    "tools": [
+      {
+        "name": "Squarespace",
+        "role": "CMS",
+        "status": "used",
+        "context": "Company website.",
+        "section_index": 7,
+        "support": "For our website, we now use Squarespace"
+      },
+      {
+        "name": "Planoly",
+        "role": "social scheduling",
+        "status": "used",
+        "context": "Posts and planning.",
+        "section_index": 7,
+        "support": "we use Planoly to schedule all posts"
+      },
+      {
+        "name": "Help Scout",
+        "role": "customer support",
+        "status": "used",
+        "context": "Team support inbox.",
+        "section_index": 7,
+        "support": "we’re using Helpscout"
+      }
+    ],
+    "stack_note": "No embedded software, control-system or hardware BOM details supplied."
+  }
+]

@@ -1,0 +1,369 @@
+{
+  "id": "story-ai-search",
+  "business_name": "AI Search",
+  "business_domain": "ai-search.io",
+  "source_url": "https://www.starterstory.com/stories/ai-search",
+  "content_sha256": "9630cf2ca2f09c7460a43d0a206c24ae13ee544b8e5f230a7559388dcc7dcb4e",
+  "source_published_at": "2023-06-02T00:00:00+00:00",
+  "source_word_count": 2247,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:34:02.192749+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/ai-search#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1143,
+      "support_sha256": "2b3bd6da10cd26f1a69012277f81137002322dac46fb2f7f837340470d098172"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/ai-search",
+    "content_sha256": "9630cf2ca2f09c7460a43d0a206c24ae13ee544b8e5f230a7559388dcc7dcb4e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "NextJS",
+        "role": "Web framework",
+        "context": "Directory website.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/ai-search#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 372,
+            "char_end": 378,
+            "support_sha256": "b92faeeb49115b9ba77041adb763afb5f333aa5e83e1e49002a0aa698c34283a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Python",
+        "role": "Data collection",
+        "context": "Tool collection and processing.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/ai-search#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 41,
+            "char_end": 47,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MongoDB",
+        "role": "Database",
+        "context": "Directory entries.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/ai-search#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 593,
+            "char_end": 600,
+            "support_sha256": "91231ff9ab6685fac02e3b2f8ec250c2c866b19be46ca7a195186b9c85e6fc69"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "Hosting",
+        "context": "Free hosting plan.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/ai-search#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 802,
+            "char_end": 808,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ChatGPT",
+        "role": "Coding and content",
+        "context": "Debugging help and article drafts with human editing.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/ai-search#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 112,
+            "char_end": 119,
+            "support_sha256": "50a4122943273ad2f00ea92bff9c7cb6235e199f745321cb4272aa1857840463"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "StackOverflow",
+        "role": "Development support",
+        "context": "Troubleshooting resource.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/ai-search#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 258,
+            "char_end": 271,
+            "support_sha256": "1c5a84e3184ad133ed7262bbacd40c9776ec4119c3fac36e9b9fcaf6f6351bdf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SEMrush",
+        "role": "SEO research",
+        "context": "Keyword research.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ai-search#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1239,
+            "char_end": 1246,
+            "support_sha256": "832458c812fd654bd45fdbee29acae8ed12975437eea53246dad13ba1d8c2156"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Quillbot",
+        "role": "Writing",
+        "context": "Content assistance.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ai-search#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1306,
+            "char_end": 1314,
+            "support_sha256": "3767fad1ab74f200ea90410e2778c2eeb01cc763c4e6b3a80205c69a4bc073ac"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Analytics",
+        "context": "Visitor behavior.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ai-search#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 16,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Search Console",
+        "role": "SEO",
+        "context": "Search performance.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ai-search#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 21,
+            "char_end": 42,
+            "support_sha256": "035db05dfc2b4405e4ef9897e30331819224103dd1f40353f54d20ef92ae5492"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Canva",
+        "role": "Design",
+        "context": "Image/video creation.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ai-search#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 356,
+            "char_end": 361,
+            "support_sha256": "2f73335c712c9214b73a4ac18ffa87fd17f0dc53d2f3b84b98cc44abd5dcd00e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Clickup",
+        "role": "Projects",
+        "context": "Tasks and content planning.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ai-search#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 421,
+            "char_end": 428,
+            "support_sha256": "0ffdca7c919c4f120af3f121f2245cde225c3827ecffd96272df48bc70ce5c5b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "AI Search is a searchable AI-tool directory built by an SEO-agency owner as a side project.",
+  "customer": "People discovering AI tools and founders seeking exposure for their products.",
+  "problem": "Rapid tool proliferation makes discovery and comparison difficult.",
+  "business_model": "Early directory monetization; exact paid offer or subscription structure not explained.",
+  "pricing_at_source_date": "No prices disclosed.",
+  "acquisition": [
+    {
+      "channel": "SEO",
+      "tactic": "Used keyword research, technical optimization and AI-assisted manually edited articles to attract search traffic.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ai-search#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2382,
+        "support_sha256": "90dbe883a0ee8e8f09783775cb19e1333b565020d747200cf4de3c1851f06473"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Communities and social",
+      "tactic": "Soft launch through friends grew into organic sharing; hired an intern to develop social channels and a Facebook group.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ai-search#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2382,
+        "support_sha256": "90dbe883a0ee8e8f09783775cb19e1333b565020d747200cf4de3c1851f06473"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder outreach and paid ads",
+      "tactic": "Cold email to tool founders and ads were future possibilities, not demonstrated campaigns.",
+      "status": "planned",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/ai-search#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1051,
+        "support_sha256": "67c6c66a0741aa320229fc9d6ada0725662873310d57b3e6338b792006056d4b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative revenue",
+      "value": 318,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "Launch through June 2023 interview",
+      "qualifier": "Early cumulative receipts, not MRR",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/ai-search#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 784,
+        "char_end": 805,
+        "support_sha256": "b725f62c10fdf2528b9a89b2b311c69d2d0d1d6dcccce0073efc5e34763401f6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-06-02T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Daily users",
+      "value": 1000,
+      "unit": "users/day",
+      "currency": null,
+      "period": "At interview",
+      "qualifier": "More than; visitors rather than paid customers",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/ai-search#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 882,
+        "char_end": 910,
+        "support_sha256": "dc1f5298ffb6b1f90df4ac82643a5afb64797622988d47abf20436eadcb4ba01"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-06-02T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial cash spending",
+      "value": 1000,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "Build and launch period",
+      "qualifier": "Approximate; excludes founder labor",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ai-search#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 660,
+        "char_end": 726,
+        "support_sha256": "b85b13d06a3f96635b117a9207b9db43d05fd6423f23161f129a1fef17fe1f14"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-06-02T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Used NextJS with MongoDB and Python data collection, then manually cleaned and verified directory entries. ChatGPT and StackOverflow helped a novice developer resolve errors; free hosting/database plans reduced cash costs.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/ai-search#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 718,
+      "support_sha256": "134f8d7c55c98dcd0e79b571299d390c7bf773ab4bbb4a6d7fab430899ff86d9"
+    }
+  },
+  "advantages": [
+    "SEO and growth-marketing expertise, agency income and existing professional network."
+  ],
+  "replication_notes": [
+    "Traffic growth greatly exceeded monetization; it did not yet support the founder.",
+    "Ongoing tool discovery and database maintenance consumed time.",
+    "Gamification was added for engagement, with no retention result reported."
+  ],
+  "evidence_gaps": [
+    "No paid-customer count, conversion rate, recurring revenue, CAC or margin.",
+    "AI-assisted SEO claims are founder opinions, not durable ranking guarantees."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

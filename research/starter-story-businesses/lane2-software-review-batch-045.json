@@ -1,0 +1,343 @@
+[
+  {
+    "slug": "pricewell",
+    "business_type": "software_product",
+    "description": "PriceWell is a no-code Stripe billing layer co-founded by Spiro Kontoprias and Matthew Reid with George Avgenakis. The 2022 account reports a small profitable subscription business but high, variable churn.",
+    "customer": "Nontechnical subscription operators such as fitness groups, agencies and paid communities, plus small software firms and emerging enterprise clients.",
+    "problem": "Subscription portals, pricing changes, invoices and billing integrations require technical work outside a founder’s core product.",
+    "business_model": "Subscription billing software built on Stripe; exact customer prices absent.",
+    "pricing_at_source_date": "No plan prices. Early manual freelancer-marketplace gigs were deliberately very cheap to acquire users and learn requirements.",
+    "acquisition": [
+      {
+        "channel": "Freelancer marketplaces",
+        "status": "used",
+        "tactic": "Fiverr/Upwork gigs reached customers actively seeking Stripe help; later reduced as less manual channels emerged.",
+        "section_index": 4
+      },
+      {
+        "channel": "Content and outbound",
+        "status": "used",
+        "tactic": "Programmatic SEO, developer communities and cold email became effective; hundreds of demos/chat conversations informed the product.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid newsletters",
+        "status": "used",
+        "tactic": "Sponsored startup newsletters are explicitly mentioned, contradicting the introduction’s no-ad-spend claim.",
+        "section_index": 4
+      },
+      {
+        "channel": "Competitor-alternative search ads",
+        "status": "used",
+        "tactic": "After a competitor closed, low-competition Google ads brought more than fifteen customers; no spend or CAC disclosed.",
+        "section_index": 4
+      },
+      {
+        "channel": "Deals marketplace launch",
+        "status": "stopped",
+        "tactic": "Initial August 2021 launch produced low-quality or inactive signups and little revenue.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 5000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "at August 2022 interview",
+        "section_index": 0,
+        "support": "MRR) stands at $5K"
+      },
+      {
+        "metric": "Active customers",
+        "value": 120,
+        "unit": "customers",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 0,
+        "support": "120 active customers"
+      },
+      {
+        "metric": "Reported profit margin",
+        "value": 88,
+        "unit": "percent",
+        "currency": null,
+        "period": "at interview; founder pay/tax treatment unknown",
+        "section_index": 5,
+        "support": "profit margin stands at 88%"
+      },
+      {
+        "metric": "Monthly churn",
+        "value": 15,
+        "unit": "percent",
+        "currency": null,
+        "period": "approximately, swinging month over month",
+        "section_index": 5,
+        "support": "currently is at 15% swinging month over month"
+      },
+      {
+        "metric": "Conversion rate",
+        "value": 5,
+        "unit": "percent",
+        "currency": null,
+        "period": "current at interview; denominator unspecified",
+        "section_index": 5,
+        "support": "10% from 5%"
+      }
+    ],
+    "build": {
+      "summary": "Technical co-founder had extensive payment-gateway experience. Initial landing page gathered roughly fifty emails; prototype took two months of evenings/weekends using Stripe and a narrow pricing use case. Bugs revealed billing diversity and prompted extensive customer calls. Co-founders worked remotely and had never met in person.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Stripe API",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Stripe API"
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Tailwind CSS"
+      },
+      {
+        "name": "Marvel",
+        "role": "prototyping",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Marvel"
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "React"
+      },
+      {
+        "name": "Node.JS",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Node.JS"
+      },
+      {
+        "name": "Postgres",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Postgres"
+      },
+      {
+        "name": "Google Cloud Functions",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Cloud Functions"
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Trello"
+      },
+      {
+        "name": "Airtable",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Airtable"
+      },
+      {
+        "name": "Retool",
+        "role": "internal dashboards",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Retool"
+      },
+      {
+        "name": "Freshdesk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Freshdesk"
+      },
+      {
+        "name": "Chartmogul",
+        "role": "subscription analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Chartmogul"
+      },
+      {
+        "name": "Sendpulse",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Sendpulse"
+      },
+      {
+        "name": "Netlify",
+        "role": "content hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Netlify"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Plausible",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Plausible"
+      },
+      {
+        "name": "Hotjar",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Hotjar"
+      }
+    ],
+    "advantages": [
+      "Complementary business-development and specialized payment-engineering skills, a prepaying first customer and a competitor shutdown aided validation/distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a service-assisted wedge can reveal billing pain, but high churn among small operators can erase ad gains. Assess retained cohorts, integration dependence and support time before trusting the headline margin."
+    ],
+    "evidence_gaps": [
+      "No channel CAC or advertising spend. Intro says zero ads but later describes paid newsletters, Google ads and advertising costs. Claimed eighty-eight-percent margin lacks accounting scope; growth goals are not outcomes."
+    ]
+  },
+  {
+    "slug": "pushup-quest",
+    "business_type": "software_product",
+    "description": "Pushup RPG is Yerasyl Amanbek’s fitness game that uses a phone camera to turn pushups and squats into battle actions. The body reports $2,000 revenue in August 2026, distinct from the older-looking $800/month headline.",
+    "customer": "People who enjoy games but struggle to maintain exercise habits.",
+    "problem": "Conventional exercise lacks the immediate goals, progress and rewards that motivate these users.",
+    "business_model": "Free core workouts with optional memberships or in-app purchases; exact monetization mix unreported.",
+    "pricing_at_source_date": "No purchase or membership prices.",
+    "acquisition": [
+      {
+        "channel": "Gameplay social videos",
+        "status": "used",
+        "tactic": "TikTok and Instagram clips demonstrate the counter, exercise and battles together; head-to-head duels and a daily challenge series attracted views, some exceeding two million.",
+        "section_index": 4
+      },
+      {
+        "channel": "Apple Search Ads",
+        "status": "used",
+        "tactic": "Campaigns grouped by country or region to compare acquisition costs and adjust budgets; no actual costs or paid revenue attribution.",
+        "section_index": 4
+      },
+      {
+        "channel": "ASO and website content",
+        "status": "used",
+        "tactic": "Tested app title, subtitle and keywords. Guides and directory submissions were still being evaluated.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "App revenue",
+        "value": 2000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "approximately August 2026 across iOS and Android; not stated as MRR",
+        "section_index": 0,
+        "support": "around $2,000 in revenue"
+      }
+    ],
+    "build": {
+      "summary": "Software engineer built camera tracking and gameplay, launched iOS June 25, 2026, then Android. Device differences, lighting and movement speeds caused missed reps and required repeated testing. Editorial build section gives about six months but speculates about Unity, so that framework is not treated as confirmed.",
+      "section_index": 5
+    },
+    "tools": [],
+    "advantages": [
+      "Software engineering background enabled in-house core mechanics and rapid updates; gameplay makes the product visually demonstrable."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test accuracy and repeated workouts before scaling promotion. A compelling demo can earn views while unreliable tracking undermines retention; assess purchases and sustained use per acquisition cohort."
+    ],
+    "evidence_gaps": [
+      "No margin, paid CAC, retention, refunds or actual engineering framework. Unity appears only as editorial speculation. Individual fitness-improvement anecdotes are not verified efficacy evidence; $2k monthly revenue is not necessarily recurring."
+    ]
+  },
+  {
+    "slug": "pykaso-ai",
+    "business_type": "software_product",
+    "description": "Pykaso AI is a consumer AI-character creation tool from Thibault Paulet’s Rize Ventures team. This short 2025 case describes a combined image workflow and self-reported rapid revenue growth, with limited operational detail.",
+    "customer": "Creators seeking to produce AI-character content, including people hoping to monetize it.",
+    "problem": "Character production involves multiple disconnected tools for training, face replacement and image generation.",
+    "business_model": "B2C SaaS combining LoRA training, face swap, image-to-image and generation capabilities.",
+    "pricing_at_source_date": "No prices, credit limits or plan structure.",
+    "acquisition": [
+      {
+        "channel": "Organic social",
+        "status": "used",
+        "tactic": "Founder describes posting across social platforms and identifies organic social as the main strategy.",
+        "section_index": 4
+      },
+      {
+        "channel": "Creator outreach",
+        "status": "used",
+        "tactic": "Contacted creators to discuss the tool if useful; compensation and attributed sales unknown.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 300000,
+        "unit": "money",
+        "currency": null,
+        "period": "at August 2025 interview; body omits currency",
+        "section_index": 0,
+        "support": "300k MRR at the moment"
+      }
+    ],
+    "build": {
+      "summary": "Started August 2024 and funded by the two co-founders. An editorial summary says first version took several months but names no concrete infrastructure or models. Team hires and trains people directly rather than relying on agencies.",
+      "section_index": 2
+    },
+    "tools": [],
+    "advantages": [
+      "Co-founder capital and a team building multiple consumer SaaS products supported development; founder attributes opportunity recognition to seeing a viral AI character."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test retained creator demand and generation costs before building a broad tool bundle. A trend can create discovery while also attracting competition; claimed first-mover or category leadership is not independent evidence of defensibility."
+    ],
+    "evidence_gaps": [
+      "Body currency, pricing, customers, profit amount, compute costs, churn, paid acquisition economics and engineering stack absent. Founder says profitable from day one without accounting detail. “Advertise on socials” does not establish paid ads because the specific growth description says organic."
+    ]
+  }
+]

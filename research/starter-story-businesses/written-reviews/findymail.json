@@ -1,0 +1,358 @@
+{
+  "id": "story-findymail",
+  "business_name": "Findymail",
+  "business_domain": "findymail.com",
+  "source_url": "https://www.starterstory.com/stories/findymail",
+  "content_sha256": "56cebab09e0cf363ba3d2029a5bb8ff43884ae7d109f2be4dc62af63906157ce",
+  "source_published_at": "2022-09-10T00:00:00+00:00",
+  "source_word_count": 1581,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:50:04.914764+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/findymail#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 302,
+      "support_sha256": "4faffd5d450bbd0052b9709da8f54564c85bd075595a3a3cb957ec1b05969e95"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/findymail",
+    "content_sha256": "56cebab09e0cf363ba3d2029a5bb8ff43884ae7d109f2be4dc62af63906157ce",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Netlify",
+        "role": "website hosting",
+        "status": "used",
+        "context": "Landing pages.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 49,
+            "char_end": 56,
+            "support_sha256": "55c13c730350b81e324009035c08076dd9517a74a625eb78e38a84b6c5fe0e4d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML",
+        "role": "website",
+        "status": "used",
+        "context": "Basic landing page markup.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 73,
+            "char_end": 89,
+            "support_sha256": "41e203099e44dbb60584c7e92dfdede519391668e583f03505340c4527bce1bd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "website styling",
+        "status": "used",
+        "context": "Landing pages.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 78,
+            "char_end": 89,
+            "support_sha256": "dd474236f82c960290f73366a3adc6b8918513ad9d1fe836b402c959d05e433b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website measurement.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 101,
+            "char_end": 117,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Product payments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 176,
+            "char_end": 182,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Scrapybird",
+        "role": "prospect research",
+        "status": "used",
+        "context": "Separate founder product used for prospecting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 202,
+            "char_end": 212,
+            "support_sha256": "74ac82799568995f64a58f17d33b3a7415406f07de9732656579f1fc49cc0090"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Findymail",
+        "role": "prospect research",
+        "status": "used",
+        "context": "Own finder used for prospecting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 202,
+            "char_end": 224,
+            "support_sha256": "440d04c01868e46d8a4593f917add73740a89d45b7360edc064ae4517365f8b9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "sales",
+        "status": "used",
+        "context": "Prospect research.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 247,
+            "char_end": 271,
+            "support_sha256": "5e6e21203ece0d87c03e0d94fc180d4da2e1fe4d3121a9facd905416c60fed9e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Instantly",
+        "role": "outbound email",
+        "status": "used",
+        "context": "Cold email sending.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 316,
+            "char_end": 325,
+            "support_sha256": "136f8bedf0a24121e7064e451538d2a6254ff1aec73f2ce54e2d03acbe4b74be"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SavvyCal",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Sales calls.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 346,
+            "char_end": 354,
+            "support_sha256": "c17c6261a56fc7cffc9268fb2146248df489fa0717def80da6e2c4114dc16fd7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Close CRM",
+        "role": "CRM",
+        "status": "used",
+        "context": "Outbound pipeline.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 412,
+            "char_end": 420,
+            "support_sha256": "b69b54baad2c67ada0ca0de544caa128db17f7f01fa7e91f277893f872eebd85"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "EmailOctopus",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Basic email campaigns.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/findymail#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 493,
+            "char_end": 505,
+            "support_sha256": "f932cfa374845173d8db10e9f16cdf61f6ee2f178f14a4aef43dd643c4ba92f9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Findymail finds and verifies business email addresses, with automation and file enrichment to help salespeople build prospect lists.",
+  "customer": "B2B sales teams and cold-outreach practitioners who need reliable lead data without repetitive manual research.",
+  "problem": "Existing lead-finding workflows can be slow and produce low-quality addresses; the founder focused first on the core finder and verification algorithm.",
+  "business_model": "Subscription software built alongside other small SaaS products. Shared infrastructure and reusable code reduced incremental launch costs.",
+  "pricing_at_source_date": "No actual subscription prices or credit limits disclosed. Generic advice about cheap plans is not Findymail pricing.",
+  "acquisition": [
+    {
+      "channel": "Targeted cold email and calls",
+      "status": "used",
+      "tactic": "Used a separate prospecting product to identify relevant niche participants, then closed customers individually on calls.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/findymail#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1278,
+        "support_sha256": "243f196e48b42227a08a870a673540c1b7fdfff68ead2176af8f0b62d7286efa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter content and direct messages",
+      "status": "used",
+      "tactic": "Published regular posts and lead magnets, shared demonstrations and conducted outreach.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/findymail#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1278,
+        "support_sha256": "243f196e48b42227a08a870a673540c1b7fdfff68ead2176af8f0b62d7286efa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliates",
+      "status": "used",
+      "tactic": "One affiliate brought a small number of customers; no commission economics supplied.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/findymail#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1278,
+        "support_sha256": "243f196e48b42227a08a870a673540c1b7fdfff68ead2176af8f0b62d7286efa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter ads",
+      "status": "used",
+      "tactic": "Test generated clicks, but the founder did not think it produced customers. Attribution remains uncertain; no spend or profit calculation.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/findymail#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1278,
+        "support_sha256": "243f196e48b42227a08a870a673540c1b7fdfff68ead2176af8f0b62d7286efa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn outreach",
+      "status": "used",
+      "tactic": "Tested outreach but had not found a repeatable approach at source date.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/findymail#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1278,
+        "support_sha256": "243f196e48b42227a08a870a673540c1b7fdfff68ead2176af8f0b62d7286efa"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 2500,
+      "unit": "money per month",
+      "period": "At September 2022 source date, after May launch",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/findymail#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 256,
+        "char_end": 273,
+        "support_sha256": "60c810c75097e15c5c82fbf0381a17f4e880719773c1a92e83e1764b89ebc5dd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-09-10T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The MVP started with name fields and an email-finding action. Authentication, billing and other components were reused from previous products, while automation and enrichment followed. The public landing page used basic HTML and Tailwind CSS on Netlify; the actual finder backend is not identified.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/findymail#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 624,
+      "support_sha256": "ace08ddb790cf1c6aaa59ff2c222ac233fb05520f873ffdb44952d08ff48b5b7"
+    }
+  },
+  "advantages": [
+    "Programming experience, preexisting infrastructure and firsthand lead-generation knowledge reduced technical overhead and exposed a reachable niche."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: early revenue came from targeted conversations, not proven scalable advertising. Reusing prior systems means the reported fast launch is not a from-zero estimate.",
+    "Address quality is the core product claim, but no independent accuracy or deliverability measurement is supplied."
+  ],
+  "evidence_gaps": [
+    "No price, profit, cost allocation, CAC, LTV or churn.",
+    "Other products’ revenue and earlier experiences must remain separate; advertising produced uncertain customer outcomes."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

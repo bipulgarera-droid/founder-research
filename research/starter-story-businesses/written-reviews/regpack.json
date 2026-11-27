@@ -1,0 +1,269 @@
+{
+  "id": "story-regpack",
+  "business_name": "Regpack",
+  "business_domain": "regpacks.com",
+  "source_url": "https://www.starterstory.com/stories/regpack",
+  "content_sha256": "43c1acd413a1a011f4bf2d01920968776c21ce5c899e9b3e940f2f666e8e4262",
+  "source_published_at": "2023-11-17T00:00:00+00:00",
+  "source_word_count": 2636,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:14:08.085564+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/regpack#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1237,
+      "support_sha256": "a38e5c7d4ab575e7ed9891afe36ae4d7fa598535025d567ee1c3805310cc6b5b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/regpack",
+    "content_sha256": "43c1acd413a1a011f4bf2d01920968776c21ce5c899e9b3e940f2f666e8e4262",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Regpack",
+        "role": "payments and onboarding",
+        "context": "Uses its own product.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/regpack#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 7,
+            "char_end": 14,
+            "support_sha256": "d5e54edb3a1d87c1117e54f1f253003995af92467fd5fd000b1a0028b5b2341b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Asana",
+        "role": "project management",
+        "context": "Team project coordination.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/regpack#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 340,
+            "char_end": 345,
+            "support_sha256": "ca96ecb62e7bfb333671f467cd2b0f8dccbc211153e41f6aa7c47ac391c62d6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Quickbooks",
+        "role": "accounting",
+        "context": "Business accounting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/regpack#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 348,
+            "char_end": 358,
+            "support_sha256": "44db1c34e10757e61a8f669268bd8c63a34f10fc7f8928d645bf7524718ef57d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubspot",
+        "role": "business operations",
+        "context": "Named operational tool; specific use not elaborated.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/regpack#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 361,
+            "char_end": 368,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Docs",
+        "role": "documents",
+        "context": "Team documents.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/regpack#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 371,
+            "char_end": 382,
+            "support_sha256": "507e98c562e1ecc7a3326e3d7708ed7cd3933fd1865251d446099edd622c5130"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "spreadsheets",
+        "context": "Team spreadsheets.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/regpack#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 388,
+            "char_end": 401,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Regpack provides configurable registration, onboarding and payment management for service businesses.",
+  "customer": "Camps, events, classes, educational travel and other services tied to a time or place.",
+  "problem": "Complex registration requirements and payment schedules are poorly served by rigid forms and billing tools.",
+  "business_model": "Bootstrapped B2B software with integrated payment workflows; commercial pricing basis is not disclosed.",
+  "pricing_at_source_date": "No software subscription or payment-processing fees supplied.",
+  "acquisition": [
+    {
+      "channel": "existing relationships",
+      "tactic": "Initial organizations came through founder connections and exposed missing workflow requirements.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/regpack#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2992,
+        "support_sha256": "18ccedf8da0e0d76dfc7e22b0164aff8abda9664e5cee44945b4037a1f9d9cdc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and referrals",
+      "tactic": "Founder identifies inbound search, word of mouth and referrals as the main marketing channels.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/regpack#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 990,
+        "support_sha256": "4300d10bc90193a713b61d05affd6702dcd928ffd9cbc787085b61a0e367c399"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "associations",
+      "tactic": "Participated with associations to reach member organizations.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/regpack#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 990,
+        "support_sha256": "4300d10bc90193a713b61d05affd6702dcd928ffd9cbc787085b61a0e367c399"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly company income claim",
+      "value": 800000,
+      "unit": "monthly_revenue",
+      "currency": null,
+      "period": "at November 2023 interview",
+      "qualifier": "Over 800k; currency and precise accounting basis omitted in this passage",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/regpack#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1209,
+        "char_end": 1236,
+        "support_sha256": "149f2830a83187c6331095ae05961f19d5896d87c1d94eb4c7c4872379a5b083"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-11-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Employees",
+      "value": 31,
+      "unit": "employees",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/regpack#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1183,
+        "char_end": 1208,
+        "support_sha256": "f44cccc30d921ee06162c1463b051a5af226315cdca2ff8840d25ee751a1a60b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-11-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Annual growth",
+      "value": 40,
+      "unit": "percent",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "No explicit metric definition or comparison endpoints",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/regpack#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 64,
+        "char_end": 83,
+        "support_sha256": "1f20c2d518992a04dbe4de2a9e28793e0378ba6ce33dc7c5995307a4fe130815"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-11-17T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founder developed the concept from research in computer languages and coordinated six intense months of design and development. Customer use revealed mismatched definitions, missing undo functions and bugs. The narrative also acknowledges a complete software/customer-relationship restart without dating it.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/regpack#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2984,
+      "support_sha256": "94da6276789f84e6972dcf043d04bb648affe4b384d38c02c062e441dbbf67bb"
+    }
+  },
+  "advantages": [
+    "Specialist academic and technical background supported a highly configurable system.",
+    "Initial institutional relationships provided access to organizations willing to test it."
+  ],
+  "replication_notes": [
+    "Configuration flexibility creates onboarding and support complexity; useful defaults became a retention tactic.",
+    "Payment reliability and clear customer workflows matter more than a broad feature checklist.",
+    "The claimed average 30% customer revenue gain is a customer-outcome claim without methodology, not Regpack revenue growth."
+  ],
+  "evidence_gaps": [
+    "No margin, CAC, churn, customer count or pricing.",
+    "Profitability is asserted, not reconciled to costs.",
+    "Current profile revenue is higher than the historical interview figure; no shared measurement date is established."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

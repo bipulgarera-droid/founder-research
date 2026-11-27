@@ -1,0 +1,412 @@
+{
+  "id": "story-smartcue",
+  "business_name": "SmartCue",
+  "business_domain": "getsmartcue.com",
+  "source_url": "https://www.starterstory.com/stories/smartcue",
+  "content_sha256": "bf1c0e7f51a2214b7f3ee581c4c1b88c603a3ecd0c0e7cdbe8d1470f16b6d56f",
+  "source_published_at": "2023-01-30T00:00:00+00:00",
+  "source_word_count": 2412,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:52:39.708752+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/smartcue#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 870,
+      "support_sha256": "cf8f55259c3e984d127dc815ef58fc04496dcf0ebdd0bcd6eb7fba095c66f7b6"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/smartcue",
+    "content_sha256": "bf1c0e7f51a2214b7f3ee581c4c1b88c603a3ecd0c0e7cdbe8d1470f16b6d56f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Substack",
+        "role": "email content",
+        "status": "used",
+        "context": "Customer/community newsletter.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 508,
+            "char_end": 527,
+            "support_sha256": "ea675911dd793b01c25b1ad65a8d5ae04172d0db44b177f1ef7003331e833679"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "community",
+        "status": "used",
+        "context": "Customer advisory group.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 644,
+            "char_end": 658,
+            "support_sha256": "609d2511e0413148928fec57a4cb363f81bb2b09f7c63fc811b24210e654af2b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Payment processing.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 74,
+            "char_end": 80,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "used",
+        "context": "Support and knowledge base.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 107,
+            "char_end": 115,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Public site.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 179,
+            "char_end": 186,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 206,
+            "char_end": 209,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Design collaboration.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 241,
+            "char_end": 246,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Clarity",
+        "role": "analytics",
+        "status": "used",
+        "context": "Behavior analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 283,
+            "char_end": 300,
+            "support_sha256": "d4b7f6f207bc87b59f2dfd8efc9670439393b62578257f36c381689020ac7af4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "User-journey insights.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 303,
+            "char_end": 311,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Customer relationships.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 370,
+            "char_end": 377,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Email and productivity.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 392,
+            "char_end": 404,
+            "support_sha256": "146dc124993fb1e4280a4cf5d4ce967da0e18c17cb18a810ce0935a1802a5176"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "tl;dv",
+        "role": "meeting recording",
+        "status": "used",
+        "context": "Recording and transcription.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 457,
+            "char_end": 462,
+            "support_sha256": "ac03434406623101fcac0daec33bd704a60e51ba5c92379484225dd1c886a695"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ZoomInfo",
+        "role": "sales intelligence",
+        "status": "planned",
+        "context": "Future desired go-to-market tool, not current usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 544,
+            "char_end": 552,
+            "support_sha256": "04b8dc46bee81abaa377c0176f61b62e6f1c25e5975979168c947fe6d7a3c25b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gong",
+        "role": "sales intelligence",
+        "status": "planned",
+        "context": "Future desired go-to-market tool, not current usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 555,
+            "char_end": 559,
+            "support_sha256": "447c8e23d49f4e671f86390ca722bdb9f0ccaadd6e12065320f16570ee4b5b17"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "sales intelligence",
+        "status": "planned",
+        "context": "Future desired go-to-market tool, not current usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/smartcue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 566,
+            "char_end": 590,
+            "support_sha256": "365a999adfce543cf7978a58da70eadafa16febcfb22c3799af4e24f6b2d95b1"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "SmartCue helps software sales teams create libraries of personalized product demos. The founder wants representatives to show the right product story for each buyer without adding friction to their workflow.",
+  "customer": "B2B software sales and enablement teams, especially those selling to enterprise buyers.",
+  "problem": "Generic demos fail to address the buyer’s specific pain, while added enablement tools can burden sales representatives rather than improve their immediate work.",
+  "business_model": "Early demo-automation software with a mix of paid and free pilots, financed by founder savings and small angel checks. A further pre-seed raise was underway.",
+  "pricing_at_source_date": "No subscription prices, pilot fees or annual contract values disclosed.",
+  "acquisition": [
+    {
+      "channel": "Prepared Product Hunt launch",
+      "status": "used",
+      "tactic": "Built a newsletter audience, involved personal contacts and worked with a hunter before launch; recognition is not evidence of paid conversion.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/smartcue#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1690,
+        "support_sha256": "bdc7d41eaba67f19e36a486a903a6c0218c0f868ff4db29e0c6b4867311ab819"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder content and personalized outreach",
+      "status": "used",
+      "tactic": "YouTube progress updates and tailored prospect messages supported trust and sales conversations.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/smartcue#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1512,
+        "support_sha256": "b1e6a6b3d0cff28561430cf4b0c22e6b2ce20aa6414317b4d13fd2a4d3fd4bb0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer community",
+      "status": "used",
+      "tactic": "Used a newsletter, public roadmap and Slack advisory group to collect feedback and encourage recommendations.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/smartcue#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1512,
+        "support_sha256": "b1e6a6b3d0cff28561430cf4b0c22e6b2ce20aa6414317b4d13fd2a4d3fd4bb0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "No paid-ad campaign or profitable acquisition result is established.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/smartcue#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1512,
+        "support_sha256": "b1e6a6b3d0cff28561430cf4b0c22e6b2ce20aa6414317b4d13fd2a4d3fd4bb0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Active pilots",
+      "value": 10,
+      "unit": "pilots",
+      "period": "At January 2023 source date",
+      "qualifier": "More than 10; paid/free split and contract values unknown",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/smartcue#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 747,
+        "char_end": 785,
+        "support_sha256": "fe42bee7b6e88c4144c7ee0878bab0130da2477e2ff7fa6201a7624d7bcb2caf"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Sales-leader research interviews",
+      "value": 100,
+      "unit": "interviews",
+      "period": "Before initial product",
+      "qualifier": "More than 100 reported interviews, not customers",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/smartcue#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 328,
+        "char_end": 362,
+        "support_sha256": "24e20e2c8ef5ba17d8d89764828b53fcadf7d1becfc0d9e158aa2aa9eeb6d7b1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-30T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Extensive sales-leader interviews shaped prototype experiments and a focus on personalized demos. The founder had technical education and long enterprise-software experience; the source identifies AWS hosting and operational tools but not application frameworks or detailed development costs.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/smartcue#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1787,
+      "support_sha256": "7425418302de3ba2ebe9c6c912de3a38a8f83929f8a95718730db796ff5b8a8b"
+    }
+  },
+  "advantages": [
+    "Direct solutions-consulting experience, a professional network and firsthand sales-training problems helped define the initial workflow."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: demo software must fit how representatives already work; extra process can undermine the intended efficiency benefit.",
+    "Treat pilot feedback and launch awards as early validation signals. Recurring revenue, actual close-rate improvement and paid acquisition economics still need evidence."
+  ],
+  "evidence_gaps": [
+    "No revenue, prices, profit, customer retention, CAC, LTV or measured sales uplift.",
+    "Tools named as future purchases are not part of the established current stack; previous-employer tools are not SmartCue implementation evidence."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

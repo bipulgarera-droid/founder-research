@@ -1,0 +1,163 @@
+{
+  "id": "story-myfutureself",
+  "business_name": "MyFutureSelf",
+  "business_domain": "myfutureself-website.vercel.app",
+  "source_url": "https://www.starterstory.com/stories/myfutureself",
+  "content_sha256": "a83a17b5bcf37243ef912d3b1c629e3878a34adb23816eee742a31dc4344d6b2",
+  "source_published_at": "2026-03-20T00:00:00+00:00",
+  "source_word_count": 1047,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:07:01.360731+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/myfutureself#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 850,
+      "support_sha256": "24e431214977f7869deb7c0c08f35be2a7ed041ffaee85259134c33c445a185e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/myfutureself",
+    "content_sha256": "a83a17b5bcf37243ef912d3b1c629e3878a34adb23816eee742a31dc4344d6b2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Claude",
+        "role": "development assistance",
+        "context": "Used to help build the first app; not established as the runtime model.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you launch MyFutureSelf and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/myfutureself#how-did-you-launch-myfutureself-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 411,
+            "char_end": 417,
+            "support_sha256": "0615570f9ea136946c5dc08a250010320707646f57f72cedab1dfb73d95eade6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cursor",
+        "role": "development environment",
+        "context": "AI-assisted coding for the first mobile app.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you launch MyFutureSelf and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/myfutureself#how-did-you-launch-myfutureself-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 422,
+            "char_end": 428,
+            "support_sha256": "2c014f8f8986f1b274dbfa182498444da048b8caa48e5335d5cdf778352d7e6b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "MyFutureSelf is an AI mobile app that lets users interact with a representation of their desired future self and set related daily actions.",
+  "customer": "Consumers interested in goals, mindset, self-development and personal direction.",
+  "problem": "The founders frame identity and goal alignment as an unmet need in existing personal growth tools; this is positioning, not a verified psychological mechanism.",
+  "business_model": "Consumer app subscriptions; founders previously operated a separate email marketing agency.",
+  "pricing_at_source_date": "Subscription pricing and billing cadence are not supplied.",
+  "acquisition": [
+    {
+      "channel": "organic social",
+      "tactic": "Instagram, TikTok and Reddit posts supplied initial discovery and feedback.",
+      "status": "used",
+      "section": "How did you launch MyFutureSelf and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/myfutureself#how-did-you-launch-myfutureself-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 841,
+        "support_sha256": "bea988684e9c9c0e9e354c8ca5c6246d51aa2eefc6a7e679669331e2437154b5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "creator partnerships and UGC",
+      "tactic": "Replaced an outsourced high-volume creator approach with a small in-house recruited group aligned with psychology and self-improvement audiences.",
+      "status": "used",
+      "section": "What was the growth strategy for MyFutureSelf and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/myfutureself#what-was-the-growth-strategy-for-myfutureself-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2001,
+        "support_sha256": "916f4951111078f4899cea9b6a62692658934aa4f42621076888d7389b279314"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Meta ads",
+      "tactic": "Introduced paid Meta ads after early traction; no spend or return supplied.",
+      "status": "used",
+      "section": "How did you launch MyFutureSelf and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/myfutureself#how-did-you-launch-myfutureself-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 841,
+        "support_sha256": "bea988684e9c9c0e9e354c8ca5c6246d51aa2eefc6a7e679669331e2437154b5"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 12900,
+      "unit": "monthly_revenue",
+      "currency": "unspecified_dollar",
+      "period": "February 2026",
+      "qualifier": "One month’s receipts, not expressly MRR or profit",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/myfutureself#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 796,
+        "char_end": 839,
+        "support_sha256": "e8099c9e8895b9536a86fe9cc32f67f9470ec6468597b825f4592ee75f0649cc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-03-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Nontechnical college founders built their first mobile app largely with Claude and Cursor. The first release crashed repeatedly, then improved through user feedback. No development budget or complete build duration is reported.",
+    "section": "How did you launch MyFutureSelf and get initial traction?",
+    "source_url": "https://www.starterstory.com/stories/myfutureself#how-did-you-launch-myfutureself-and-get-initial-traction",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 841,
+      "support_sha256": "bea988684e9c9c0e9e354c8ca5c6246d51aa2eefc6a7e679669331e2437154b5"
+    }
+  },
+  "advantages": [
+    "Experience running a marketing agency informed early distribution work.",
+    "Founder-led outreach created relationships with a relevant creator group."
+  ],
+  "replication_notes": [
+    "Allocate time for application reliability and support despite faster AI-assisted prototyping.",
+    "Recruit creators for audience fit and sustained output; the first outsourced program produced many poorly suited creators.",
+    "Track subscriber retention and contribution margin before treating creator or Meta traffic as scalable."
+  ],
+  "evidence_gaps": [
+    "No CAC, ad spend, creator compensation, churn, active subscribers or profitability.",
+    "Earlier $20,000 monthly agency revenue belongs to the prior business.",
+    "The source does not establish the production AI provider, data architecture or efficacy of identity-based coaching."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

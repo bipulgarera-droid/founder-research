@@ -1,0 +1,180 @@
+{
+  "id": "story-on-launching-a-nonprofit-fundraising-technology",
+  "business_name": "Snowball Fundraising",
+  "business_domain": "snowballfundraising.com",
+  "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology",
+  "content_sha256": "1dd85e8a1e765f01981e73834e66b7aecda2fe86f3a9aea59d9ddcc7cbce842e",
+  "source_published_at": "2021-10-09T00:00:00+00:00",
+  "source_word_count": 3152,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:19:32.004727+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2152,
+      "support_sha256": "e7ea897c1cdd9de26084ac4da94b0233cf0061f1a084270d72f912f9247d85ad"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology",
+    "content_sha256": "1dd85e8a1e765f01981e73834e66b7aecda2fe86f3a9aea59d9ddcc7cbce842e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Hubspot",
+        "role": "sales and marketing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 81,
+            "char_end": 88,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Spreedly",
+        "role": "payments integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 378,
+            "char_end": 386,
+            "support_sha256": "5b0bfeb1de521bc6878ad933123e8f3eaa95c06699664af8f7bfe188924481dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ruby on Rails",
+        "role": "engineering hiring",
+        "status": "mentioned",
+        "context": "Hiring for Rails developers; precise deployed architecture not stated.",
+        "evidence": {
+          "section": "Are you looking to hire for certain positions right now?",
+          "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology#are-you-looking-to-hire-for-certain-positions-right-now",
+          "evidence_location": {
+            "section_index": 10,
+            "char_start": 37,
+            "char_end": 50,
+            "support_sha256": "87771745c9412ed0b89633894d74694fbee50486e9c1c902d280d2b0088c6572"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Snowball Fundraising is John Killoran’s nonprofit donation platform. Its 2021 account reports large signup numbers and substantial individual-investor funding, while stating the business was not currently profitable.",
+  "customer": "Nonprofits seeking affordable donation collection, fundraising tools and lower donor friction.",
+  "problem": "Technology costs and lengthy payment flows can impede donations.",
+  "business_model": "Free plans monetized through tips and payment processing, plus paid tiers/features and services.",
+  "pricing_at_source_date": "No subscription or processing rates. Most of more than fifteen thousand signups used the free plan.",
+  "acquisition": [
+    {
+      "channel": "Content marketing",
+      "status": "used",
+      "tactic": "Years of content investment reportedly brought tens of thousands of website visitors monthly; source loosely calls them customers but no paid conversion supplied.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 739,
+        "support_sha256": "a9f8506eafd2775b5eaf91607bda721807936fcec3333db8daa5590336eb8e09"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid-tier positioning",
+      "status": "used",
+      "tactic": "Shifted some marketing toward organizations willing to pay for added features; founder reports improved revenue and LTV without figures.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1881,
+        "support_sha256": "cf594340772b6b0673e9fe65272f98895a67c15d8156b73dbb9db6e139c4502f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative organization signups",
+      "value": 15000,
+      "unit": "signups",
+      "currency": null,
+      "period": "well over, several years by October2021 interview; mostly free",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 959,
+        "char_end": 984,
+        "support_sha256": "481a7207ba977930ca5ec1d4603f1072bae9e35c8e9e11e985cc76bd6fc3c975"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-10-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Raised investment",
+      "value": 11000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "over, cumulative from individual investors",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2304,
+        "char_end": 2327,
+        "support_sha256": "85cfba12a895bf265e99635328292e1a2ffb2734cc592762a26fcd589050ec7a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-10-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder adapted an email task-confirmation mechanism from an environmental consultancy into donation authentication. Early delivery required staff manually uploading/merging tokens into nonprofit email campaigns; later automated it. Raising funds and developing payment integrations supported a multi-year platform effort.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/on-launching-a-nonprofit-fundraising-technology#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1951,
+      "support_sha256": "3650c360e4c2509f16ef4625bbcb2936edea063ba0dfcdd7d503614464f80a58"
+    }
+  },
+  "advantages": [
+    "Prior consulting experience, a pre-existing interaction concept and access to individual investors enabled prolonged development and content investment."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: donation volume, free signups and fundraising capital must be separated from revenue. Assess processing economics, trust and integration/support cost before assuming an inexpensive nonprofit SaaS is easy to monetize."
+  ],
+  "evidence_gaps": [
+    "No current revenue, processing volume, take rate, CAC or retention. Six-to-seven-million annual recurring revenue is a future goal. Donor-abandonment and authentication/security claims are unverified; founder’s historical investment-law statements are not guidance."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

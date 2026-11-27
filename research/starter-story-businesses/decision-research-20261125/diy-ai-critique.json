@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "prepared_at": "2026-11-25",
+  "scope": "Critique of existing catalogue automation and agency-reporting proposals under DIY AI; no pivot to a new niche and no additional market screen.",
+  "verdict": {
+    "user_objection": "Valid. If the proposed value is merely a small script that turns CSV rows into images or a report, an AI-assisted customer can often attempt the same class of solution. The recommendation did not establish a sufficient reason to buy instead.",
+    "withdraw": "Withdraw the claim that ecommerce catalogue automation is the best business for this user to build now. The evidence supports an inexpensive workflow test, not that product choice or its proposed price.",
+    "keep": "Keep only the narrower hypothesis that some buyers may pay for reliable implementation or recurring delivery of a specific task they already perform. Buyer payment and repeat use are still unproven.",
+    "do_not_substitute": "Do not replace missing buyer evidence with a recency score, founder revenue ranking, AI-versus-non-AI label or another random niche."
+  },
+  "what_laptop_ai_changes": [
+    "It lowers the effort required to prototype deterministic CSV transformations, resizing, file naming, template rendering and basic report generation. This makes ease of building an advantage for the user and a weak source of defensibility.",
+    "It can also help customers and incumbents automate the same work. The statement that ordinary buyers will not bother is an untested customer assumption.",
+    "The distinction is not whether AI can produce the code. It is whether a buyer values an ongoing, dependable outcome enough to pay for someone else to operate it.",
+    "Integration, testing and exception handling can themselves be automated or handled by existing products. They are operational burdens, not automatic moats. Their presence does not prove willingness to pay."
+  ],
+  "proposal_comparison": [
+    {
+      "proposal": "Catalogue asset automation",
+      "cheaply_substitutable_core": [
+        "CSV-to-template image batches",
+        "Resizing and SKU-based naming",
+        "Simple missing-file checks",
+        "Generating an upload CSV"
+      ],
+      "already_available_context": "Parent verified that Bulk Mockup offers browser and Photoshop batch products, and Abyssale offers spreadsheet generation. These are current advertised capabilities, not hands-on performance tests.",
+      "potential_remaining_work": [
+        "Keeping customer-specific template rules correct across new SKUs",
+        "Finding mismatched or missing assets before publishing",
+        "Handling layout edge cases without distorting product facts",
+        "Owning reruns, delivery deadlines and failed batches"
+      ],
+      "commercial_limit": "None of this proves that small agencies need a new supplier. An agency may already have an adequate process, use the existing tools cheaply, or prefer one-time setup.",
+      "decision": "A generic catalogue app is deprioritized. A bounded implementation service remains only a hypothesis if a buyer demonstrates a repeated unresolved step."
+    },
+    {
+      "proposal": "Agency reporting from exported files",
+      "cheaply_substitutable_core": [
+        "Combining clean CSV files",
+        "Basic metrics and chart generation",
+        "A recurring spreadsheet template",
+        "Scripted report formatting"
+      ],
+      "already_available_context": "Gorilla ROI and Data Fetcher document existing import/reporting products. Parent also found inexpensive current integration plans; a new generic connector is not an established gap.",
+      "potential_remaining_work": [
+        "Agreeing what each metric means before calculating it",
+        "Detecting missing periods, changed schemas, duplicated rows and inconsistent joins",
+        "Keeping account mappings and reporting periods correct",
+        "Investigating discrepancies and issuing corrected reports",
+        "Maintaining authorization and integrations if live sync is later added"
+      ],
+      "commercial_limit": "More correctness work can increase delivery cost faster than revenue. It may create a custom analytics service rather than a repeatable product. The user’s relevant domain skill and buyer access are not established.",
+      "decision": "No stronger current product recommendation than catalogue automation. Test only against a real repeated report and its existing alternatives; use fixed scope and human review before claiming automation."
+    }
+  ],
+  "archive_evidence_that_matters": [
+    {
+      "business": "Bulk Mockup",
+      "finding": "The first paid result came from an existing freelance customer, and the founder already knew Photoshop workflows. Years of tutorials and support followed. This is evidence for solving an observed paid task, not evidence for a current agency market gap.",
+      "source_url": "https://www.youtube.com/watch?v=W48emwbUlUE",
+      "support_basis": "Saved complete transcript review and parent full-source decision research."
+    },
+    {
+      "business": "Gorilla ROI",
+      "finding": "The founder targeted advanced Amazon sellers, but Facebook ads reached beginners. Existing rankings, a software agency and infrastructure work mattered. A narrow workflow still needs correct buyer targeting and operational resources.",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "claim_ids": [
+        "gorilla_ads",
+        "gorilla_hidden_resources",
+        "gorilla_maintenance"
+      ]
+    },
+    {
+      "business": "FileDrop",
+      "finding": "Roughly 12,000 early installs yielded very few paying users; the founder judged the initial $3 monthly price too low. Useful capability and marketplace distribution did not establish attractive economics.",
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "claim_ids": [
+        "file_first_installs",
+        "file_pricing",
+        "file_funding"
+      ]
+    },
+    {
+      "business": "Studio Wombat",
+      "finding": "Premium scope followed real user requests, but replacing freelance income took about five years and support once consumed 60% of founder time. Cheap code is not cheap lifetime ownership.",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "claim_ids": [
+        "wombat_first_premium",
+        "wombat_time",
+        "wombat_support"
+      ]
+    },
+    {
+      "business": "NexVolt",
+      "finding": "Even a November 2026 account describes a first payer from an existing relationship and no measured retention or profitable ads. Fresh publication alone does not establish replicability, especially when current competitors already offer the proposed features.",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "claim_ids": [
+        "nex_first_buyer",
+        "nex_revenue"
+      ]
+    }
+  ],
+  "date_and_financial_interpretation": [
+    {
+      "business": "Bulk Mockup",
+      "published_at": "2026-02-11",
+      "financial_statement": "Reported $12K–13K monthly revenue over the year preceding the interview; the host also uses MRR.",
+      "measurement_date": "Exact interview/measurement date is not established.",
+      "not_allowed": "Do not label this verified November 2026 MRR, profit or revenue achieved quickly by a new entrant. The initial $300 paid task was earlier launch history."
+    },
+    {
+      "business": "Gorilla ROI",
+      "published_at": "2021-08-04",
+      "financial_statement": "MRR from 8K to 23K over approximately the preceding year; body currency unspecified.",
+      "measurement_date": "Historical 2021 source snapshot, not a current audit.",
+      "not_allowed": "Do not rank it as a current 23K-MRR market opportunity or assume 2021 search conditions remain."
+    },
+    {
+      "business": "FileDrop",
+      "published_at": "2024-02-03",
+      "financial_statement": "About 128K cumulative installs and more than 1,000 paying customers ever/unspecified period.",
+      "measurement_date": "Source-period cumulative measures.",
+      "not_allowed": "Do not convert installs into active subscribers, current MRR or profit."
+    },
+    {
+      "business": "Studio Wombat",
+      "published_at": "2021-09-21",
+      "financial_statement": "More than $15K monthly revenue from annual and one-time licenses.",
+      "measurement_date": "Historical interview snapshot.",
+      "not_allowed": "Do not call mixed-license revenue pure MRR or current operating profit."
+    },
+    {
+      "business": "NexVolt",
+      "published_at": "2026-11-15",
+      "financial_statement": "Around $1,000 a month, not explicitly MRR; first known user became a payer around October after a July launch.",
+      "measurement_date": "Near-source founder report; no audited period or profitability.",
+      "not_allowed": "Do not turn freshness into a high success probability or proven repeatability."
+    },
+    {
+      "business": "CraftMyPDF / APITemplate.io",
+      "published_at": "2023-04-04",
+      "financial_statement": "USD15K MRR across both products, with inconsistent launch-age wording.",
+      "measurement_date": "Historical combined-business snapshot.",
+      "not_allowed": "Do not assign all revenue to one product, imply present pricing/competition, or use the fast core-build anecdote as total launch time."
+    }
+  ],
+  "what_recency_filters_can_and_cannot_do": {
+    "can": "Separate when a source was published, when it was updated, when it was retrieved and when a particular result was measured; flag old operating evidence or recent competitor checks.",
+    "cannot": "Estimate survival, current profit, demand growth, ease of replication or resistance to DIY AI. A freshly updated page with old financial claims remains old financial evidence.",
+    "recommended_display": "Publication date plus a separate financial-period label and current-competition-check date. Unknown measurement dates remain unknown.",
+    "score_limit": "No weighted recency or success score is calibrated by this corpus. Rankings must remain explicit judgments with known missing evidence."
+  },
+  "minimum_evidence_before_telling_user_what_to_build": [
+    {
+      "question": "Is there a repeated job worth solving?",
+      "actual_evidence": "Recent inputs and outputs from several unrelated target buyers, showing the same recurring task and observed manual effort or errors. Interviews and screenshots alone are weaker than watching the task."
+    },
+    {
+      "question": "Does DIY AI or an existing tool already solve it?",
+      "actual_evidence": "Run the same anonymized job through the buyer’s current process and a credible existing/AI-assisted alternative. Record setup time, recurring work, output errors, cost and what remains unresolved. Do not presume failure."
+    },
+    {
+      "question": "Will a buyer pay for the remaining work?",
+      "actual_evidence": "A defined paid pilot with a price, deliverable and acceptance criteria. The proposed ₹5,000 setup and ₹3,000 monthly prices have no observed willingness-to-pay support yet."
+    },
+    {
+      "question": "Is the need recurring rather than a setup job?",
+      "actual_evidence": "The buyer uses the result in a real subsequent cycle and pays again. If they only need initial configuration, offer a one-time service and do not invent subscription demand."
+    },
+    {
+      "question": "Can this become one product?",
+      "actual_evidence": "Several paid pilots share most input rules and outputs, rather than requiring different bespoke systems. Track setup, support, corrections, software charges, refunds and delivery labor."
+    },
+    {
+      "question": "Can the user deliver responsibly?",
+      "actual_evidence": "A correct sample run, defined error checks and a clear process for failures. An AI-generated demo is not proof of operational accuracy or a supportable product."
+    }
+  ],
+  "practical_gate": {
+    "suggested_rule": "Three unrelated paid pilots with substantially shared work, plus two paid repeat cycles, before a broader product build.",
+    "qualification": "These are practical decision rules, not a statistically validated success threshold. A negative incumbent comparison can stop the idea earlier.",
+    "initial_spend": "Keep the previous ₹5,000 discovery ceiling; preserve the rest of the under-₹50,000 budget. No new spending or outreach is authorized by this report.",
+    "next_action_for_assistant": "Help compare one real, anonymized buyer job against DIY AI and current tools before expanding code. If no buyer artifacts or paid demand exist, say that the current research cannot yet identify a defensible product."
+  },
+  "short_answer_for_parent": "You are right to challenge it. A basic catalogue or reporting script is not a strong business recommendation just because a founder once earned money from it. Gemini and existing low-cost tools can cover much of the proposed work. The archive has not shown that our chosen buyers will pay us for the remaining setup, checks and ongoing fixes. I would not ask you to build that SaaS yet; first prove a recurring paid job that those alternatives do not handle adequately.",
+  "source_manifest": [
+    {
+      "business": "Gorilla ROI",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "source_locator": "research/starter-story-businesses/articles/how-we-increased-revenue-from-8k-to-23k-month-in-one-year.txt"
+    },
+    {
+      "business": "FileDrop",
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "published_at": "2024-02-03",
+      "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+      "source_locator": "research/starter-story-businesses/articles/filedrop.txt"
+    },
+    {
+      "business": "Studio Wombat",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "source_locator": "research/starter-story-businesses/articles/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world.txt"
+    },
+    {
+      "business": "NexVolt",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "published_at": "2026-11-15",
+      "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+      "source_locator": "research/starter-story-businesses/articles/nexvolt-us.txt"
+    },
+    {
+      "business": "CraftMyPDF / APITemplate.io",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "published_at": "2023-04-04",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "source_locator": "research/starter-story-businesses/articles/craftmypdf.txt"
+    },
+    {
+      "business": "Bulk Mockup",
+      "source_url": "https://www.youtube.com/watch?v=W48emwbUlUE",
+      "published_at": "2026-02-11",
+      "transcript_sha256": "215e2a7980f14385ae7e788d7c333028c60f2a9254c110aa01c80380eff1d56f",
+      "review_locator": "research/starter-story-businesses/video-case-analysis.json#/records/66"
+    }
+  ],
+  "supporting_claim_package": {
+    "path": "research/starter-story-businesses/decision-research-20261125/written-shortlist.json",
+    "sha256": "47b5fac2be6c5eeef38331a7f81deb7b55086529eaceb30fa74c038eda3534cc",
+    "note": "Referenced claim IDs carry exact saved-source offsets and support hashes. No source/review changes made."
+  },
+  "validation": {
+    "written_source_hashes_verified": 5,
+    "referenced_saved_video_review": true,
+    "new_network_calls": 0,
+    "new_paid_calls": 0,
+    "new_random_niche_proposals": 0,
+    "issues": []
+  }
+}

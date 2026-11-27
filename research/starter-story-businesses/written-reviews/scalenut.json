@@ -1,0 +1,389 @@
+{
+  "id": "story-scalenut",
+  "business_name": "Scalenut",
+  "business_domain": "scalenut.com",
+  "source_url": "https://www.starterstory.com/stories/scalenut",
+  "content_sha256": "6dcc01ff5bcc2b48f93d6d4704897ba88ce1683bb7be40c2d6502194c9274d3f",
+  "source_published_at": "2022-10-16T00:00:00+00:00",
+  "source_word_count": 1933,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:16:19.509348+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/scalenut#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 962,
+      "support_sha256": "d507c09c616856699b8e832fdb2756efc9127184e954fc317cdd41591072e727"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/scalenut",
+    "content_sha256": "6dcc01ff5bcc2b48f93d6d4704897ba88ce1683bb7be40c2d6502194c9274d3f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Intercom",
+        "role": "customer engagement",
+        "context": "User communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 74,
+            "char_end": 82,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "context": "Marketing site.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 107,
+            "char_end": 114,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "User insights.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 137,
+            "char_end": 153,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sentry",
+        "role": "monitoring",
+        "context": "Production error monitoring.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 172,
+            "char_end": 178,
+            "support_sha256": "5ece526b2e72c2e5004c95dcada14bb8fc8ecbc099e22d17c5afcdb853be46a2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "cloud",
+        "context": "Cloud services.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 212,
+            "char_end": 215,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Team communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 235,
+            "char_end": 240,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 259,
+            "char_end": 265,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Adobe Illustrator",
+        "role": "design",
+        "context": "Design assets.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 279,
+            "char_end": 296,
+            "support_sha256": "bebcb3119440d09f7cb214efb57c38a9ab9d64b3a429efbb7da587e59885eb1d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Photoshop",
+        "role": "design",
+        "context": "Design assets.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 298,
+            "char_end": 307,
+            "support_sha256": "17ce8ca74a9f0dd91f306d6956826745dd3900a61776806a190138da94a554de"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "After Effects",
+        "role": "animation",
+        "context": "Animation.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 313,
+            "char_end": 326,
+            "support_sha256": "c17de26caf26193e28c2e0a87fa85ea755bbc9469e58af431ad9b789b83f392f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "UI design",
+        "context": "UI/UX design.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 350,
+            "char_end": 355,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Loom",
+        "role": "video",
+        "context": "Video production.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 366,
+            "char_end": 370,
+            "support_sha256": "33d0fa882c35523c6b87229e26a9de74dc6447a71a34219c6945182d09654ceb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vimeo",
+        "role": "video",
+        "context": "Video production.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/scalenut#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 375,
+            "char_end": 380,
+            "support_sha256": "a7a93fd1930a610f099b5919c711898d9fc5cd84b70a6312fc5bc62c411b78c9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Scalenut combines AI-assisted content planning, search research and writing tools for business marketing.",
+  "customer": "Small and medium businesses, marketers and content creators, initially in English-speaking markets.",
+  "problem": "Content production requires fragmented research, writing and coordination workflows that small teams struggle to scale.",
+  "business_model": "B2B/prosumer SaaS developed after operating a managed writer marketplace.",
+  "pricing_at_source_date": "No subscription prices disclosed. Encouraged longer-term plans, but discounts and contract terms are not given.",
+  "acquisition": [
+    {
+      "channel": "organic content and direct traffic",
+      "tactic": "Founder reports most traffic from organic/direct sources, supported by content and community activity.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/scalenut#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1686,
+        "support_sha256": "177e72355163d150e2b49a6f3091f99dec633859934a825f63b853e99c090972"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "paid advertising",
+      "tactic": "Mentions ads and restrained marketing spending, without named platforms or results.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/scalenut#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1686,
+        "support_sha256": "177e72355163d150e2b49a6f3091f99dec633859934a825f63b853e99c090972"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "customer success and reviews",
+      "tactic": "Emphasized support, onboarding and customer feedback; mentions review-site visibility.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/scalenut#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1686,
+        "support_sha256": "177e72355163d150e2b49a6f3091f99dec633859934a825f63b853e99c090972"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 100000,
+      "unit": "MRR",
+      "currency": "unspecified_dollar",
+      "period": "at October 2022 interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/scalenut#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 63,
+        "char_end": 87,
+        "support_sha256": "27c997301b9cc2cf58f7f69efcfc9ddfa234f0dd93bb6c31c2a1719c7c909311"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Users since launch",
+      "value": 100000,
+      "unit": "users",
+      "currency": null,
+      "period": "first six months after launch",
+      "qualifier": "More than 100,000 users, not paying subscriptions",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/scalenut#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 220,
+        "char_end": 274,
+        "support_sha256": "89e886262834fa667dd6dc20a5acdb461c40a7b0c8fc33992d5be5c8c6c653c3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Organic and direct traffic share",
+      "value": 80,
+      "unit": "percent",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Greater than 80%; traffic, not revenue attribution",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/scalenut#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 899,
+        "char_end": 961,
+        "support_sha256": "3be216747466b2ff97ef185d0ab8564360db52c2008175e16da7e2010f58ebd2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-16T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Started a talent marketplace in December 2020 and learned from over one hundred SMBs during six months of research. Built an SEO/writing MVP, described in the detailed narrative as September 2021, then opened broadly in January 2022. The opening contains a conflicting September 2022 MVP date.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product + the launch of the business.",
+    "source_url": "https://www.starterstory.com/stories/scalenut#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product-the-launch-of-the-business",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3322,
+      "support_sha256": "f01810b42dea5e04bebeb3f8d042a7af4d54f2b8452aed9a732732e7ef856103"
+    }
+  },
+  "advantages": [
+    "Three founders had a decade each of startup leadership or product experience.",
+    "Marketplace delivery exposed recurring customer problems and supported research before the software build."
+  ],
+  "replication_notes": [
+    "Separate an integrated workflow and support organization from a generic AI writing interface.",
+    "The stated tenfold growth lacks a defined underlying metric; do not use it as a reliable revenue series.",
+    "Founder claims that organic growth is more sustainable do not prove future marketing economics."
+  ],
+  "evidence_gaps": [
+    "No CAC/LTV amounts, margin, churn or paid subscriber count.",
+    "Launch dates conflict within the source.",
+    "The $10 million ARR figure is a future ambition; higher current profile revenue has no shared measurement date.",
+    "No production AI provider or model is named."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

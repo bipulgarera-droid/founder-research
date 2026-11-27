@@ -1,0 +1,467 @@
+[
+  {
+    "slug": "cryptoradar",
+    "business_name": "lemlist",
+    "business_domain": null,
+    "business_type": "software_product",
+    "description": "This lempire portfolio update focuses on lemlist, a multichannel sales outreach product for SMBs combining personalized email, LinkedIn and calls. Its archived URL has the unusual slug cryptoradar.",
+    "customer": "Small businesses, startups and agencies seeking prospect conversations and sales meetings.",
+    "problem": "Generic outreach performs poorly; teams need relevant messages and coordinated follow-up across channels.",
+    "business_model": "Subscription sales software within a broader product portfolio. A separately sold educational course also generated launch sales.",
+    "pricing_at_source_date": "No subscription prices supplied. Course launch revenue must remain separate from software ARR.",
+    "acquisition": [
+      {
+        "channel": "Founder-led content and PR",
+        "status": "used",
+        "tactic": "Used entrepreneurial videos, LinkedIn/Twitter posting, podcast appearances and networking to create awareness.",
+        "section_index": 1
+      },
+      {
+        "channel": "Education, SEO and community",
+        "status": "used",
+        "tactic": "Sales community, case examples, webinars, blog content and tutorials taught workflows and attracted prospects.",
+        "section_index": 1
+      },
+      {
+        "channel": "Onboarding and integrations",
+        "status": "used",
+        "tactic": "Focused trial onboarding and CRM/workflow integrations aimed to improve activation and retention; no causal lift or churn rate supplied.",
+        "section_index": 1
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid-ad economics reported in this update.",
+        "section_index": 1
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Software ARR milestone",
+        "value": 10000000,
+        "unit": "money per year recurring",
+        "period": "October 2021 milestone",
+        "section_index": 1,
+        "support": "in October 2021, we managed to hit an important milestone for our team and reached $10M ARR",
+        "currency": "unspecified_dollar",
+        "as_of": "October 2021"
+      },
+      {
+        "metric": "Educational masterclass launch sales",
+        "value": 100000,
+        "unit": "money",
+        "period": "First hour after course launch",
+        "section_index": 1,
+        "support": "generate $100,000 one hour after the launch",
+        "currency": "unspecified_dollar",
+        "qualifier": "Course sales, not recurring software revenue"
+      },
+      {
+        "metric": "Original starting capital",
+        "value": 1000,
+        "unit": "money",
+        "period": "Historical launch",
+        "section_index": 3,
+        "support": "started with a capital of $1,000",
+        "currency": "unspecified_dollar",
+        "qualifier": "Founder-reported capital; excludes any unpriced labor and does not establish total lifetime costs"
+      }
+    ],
+    "build": {
+      "summary": "Product expanded from personalized email into multichannel outreach and agency features. Team built CRM, enrichment and calling integrations while expanding education, support and onboarding. Application language and hosting are not identified in this update.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Prior lead-generation experience, a substantial educational audience and customer examples supplied knowledge and distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: the content engine used a dedicated team and sustained publishing, so it cannot be reduced to purchasing traffic for a copied tool.",
+      "The future 100m ARR objective is a goal, not achieved performance. Portfolio products and course receipts should not be pooled into lemlist recurring revenue."
+    ],
+    "evidence_gaps": [
+      "No pricing, CAC, LTV, churn, profit or attributable paid-ad return.",
+      "Unusual URL slug and broader portfolio profile require scope separation; source chronology includes plans for early 2022 despite April publication."
+    ],
+    "source_interpretation_note": "Body identifies Guillaume Moubeche and the lempire portfolio, focusing on lemlist. URL slug cryptoradar does not name the body subject. Review isolates product-level claims from broader Lempire profile data and retains source URL.",
+    "tools": [
+      {
+        "name": "Pipedrive",
+        "role": "product integration",
+        "status": "used",
+        "context": "Explicit customer-facing integration; not proof of internal operational use.",
+        "section_index": 1,
+        "support": "Pipedrive"
+      },
+      {
+        "name": "HubSpot",
+        "role": "product integration",
+        "status": "used",
+        "context": "Explicit customer-facing integration; not proof of internal operational use.",
+        "section_index": 1,
+        "support": "HubSpot"
+      },
+      {
+        "name": "Dropcontact",
+        "role": "product integration",
+        "status": "used",
+        "context": "Explicit customer-facing integration; not proof of internal operational use.",
+        "section_index": 1,
+        "support": "Dropcontact"
+      },
+      {
+        "name": "LinkedIn",
+        "role": "product integration",
+        "status": "used",
+        "context": "Explicit customer-facing integration; not proof of internal operational use.",
+        "section_index": 1,
+        "support": "LinkedIn"
+      },
+      {
+        "name": "Aircall",
+        "role": "product integration",
+        "status": "used",
+        "context": "Explicit customer-facing integration; not proof of internal operational use.",
+        "section_index": 1,
+        "support": "Aircall"
+      },
+      {
+        "name": "ProfitWell",
+        "role": "revenue analytics",
+        "status": "used",
+        "context": "Founder viewed ARR milestone in this tool.",
+        "section_index": 3,
+        "support": "Profitwell"
+      }
+    ],
+    "stack_note": "No core implementation framework or hosting disclosed.",
+    "profile_identity_conflict": true,
+    "reviewed_business_name": "lemlist",
+    "domain_note": "Archive URL slug cryptoradar differs from the interview subject. Saved profile identifies the broader Lempire portfolio and lempire.com; body figures explicitly attributed to lemlist must remain product-specific. Do not assign portfolio profile metrics to lemlist."
+  },
+  {
+    "slug": "logopicture-ai",
+    "business_type": "software_product",
+    "description": "LogoPicture AI creates artistic images incorporating a customer’s logo. It sells one-time image-credit packs rather than recurring subscriptions.",
+    "customer": "Brand owners and makers wanting logo-based artwork without manually composing images.",
+    "problem": "People liked an earlier open-source-logo experiment and asked to generate similar art with their own logos.",
+    "business_model": "Prepaid image generation credits, with serverless GPU compute and modest additional infrastructure costs. No free tier or trial at the source date.",
+    "pricing_at_source_date": "Starter $9 for 50 images, Growth $19 for 200, and Scale $39 for 500. Credit utilization affects gross margin; unused credits are not proof of recurring demand.",
+    "acquisition": [
+      {
+        "channel": "Hacker News and Product Hunt",
+        "status": "used",
+        "tactic": "Show HN delivered nine initial sales; Product Hunt delivered two more. These were launch bursts, not a repeatable monthly funnel.",
+        "section_index": 3
+      },
+      {
+        "channel": "Free AI directories",
+        "status": "used",
+        "tactic": "Generated some traffic but barely any sales; founder used free listings only.",
+        "section_index": 4
+      },
+      {
+        "channel": "Newsletter outreach",
+        "status": "used",
+        "tactic": "A personalized sample image earned free placement and about fifteen sales, with secondary newsletter pickup.",
+        "section_index": 4
+      },
+      {
+        "channel": "SEO",
+        "status": "used",
+        "tactic": "Early AI-assisted articles generated only a few daily search visitors; substantial SEO revenue remained a forecast.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "First-month sales revenue",
+        "value": 621,
+        "unit": "money",
+        "period": "First month after launch",
+        "section_index": 5,
+        "support": "first month I made $621 in revenue",
+        "currency": "unspecified_dollar",
+        "qualifier": "Detailed later figure; introduction rounds this to 600"
+      },
+      {
+        "metric": "First-month purchases",
+        "value": 52,
+        "unit": "sales",
+        "period": "First month",
+        "section_index": 5,
+        "support": "that's 52 sales"
+      },
+      {
+        "metric": "Approximate gross margin",
+        "value": 90,
+        "unit": "percent",
+        "period": "Early operation",
+        "section_index": 5,
+        "support": "around 90%",
+        "qualifier": "Varies by plan and credit utilization; excludes labor and other operating expenses"
+      },
+      {
+        "metric": "Other operational expenses",
+        "value": 40,
+        "unit": "money per month",
+        "period": "At December 2023 source date",
+        "section_index": 5,
+        "support": "around $40 a month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Email, hosting and image storage; GPU cost separately described"
+      },
+      {
+        "metric": "Site purchase conversion",
+        "value": 0.4,
+        "unit": "percent",
+        "period": "First month",
+        "section_index": 5,
+        "support": "conversion rate is around 0.4%",
+        "qualifier": "Founder estimate using 52 sales and about 14,000 visitors"
+      }
+    ],
+    "build": {
+      "summary": "A prior code experiment supplied the generation approach. Two weeks of work added a minimal Next.js application and site, shadcn UI and Supabase. Replicate supplied GPU execution; wife helped design the landing page. Initial mobile usability problems affected a large share of launch visitors.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Engineering experience, existing open-source work and a shareable visual demonstration helped launch distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: one month of sales and low reported compute cost do not establish repeat purchases or sustainable traffic.",
+      "Founder attributes profitability to these economics but gives no complete labor-inclusive profit calculation. Claimed hypothetical doubled sales from mobile improvements is not an observed result."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, repeat-purchase rate or paid-ad test.",
+      "Opening and detailed traffic/sales counts differ slightly; detailed first-month figures are retained. Growth projections are not actual revenue."
+    ],
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "frontend/backend",
+        "status": "used",
+        "context": "Product implementation.",
+        "section_index": 2,
+        "support": "Next.js"
+      },
+      {
+        "name": "shadcn UI",
+        "role": "frontend",
+        "status": "used",
+        "context": "Product implementation.",
+        "section_index": 2,
+        "support": "ShadCN UI"
+      },
+      {
+        "name": "Supabase",
+        "role": "database/auth/storage",
+        "status": "used",
+        "context": "Product implementation.",
+        "section_index": 2,
+        "support": "SupaBase"
+      },
+      {
+        "name": "LemonSqueezy",
+        "role": "payments",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "section_index": 7,
+        "support": "LemonSqueezy"
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "section_index": 7,
+        "support": "Vercel"
+      },
+      {
+        "name": "Resend",
+        "role": "email",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "section_index": 7,
+        "support": "Resend"
+      },
+      {
+        "name": "Replicate",
+        "role": "AI inference",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "section_index": 7,
+        "support": "Replicate"
+      },
+      {
+        "name": "TagParrot",
+        "role": "SEO indexing",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "section_index": 7,
+        "support": "TagParrot"
+      },
+      {
+        "name": "Bulkgenerate",
+        "role": "content marketing",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "section_index": 7,
+        "support": "Bulkgenerate"
+      },
+      {
+        "name": "DALL-E 3",
+        "role": "AI image generation",
+        "status": "used",
+        "context": "Separate experimental free logo-redesign feature.",
+        "section_index": 5,
+        "support": "DALLE-3"
+      },
+      {
+        "name": "GPT Vision",
+        "role": "image interpretation",
+        "status": "used",
+        "context": "Separate experimental logo-redesign feature.",
+        "section_index": 5,
+        "support": "GPT Vision"
+      }
+    ]
+  },
+  {
+    "slug": "mailbutler-33375c3e-2e63-49cf-97bf-33e6cad4845c",
+    "business_type": "software_product",
+    "description": "Mailbutler extends Apple Mail, Gmail and Outlook with productivity features such as tracking, delayed sending, signatures and attachment reminders. Features remain inside users’ familiar inbox interfaces.",
+    "customer": "Business owners, freelancers and professionals who want stronger email workflows without switching their primary mail client.",
+    "problem": "Existing mail clients omitted practical features, including reminders and scheduled sending; users requested additional capabilities after trying an initial free plugin.",
+    "business_model": "A subscription bundle replaced separately sold plugins. Monthly and annual subscriptions were introduced despite initial resistance to losing one-time purchases.",
+    "pricing_at_source_date": "No exact prices or average contract values reported.",
+    "acquisition": [
+      {
+        "channel": "Free-feature adoption and customer feedback",
+        "status": "used",
+        "tactic": "An initial free reminder plugin generated users and feature requests; these informed later paid plugins and the subscription bundle.",
+        "section_index": 1
+      },
+      {
+        "channel": "Organic content and website improvement",
+        "status": "used",
+        "tactic": "Expanded blog content and redesigned the site, with increasing traffic reported but no attributable sales or conversion figures.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No specific campaign, spend or return established.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Professionals using the service",
+        "value": 100000,
+        "unit": "users",
+        "period": "At April 2022 source date",
+        "section_index": 3,
+        "support": "over 100,000 professionals using our services",
+        "qualifier": "Greater than 100,000; paid/free and active-user definitions not supplied"
+      }
+    ],
+    "build": {
+      "summary": "A technical founder first built individual Apple Mail plugins from his own needs and user requests. Cofounder business support helped turn the hobby into a company, hire design help and combine features into a subscription extension. The company later adopted permanent remote work; application frameworks are absent.",
+      "section_index": 2
+    },
+    "advantages": [
+      "An existing plugin audience and ongoing conversations with users reduced uncertainty about desired features. Complementary founders combined product and business work."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: extending an established client can meet a specific workflow gap, but platform compatibility and ongoing maintenance remain core delivery requirements.",
+      "The historical transition to subscriptions illustrates pricing resistance, not automatic recurring-revenue success. The founder’s general advice to seek payment before building is not evidence of measured pre-sales in this case."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, CAC, LTV, churn, startup cost or paid-ad outcome.",
+      "Earlier Shimo VPN donations and institutional demand belong to a separate product."
+    ],
+    "tools": [
+      {
+        "name": "Microsoft Teams",
+        "role": "communication",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Microsoft Teams"
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Confluence"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Jira"
+      },
+      {
+        "name": "Bitbucket",
+        "role": "development",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Bitbucket"
+      },
+      {
+        "name": "Recurly",
+        "role": "subscription billing",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Recurly"
+      },
+      {
+        "name": "SEMrush",
+        "role": "SEO",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "SEMrush"
+      },
+      {
+        "name": "Google Optimise",
+        "role": "site experimentation",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Google Optimise"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Pages",
+        "role": "documents",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Pages"
+      },
+      {
+        "name": "Keynote",
+        "role": "presentations",
+        "status": "used",
+        "context": "Explicitly used operational or marketing tool.",
+        "section_index": 5,
+        "support": "Keynote"
+      }
+    ],
+    "stack_note": "Apple Mail, Gmail and Outlook are supported platforms; no core application architecture supplied."
+  }
+]

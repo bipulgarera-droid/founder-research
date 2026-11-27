@@ -1,0 +1,282 @@
+{
+  "id": "story-i-built-a-timer-app-that-generates-66k-year-in-profit",
+  "business_name": "Session",
+  "business_domain": "stayinsession.com",
+  "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit",
+  "content_sha256": "14297776193e3814d4a78f814d2b85ed0254921054099bc7d611ba46defdad8b",
+  "source_published_at": "2021-08-14T00:00:00+00:00",
+  "source_word_count": 2334,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:54:28.149498+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 822,
+      "support_sha256": "fb18b6d67d4477231852d68adf3aea73ba7015347d4a3fa78b9cfb913585c75b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit",
+    "content_sha256": "14297776193e3814d4a78f814d2b85ed0254921054099bc7d611ba46defdad8b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Swift",
+        "role": "Native application language.",
+        "status": "used",
+        "context": "Native application language.",
+        "evidence": {
+          "section": "Take us through the process of building the app.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#take-us-through-the-process-of-building-the-app",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 211,
+            "char_end": 216,
+            "support_sha256": "ae8ed2743925477eafad0dfdb0d0832702634da4dc6ec1aefa4f3a61953e93f0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "Server hosting.",
+        "status": "used",
+        "context": "Server hosting.",
+        "evidence": {
+          "section": "Take us through the process of building the app.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#take-us-through-the-process-of-building-the-app",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 327,
+            "char_end": 340,
+            "support_sha256": "c3ecc6773b5c335703b0bc5c0a5bfbde165a852c72640c9825ec1f19a59448d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon SES",
+        "role": "Email/newsletter delivery.",
+        "status": "used",
+        "context": "Email/newsletter delivery.",
+        "evidence": {
+          "section": "Take us through the process of building the app.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#take-us-through-the-process-of-building-the-app",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 373,
+            "char_end": 383,
+            "support_sha256": "15de49697dd37a15b20a92bb498b634fe8da5255d02046c5c7850651bf7b719f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "Database.",
+        "status": "used",
+        "context": "Database.",
+        "evidence": {
+          "section": "Take us through the process of building the app.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#take-us-through-the-process-of-building-the-app",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 422,
+            "char_end": 430,
+            "support_sha256": "44368adad746bc27c3f1133f81ad8938a444ddb3789a3f15bce4544bc1459801"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Setapp",
+        "role": "Distribution partner.",
+        "status": "used",
+        "context": "Distribution partner.",
+        "evidence": {
+          "section": "Since launch, what has worked to grow the app?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#since-launch-what-has-worked-to-grow-the-app",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 298,
+            "char_end": 304,
+            "support_sha256": "bc031f81734b4d0224e67e40c52fa3c792c4139eea23efa316c79e5ee9af9c97"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Native focus timer and distraction-blocking app with cross-device sync and reflective work tracking.",
+  "customer": "Creative professionals, students and teachers.",
+  "problem": "Distracting websites/apps and poor awareness of focused work time.",
+  "business_model": "Freemium subscription plus Setapp distribution revenue.",
+  "pricing_at_source_date": "$5/month or $40/year after testing earlier prices; business tier considered.",
+  "build": {
+    "summary": "Solo developer spent nine months around twenty hours/week learning Swift, native platforms, server deployment and offline sync; Twitter beta feedback guided iteration.",
+    "section": "Take us through the process of building the app.",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#take-us-through-the-process-of-building-the-app",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1952,
+      "support_sha256": "8fcf6c2b09b743befc5ac4c75b68d245b78e6626370447bf0b24fd4a057721a5"
+    }
+  },
+  "advantages": [
+    "Design/web-development experience, low living costs and over a year of financial runway.",
+    "Setapp invitation and unexpected Mac App Store editorial placement."
+  ],
+  "replication_notes": [
+    "Distribution partnerships can reduce direct marketing work but are not assured for a new app.",
+    "Assess churn and founder labor before treating the headline as take-home profit."
+  ],
+  "evidence_gaps": [
+    "Opening $5.8k monthly and later $5.5k differ; appended $100k ARR relates to 2022.",
+    "Profit explicitly assumes unpaid founder labor; platform fees/taxes not reconciled.",
+    "20% monthly churn undermines a simple passive-income reading."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Twitter and Product Hunt",
+      "status": "used",
+      "tactic": "Beta audience and launch produced first subscriber.",
+      "section": "Describe the process of launching your app.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#describe-the-process-of-launching-your-app",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1724,
+        "support_sha256": "2f65ca8002a903ce5dd31f6f0a589eca0581d0080dec7ac6daa9db0e90745b31"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Setapp distribution",
+      "status": "used",
+      "tactic": "Partnership invitation after launch; around half revenue later.",
+      "section": "Since launch, what has worked to grow the app?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#since-launch-what-has-worked-to-grow-the-app",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2128,
+        "support_sha256": "70aa09ba2bdd437b4fdc62e8646d8965c3f197ae7d611f5e660eb8225fa0c8d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "App Store featuring and optimization",
+      "status": "used",
+      "tactic": "Unplanned editorial feature preceded subscriber increase; keyword/localization work considered.",
+      "section": "Since launch, what has worked to grow the app?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#since-launch-what-has-worked-to-grow-the-app",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2128,
+        "support_sha256": "70aa09ba2bdd437b4fdc62e8646d8965c3f197ae7d611f5e660eb8225fa0c8d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Onboarding and retention",
+      "status": "used",
+      "tactic": "Focused on cohort improvements because churn was high.",
+      "section": "Since launch, what has worked to grow the app?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#since-launch-what-has-worked-to-grow-the-app",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2128,
+        "support_sha256": "70aa09ba2bdd437b4fdc62e8646d8965c3f197ae7d611f5e660eb8225fa0c8d0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 5800,
+      "unit": "money",
+      "period": "May 2021 as stated in opening",
+      "currency": "unspecified_dollar",
+      "as_of": "May 2021",
+      "qualifier": "Approximate; later passage reports $5.5k",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 501,
+        "char_end": 527,
+        "support_sha256": "e0ce14859cd905f60dae7e5ab0fba84e340bd261f6f1c1634bf830fb1c38e291"
+      },
+      "source_published_at": "2021-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "ARR update",
+      "value": 100000,
+      "unit": "money",
+      "period": "2022 appended update",
+      "currency": "unspecified_dollar",
+      "as_of": "2022",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 791,
+        "char_end": 822,
+        "support_sha256": "70c794ec15a89fbd4203f934206ea831273370fd5395cf865640da271845fdc8"
+      },
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly churn",
+      "value": 20,
+      "unit": "percent",
+      "period": "at original interview",
+      "qualifier": "Approximate; cohort not defined",
+      "section": "Since launch, what has worked to grow the app?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#since-launch-what-has-worked-to-grow-the-app",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1354,
+        "char_end": 1385,
+        "support_sha256": "ae8c932c0f9f28a1eef759776fb92010fcf4d2795726490b78c67ffc4b6830b9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Install-to-paid conversion",
+      "value": 2,
+      "unit": "percent",
+      "period": "at original interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-timer-app-that-generates-66k-year-in-profit#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 385,
+        "char_end": 428,
+        "support_sha256": "7a124d4ecde41781cd540b04e0840f10b79d1a2ea0df1f7c78708d16752f1f4b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-08-14T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

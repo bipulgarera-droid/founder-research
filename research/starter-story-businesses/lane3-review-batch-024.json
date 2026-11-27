@@ -1,0 +1,674 @@
+[
+  {
+    "slug": "how-we-launched-a-new-app-to-connect-with-potential-customers",
+    "business_type": "services",
+    "description_section": 1,
+    "description": "Carolina Exteriors is a residential exterior-replacement contractor using digital measurement and video consultation to sell and deliver projects.",
+    "customer": "Homeowners around Raleigh, North Carolina, plus selected referred commercial and multifamily clients.",
+    "problem": "Homeowners need siding, roofing, doors and windows assessed, quoted and installed; remote consultation reduces in-person design friction.",
+    "business_model": "Contracted building work; the digital experience supports services rather than being a separately sold SaaS.",
+    "pricing_at_source_date": "Project prices undisclosed. Customer financing through GreenSky supported larger commitments; price increases planned for 2021.",
+    "acquisition": [
+      {
+        "channel": "Referrals/repeat customers",
+        "tactic": "Past-customer email, text and newsletters generated referrals, testimonials and repeat projects.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Reviews",
+        "tactic": "Rate 2 Donate linked reviews to charitable donations and generated fifteen reviews in its first month.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Digital consultation",
+        "tactic": "Homeowner photo capture and remote collaborative design supported lead handling; no measured conversion lift.",
+        "section_index": 2,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual sales",
+        "value": 4000000,
+        "unit": "dollars/year",
+        "currency": "unspecified_dollar",
+        "section_index": 1,
+        "support": "generating +$4mm in annual sales",
+        "period": "Annual run rate at February 2021 interview",
+        "qualifier": "Lower-bound claim; contractor revenue, not app revenue"
+      },
+      {
+        "metric": "Repeat/referral customer share",
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 1,
+        "support": "Over 50% of our customers are repeat and referral customers",
+        "period": "At source date",
+        "qualifier": "More than 50%; combines repeat and referred customers, not retention rate"
+      },
+      {
+        "metric": "Initial startup budget",
+        "value": 3500,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 3,
+        "support": "initial start-up budget of $3,500",
+        "period": "Over ten years before interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "New online reviews",
+        "value": 15,
+        "unit": "reviews",
+        "currency": null,
+        "section_index": 2,
+        "support": "first month (December 2020) saw 15 new online customer reviews",
+        "period": "December 2020 program launch",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Existing contractor combined the third-party Hover app, customer photos and video calls into a digital sales experience. No bespoke app implementation, software development cost or standalone product launch is established.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing local customer base, trade-partner relationships and debt-free operating history.",
+      "An established team could convert digital measurements into actual construction work."
+    ],
+    "replication_notes": [
+      "Useful workflow-adoption case, not evidence for starting a measurement SaaS.",
+      "Profit remained positive despite missing 2020 sales goals and supply delays; doubling net profit was only a 2021 target."
+    ],
+    "evidence_gaps": [
+      "No exact profit, CAC, paid-media performance, repeat-customer cohort or quantified consultation efficiency gain.",
+      "No implementation cost or verification of the claimed measurement accuracy."
+    ],
+    "tools": [
+      {
+        "name": "Hover",
+        "role": "Measurement/design",
+        "context": "Third-party app used for photo-based renderings and measurements.",
+        "section_index": 2,
+        "support": "Hover app",
+        "status": "used"
+      },
+      {
+        "name": "GreenSky",
+        "role": "Customer financing",
+        "context": "Financing partner offers project payment options.",
+        "section_index": 3,
+        "support": "GreenSky",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "on-building-a-subscription-analytics-platform-with-over-a-thousand-subscribed-businesses",
+    "business_type": "software_product",
+    "description": "ChartMogul provides subscription analytics and a developing subscription-data platform for recurring-revenue businesses.",
+    "customer": "Subscription businesses, including SaaS companies deciding whether to build analytics internally.",
+    "problem": "Billing data needs dedicated analysis to measure and manage recurring revenue without maintaining internal analytics infrastructure.",
+    "business_model": "Freemium subscription analytics SaaS, with free access below a customer-revenue threshold.",
+    "pricing_at_source_date": "Free for businesses below $10,000 MRR; paid plan prices are not disclosed.",
+    "acquisition": [
+      {
+        "channel": "Investor network",
+        "tactic": "Point Nine introduced portfolio companies as early beta testers.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Product Hunt",
+        "tactic": "December 2014 launch attracted customers; some reportedly remained through the 2021 interview. Charging began January 2015.",
+        "section_index": 2,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Businesses using product",
+        "value": 1000,
+        "unit": "businesses",
+        "currency": null,
+        "section_index": 0,
+        "support": "used by over a thousand subscription businesses",
+        "period": "At August 2021 interview",
+        "qualifier": "Lower bound; not explicitly all paying"
+      },
+      {
+        "metric": "Seed funding",
+        "value": 600000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "first seed round of funding ($600K)",
+        "period": "December 2014",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Total funding",
+        "value": 3700000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "for a total of $3.7M",
+        "period": "Cumulative through last 2017 round",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Team size",
+        "value": 50,
+        "unit": "people",
+        "currency": null,
+        "section_index": 3,
+        "support": "around 50 people today",
+        "period": "At source date",
+        "qualifier": "Approximate; larger future hiring counts are projections"
+      }
+    ],
+    "build": {
+      "summary": "Founder self-financed initial months, coded part of the app and hired Upwork engineers. Subsequent years involved team and product development, with a multiyear data-platform roadmap still unfinished at interview.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder had early Zendesk sales/expansion experience and direct familiarity with SaaS metrics.",
+      "Investor introductions and an expanding subscription market helped early access and timing."
+    ],
+    "replication_notes": [
+      "This trajectory used external funding and a substantial remote team; break-even at interview is not high profit.",
+      "Internal build-versus-buy is the central sales challenge. Pursuing non-core verticals and hiring mistakes diluted focus.",
+      "Several original customers remaining does not establish a retention rate for the full customer base."
+    ],
+    "evidence_gaps": [
+      "No own revenue, paid pricing, CAC, marketing mix, churn or margin disclosed.",
+      "Source labels category leadership and unlimited runway as founder interpretations; neither independently verified."
+    ],
+    "tools": [
+      {
+        "name": "Upwork",
+        "role": "Hiring",
+        "context": "Initial engineering contractors.",
+        "section_index": 2,
+        "support": "UpWork",
+        "status": "used"
+      },
+      {
+        "name": "Whereby",
+        "role": "Video calls",
+        "context": "Founder meetings.",
+        "section_index": 5,
+        "support": "Whereby",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Knowledge",
+        "context": "Internal knowledge storage.",
+        "section_index": 5,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Humaans",
+        "role": "HR",
+        "context": "People operations.",
+        "section_index": 5,
+        "support": "Humaans",
+        "status": "used"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Documents and apps.",
+        "section_index": 5,
+        "support": "Google Docs/Apps",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Team chat.",
+        "section_index": 5,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "ChartMogul",
+        "role": "Analytics",
+        "context": "Uses its own product.",
+        "section_index": 5,
+        "support": "ChartMogul",
+        "status": "used"
+      },
+      {
+        "name": "Zendesk Support",
+        "role": "Support",
+        "context": "Sales/success team tooling.",
+        "section_index": 5,
+        "support": "Zendesk Support",
+        "status": "used"
+      },
+      {
+        "name": "Zendesk Sell",
+        "role": "Sales",
+        "context": "Sales/success team tooling.",
+        "section_index": 5,
+        "support": "Zendesk Sell",
+        "status": "used"
+      },
+      {
+        "name": "Custify",
+        "role": "Customer success",
+        "context": "Success team tooling.",
+        "section_index": 5,
+        "support": "Custify",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "on-developing-a-bible-note-taking-app-with-over-10k-users",
+    "business_type": "software_product",
+    "description": "Church Notes is a Bible note-taking app with verse insertion, reading and devotional templates on mobile and web.",
+    "customer": "Churchgoers taking sermon notes and pastors who can introduce congregations to the product.",
+    "problem": "Manual scripture lookup and distracting note-taking workflows make sermon notes difficult to capture and revisit.",
+    "business_model": "Free application with a recently introduced premium offering for additional Bible translations.",
+    "pricing_at_source_date": "Premium launched in February 2022; price and billing cadence not stated. A free component is intended to remain.",
+    "acquisition": [
+      {
+        "channel": "Communities",
+        "tactic": "Christian Facebook-group launch received strong engagement and downloads; word of mouth and groups remained important.",
+        "section_index": 1,
+        "status": "used"
+      },
+      {
+        "channel": "LinkedIn outreach",
+        "tactic": "Connected with pastors worldwide through posts, groups and comments.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "SEO",
+        "tactic": "FAQs, content and product pages attracted search users; no spend or conversion metrics.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "User count",
+        "value": 10000,
+        "unit": "users",
+        "currency": null,
+        "section_index": 0,
+        "support": "over 10,000 users",
+        "period": "February 2022",
+        "qualifier": "Lower bound; not paid subscribers or active-user cohort"
+      },
+      {
+        "metric": "Average engagement time",
+        "value": 75,
+        "unit": "minutes",
+        "currency": null,
+        "section_index": 0,
+        "support": "average engagement time of 1 hour 15 minutes",
+        "period": "February 2022",
+        "qualifier": "Founder-reported duration with no session/window or methodology definition"
+      },
+      {
+        "metric": "Initial launch development period",
+        "value": 7,
+        "unit": "months",
+        "currency": null,
+        "section_index": 0,
+        "support": "seven months later from a beginner coder to launching a product",
+        "period": "March–October 2020",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Designer learned Swift during lockdown, spent weeks mapping UI in Adobe XD and about four months coding before friend/family beta tests. Initial iOS release was followed by learning Flutter/Dart for the cross-platform product.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder personally understood church note-taking needs and already had graphic/web design skills.",
+      "A specific community and pastor relationships offered concentrated organic distribution."
+    ],
+    "replication_notes": [
+      "This was an early monetization case, explicitly not yet profitable; free adoption should not be treated as proven subscription demand.",
+      "Learning and design time was a large unpaid founder investment. Growth goals and future product expansion were plans."
+    ],
+    "evidence_gaps": [
+      "No revenue, paid subscriber count, conversion, premium price, churn or acquisition cost.",
+      "Paid advertising is not discussed; engagement duration cannot establish retention or financial success."
+    ],
+    "tools": [
+      {
+        "name": "Swift",
+        "role": "Development",
+        "context": "Initial iOS app language.",
+        "section_index": 2,
+        "support": "initial app in Swift",
+        "status": "former"
+      },
+      {
+        "name": "Flutter/Dart",
+        "role": "Development",
+        "context": "Rebuilt cross-platform application.",
+        "section_index": 2,
+        "support": "Flutter & Dart",
+        "status": "used"
+      },
+      {
+        "name": "Adobe XD",
+        "role": "Design",
+        "context": "UI and experience prototypes.",
+        "section_index": 2,
+        "support": "Adobe XD",
+        "status": "used"
+      },
+      {
+        "name": "Xcode",
+        "role": "Development",
+        "context": "Initial iOS learning/build environment.",
+        "section_index": 1,
+        "support": "XCode",
+        "status": "former"
+      },
+      {
+        "name": "Visual Studio Code",
+        "role": "Development",
+        "context": "Engineering editor.",
+        "section_index": 7,
+        "support": "Visual Studio Code",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Engineering collaboration.",
+        "section_index": 7,
+        "support": "GitHub",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Team chat.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Trello",
+        "role": "Project management",
+        "context": "Task management.",
+        "section_index": 7,
+        "support": "Trello",
+        "status": "used"
+      },
+      {
+        "name": "Semrush",
+        "role": "Marketing",
+        "context": "Organic search tooling.",
+        "section_index": 7,
+        "support": "Semrush",
+        "status": "used"
+      },
+      {
+        "name": "Later",
+        "role": "Marketing",
+        "context": "Organic marketing tooling.",
+        "section_index": 7,
+        "support": "later",
+        "status": "used"
+      },
+      {
+        "name": "Freshchat",
+        "role": "Support",
+        "context": "Customer success messaging.",
+        "section_index": 7,
+        "support": "Fresh Chat",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "citizenshipper",
+    "business_type": "marketplace",
+    "description": "CitizenShipper connects pet owners with screened transport professionals for long-distance pet shipping.",
+    "customer": "Pet owners, including people obtaining animals from another state, and independent transport drivers.",
+    "problem": "Owners need trusted transport and drivers need enough suitable shipping demand to earn income.",
+    "business_model": "Two-sided marketplace: historical driver subscriptions evolved into a hybrid with demand-side transaction fees. It is not ordinary single-sided SaaS.",
+    "pricing_at_source_date": "Early 2009 driver subscription was $25 per quarter. Present fee schedule is not disclosed.",
+    "acquisition": [
+      {
+        "channel": "Classifieds",
+        "tactic": "Craigslist recruited several hundred drivers while access was free.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "PR",
+        "tactic": "Paid a PR freelancer; coverage unexpectedly introduced an angel investor.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Paid marketing",
+        "tactic": "Early funding supported PPC; later paid marketing remained in the mix without disclosed spend or CAC.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "SEO/affiliates/email/SMS",
+        "tactic": "Multiple growth channels, ongoing testing and partnerships are reported without channel-level results.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Unspecified channel",
+        "tactic": "Invested for three to four years in an unnamed channel with terrible reported ROI; no platform identified.",
+        "section_index": 6,
+        "status": "used_unprofitable"
+      },
+      {
+        "channel": "Partnerships",
+        "tactic": "Marketplace-founder community conversations led to partnerships.",
+        "section_index": 8,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual marketplace net revenue milestone",
+        "value": 1000000,
+        "unit": "dollars/year",
+        "currency": "unspecified_dollar",
+        "section_index": 3,
+        "support": "We crossed the $1M per year net revenue milestone in 2019",
+        "period": "2019",
+        "qualifier": "Marketplace net revenue, not net profit or total shipment value"
+      },
+      {
+        "metric": "Driver earnings",
+        "value": 5000000,
+        "unit": "dollars/year",
+        "currency": "unspecified_dollar",
+        "section_index": 3,
+        "support": "drivers made about $5M that year",
+        "period": "2019",
+        "qualifier": "Approximate supplier earnings, not CitizenShipper revenue"
+      },
+      {
+        "metric": "Early angel investment",
+        "value": 60000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "first round of angel investment of just $60k",
+        "period": "Early company period",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Full-time team",
+        "value": 30,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "about 30 full time team members right now",
+        "period": "December 2023",
+        "qualifier": "Approximate"
+      }
+    ],
+    "build": {
+      "summary": "Nontechnical founder financed an outsourced 2008 MVP on a credit card, hired via Guru and tested a real shipment with a friend. Angel money funded development, legal work and PPC. A premature monetization switch caused severe weakness in 2015; hybrid fees and a 2016 pet niche helped recovery.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Years of marketplace operations, safety features, support and data analysis created accumulated capabilities.",
+      "Niche focus coordinated product and marketing; lockdown pet demand produced unusual tailwinds."
+    ],
+    "replication_notes": [
+      "Took roughly a decade to reach the stated annual revenue milestone and nearly closed; founder temporarily worked elsewhere when salary was unaffordable.",
+      "Both driver liquidity and owner trust must work. Animal transport adds operational and safety requirements beyond website code."
+    ],
+    "evidence_gaps": [
+      "No current revenue, take rate, profit margin, CAC/LTV or retention cohorts.",
+      "The failed channel is unnamed; cannot label any particular ad platform unsuccessful. Market-leadership and safety claims are not independently verified."
+    ],
+    "tools": [
+      {
+        "name": "Guru",
+        "role": "Hiring",
+        "context": "Initial freelance developer.",
+        "section_index": 2,
+        "support": "guru.com",
+        "status": "former"
+      },
+      {
+        "name": "Zendesk",
+        "role": "Support",
+        "context": "Customer support.",
+        "section_index": 7,
+        "support": "Zendesk",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Team chat.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Zoom",
+        "role": "Communication",
+        "context": "Meetings.",
+        "section_index": 7,
+        "support": "Zoom",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "Project management",
+        "context": "Engineering planning.",
+        "section_index": 7,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Analytics",
+        "context": "Data dashboards.",
+        "section_index": 7,
+        "support": "Mixpanel",
+        "status": "used"
+      },
+      {
+        "name": "Power BI",
+        "role": "Analytics",
+        "context": "Data analysis.",
+        "section_index": 7,
+        "support": "Power Bi",
+        "status": "used"
+      },
+      {
+        "name": "Checkr",
+        "role": "Safety",
+        "context": "Background checks.",
+        "section_index": 7,
+        "support": "Checkr",
+        "status": "used"
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email",
+        "context": "Email delivery.",
+        "section_index": 7,
+        "support": "Sendgrid",
+        "status": "used"
+      },
+      {
+        "name": "Twilio",
+        "role": "SMS",
+        "context": "SMS messaging.",
+        "section_index": 7,
+        "support": "Twilio",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "Automation",
+        "context": "Team subscription; specific workflow unstated.",
+        "section_index": 7,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Airtable",
+        "role": "Operations",
+        "context": "Team subscription; specific workflow unstated.",
+        "section_index": 7,
+        "support": "Airtable",
+        "status": "used"
+      },
+      {
+        "name": "Retention Engine",
+        "role": "Retention",
+        "context": "Tool named without measured outcome.",
+        "section_index": 7,
+        "support": "Retention Engine",
+        "status": "used"
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Team tool.",
+        "section_index": 7,
+        "support": "Figma",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "Video",
+        "context": "Team tool.",
+        "section_index": 7,
+        "support": "Loom",
+        "status": "used"
+      },
+      {
+        "name": "Upwork",
+        "role": "Hiring",
+        "context": "Recruitment.",
+        "section_index": 7,
+        "support": "Upwork",
+        "status": "used"
+      }
+    ]
+  }
+]

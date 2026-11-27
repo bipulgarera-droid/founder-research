@@ -1,0 +1,329 @@
+[
+  {
+    "slug": "mtechzilla",
+    "business_type": "services",
+    "description": "MTechZilla is a remote agency designing and building custom websites and mobile applications for clients.",
+    "customer": "Businesses and individuals outsourcing application development, particularly in Europe and the US.",
+    "problem": "Clients need technical delivery tailored to their requirements without building their own development team.",
+    "business_model": "Custom development services; no owned subscription product established.",
+    "pricing_at_source_date": "Early discounts and incentives offered; rates and contract structure undisclosed.",
+    "acquisition": [
+      {
+        "channel": "Technical content",
+        "tactic": "Founder articles on dev.to and freeCodeCamp attracted an initial client; later own blog and case studies supported search visibility.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Existing clients/referrals",
+        "tactic": "Moved earlier contract clients into the agency; most later leads came from word of mouth.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Explicitly relies on organic content and referrals instead of paid ads.",
+        "section_index": 4,
+        "status": "not_used"
+      },
+      {
+        "channel": "Customer feedback",
+        "tactic": "Monthly forms and adaptable delivery workflows supported long-term client relationships.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported annual growth",
+        "value": 200,
+        "unit": "percent/year",
+        "currency": null,
+        "section_index": 0,
+        "support": "year-on-year growth has been substantial, averaging 200%",
+        "period": "First two years to April 2023",
+        "qualifier": "Growth measure and base unspecified; not assumed revenue growth"
+      },
+      {
+        "metric": "Team size",
+        "value": 15,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "team of one to 15 people in just two years",
+        "period": "At source date",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Clients served",
+        "value": 5,
+        "unit": "clients",
+        "currency": null,
+        "section_index": 0,
+        "support": "grown to serve more than five clients",
+        "period": "First two years",
+        "qualifier": "More than five; active/customer revenue concentration unknown"
+      }
+    ],
+    "build": {
+      "summary": "Founder tested demand through contract work before creating an agency. Built company site in Next.js on Vercel and added Ghost blog. Delivery evolved from Kanban toward a mixed Kanban/sprint workflow; remote hiring replaced unsuccessful local recruiting.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder programming experience, existing client work and technical writing ability.",
+      "Remote team broadened hiring access and repeat clients supported continuity."
+    ],
+    "replication_notes": [
+      "Service headcount and client software users are not SaaS subscribers.",
+      "Early content reached prospective clients, but several months were needed to expand beyond initial relationships.",
+      "Hiring advertisements mention technologies not otherwise confirmed in delivered projects; exclude those from actual stack claims."
+    ],
+    "evidence_gaps": [
+      "No revenue amount, profit, hourly/project price, CAC or quantitative retention.",
+      "Claimed growth lacks a denominator and financial reconciliation."
+    ],
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "Agency website",
+        "context": "Initial company site.",
+        "section_index": 2,
+        "support": "Next.js",
+        "status": "used"
+      },
+      {
+        "name": "Vercel",
+        "role": "Website hosting",
+        "context": "Company website hosting.",
+        "section_index": 2,
+        "support": "Vercel",
+        "status": "used"
+      },
+      {
+        "name": "Ghost",
+        "role": "Content",
+        "context": "Company blog.",
+        "section_index": 2,
+        "support": "Ghost",
+        "status": "used"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Email, storage and communication.",
+        "section_index": 7,
+        "support": "Google Workspace",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Code management.",
+        "section_index": 7,
+        "support": "Github",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "Project management",
+        "context": "Development tasks.",
+        "section_index": 7,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "Confluence",
+        "role": "Documentation",
+        "context": "Requirements and shared knowledge.",
+        "section_index": 7,
+        "support": "Confluence",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "saas-group",
+    "business_type": "other",
+    "description": "saas.group acquires and operates existing SaaS businesses rather than launching one new software product.",
+    "customer": "Business sellers are acquisition counterparties; underlying portfolio companies serve their own distinct end customers.",
+    "problem": "Profitable smaller SaaS businesses may be too small for large investors and too expensive for individual buyers.",
+    "business_model": "Acquisition holding company: purchases software companies, improves operations and reinvests operating profits.",
+    "pricing_at_source_date": "No customer subscription schedule applies to the group. Typical target revenue and acquisition multiples describe purchase criteria, not software pricing.",
+    "acquisition": [
+      {
+        "channel": "Deal sourcing",
+        "tactic": "Founder network, brokers, marketplaces and direct seller outreach generated acquisition opportunities.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Referrals/content",
+        "tactic": "Former sellers referred other founders; podcast, events and conference appearances later increased visibility.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Portfolio optimization",
+        "tactic": "Experiments with pricing, onboarding and customer success differ by acquired company; no universal end-customer channel disclosed.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial DeployBot acquisition cost",
+        "value": 1000000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "bought it for about $1 million",
+        "period": "First acquisition; date unstated",
+        "qualifier": "Approximate purchase price funded by prior exit proceeds, not development expense"
+      },
+      {
+        "metric": "DeployBot initial monthly revenue",
+        "value": 50000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "DeployBot was bringing in about $50,000 in monthly revenue",
+        "period": "At acquisition",
+        "qualifier": "Single acquired company, not group revenue"
+      },
+      {
+        "metric": "DeployBot reported initial margin",
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 2,
+        "support": "leaving me with a 50% profit margin",
+        "period": "At acquisition",
+        "qualifier": "Founder calculation after development/hosting; financing, overhead and tax treatment unspecified"
+      },
+      {
+        "metric": "Acquisitions completed",
+        "value": 20,
+        "unit": "businesses",
+        "currency": null,
+        "section_index": 4,
+        "support": "We've now done this about 20 times.",
+        "period": "February 2025",
+        "qualifier": "Approximate"
+      }
+    ],
+    "build": {
+      "summary": "Built the operating group through acquiring DeployBot, then additional businesses and shared expertise. No original single-product MVP. Friends/family funding and trusted former colleagues supplied capital and leadership; integration of varied technologies and cultures was difficult.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder prior Sedo exit capital, internet-business experience and trusted cofounder/investor network.",
+      "Existing acquired products provided customers and revenue immediately."
+    ],
+    "replication_notes": [
+      "Buying cash flow requires acquisition capital and diligence; it is not zero-budget product validation.",
+      "Sniply underperformed and was resold, showing not every acquisition improved under the group.",
+      "The Rule of 40 balance is a management goal, not proven current group growth and margin."
+    ],
+    "evidence_gaps": [
+      "No group revenue, actual overall profit, leverage, deal returns or portfolio churn/CAC values.",
+      "No shared operating stack established; acquired product names are not tools used."
+    ],
+    "tools": []
+  },
+  {
+    "slug": "idigitize",
+    "business_type": "services",
+    "description": "iDigitize delivers low-code automation, analytics and Microsoft-product training to organizations.",
+    "customer": "Organizations seeking process improvement, dashboards and training, including multinational clients and universities.",
+    "problem": "Manual processes and fragmented data consume staff time; customers perceive digital transformation as costly.",
+    "business_model": "Consulting, implementation and training services; future HR software product was planned.",
+    "pricing_at_source_date": "No service rates or training prices disclosed.",
+    "acquisition": [
+      {
+        "channel": "Word of mouth",
+        "tactic": "Friends, former colleagues and client examples brought the initial and later clients.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "LinkedIn/events",
+        "tactic": "Free bite-size training, webinars, speeches and professional events led to inquiries and long-term contracts.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Paid social",
+        "tactic": "Tried Facebook, Instagram and Twitter ads but audience fit was poor; no return figures.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "YouTube",
+        "tactic": "Attracted free-learning seekers rather than service buyers.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Partnerships/follow-up",
+        "tactic": "Industry partnerships shared resources and exposure; periodic follow-up converted some initially unready prospects.",
+        "section_index": 6,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "First-client revenue relative to former salary",
+        "value": 3,
+        "unit": "times former salary",
+        "currency": null,
+        "section_index": 3,
+        "support": "revenue 3x of my current salary at that time",
+        "period": "First customer in June 2021",
+        "qualifier": "Revenue versus salary comparison with time periods unspecified; not profit or recurring monthly income"
+      }
+    ],
+    "build": {
+      "summary": "Founder combined Microsoft Power Platform skills and finance-process experience with a process-specialist relative. Obtained license in April 2021, built Wix site in May and resigned after first customer in June. Uses Power Platform both for client delivery and internal CRM.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing professional network and direct airline/healthcare operational experience.",
+      "Microsoft certification/partnership and university relationships supported credibility."
+    ],
+    "replication_notes": [
+      "Main revenues are training, process improvement and data strategy, not a SaaS subscription.",
+      "Audience-specific professional education worked better than broad social ads.",
+      "The planned Marketplace HR product and higher partner tier were future goals; platform statuses are historical."
+    ],
+    "evidence_gaps": [
+      "No absolute revenue, profit margin, CAC, ad spend, contract value or retention.",
+      "Broad claims of high ROI and low startup cost omit labor and full delivery expenses."
+    ],
+    "tools": [
+      {
+        "name": "Microsoft Power Platform",
+        "role": "Client automation/internal CRM",
+        "context": "Primary low-code delivery platform and internal lead database.",
+        "section_index": 7,
+        "support": "Microsoft Power Platform",
+        "status": "used"
+      },
+      {
+        "name": "Wix",
+        "role": "Website/marketing",
+        "context": "Website, SEO and email marketing.",
+        "section_index": 7,
+        "support": "Wix.com",
+        "status": "used"
+      },
+      {
+        "name": "Google Calendar",
+        "role": "Scheduling",
+        "context": "Founder work/personal scheduling.",
+        "section_index": 6,
+        "support": "Google Calendar",
+        "status": "used"
+      }
+    ]
+  }
+]

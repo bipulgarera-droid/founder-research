@@ -1,0 +1,245 @@
+{
+  "id": "story-how-we-are-building-the-next-generation-ai-meeting-assistant",
+  "business_name": "Laxis",
+  "business_domain": "laxis.com",
+  "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant",
+  "content_sha256": "0970c4183f4ee3697f5f878a8e5f1fc1e71f2554523ca14fde564dd7ccf0fe71",
+  "source_published_at": "2021-07-20T00:00:00+00:00",
+  "source_word_count": 1923,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:02:30.994946+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1506,
+      "support_sha256": "570f345f6bfd5c49dd541d279a0e31bee96998fbfed5f11d1ebb2e400b5a2d5b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant",
+    "content_sha256": "0970c4183f4ee3697f5f878a8e5f1fc1e71f2554523ca14fde564dd7ccf0fe71",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Cloud",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 28,
+            "support_sha256": "9d37a7d883ff573c1f755965f492d16a925921c2b6d155c699642eac33635ae5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "marketing website",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 505,
+            "char_end": 543,
+            "support_sha256": "cd2505765e7132bada27177cd3291e99142f13c17f5bbf61fbf96bfbb9fa328f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Meet",
+        "role": "product integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 671,
+            "char_end": 703,
+            "support_sha256": "38d5237fe679a4097aa78aa0c73d1f10dc764974835e1c90e73ac453a0745386"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "product integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 970,
+            "char_end": 991,
+            "support_sha256": "9e4b67c06f71e5217bbbe4255eeecb93f20a3c7d19fa3b15468a78758cde88ad"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Laxis is Eric Xiao’s AI meeting assistant for transcription, template-based memos and cross-meeting insights. The July 2021 account is an early post-launch snapshot, with initial paying customers but no revenue disclosure.",
+  "customer": "Meeting-heavy professionals such as researchers, analysts, salespeople, recruiters and product managers.",
+  "problem": "Taking and retrieving meeting notes distracts from conversation and makes key information difficult to reuse.",
+  "business_model": "Web meeting-assistance software with integrations; Google Meet extension offered unlimited free transcription, while some users paid for broader capabilities.",
+  "pricing_at_source_date": "Free Meet extension stated; paid plans and precise paid-feature boundaries absent.",
+  "acquisition": [
+    {
+      "channel": "Beta-user referrals",
+      "status": "used",
+      "tactic": "Referral program and word of mouth from early users drove initial adoption after a June 2021 launch.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1267,
+        "support_sha256": "72b80c0944ca5a7278dbcefa88df38d9723fa895689028c6b9858c64ddf72abe"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Platform integrations",
+      "status": "used",
+      "tactic": "Google Meet and Zoom users searching for complementary tools provided demand.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 667,
+        "support_sha256": "0a8cdee8c17f02f460077c6b81b5a9d0451ecf0f0f935d4f706ad3a93e96b5b4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social and content",
+      "status": "used",
+      "tactic": "Facebook/LinkedIn updates, blogs and videos supported awareness and SEO.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 667,
+        "support_sha256": "0a8cdee8c17f02f460077c6b81b5a9d0451ecf0f0f935d4f706ad3a93e96b5b4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "planned",
+      "tactic": "Considered to accelerate growth; no completed paid campaign evidence.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 667,
+        "support_sha256": "0a8cdee8c17f02f460077c6b81b5a9d0451ecf0f0f935d4f706ad3a93e96b5b4"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cloud credits granted",
+      "value": 100000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Google startup program credits, not cash revenue",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 553,
+        "char_end": 574,
+        "support_sha256": "d1224cd9376b74d371da8ababfe7d91216d6e4f8af22eff5f86cc91470af3db1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-07-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Pre-funding loyal users",
+      "value": 50,
+      "unit": "users",
+      "currency": null,
+      "period": "after roughly one year of development",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 274,
+        "char_end": 299,
+        "support_sha256": "05aded1b346257de9915d44dfc41e68dfb152847cbd195519c5bb03503d5fb6c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-07-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported conversion rate",
+      "value": 5,
+      "unit": "percent",
+      "currency": null,
+      "period": "early post-launch snapshot; funnel definition unstated",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 103,
+        "char_end": 137,
+        "support_sha256": "4ff116c06ff8e3cda939a4d4398cc4a675b425be14a2833e4a4f83945d726542"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-07-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced engineer/investor spent months interviewing users, built initial prototypes himself, then hired design/engineering staff for eight months of iteration and integrations. He self-funded roughly a year before raising an unspecified angel round through prior VC contacts. Founder later believed a smaller release could have launched six months earlier.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/how-we-are-building-the-next-generation-ai-meeting-assistant#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 771,
+      "support_sha256": "5fb221c3717c420f0d64f45576c8d2a23b290341270d9eb2f9ddd3e67a5d4c6a"
+    }
+  },
+  "advantages": [
+    "Fifteen years in software, product leadership, consulting/VC experience, investor relationships and substantial cloud credits preceded launch."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: integration demand can help discovery, but free usage and short-lived launch rates require longer paid retention and cost validation. Credits can conceal the eventual cost of transcription infrastructure."
+  ],
+  "evidence_gaps": [
+    "Intro claims tenfold user growth in ten days while launch section says tripled; no baseline resolves this.",
+    "Profitability within a year is a forecast; no revenue, price, CAC, churn or transcription-cost data."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

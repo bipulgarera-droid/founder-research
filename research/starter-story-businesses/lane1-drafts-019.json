@@ -1,0 +1,409 @@
+[
+  {
+    "slug": "beppo",
+    "business_type": "software_product",
+    "description": "Beppo combines cash records, tax projections, invoices, budgeting and assisted tax filing for Filipino freelancers. An in-app community adds peer support; several payments and credit features were still a roadmap at publication.",
+    "customer": "Freelancers in the Philippines who need accessible financial administration and local tax support.",
+    "problem": "Independent workers face scattered financial records and difficulty managing taxes and accessing formal financial products. Founder interviews with freelancers challenged some early assumptions about their needs.",
+    "business_model": "Finance software with assisted services and financial partnerships. The pitch-deck passage lists subscriptions, transaction fees and partnerships as possible models rather than confirming the actual revenue mix.",
+    "pricing_at_source_date": "No actual plan prices, transaction charges or filing-service fees disclosed.",
+    "acquisition": [
+      {
+        "channel": "Community partnerships and launch event",
+        "status": "used",
+        "tactic": "Partnered with the Freelance Movement and TribeX convention, demonstrating the app and offering early access and raffle incentives.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid social and email",
+        "status": "used",
+        "tactic": "Targeted Facebook campaigns and email generated traffic and sales according to the founders. The subsequent positive-ROAS statement supplies neither a ratio nor a cost basis.",
+        "section_index": 4
+      },
+      {
+        "channel": "Referrals",
+        "status": "used",
+        "tactic": "Paid referral bonuses encouraged users to invite others; no conversion or payback figures supplied.",
+        "section_index": 3
+      },
+      {
+        "channel": "Content and direct customer feedback",
+        "status": "used",
+        "tactic": "Structured editorial production and personalized in-app support helped discovery and ongoing engagement, without measured retention cohorts.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported user-base growth",
+        "value": 15,
+        "unit": "percent",
+        "period": "Recent months before June 2023",
+        "section_index": 0,
+        "support": "user base grow by over 15%",
+        "qualifier": "Greater than 15%; described as month-on-month but exact window and base not supplied; not revenue growth"
+      }
+    ],
+    "build": {
+      "summary": "A technical cofounder and development/design team built a React Native mobile MVP, tested prototypes with freelancers, and used a MERN and AWS architecture. The text loosely calls all MERN components backend; it does not establish React as a backend framework. Financial-institution partnership is reported without naming the institution.",
+      "section_index": 2
+    },
+    "advantages": [
+      "CPA domain knowledge, a technical cofounder and access to freelancer communities supported product design and distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: copying the interface alone misses local tax expertise, assisted service delivery, customer support and financial partnerships.",
+      "Positive advertising revenue return is insufficient to establish profitable acquisition because gross margins, spend and customer lifetime value are withheld; the company explicitly remained unprofitable."
+    ],
+    "evidence_gaps": [
+      "No revenue amount, prices, funding amount, CAC, LTV, measured churn or ROAS value.",
+      "Roadmap payment and credit capabilities should not be counted as launched functionality."
+    ],
+    "tools": [
+      {
+        "name": "React Native",
+        "role": "frontend",
+        "status": "used",
+        "context": "Mobile MVP.",
+        "section_index": 2,
+        "support": "React Native for the front-end development"
+      },
+      {
+        "name": "MongoDB",
+        "role": "database",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "section_index": 2,
+        "support": "MERN (MongoDB, Express.js, React, and Node.js)"
+      },
+      {
+        "name": "Express.js",
+        "role": "backend",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "section_index": 2,
+        "support": "MERN (MongoDB, Express.js, React, and Node.js)"
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "section_index": 2,
+        "support": "MERN (MongoDB, Express.js, React, and Node.js)"
+      },
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "section_index": 2,
+        "support": "MERN (MongoDB, Express.js, React, and Node.js)"
+      },
+      {
+        "name": "AWS Data Store",
+        "role": "data storage",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "section_index": 2,
+        "support": "AWS Data Store"
+      },
+      {
+        "name": "Amazon S3",
+        "role": "file storage",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "section_index": 2,
+        "support": "Amazon S3"
+      },
+      {
+        "name": "Amazon EC2",
+        "role": "hosting",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "section_index": 2,
+        "support": "Amazon EC2"
+      },
+      {
+        "name": "AWS Lambda",
+        "role": "serverless computing",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "section_index": 2,
+        "support": "Amazon Lambda"
+      },
+      {
+        "name": "Taskade",
+        "role": "operations",
+        "status": "used",
+        "context": "Project management and collaboration.",
+        "section_index": 6,
+        "support": "Taskade"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "In-app user behavior.",
+        "section_index": 6,
+        "support": "Mixpanel"
+      },
+      {
+        "name": "Intercom",
+        "role": "customer support",
+        "status": "used",
+        "context": "In-app chat and feedback.",
+        "section_index": 6,
+        "support": "Intercom"
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Automated sequences and audience segments.",
+        "section_index": 6,
+        "support": "Active Campaign"
+      },
+      {
+        "name": "Jira",
+        "role": "development operations",
+        "status": "used",
+        "context": "Bugs, issues and project tracking.",
+        "section_index": 6,
+        "support": "Jira"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Customer and lead management.",
+        "section_index": 6,
+        "support": "Hubspot"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website traffic.",
+        "section_index": 6,
+        "support": "Google Analytics"
+      }
+    ]
+  },
+  {
+    "slug": "blend",
+    "business_type": "software_product",
+    "description": "Blend helps small e-commerce sellers create product photos and promotional designs from an uploaded image. It removes backgrounds, supplies backdrops, copy and templates, and also offers online catalogs.",
+    "customer": "Small online sellers, initially in India and Indonesia, later expanding across Southeast Asia and Latin America.",
+    "problem": "Sellers cannot readily afford professional photography or dedicated design teams and must meet marketplace requirements for usable product images.",
+    "business_model": "Initially free beta software, later reporting revenue without explaining the precise subscription, credit or purchase model. Venture funding followed self-financing.",
+    "pricing_at_source_date": "No paid plan prices or inference costs disclosed. Referral rewards were watermark-free exports rather than a cash commission.",
+    "acquisition": [
+      {
+        "channel": "Seller communities and word of mouth",
+        "status": "used",
+        "tactic": "Facebook and WhatsApp groups supplied beta users and feedback; users subsequently shared the app within their communities.",
+        "section_index": 2
+      },
+      {
+        "channel": "Influencer collaborations",
+        "status": "used",
+        "tactic": "Paid e-commerce, marketing and design influencers to demonstrate the app, with reported collaboration costs but no attributed sales or payback.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO, social and referrals",
+        "status": "used",
+        "tactic": "Multilingual seller-help content, Pinterest, Instagram and TikTok supported discovery; referred signups earned export rewards.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid performance campaigns",
+        "status": "used",
+        "tactic": "Ran Facebook, TikTok and Google campaigns. No spend totals, CAC or profitability results disclosed.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Influencer collaboration cost range",
+        "value": {
+          "min": 50,
+          "max": 500
+        },
+        "unit": "money",
+        "period": "Launch-stage campaigns",
+        "section_index": 3,
+        "support": "from 50 dollars to 500 dollars",
+        "currency": "unspecified_dollar",
+        "qualifier": "Per-collaboration range implied; no sales attribution"
+      },
+      {
+        "metric": "Claimed monthly growth",
+        "value": 30,
+        "unit": "percent",
+        "period": "At September 2023 source date",
+        "section_index": 5,
+        "support": "growing constantly at more than 30% monthly",
+        "qualifier": "Greater than 30%; unspecified underlying metric and measurement period"
+      }
+    ],
+    "build": {
+      "summary": "Three experienced founders built a simple Flutter mobile application in about a month, focusing first on background removal and white backgrounds. The account calls the initial cash cost zero, excluding founder effort. Free beta feedback preceded public launch; localization consumed meaningful time. No image-model provider or production backend is identified.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Complementary engineering, design and growth experience; access to seller communities; a narrow repeated workflow suited the first version."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a marketplace-specific photo requirement can provide a clearer starting scope than general design software.",
+      "Free-user growth and frequent use do not establish subscription retention. Test paid conversion, rendering costs and localized acquisition economics before scaling ads."
+    ],
+    "evidence_gaps": [
+      "No actual revenue amount, price, margin, paid-customer count, CAC, LTV or numeric retention.",
+      "App-ranking and broad business-failure claims lack supporting methodology; not treated as verified market evidence."
+    ],
+    "tools": [
+      {
+        "name": "Flutter",
+        "role": "mobile frontend",
+        "status": "used",
+        "context": "Initial app built by technical founder.",
+        "section_index": 2,
+        "support": "develop the app at zero cost with Flutter"
+      },
+      {
+        "name": "Google Docs",
+        "role": "operations",
+        "status": "used",
+        "context": "Routine business documents.",
+        "section_index": 7,
+        "support": "Google Docs"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "User analytics.",
+        "section_index": 7,
+        "support": "Mixpanel for analytics"
+      },
+      {
+        "name": "Customer.io",
+        "role": "retention marketing",
+        "status": "used",
+        "context": "Lifecycle retention workflow.",
+        "section_index": 7,
+        "support": "customer.io for retention"
+      },
+      {
+        "name": "GitHub",
+        "role": "development operations",
+        "status": "used",
+        "context": "Developer tooling.",
+        "section_index": 7,
+        "support": "GitHub"
+      }
+    ]
+  },
+  {
+    "slug": "booking-boss",
+    "business_type": "software_product",
+    "description": "Booking Boss centralizes reservations, ticketing, capacity and distribution for tour operators, attractions and activity providers. Its channel manager connects operators to online travel agents and reseller portals.",
+    "customer": "Tourism and activity businesses moving from manual records to coordinated online bookings.",
+    "problem": "Diaries and spreadsheets struggle to coordinate capacity, payments and availability across direct sales and distribution partners.",
+    "business_model": "Cloud reservation software sold to operators; the article does not specify subscription or transaction-fee terms. Bootstrapped first, it raised funds after finding customers and was later acquired by Helix Leisure.",
+    "pricing_at_source_date": "No prices, booking commissions, implementation fees or acquisition valuation disclosed.",
+    "acquisition": [
+      {
+        "channel": "Distribution integrations",
+        "status": "used",
+        "tactic": "Connections to travel-agent marketplaces improve customers’ sales distribution. The article does not demonstrate that these integrations were Booking Boss’s own acquisition channel.",
+        "section_index": 1
+      },
+      {
+        "channel": "Customer support and education",
+        "status": "used",
+        "tactic": "A Zendesk-powered knowledge base helps customers troubleshoot and configure the system independently.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid-ad acquisition campaign or outcome is established by this interview.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported team size",
+        "value": 20,
+        "unit": "people",
+        "period": "Growth stage described retrospectively in April 2022",
+        "section_index": 1,
+        "support": "over 20 staff",
+        "qualifier": "More than 20 staff; not a precisely dated current payroll count"
+      },
+      {
+        "metric": "Help-center content",
+        "value": 400,
+        "unit": "resources",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "close to 400 help articles, guides, and videos",
+        "qualifier": "Approximate help-resource count, not customer or revenue metric"
+      }
+    ],
+    "build": {
+      "summary": "The founder’s enterprise-software-engineer husband coded full time while she worked two jobs to finance additional developers. Repeated prototype walkthroughs refined usability. Tourism specialists joined the team to understand operator workflows. The source also discusses sister company Embed; its mobile-wallet and arcade hardware capabilities must remain separate from Booking Boss.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Tourism distribution experience, a technical cofounder and industry-informed staff supported a specialized operational product."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: competing requires dependable booking operations and distribution integrations, not merely an attractive reservation interface.",
+      "The founders’ work funded early development, so self-financing is not evidence that the build was inexpensive. Sector exposure to travel restrictions is an explicit operating risk."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, exact customer count, retention, CAC, LTV or successful paid-ad economics.",
+      "AWS is stated for the group’s SaaS solutions; Booking Boss-specific implementation details are not separately identified."
+    ],
+    "tools": [
+      {
+        "name": "Zendesk",
+        "role": "customer support",
+        "status": "used",
+        "context": "Booking Boss knowledge base.",
+        "section_index": 4,
+        "support": "knowledge base powered by Zendesk"
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Group SaaS solutions; precise product-level deployment not separated.",
+        "section_index": 6,
+        "support": "Amazon Web Services for our SaaS"
+      },
+      {
+        "name": "Apple Wallet",
+        "role": "payments integration",
+        "status": "used",
+        "context": "Mobile Wallet integration belongs to sister company Embed.",
+        "section_index": 0,
+        "support": "consumers’ Apple Wallet or Google Pay",
+        "scope": "other_product"
+      },
+      {
+        "name": "Google Pay",
+        "role": "payments integration",
+        "status": "used",
+        "context": "Mobile Wallet integration belongs to sister company Embed.",
+        "section_index": 0,
+        "support": "consumers’ Apple Wallet or Google Pay",
+        "scope": "other_product"
+      }
+    ]
+  }
+]

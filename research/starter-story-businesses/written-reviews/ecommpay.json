@@ -1,0 +1,282 @@
+{
+  "id": "story-ecommpay",
+  "business_name": "ECOMMPAY",
+  "business_domain": "ecommpay.com",
+  "source_url": "https://www.starterstory.com/stories/ecommpay",
+  "content_sha256": "72f0e8e675db46844adf84f8bab73025c015869ef9b6b588a50704691bd0bcab",
+  "source_published_at": "2022-10-09T00:00:00+00:00",
+  "source_word_count": 2751,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:46:58.195623+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/ecommpay",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1299,
+      "support_sha256": "794a834662eefe2e559e76d8b64163add41452ba6f86b0c384e6a0a74c9bd14a"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/ecommpay",
+    "content_sha256": "72f0e8e675db46844adf84f8bab73025c015869ef9b6b588a50704691bd0bcab",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Analytics",
+        "role": "Analytics",
+        "context": "Named daily workflow tool; internal payment stack is proprietary and unnamed.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecommpay#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 544,
+            "char_end": 560,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Data Studio",
+        "role": "Reporting",
+        "context": "Named daily workflow tool; internal payment stack is proprietary and unnamed.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecommpay#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 562,
+            "char_end": 580,
+            "support_sha256": "eddab14e120dd5771dea5ad7854a6fd03a2de1647029caeffdfaaeebc5e58b0d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Semrush",
+        "role": "SEO",
+        "context": "Named daily workflow tool; internal payment stack is proprietary and unnamed.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecommpay#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 582,
+            "char_end": 589,
+            "support_sha256": "54a11cd6462911483485f44678ffa994147f8fb28eebd0eacdc631e597fb5c52"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Brand24",
+        "role": "Monitoring",
+        "context": "Named daily workflow tool; internal payment stack is proprietary and unnamed.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecommpay#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 591,
+            "char_end": 598,
+            "support_sha256": "1610922597e8ad6606852a2db9a22bd3601addf1e54492e380cb164697479df6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Asana",
+        "role": "Project management",
+        "context": "Named daily workflow tool; internal payment stack is proprietary and unnamed.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecommpay#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 611,
+            "char_end": 616,
+            "support_sha256": "ca96ecb62e7bfb333671f467cd2b0f8dccbc211153e41f6aa7c47ac391c62d6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Named daily workflow tool; internal payment stack is proprietary and unnamed.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecommpay#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 622,
+            "char_end": 627,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ECOMMPAY provides payment infrastructure and customized fintech services for merchants. The interviewee is a director, not the unnamed original founder.",
+  "customer": "Mid-sized and large merchants needing localized payments across industries and countries.",
+  "problem": "Merchants need payment acceptance, payouts, risk management and local payment methods integrated with their business.",
+  "business_model": "Bespoke payment processing and financial infrastructure; fee structure is not described as a simple subscription SaaS.",
+  "pricing_at_source_date": "No transaction fees, subscriptions or contract pricing disclosed.",
+  "acquisition": [
+    {
+      "channel": "Referrals",
+      "tactic": "Original merchant relationships grew through founder contacts and a small payments community.",
+      "status": "used",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/ecommpay#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1589,
+        "support_sha256": "c7799407a3b770236af5d5e72dbaca9939b806cb0ebd07c665c13ea3548fd598"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Events/direct sales",
+      "tactic": "Industry research, client testing, sales outreach and exhibitions support vertical-specific solutions.",
+      "status": "used",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/ecommpay#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2082,
+        "support_sha256": "ed6866aa650a51ffa95233d985a1a1befb21ff4ddb4b5bc08676b5a2353794ac"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising/SEO/PR",
+      "tactic": "Advertising, search and PR are used; no spend or attribution details.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ecommpay#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1558,
+        "support_sha256": "d5b97fe26fcbfd4ebefad52df492ed3f71f043ddaf2fdffd9d3072c11a5ed486"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community",
+      "tactic": "ECOMMTALKS and informal client events connect executives and support ongoing relationships.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ecommpay#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1558,
+        "support_sha256": "d5b97fe26fcbfd4ebefad52df492ed3f71f043ddaf2fdffd9d3072c11a5ed486"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Daily transaction volume",
+      "value": 2000000,
+      "unit": "transactions/day",
+      "currency": null,
+      "period": "October 2022",
+      "qualifier": "Count of transactions, not revenue or payment monetary volume",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/ecommpay",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1257,
+        "char_end": 1298,
+        "support_sha256": "0bbef402a1cc71c206d05c437433061f6d3667aa4e90dbfd0d61ff02493c6fa1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Global staff",
+      "value": 700,
+      "unit": "people",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/ecommpay",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1190,
+        "char_end": 1224,
+        "support_sha256": "77d460d5f4f21205000c550bd3bf58488fd9b2c98a0b68b78c0a50af63d946c1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Technical specialists",
+      "value": 350,
+      "unit": "people",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Lower bound; subset of global staff",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/ecommpay#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 555,
+        "char_end": 574,
+        "support_sha256": "fc9d1ee6956570cee50c5563a363617aa4d820f70bb8854effb6ddb03ae9bd17"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Initial referral work evolved into proprietary payment infrastructure, a payment gateway, analytics and fraud systems. Product development incorporates industry research, real-client testing and regulatory setup. Rapid early growth caused process gaps; the mature company reports multiple data centers.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/ecommpay#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2082,
+      "support_sha256": "ed6866aa650a51ffa95233d985a1a1befb21ff4ddb4b5bc08676b5a2353794ac"
+    }
+  },
+  "advantages": [
+    "Founder industry contacts and accumulated payment expertise; later a large specialized engineering team.",
+    "Longstanding merchant relationships and access to regulated infrastructure."
+  ],
+  "replication_notes": [
+    "This is regulated, operationally complex payment infrastructure, not a lightweight app opportunity.",
+    "Historic licensing and banking claims are source-date descriptions, not current authorization guidance.",
+    "Tripling turnover by 2025 was a goal; the article supplies no achieved monetary results."
+  ],
+  "evidence_gaps": [
+    "No revenue, margin, fees, capital cost, CAC, LTV, churn or measured conversion improvement.",
+    "Security and leadership claims are promotional and not independently tested; no core implementation language specified."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

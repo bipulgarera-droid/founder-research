@@ -1,0 +1,366 @@
+[
+  {
+    "slug": "pckgr",
+    "business_type": "software_product",
+    "description": "Pckgr helps IT administrators deploy and update third-party applications through a web interface.",
+    "customer": "IT administrators managing end-user software deployment.",
+    "problem": "Application packaging and updates are time-consuming; competing approaches required additional server infrastructure.",
+    "business_model": "SaaS with annual and other subscriptions, initially released free for validation.",
+    "pricing_at_source_date": "Exact prices absent; annual billing materially affects reported monthly receipts.",
+    "acquisition": [
+      {
+        "channel": "Reddit",
+        "tactic": "Free MVP announced through a carefully written Reddit post, gathering feedback and initial users.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Expert creators",
+        "tactic": "Microsoft MVPs demonstrated the product through YouTube and blogs, reportedly accelerating customer growth.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "Community",
+        "tactic": "Private Facebook group shares updates and gathers feedback.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Campaign budget exists, but founder explicitly struggles to attribute paid subscriptions to ads.",
+        "section_index": 5,
+        "status": "unclear"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly receipts",
+        "value": {
+          "min": 30000,
+          "max": 35000
+        },
+        "unit": "USD/month",
+        "currency": "USD",
+        "section_index": 0,
+        "support": "30-35k USD per month (depending on annual subscriptions)",
+        "period": "February 2025",
+        "qualifier": "Cash/sales vary with annual subscriptions; not established normalized MRR"
+      },
+      {
+        "metric": "Reported year-on-year growth",
+        "value": 135,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 0,
+        "support": "currently 135% over last year",
+        "period": "At source date",
+        "qualifier": "Measure not explicitly defined"
+      },
+      {
+        "metric": "MVP development time",
+        "value": 1,
+        "unit": "year",
+        "currency": null,
+        "section_index": 3,
+        "support": "roughly a year to build the MVP",
+        "period": "Initial build",
+        "qualifier": "Approximate, despite low-code tools"
+      }
+    ],
+    "build": {
+      "summary": "Low-code founder used Bubble for frontend and Azure/GitHub Actions for workflows. Free software tiers and a small cofounder advance reduced cash needs; revenue later covered costs. AI-assisted coding helped new features, but early design gaps created launch support problems.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Founder IT administration experience and cofounder community communication.",
+      "Free-tier infrastructure and expert-creator distribution."
+    ],
+    "replication_notes": [
+      "Low upfront tool costs did not make development quick or effortless.",
+      "Microsoft competitive announcements delayed launch; platform/ecosystem dependence remains material.",
+      "Advertising attribution is unresolved, so revenue does not validate ads as a reliable channel."
+    ],
+    "evidence_gaps": [
+      "No prices, customer count, profit margin, churn, ad spend or CAC.",
+      "Creator compensation and actual advertising deployment/results unspecified; no sale occurred."
+    ],
+    "tools": [
+      {
+        "name": "Bubble",
+        "role": "Frontend",
+        "context": "No-code frontend.",
+        "section_index": 3,
+        "support": "BubbleIO",
+        "status": "used"
+      },
+      {
+        "name": "Azure",
+        "role": "Backend workflows",
+        "context": "Cloud workflows.",
+        "section_index": 3,
+        "support": "Azure",
+        "status": "used"
+      },
+      {
+        "name": "GitHub Actions",
+        "role": "Automation",
+        "context": "Backend workflow automation.",
+        "section_index": 3,
+        "support": "Github Actions",
+        "status": "used"
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email",
+        "context": "Named service.",
+        "section_index": 3,
+        "support": "SendGrid",
+        "status": "used"
+      },
+      {
+        "name": "Gleap",
+        "role": "Support",
+        "context": "Chatbot/support.",
+        "section_index": 3,
+        "support": "Gleap",
+        "status": "used"
+      },
+      {
+        "name": "Monday",
+        "role": "Operations",
+        "context": "Named SaaS tool.",
+        "section_index": 3,
+        "support": "Monday",
+        "status": "used"
+      },
+      {
+        "name": "GPT Team",
+        "role": "AI assistance",
+        "context": "Named team AI tool; precise plan/provider version unstated.",
+        "section_index": 3,
+        "support": "GPT Team",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "this-couple-solved-their-own-problem-built-a-profitable-inventory-saas",
+    "business_type": "software_product",
+    "description": "Inventora links finished-product stock with raw materials and cost calculations for handmade-product businesses.",
+    "customer": "Artisans such as candle makers, textile artists and jewelry designers.",
+    "problem": "Spreadsheets and generic inventory systems did not adequately connect raw-material consumption to finished products at an accessible price.",
+    "business_model": "Freemium inventory SaaS with newly launched premium features.",
+    "pricing_at_source_date": "Free plan retained; exact premium rates absent.",
+    "acquisition": [
+      {
+        "channel": "Founder audience",
+        "tactic": "Founder introduced the tool to her handmade-business audience through Instagram and Facebook.",
+        "section_index": 1,
+        "status": "used"
+      },
+      {
+        "channel": "Communities/direct messages",
+        "tactic": "Answered existing inventory questions in niche groups and messaged makers on Instagram.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "User videos/affiliates",
+        "tactic": "Unsolicited walkthroughs boosted discovery; an affiliate program launched recently to encourage more sharing.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "SEO/email",
+        "tactic": "Beginning blog/search content and monthly newsletters.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Reports zero marketing spend through soft launch.",
+        "section_index": 4,
+        "status": "not_used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 500,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "hit $500 in MRR",
+        "period": "Early premium launch period in 2021",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Users",
+        "value": 2500,
+        "unit": "users",
+        "currency": null,
+        "section_index": 0,
+        "support": "gained over 2,500 users",
+        "period": "Four months after free soft launch",
+        "qualifier": "Lower bound; includes free users"
+      }
+    ],
+    "build": {
+      "summary": "Built from founder’s own fragrance-shop spreadsheets, then linked materials to products. Technical cofounder reused user accounts, billing and signup code from a defunct side project. Frontend calculations deliberately matched small artisan data volumes; initial landing page used Carrd.",
+      "section_index": 3
+    },
+    "advantages": [
+      "One founder was the exact target user with an artisan network; the other had substantial startup experience as an Adalo founder.",
+      "Existing reusable code and outside business income kept launch needs modest."
+    ],
+    "replication_notes": [
+      "Reusable code and trusted community access are part of the initial advantage, not universally available free inputs.",
+      "Early free usage and premium MRR remain small; future revenue goals and pending grant application are not achieved results.",
+      "The statement that founders cannot fail is optimism, not evidence."
+    ],
+    "evidence_gaps": [
+      "No price, paid subscriber count, CAC, churn, costs or profit amount.",
+      "Publication and relative timing are imprecise; grant/investor interest did not establish committed financing."
+    ],
+    "tools": [
+      {
+        "name": "Carrd",
+        "role": "Landing page",
+        "context": "Initial minimal website.",
+        "section_index": 3,
+        "support": "Carrd",
+        "status": "former"
+      },
+      {
+        "name": "Stripe",
+        "role": "Billing",
+        "context": "Existing payment code and current billing.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "BaseDash",
+        "role": "Data/admin",
+        "context": "Analytics and data administration.",
+        "section_index": 7,
+        "support": "BaseDash",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "simplifying-business-travel",
+    "business_type": "software_product",
+    "description": "ITILITE integrates corporate travel booking, expense management and approval workflows.",
+    "customer": "Businesses across India, the US and Southeast Asia, including finance teams, travel managers and employees.",
+    "problem": "Manual booking, approvals and expense processes create delays, fragmented data and weak spending control.",
+    "business_model": "B2B travel-and-expense SaaS with service/support infrastructure; pricing and booking economics not specified.",
+    "pricing_at_source_date": "No software fee, booking fee or commission schedule disclosed.",
+    "acquisition": [
+      {
+        "channel": "Outbound/pilots",
+        "tactic": "Initially focused on sales outreach; first client Capillary piloted one department then expanded usage.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Content/social",
+        "tactic": "Persona-specific blogs, newsletters, ebooks and social communication support inbound and existing customers.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Paid media",
+        "tactic": "Runs Google text/display and print ads, including a newspaper front page; spend and attribution absent.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Reviews/customer success",
+        "tactic": "Business reviews, support and G2 testimonials encourage advocacy and continued adoption.",
+        "section_index": 3,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Users",
+        "value": 500000,
+        "unit": "users",
+        "currency": null,
+        "section_index": 4,
+        "support": "more than 500K users",
+        "period": "July 2022",
+        "qualifier": "Lower bound; employees/users, not paying company accounts"
+      },
+      {
+        "metric": "Companies served",
+        "value": 230,
+        "unit": "companies",
+        "currency": null,
+        "section_index": 4,
+        "support": "more than 230 companies",
+        "period": "At source date",
+        "qualifier": "Lower bound"
+      },
+      {
+        "metric": "Series C financing",
+        "value": 29000000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 4,
+        "support": "$29 Mn in the Series-C funding round in April ‘22",
+        "period": "April 2022",
+        "qualifier": "Capital raised, not revenue"
+      },
+      {
+        "metric": "Team size",
+        "value": 300,
+        "unit": "people",
+        "currency": null,
+        "section_index": 4,
+        "support": "team of 300+",
+        "period": "At source date",
+        "qualifier": "Lower bound"
+      }
+    ],
+    "build": {
+      "summary": "Founders began with employee incentives for cheaper travel, then expanded into integrated booking and expenses through customer discovery. Seed funding, pilots and a substantial team supported development. No core software implementation stack is disclosed.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founders’ extensive corporate travel, product and strategy experience at McKinsey/Myntra.",
+      "Institutional funding and enterprise reference customers."
+    ],
+    "replication_notes": [
+      "Large funding rounds and full-service support make this a different capital path from a small utility app.",
+      "Claimed client savings, faster reimbursements and ROI are promotional product outcomes, not own profit or independently validated effects.",
+      "Integration listings and exclusive offers do not prove internal use of those products."
+    ],
+    "evidence_gaps": [
+      "No own revenue, profit, pricing, CAC, churn or verified savings methodology.",
+      "Reported fivefold growth has no clear financial denominator; current tool and market status not verified."
+    ],
+    "tools": [
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "context": "Explicit internal customer relationship platform.",
+        "section_index": 5,
+        "support": "Customer Relationship Management Platform: Hubspot",
+        "status": "used"
+      },
+      {
+        "name": "GreytHR",
+        "role": "HR",
+        "context": "Explicit internal HR platform.",
+        "section_index": 5,
+        "support": "Human Resource Management Platform: GreytHR",
+        "status": "used"
+      }
+    ],
+    "stack_note": "Product integrations, exclusive offers and ambiguous work-from-home benefit listings are excluded from confirmed internal stack."
+  }
+]

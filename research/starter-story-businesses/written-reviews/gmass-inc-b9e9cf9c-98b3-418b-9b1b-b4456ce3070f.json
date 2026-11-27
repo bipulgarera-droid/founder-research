@@ -1,0 +1,253 @@
+{
+  "id": "story-gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f",
+  "business_name": "GMass",
+  "business_domain": "gmass.co",
+  "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f",
+  "content_sha256": "24451606c8b9135b996224cbffac4ae30f219226edbecfbc3d92d6e6f92a08e0",
+  "source_published_at": "2022-05-15T00:00:00+00:00",
+  "source_word_count": 1348,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:10:20.750447+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 837,
+      "support_sha256": "20dd5b3aa5008d1100fc4b47f1c4950dfe5bbf2f3781248cbaf8d615ae819313"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f",
+    "content_sha256": "24451606c8b9135b996224cbffac4ae30f219226edbecfbc3d92d6e6f92a08e0",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Gmail",
+        "role": "Product platform",
+        "context": "Campaign interface.",
+        "status": "used",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 112,
+            "char_end": 117,
+            "support_sha256": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Chrome",
+        "role": "Distribution",
+        "context": "Browser extension.",
+        "status": "used",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 141,
+            "char_end": 147,
+            "support_sha256": "c4ef2ec214f90032f39dddfbfe51add7ef2c79da14fb2ccf14cb4c9ad15e5c9a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Stack",
+        "role": "Backend",
+        "context": "Explicitly stated backend family; individual services unknown.",
+        "status": "used",
+        "evidence": {
+          "section": "Are you looking to hire for certain positions right now?",
+          "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#are-you-looking-to-hire-for-certain-positions-right-now",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 242,
+            "char_end": 257,
+            "support_sha256": "57fbe9edc96c64bc733d760a5fd201c3eb242e685bd1483c393bc8232e80431c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "Frontend",
+        "context": "Explicit frontend language.",
+        "status": "used",
+        "evidence": {
+          "section": "Are you looking to hire for certain positions right now?",
+          "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#are-you-looking-to-hire-for-certain-positions-right-now",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 280,
+            "char_end": 290,
+            "support_sha256": "b27ad06d123c6145fba7e9217a4cfbf2488b4743810ed8c8ff14ad01a5bbe515"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "GMass enables email campaigns inside Gmail through a Chrome extension and was developing niche-specific workflows.",
+  "customer": "Solopreneurs, salespeople, marketers and noncommercial senders such as teachers.",
+  "problem": "Users need email outreach workflows without leaving Gmail; specific audiences need more tailored capabilities.",
+  "business_model": "Bootstrapped paid email software with ancillary email services.",
+  "pricing_at_source_date": "Founder says pricing doubled relative to the March 2020 profile; actual plan amounts absent.",
+  "acquisition": [
+    {
+      "channel": "Facebook retargeting",
+      "tactic": "Custom analytics indicated no incremental users from retargeting spend, contradicting platform view-through attribution.",
+      "status": "used_unprofitable",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2178,
+        "support_sha256": "6523add070620de913ee5a6a1966bb1c8492c712cb46c2e9e2cff263d771d121"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content",
+      "tactic": "Hired a full-time producer to expand the email-outreach content library.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2178,
+        "support_sha256": "6523add070620de913ee5a6a1966bb1c8492c712cb46c2e9e2cff263d771d121"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Niche positioning",
+      "tactic": "Planned musician and real-estate workflows as differentiation in a crowded market.",
+      "status": "planned",
+      "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+      "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1265,
+        "support_sha256": "92909e98d45bfb5af83f35fe4f68d91a26ac2b182e9461cd92cc419018651293"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly Facebook retargeting spend",
+      "value": 10000,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At May 2022 update",
+      "qualifier": "Founder attribution analysis found zero users; not a randomized incrementality test",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1507,
+        "char_end": 1564,
+        "support_sha256": "f7d89a2736544b8e3fed25be8bea0ff02c304bea6761e3da00bbb188be9a340a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue growth multiple",
+      "value": 4,
+      "unit": "multiple",
+      "currency": null,
+      "period": "Since March 2020 profile",
+      "qualifier": "No absolute revenue disclosed",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 649,
+        "char_end": 671,
+        "support_sha256": "9cb8672adaba4367b465cb5a4d71d29b713a98d3b1cca471bd11bfa43e691633"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Price increase multiple",
+      "value": 2,
+      "unit": "multiple",
+      "currency": null,
+      "period": "Since March 2020 profile",
+      "qualifier": "No plan-level detail",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 677,
+        "char_end": 696,
+        "support_sha256": "ade7c22beb17cdb4bcce22513be207d915318f19a6b9f50dfba62776f17bf952"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Users added",
+      "value": 700000,
+      "unit": "users",
+      "currency": null,
+      "period": "Since March 2020 profile",
+      "qualifier": "Users, not necessarily paying subscribers",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 628,
+        "char_end": 647,
+        "support_sha256": "ba1cca2125c6bf918910e8e15cd42dbe3521a4d39a081c4be25101c51f6ef042"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Built custom acquisition analytics to handle a Chrome-store installation path. Continued scaling servers and features with a Microsoft-stack backend and JavaScript frontend; musician-specific tracking was prospective.",
+    "section": "Tell us about what you’ve been up to! Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/gmass-inc-b9e9cf9c-98b3-418b-9b1b-b4456ce3070f#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2178,
+      "support_sha256": "6523add070620de913ee5a6a1966bb1c8492c712cb46c2e9e2cff263d771d121"
+    }
+  },
+  "advantages": [
+    "Experienced founder, established user base and existing product distribution.",
+    "Ability to investigate attribution directly through custom engineering."
+  ],
+  "replication_notes": [
+    "Extension installation breaks simple website funnels; platform-reported conversions can overstate useful acquisition.",
+    "Churn could exceed growth in some weeks, while staffing constraints limited execution.",
+    "Do not carry forward an earlier positive blended-ad assessment as proof this later retargeting campaign worked."
+  ],
+  "evidence_gaps": [
+    "No current MRR, plan prices, gross margin, CAC or churn rate.",
+    "Zero-user conclusion reflects founder analytics, not independently audited incrementality."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

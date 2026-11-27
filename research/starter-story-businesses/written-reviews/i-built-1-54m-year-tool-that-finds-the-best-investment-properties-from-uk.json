@@ -1,0 +1,286 @@
+{
+  "id": "story-i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk",
+  "business_name": "PropertyData",
+  "business_domain": "propertydata.co.uk",
+  "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk",
+  "content_sha256": "0cffe6185efc898df579aa01368a872eede10048507cd790216c226536d9f812",
+  "source_published_at": "2022-01-13T00:00:00+00:00",
+  "source_word_count": 1654,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:12:53.502823+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 447,
+      "support_sha256": "b191b22cb9c24c68c407fcaadd354d83b2773383195ede0fed6a14bf2be17472"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk",
+    "content_sha256": "0cffe6185efc898df579aa01368a872eede10048507cd790216c226536d9f812",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Zoopla API",
+        "role": "property data",
+        "context": "Initial MVP source for local listing analysis.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing your first product.",
+          "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#take-us-through-the-process-of-designing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 548,
+            "char_end": 561,
+            "support_sha256": "e5bf3fbbb6ad99b34d71a33429b3191bb1a1f5825760583e02043eb8ba60e537"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "hosting",
+        "context": "Cloud hosting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 73,
+            "char_end": 85,
+            "support_sha256": "8db02fc979fdbbb60a4345d9937c7af92fb2c7e11a495f6b36d357edcb9ea2e3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare",
+        "role": "CDN and security",
+        "context": "Website delivery and security.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 103,
+            "char_end": 113,
+            "support_sha256": "f9191531404c401686ab9b96e57d6a30825f3487b3375c8b90a2245b65f40551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Subscription payment processing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 132,
+            "char_end": 138,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Xero",
+        "role": "accounting",
+        "context": "Accounting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 166,
+            "char_end": 170,
+            "support_sha256": "0d27788ae76d059e23de663ce86e18e5b3cdc6c126c4391fb6b891db6a5df1f8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Reviews.io",
+        "role": "reviews",
+        "context": "Review management.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 187,
+            "char_end": 197,
+            "support_sha256": "fbfb97189a910e6d70c502802283367120a170096fc621bea6796b1cbce30d85"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "PropertyData is a UK residential property research service for local market analysis, sourcing and due diligence.",
+  "customer": "Smaller property investors and developers who cannot justify expensive enterprise data products.",
+  "problem": "Manually rekeying listings and floorplan data into spreadsheets is slow and error-prone.",
+  "business_model": "Subscription data and analytics software; paid marketing and purchased data are major costs.",
+  "pricing_at_source_date": "Initial plans were £6, £12 and £24 monthly, later increased for new users. Current tiers are undisclosed. Affiliate partners receive 25% lifetime commission.",
+  "acquisition": [
+    {
+      "channel": "industry publicity and trade show",
+      "tactic": "Press coverage led to a discounted event stand, conversations, mailing-list signups and the first subscriber.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2104,
+        "support_sha256": "9e905d9a69eb55954c905e82cc9496f295eec04e57161c41407a43c7b61eb1ae"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "referrals",
+      "tactic": "Founder describes word of mouth and referrals as the main growth source.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1311,
+        "support_sha256": "c44863adef77b8afc231207282e6b1ae3b8850fd349c74d18570e41a2159219d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "paid advertising",
+      "tactic": "Agency managed Google, Facebook/Instagram, Microsoft and LinkedIn campaigns. Conversions increased over several years; no spend, CAC or profit by channel.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1311,
+        "support_sha256": "c44863adef77b8afc231207282e6b1ae3b8850fd349c74d18570e41a2159219d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "affiliates",
+      "tactic": "Partners promoted through videos, events and networks with recurring commissions.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1311,
+        "support_sha256": "c44863adef77b8afc231207282e6b1ae3b8850fd349c74d18570e41a2159219d"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly recurring revenue",
+      "value": 128000,
+      "unit": "MRR",
+      "currency": "unspecified_dollar",
+      "period": "at January 2022 interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 407,
+        "char_end": 446,
+        "support_sha256": "9f6f05389e41cac6df51c67991706a8e554ef369911e74598e406742d9c14e4f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Founder living-cost loan",
+      "value": 50000,
+      "unit": "founder_runway_loan",
+      "currency": "GBP",
+      "period": "after initial validation",
+      "qualifier": "Funded roughly a year of living costs; not initial app development cost",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1784,
+        "char_end": 1815,
+        "support_sha256": "117c1e69c4af753e39a2b3813656e92e95024fb9a6b1bf6913b618f74806f75a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Affiliate signup share",
+      "value": {
+        "min": 5,
+        "max": 10
+      },
+      "unit": "percent",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Signup share, not revenue share or paid conversion",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 942,
+        "char_end": 962,
+        "support_sha256": "2beb5b71152a49c7dc78ee3f7210590860eb810c1f1548dd154181b702423f1d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An experienced agency operator built a three-week MVP using the Zoopla API and OCR to extract floorplan area. Initial hosting cost $5 monthly and founder coding time was unpaid. After event validation, he closed the agency and used a family loan as personal runway while reinvesting revenue.",
+    "section": "Take us through the process of designing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk#take-us-through-the-process-of-designing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1003,
+      "support_sha256": "1a2db3c22def0f49f2259002f8f9a79c54725545ffcbf683bdec534b396ce948"
+    }
+  },
+  "advantages": [
+    "Six years running a development agency and previous ventures supplied technical and operating experience.",
+    "Agency colleagues helped the launch and received a small ownership stake."
+  ],
+  "replication_notes": [
+    "Data rights, availability, quality and purchase costs are essential dependencies.",
+    "The founder’s zero-marginal-cost claim is not proof that support or data expenses remain zero at scale.",
+    "Replicate a narrow valuable analysis first, then compare paid conversions against data costs and recurring commissions."
+  ],
+  "evidence_gaps": [
+    "No churn, paid-user count, CAC, net margin or current pricing.",
+    "Profitability is asserted without expense reconciliation.",
+    "Funding attributed to a separate what3words venture is unrelated to this business."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

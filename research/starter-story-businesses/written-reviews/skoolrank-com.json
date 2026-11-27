@@ -1,0 +1,305 @@
+{
+  "id": "story-skoolrank-com",
+  "business_name": "SkoolRank",
+  "business_domain": "skoolrank.com",
+  "source_url": "https://www.starterstory.com/stories/skoolrank-com",
+  "content_sha256": "0aba1e7c688e8d8ceb1660c65c9a58a1fb8eeea7119a6d5a07940e197b685358",
+  "source_published_at": "2026-10-31T00:00:00+00:00",
+  "source_word_count": 1193,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:18:28.296764+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/skoolrank-com#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1354,
+      "support_sha256": "6dfa699b28fc8d9d2f93bab12ebd00815338118f023e338b51cabbf04f99f538"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/skoolrank-com",
+    "content_sha256": "0aba1e7c688e8d8ceb1660c65c9a58a1fb8eeea7119a6d5a07940e197b685358",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "framework",
+        "context": "Directory application.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you launch SkoolRank and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/skoolrank-com#how-did-you-launch-skoolrank-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 133,
+            "char_end": 140,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "database",
+        "context": "Application database.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you launch SkoolRank and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/skoolrank-com#how-did-you-launch-skoolrank-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 145,
+            "char_end": 155,
+            "support_sha256": "cc52d03280b7034c8e3653d2748ebd489a873ef4bbc89cb187fbfcabfbbf6873"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare",
+        "role": "delivery and security",
+        "context": "VPS fronting service.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you launch SkoolRank and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/skoolrank-com#how-did-you-launch-skoolrank-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 187,
+            "char_end": 197,
+            "support_sha256": "f9191531404c401686ab9b96e57d6a30825f3487b3375c8b90a2245b65f40551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PayPal",
+        "role": "payments",
+        "context": "Configured for boost purchases; none yet.",
+        "status": "used",
+        "evidence": {
+          "section": "Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/skoolrank-com#who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 926,
+            "char_end": 932,
+            "support_sha256": "ab8a4f6bb84d161b3622afe130be97ddfa367e1b8707e49e5437a0b87ba1ae55"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Search Console",
+        "role": "search analytics",
+        "context": "Tracked search clicks and impressions.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you launch SkoolRank and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/skoolrank-com#how-did-you-launch-skoolrank-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 775,
+            "char_end": 796,
+            "support_sha256": "035db05dfc2b4405e4ef9897e30331819224103dd1f40353f54d20ef92ae5492"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "profile_revenue_warning": "Title and current profile claim $1,000/month, but the October 31, 2026 interview explicitly states revenue is $0, no boost purchases and no paying customers after two weeks. The headline/profile amount is incompatible with the dated source account and should not be used as established revenue.",
+  "description": "SkoolRank is an independent community directory with daily free voting, monthly rankings and optional separately labeled paid boost points.",
+  "customer": "Skool community owners and members comparing or promoting communities.",
+  "problem": "The founder wanted rankings reflecting member enthusiasm rather than a platform directory or affiliate-written lists.",
+  "business_model": "Free directory/voting with optional paid boost points; no sales had occurred at interview.",
+  "pricing_at_source_date": "Boost packages start at $5 for 100 points via PayPal. Paid points are distinguished from votes and do not guarantee rank.",
+  "acquisition": [
+    {
+      "channel": "directory SEO",
+      "tactic": "Community-specific pages generated initial search traffic, then impressions fell sharply; founder planned more original page data and backlinks.",
+      "status": "used",
+      "section": "What was the growth strategy for SkoolRank and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#what-was-the-growth-strategy-for-skoolrank-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1429,
+        "support_sha256": "a7fec19da577499fc3592ec603153bcda8a7edbb4f3bf67c3e0e787cad50f613"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Meta ads",
+      "tactic": "Small campaign brought cheap visits but little voting; turned off Audience Network after accidental clicks.",
+      "status": "used",
+      "section": "What was the growth strategy for SkoolRank and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#what-was-the-growth-strategy-for-skoolrank-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1429,
+        "support_sha256": "a7fec19da577499fc3592ec603153bcda8a7edbb4f3bf67c3e0e787cad50f613"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "X and content",
+      "tactic": "Daily niche posts had low reach; published multilingual guides and began manual outreach.",
+      "status": "used",
+      "section": "What was the growth strategy for SkoolRank and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#what-was-the-growth-strategy-for-skoolrank-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1429,
+        "support_sha256": "a7fec19da577499fc3592ec603153bcda8a7edbb4f3bf67c3e0e787cad50f613"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "owner-led sharing",
+      "tactic": "Founder observed engaged voters came from community owners rallying members; winner outreach was planned.",
+      "status": "used",
+      "section": "What were the biggest lessons learned from building SkoolRank?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#what-were-the-biggest-lessons-learned-from-building-skoolrank",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 869,
+        "support_sha256": "c4e12fca02b6395910dad256335ccd52b00afd4fc2c5ab29bc95a6d7cb0b132e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Revenue to date",
+      "value": 0,
+      "unit": "cumulative_revenue",
+      "currency": "unspecified_dollar",
+      "period": "October 31, 2026",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1053,
+        "char_end": 1071,
+        "support_sha256": "faa3d6cf44d2799b19cfac3220aab400e8cb3f621d60758ceb5012cd81b10178"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Listed communities",
+      "value": 5100,
+      "unit": "directory_listings",
+      "currency": null,
+      "period": "end of October 2026",
+      "qualifier": "Approximate listings, not customers",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 571,
+        "char_end": 594,
+        "support_sha256": "6c6d3195f90ab97e42fabd763783d3f001a292af9764fc9097400c04166fc108"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Meta ad spend",
+      "value": 12,
+      "unit": "advertising_spend",
+      "currency": "unspecified_dollar",
+      "period": "first two weeks",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "What was the growth strategy for SkoolRank and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#what-was-the-growth-strategy-for-skoolrank-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 540,
+        "char_end": 575,
+        "support_sha256": "31750490298c4547cd62821c687575e00469580f3026526243add9f4d4fd6a3a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Ad-attributed visits",
+      "value": 225,
+      "unit": "visits",
+      "currency": null,
+      "period": "first two weeks",
+      "qualifier": "Approximate visits, not votes or purchases",
+      "section": "What was the growth strategy for SkoolRank and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#what-was-the-growth-strategy-for-skoolrank-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 558,
+        "char_end": 575,
+        "support_sha256": "9d09833d583628fd194ee7d688c5f0bf047b5d7ba99fb1a8e19bfc05893170fb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Free votes",
+      "value": 400,
+      "unit": "votes",
+      "currency": null,
+      "period": "October 19–25, 2026",
+      "qualifier": "More than four hundred; may include repeat daily voters",
+      "section": "How did you launch SkoolRank and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/skoolrank-com#how-did-you-launch-skoolrank-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 942,
+        "char_end": 967,
+        "support_sha256": "fab7363b9fc4d65b4a101f9de661a962cdc82f3647f60f86c0912da184bccc2b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-10-31T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced developer began October 17, 2026 and launched two days later with Next.js, PostgreSQL and a small VPS behind Cloudflare. Populated public community data in batches across six languages and worked alone about four hours daily.",
+    "section": "How did you launch SkoolRank and get initial traction?",
+    "source_url": "https://www.starterstory.com/stories/skoolrank-com#how-did-you-launch-skoolrank-and-get-initial-traction",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 995,
+      "support_sha256": "cf32f1c9ccfb9f9d6f5b5f117e22f25016f57d95a4403921662c90cc8084b38e"
+    }
+  },
+  "advantages": [
+    "Software experience since 2012 enabled rapid implementation.",
+    "Existing communities supplied a clear niche and publicly visible directory information."
+  ],
+  "replication_notes": [
+    "Cheap paid visits did not establish engagement or willingness to buy boosts.",
+    "Directory listing volume is not traction from active owners or members.",
+    "Validate distribution with community owners and preserve independence, transparent paid rankings and removal handling."
+  ],
+  "evidence_gaps": [
+    "Headline/profile revenue directly contradicts the zero-revenue body.",
+    "Only two weeks of activity; no retention, profitable acquisition or validated monetization.",
+    "The first monthly competition had not finished, so owner payment demand remained an untested hypothesis."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

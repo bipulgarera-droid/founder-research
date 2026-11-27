@@ -1,0 +1,312 @@
+{
+  "id": "story-my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform",
+  "business_name": "Blerp",
+  "business_domain": "blerp.com",
+  "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform",
+  "content_sha256": "f7e9df7972411279776508d0d7dd38af20a4893717e9b0c431cda1801a92a44a",
+  "source_published_at": "2022-03-09T00:00:00+00:00",
+  "source_word_count": 2524,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:06:19.663436+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 703,
+      "support_sha256": "dd42fad5ccea1bedfbd358f869377e4f48c79a6ca1058777d84d8ff578308870"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform",
+    "content_sha256": "f7e9df7972411279776508d0d7dd38af20a4893717e9b0c431cda1801a92a44a",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Twitch",
+        "role": "Integration and distribution",
+        "context": "Primary streaming extension.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 760,
+            "char_end": 766,
+            "support_sha256": "a731a58c4cf35c01b23fd7dacc8e09df8eb4bc2eb15a51901ca0e290ddc55b4b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "Customer success",
+        "context": "Support and product feedback.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1628,
+            "char_end": 1635,
+            "support_sha256": "e1ba4807a15d8579f79cfd90a07fc015e6125565c9271eb94aded0b2ebf86163"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google cloud credits",
+        "role": "Hosting support",
+        "context": "Received server credits; exact service unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2988,
+            "char_end": 3014,
+            "support_sha256": "e8145b22b307a5d90d5e90c6d1b6373ea15955b3e100bface27745b3114b5dd1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email",
+        "context": "Still used for automated messages; marketing use being replaced.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 663,
+            "char_end": 671,
+            "support_sha256": "b889d0027874d63e4685c3a67e8dc1631d4c9533e66687fbbb66109562c4414f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Twilio",
+        "role": "Communications",
+        "context": "Previously used; scope of migration unclear.",
+        "status": "former",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 654,
+            "char_end": 660,
+            "support_sha256": "d722b1244c0090edac1ed58f5d8cd4807484a1924ce17e944a5ca895f6995981"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MailChimp",
+        "role": "Marketing email",
+        "context": "Planned newsletter export workflow.",
+        "status": "planned",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 845,
+            "char_end": 854,
+            "support_sha256": "ef67a5017c2375ba6b4fe5d211226bb2396d29c38cf1d49b71061366aea4b923"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apollo",
+        "role": "Business development",
+        "context": "Used by success and BD team.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 869,
+            "char_end": 875,
+            "support_sha256": "8d3aa1a6f227d714692a9d5a7fbbda496fb09f17f7207a11ffd0a4cca6cf35b7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Blerp lets streamers and viewers share soundbites, including paid sound interactions on Twitch.",
+  "customer": "Live-stream creators and their viewers; a creator-consumer ecosystem.",
+  "problem": "Streamers need engaging fan interactions and ways to monetize distinctive sounds and moments.",
+  "business_model": "Takes a cut of soundpack sales; own revenue amount is not established in the body.",
+  "pricing_at_source_date": "Commission described only as a small cut; exact rate and prices missing.",
+  "acquisition": [
+    {
+      "channel": "Twitch marketplace",
+      "tactic": "Extension-store featuring brought installs but initially weak activation.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1160,
+        "support_sha256": "a69c9982f5701860f0aba3ca81f41f8d562086c4fd7b8ac555554939b0c51ca1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Events and referrals",
+      "tactic": "Conversations at Twitch Con built relationships that led to continued referrals.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1160,
+        "support_sha256": "a69c9982f5701860f0aba3ca81f41f8d562086c4fd7b8ac555554939b0c51ca1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Discord customer success",
+      "tactic": "Daily support and setup help fed product improvements and retention.",
+      "status": "used",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3250,
+        "support_sha256": "10f5fe6ecc6bde948300b249a10d1c1d7a869792bc5062b0352794b35ab263fe"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Organic TikTok",
+      "tactic": "Audience-focused stories and demonstrations built awareness after prolonged experimentation.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1999,
+        "support_sha256": "ba4258c0c37c7b0d5056a5c765f37b73c3732e249e8eee8d044940a682c85636"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid promotion",
+      "tactic": "Weak initial mobile engagement discouraged paid promotion; later marketing spend remained small.",
+      "status": "not_used",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3250,
+        "support_sha256": "10f5fe6ecc6bde948300b249a10d1c1d7a869792bc5062b0352794b35ab263fe"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Six-week retention",
+      "value": 70,
+      "unit": "percent",
+      "currency": null,
+      "period": "At 2022 interview",
+      "qualifier": "More than; user definition and cohort method not given",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1062,
+        "char_end": 1089,
+        "support_sha256": "8ca6223cf7fcb864f5b9231267c17fe657d89d876fefba8276f1191a4d4f1ce1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Creator revenue enabled",
+      "value": 1000000,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "Cumulative through interview; exact interval unspecified",
+      "qualifier": "More than; creator receipts, not Blerp revenue",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 628,
+        "char_end": 672,
+        "support_sha256": "55ee9e4e1174180e3ec65d8f27f36260d0e59163ef222fa95e3aa5591c8e1032"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Full-time employees",
+      "value": 12,
+      "unit": "people",
+      "currency": null,
+      "period": "At interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 883,
+        "char_end": 905,
+        "support_sha256": "94965bb320372974da5dddd9001e01deb7b4f93a83fba33e08cf51c978b734a9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder coded an initial mobile app, then pivoted toward Twitch extensions when activation stalled. Direct support guided iterative releases. Built an internal CRM after finding conventional contact pricing and integration unsuitable.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3250,
+      "support_sha256": "10f5fe6ecc6bde948300b249a10d1c1d7a869792bc5062b0352794b35ab263fe"
+    }
+  },
+  "advantages": [
+    "Computer-science/game-design training, earlier viral app experience and university support.",
+    "Platform featuring, server credits and later investors helped fund development."
+  ],
+  "replication_notes": [
+    "Installs and social reach did not automatically produce active users.",
+    "Creator relationships and support were integral; rights to sound content and platform rules require separate assessment."
+  ],
+  "evidence_gaps": [
+    "No company revenue, take rate, CAC or margin in body.",
+    "Creator counts differ across passages; definitions and dates are unclear."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

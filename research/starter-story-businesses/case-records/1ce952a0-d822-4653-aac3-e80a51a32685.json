@@ -1,0 +1,171 @@
+{
+  "id": "story-1ce952a0-d822-4653-aac3-e80a51a32685",
+  "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685",
+  "retrieved_at": "2026-11-16T21:42:41.192838+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "My Mobile App Can Build Websites And Makes $5K/Mo",
+  "business_name": "Watermelon",
+  "business_url": "https://watermelon.to",
+  "business_domain": "watermelon.to",
+  "founder": "Matthew Simms",
+  "published_at": "2024-03-20T00:00:00+00:00",
+  "modified_at": "2025-04-17T18:52:40+00:00",
+  "displayed_date": null,
+  "location": "Sydney NSW, Australia",
+  "started": "January 2024",
+  "current_profile_revenue_usd_month": 5000.0,
+  "current_profile_revenue_raw": "$5,000",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": null,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Watermelon.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "I’m Matthew, founder of Watermelon , a website builder platform powered by AI that allows small businesses and entrepreneurs to create fully functional websites including a landing page and topical pages quickly using their mobile devices. Currently, you can only create your website using the free iOS app .\n\nOver the past 5 years, I have created several products and apps many of which failed and didn’t work out while a few such as my Sugarfree App generated some income and downloads in the healthcare niche. I currently work as a product manager in the health tech industry in Australia freelancing on contracts that are mostly SaaS or native mobile-based while building and growing my product portfolio with a goal of $10k MRR in the next 6 months.\n\nBoth products Sugarfree and Watermelon make around $8k MRR (USD) combined. Watermelon being the newer makes $5k MRR of the total due to me focusing the most over the last few months.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I have a background in UX and Product Management working in Australia, the USA, and the UK. I have tried creating several products ranging from education to event-style discovery apps. One common thing was the difficulty creating the first prototype or MVP - having to outsource or finding the time to collaborate with others. I felt I had the design sense but lacked development and marketing skills for distribution.\n\nDuring the infamous lockdown period 2020-2022 due to coronavirus, I started to learn to code using Flutter which is a cross-platform native framework, spending a good 2 or 3 years building on my development skills. One of the apps I created was a Linktree clone app as I saw an opportunity on the app stores where Linktree had not created a native mobile app (just yet). A few months after I launched my app Linktree launched their app on the stores which saw others similar fall out of the top ASO rankings and downloads.\n\nI received most feedback from my users during this time where many wanted to create fully functional websites easily using their mobile device as they didn’t have constant access to a desktop computer. I decided to pivot and create Watermelon! - A website builder that creates a landing page and service pages based on customers' business niches.\n\nThe idea I validated by looking closely at my conversion metrics, even though I currently get a low amount of installs for the website builder the users that do sign up usually end up purchasing a yearly subscription and connecting a custom domain.\n\nI think with the advancements of chatGPT it is now much easier to learn to code. And low-code tools like Bubble make it much easier to validate and build products without much development knowledge.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "After gathering feedback from my Linktree clone I organized the feedback into common topics and what was most said. I also ran a survey where I gained interest from users of the clone app, these users I sent an email when Watermelon was launched and would become some of the first customers of Watermelon.\n\nCommon pain points that influenced the features for the first version were wanting to add a custom domain, creating pages, and adding images and information on their small business. Most of these users that sent feedback were small business owners where the Linktree clone targeted creators and the influencer market.\n\nFigma discovery and first mockups\n\nI mocked up the designs in Figma from onboarding through to how the product would look and function, carefully thinking of how I could simplify creating a website for small business owners with AI being the solution for content generation and allowing users to get a site live quickly.\n\nThis is a pretty messy process as seen by my figma artboard above. Being quick and messy at this stage allows me to move into code quicker and I won’t be so attached to the designs. As I’m a pretty amateur developer I have to usually change the UX to take an easier path that’s simpler for me to code.\n\nDecided on using Flutter and launching on iOS only for now as it is quicker than configuring for both iOS and Android. I used Flutter Web for my customers' websites in the first version, this was a decision to get the MVP out quicker, and later I used Sveltekit for the web as this is more suitable for speed and SEO.\n\nFlutter development vscode\n\nWhen creating the app I would think about feedback loops such as asking for a review during the ‘aha’ moment when a user taps their share website link. Push notifications to prompt users back into the app and the onboarding guide tutorial. Also being a website builder having my website link on each of my customer sites helps with SEO link juice when they have a custom domain.\n\nThe only costs so far are hosting costs and other SaaS products I use such as Ahrefs for SEO, Chat GPT pro, and API all totaling around $300 per month.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "I did a soft launch and decided to focus on ASO as my first acquisition channel on the app store. I ran a few Apple search ads yet the CPC was too high to be sustainable in the long term. There were no development or design costs due to me creating the app. I think a lesson learned is if you have a mobile app to focus on SEO as well as ASO where you can create a funnel from web2App downloads.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "SEO and ASO as mentioned above are my main acquisition channels, it can take much longer to see the benefits but the constant organic traffic is beneficial for a solo indie creator like myself where I don’t have the $ for paid campaigns.\n\nI’m not very good at social media marketing and briefly tried to create some TikTok content but none of this resulted in many downloads of the app. I believe that if your social accounts do not have much activity then don’t bother with social media as you may likely fail in that channel too.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "I see I will be over 10K MRR in the next few months with a target to hit 20K MRR by the end of the year. I will keep the focus on ASO, learning using YouTube ASO best practices, creating content that targets low-competition keywords, and trying a few programmatic SEO techniques. I will also experiment with some Google paid search campaigns and try to get that channel working.\n\nMost of my customers subscribe to the yearly paid plan, which does affect MRR, possibly I will focus on ARR. Operations are very lean at the moment with a focus on distribution and only building key features that my users request, I will keep it that way for this year.\n\nPlan to release the app on Android once I see growth on iOS possibly at the 20k MRR milestone. I have found that only 20% of revenue comes from Android so it only makes sense to build for this platform when the time is right.\n\nOptimizing for different languages is another task that I will do in the coming months to boost my ASO internationally.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "When Linktree released their iOS and Android apps caused me to think more creatively about how I could pivot while still being in the same market as this is what I have enjoyed. The start was difficult but some thorough planning and decisions on what and how I would build have made me focus on what I need to do next.\n\nDistribution and Marketing are something I have had trouble with so over the last few months I have been learning as much as I can about SEO.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "I use Flutter to create mobile apps as dart programming language was the easiest for me to learn coming from a design background due to the declarative way it is structured made the most sense. Firebase I always use it as it is easy to use and has great analytics plus some nice features such as In App Messaging and remote push notifications and integrates with Firebase Cloud functions which I use for custom backend functions. Brevo for transactional email as the API’s were easy to understand with a free plan that allows 300 emails per day.\n\nGoogle App Engine with a load balancer was needed due to allowing custom domains for my users. Cloudflare for Hosting the custom domains and auto-authoring SSL/HTTPS for customer websites. Cloudflare custom domains are free for the first 100 then only 10c each after. Message me if you are looking to create custom domains for your users as I found it difficult to find how to do this by searching Stackoverflow or search.\n\nMixpanel for product analytics, the free version has worked well for me so far. Sveltekit I use for my user's websites as this has Server Side Rendering (SSR) which allows fast loading and is SEO optimized, plus I find it developer-friendly compared to next.js.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "Hooked by Nir Eyal: Great lessons in product design and psychology, Nir has developed a neat framework that uses our behavioral patterns to build habits in which we want to keep coming back and using certain apps or products. - I tend to use the model in his books quite a bit when thinking about why and if I should build a feature.\n\nThe E-type Revisited by Michael E. Gerber: I liked this one as it explains that being skilled as a ‘technician’ is not always good in building a business. Michael explains how to think more like an entrepreneur which will give some insight into how to approach business problems.\n\nLean Startup by Eric Ries: You pretty much have to read this one before doing anything. Explains the whole end-to-end process of customer validation through to launching a startup.\n\nThe Design of Everyday Things by Donald A. Norman: If you don’t know much about UX design this one teaches the fundamentals while giving physical examples of products such as VCRs (remember those?). Don Norman is said to be the grandfather of UX design if there was one. Old book but completely relevant to online apps.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "I think with the advancements of chatGPT it is now much easier to learn to code. I feel like the barrier of entry to learn coding is lower so it does make sense to start building your products. Also, low-code tools like Bubble make it much easier to validate and build products without much development knowledge.\n\nIf you are a marketer or salesperson with knowledge of how to build acquisition funnels you will have an advantage in creating new products. Read the cookie cutter books like Lean Startup, Zero to One, The Mom Test, Hooked, etc.. to gain an understanding and theory then start to build something you want using the principles outlined in those startup books while gaining customer insight of course.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Email Dev Profile: iOS\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1943,
+  "content_sha256": "f0caab14d1651e37c18d46a2d74e18a667c5d8452fb6730b99f90d1bfeb8809c",
+  "raw_text_path": "articles/1ce952a0-d822-4653-aac3-e80a51a32685.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "Over the past 5 years, I have created several products and apps many of which failed and didn’t work out while a few such as my Sugarfree App generated some income and downloads in the healthcare niche. I currently work as a product manager in the health tech industry in Australia freelancing on contracts that are mostly SaaS or native mobile-based while building and growing my product portfolio with a goal of $10k MRR in the next 6 months.",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "Both products Sugarfree and Watermelon make around $8k MRR (USD) combined. Watermelon being the newer makes $5k MRR of the total due to me focusing the most over the last few months.",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "SEO",
+      "excerpt": "I think a lesson learned is if you have a mobile app to focus on SEO as well as ASO where you can create a funnel from web2App downloads.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#describe-the-process-of-launching-the-business",
+      "match_start": 323,
+      "match_end": 326
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "social media",
+      "excerpt": "EO and ASO as mentioned above are my main acquisition channels, it can take much longer to see the benefits but the constant organic traffic is beneficial for a solo indie creator like myself where I don’t have the $ for paid campaigns.\n\nI’m not very good at social media marketing and briefly tried to create some TikTok content but none of this resulted in many downloads of the app.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 260,
+      "match_end": 272
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "app store",
+      "excerpt": " did a soft launch and decided to focus on ASO as my first acquisition channel on the app store.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#describe-the-process-of-launching-the-business",
+      "match_start": 87,
+      "match_end": 96
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "I did a soft launch and decided to focus on ASO as my first acquisition channel on the app store. I ran a few",
+    "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "business_url_raw": "https://watermelon.to",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

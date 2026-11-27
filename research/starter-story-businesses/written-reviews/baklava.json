@@ -1,0 +1,187 @@
+{
+  "id": "story-baklava",
+  "business_name": "Baklava",
+  "business_domain": "baklavaapp.com",
+  "source_url": "https://www.starterstory.com/stories/baklava",
+  "content_sha256": "3eb37a6c38e4377bfdbf7f0fd26d3b57305e24f3ac2f8ab3769f95b13e3a95bc",
+  "source_published_at": "2022-04-09T00:00:00+00:00",
+  "source_word_count": 1658,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:36:32.824776+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/baklava",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 412,
+      "support_sha256": "55aadc0db6af4d642158c13044889c593c63ce750c56e8b7a6067904d76361b3"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/baklava",
+    "content_sha256": "3eb37a6c38e4377bfdbf7f0fd26d3b57305e24f3ac2f8ab3769f95b13e3a95bc",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Firebase",
+        "role": "Analytics",
+        "context": "Measures growth and informs market analysis.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/baklava#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 7,
+            "char_end": 22,
+            "support_sha256": "bf14d3155f663dfd3910f495179de41d1dce19e5de7c12718175d30202238bf2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "RevenueCat",
+        "role": "Subscriptions",
+        "context": "Tracks subscriptions and revenue.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/baklava#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 366,
+            "char_end": 376,
+            "support_sha256": "6ce9c87398a7ca6c1b698d82f7f02fa6211f04cd0596477f464ba3755959ebe7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Baklava is a relationship app connecting the worldwide Arab community for friendship, dating and cultural connection.",
+  "customer": "Arabs and people interested in Arabic culture across diaspora and regional markets.",
+  "problem": "Users seek community and relationships with shared cultural context.",
+  "business_model": "Consumer relationship app with subscriptions tracked through RevenueCat; paid features unspecified.",
+  "pricing_at_source_date": "No subscription amounts or tiers disclosed.",
+  "acquisition": [
+    {
+      "channel": "Personal-network launch",
+      "tactic": "Friends, family and mentors tested the prototype and shared the app to seed users.",
+      "status": "used",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/baklava#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1636,
+        "support_sha256": "201a027e78878591673d030a0c9039b423ef9917aa1a5aa9f0915c1c7ce919a5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Short-form social",
+      "tactic": "TikTok videos and Instagram Reels produced downloads; paid-versus-organic sponsorship terms not stated.",
+      "status": "used",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/baklava#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1636,
+        "support_sha256": "201a027e78878591673d030a0c9039b423ef9917aa1a5aa9f0915c1c7ce919a5"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative downloads",
+      "value": 160000,
+      "unit": "downloads",
+      "currency": null,
+      "period": "At April 2022 interview",
+      "qualifier": "More than; not unique active or paying users",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/baklava#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 123,
+        "char_end": 141,
+        "support_sha256": "567edce4d81043b38dd43c366ac30191f9daa34417ccd3afe7ec74177c189b3f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Daily active members",
+      "value": 70000,
+      "unit": "members/day",
+      "currency": null,
+      "period": "At interview",
+      "qualifier": "More than; activity definition not supplied",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/baklava#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 172,
+        "char_end": 211,
+        "support_sha256": "82d4274b2256dcbe3c4b5083e48168603b9375ffe961f56b45d520d667beb61c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly messages",
+      "value": 10000000,
+      "unit": "messages/month",
+      "currency": null,
+      "period": "At interview",
+      "qualifier": "Approximate average; engagement, not revenue",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/baklava#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 250,
+        "char_end": 302,
+        "support_sha256": "c88613a15305374de8a0cdfae99dccb9cbf6f891824bf4884836f22a2c86ee54"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A colleague supplied technical experience and funding. Designed a clickable prototype, gathered network feedback on interaction flow, developed and tested the app, then launched through social sharing.",
+    "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+    "source_url": "https://www.starterstory.com/stories/baklava#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1636,
+      "support_sha256": "201a027e78878591673d030a0c9039b423ef9917aa1a5aa9f0915c1c7ce919a5"
+    }
+  },
+  "advantages": [
+    "Founder cultural-community knowledge and a mentor with relevant startup exits.",
+    "Technical/funding partner and launch network reduced execution barriers."
+  ],
+  "replication_notes": [
+    "Unexpected German demand showed the value of regional analysis; Middle Eastern adoption remained a challenge.",
+    "Downloads and messages do not establish subscription conversion or profitability.",
+    "Network-driven products need sufficient local participation, not just app development."
+  ],
+  "evidence_gaps": [
+    "No revenue, paid-subscriber count, pricing, CAC, churn or development cost.",
+    "No backend/mobile framework disclosed.",
+    "Reported matches and engagement lack independently checked definitions."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

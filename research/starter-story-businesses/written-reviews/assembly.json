@@ -1,0 +1,399 @@
+{
+  "id": "story-assembly",
+  "business_name": "Assembly",
+  "business_domain": "joinassembly.com",
+  "source_url": "https://www.starterstory.com/stories/assembly",
+  "content_sha256": "0236c12d80135e79e907c4d63f66ce58e7e14e2616f4e40ed058b90189828911",
+  "source_published_at": "2023-08-31T00:00:00+00:00",
+  "source_word_count": 2548,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:01:01.849633+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/assembly",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1134,
+      "support_sha256": "28cbcf9b611b24e4e18b57d1cce253a6241061ec31ddbd793ab81005bf564e42"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/assembly",
+    "content_sha256": "0236c12d80135e79e907c4d63f66ce58e7e14e2616f4e40ed058b90189828911",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Early product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/assembly#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 571,
+            "char_end": 583,
+            "support_sha256": "fe0e3fc8cdeac2bf66b9437d268fe85fe9de5275c0b318d8a8a072569e6caca1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MongoDB",
+        "role": "database",
+        "status": "used",
+        "context": "Early product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/assembly#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 585,
+            "char_end": 592,
+            "support_sha256": "91231ff9ab6685fac02e3b2f8ec250c2c866b19be46ca7a195186b9c85e6fc69"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Early product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/assembly#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 594,
+            "char_end": 599,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Java",
+        "role": "backend",
+        "status": "used",
+        "context": "Early product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/assembly#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 594,
+            "char_end": 609,
+            "support_sha256": "a874aae378ea27305943a5747b1239a8fb4902c435ab2432a08730fd834b7137"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Assembly",
+        "role": "internal collaboration",
+        "status": "used",
+        "context": "Own intranet and recognition workflows.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 85,
+            "char_end": 101,
+            "support_sha256": "7fd614912993d66aa989e242462a6b8f4d27d1738313100ecc9daf41d3de9ff1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Team messaging.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 420,
+            "char_end": 425,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Product design.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 453,
+            "char_end": 458,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Public site.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 475,
+            "char_end": 482,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Sales CRM.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 509,
+            "char_end": 516,
+            "support_sha256": "5f5f6ddd5dbf171077a052fe33f2d349f2b3ee91a732c461fb380d801a482d3e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "task management",
+        "status": "used",
+        "context": "Task management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 556,
+            "char_end": 560,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "status": "used",
+        "context": "Information storage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 565,
+            "char_end": 575,
+            "support_sha256": "44582e0db5b0835aeb455646b18712a06999a8d89d8141f78b3ae3b3772f3c27"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google",
+        "role": "email and operations",
+        "status": "used",
+        "context": "Source names Google generically.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/assembly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 689,
+            "char_end": 705,
+            "support_sha256": "db89aaf894bb8941021140785af9f241af2273f4a8449dc4fb3c2e41323cb329"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Assembly evolved from employee recognition and rewards into an employee-experience intranet with internal communication, information discovery and engagement workflows.",
+  "customer": "Initially HR leaders at smaller desktop-based companies using Slack or Teams; later a broader set of industries and internal-information needs.",
+  "problem": "As organizations grow, silos and fragmented communication make recognition, information sharing and a connected culture harder to maintain.",
+  "business_model": "B2B SaaS priced per employee, supported by venture financing and sales-led acquisition. The current broader product is explicitly not yet profitable.",
+  "pricing_at_source_date": "Launch price was $3 per person, with billing period not stated in that passage. Later per-employee monthly pricing increased but exact current rates are withheld.",
+  "acquisition": [
+    {
+      "channel": "Referrals and founder outbound",
+      "status": "used",
+      "tactic": "Early introductions, cold calls and emails generated adoption before an advertising budget existed.",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/assembly#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2594,
+        "support_sha256": "f3c1cab038847e8a00807fe1119f5dfe50fc5191ab35578c1290a23d56b7eb2d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google search advertising",
+      "status": "used",
+      "tactic": "Spent materially on SEM after finding a repeatable qualified-demo conversion process. No actual conversion rate or CAC disclosed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/assembly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2407,
+        "support_sha256": "7f2719524a1a580329fb87e439518c935d00bd0e95b22a85ffc6e85b5ab4bf9c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and paid affiliates",
+      "status": "used",
+      "tactic": "Invested in blog content and paid placements/affiliate relationships on comparison articles; described high returns without figures.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/assembly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2407,
+        "support_sha256": "7f2719524a1a580329fb87e439518c935d00bd0e95b22a85ffc6e85b5ab4bf9c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product expansion and customer feedback",
+      "status": "used",
+      "tactic": "Interviewed HR buyers and users to move from recognition toward broader intranet needs and higher contract value.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/assembly#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2077,
+        "support_sha256": "eba6b2a0bed739786f843bdc65636858c4e623b63508e5e6e054bdca44e28f64"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Total venture financing",
+      "value": 14000000,
+      "unit": "money",
+      "period": "Through August 2023 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Greater than 14m total, not revenue; Series A subset not added again",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/assembly",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 363,
+        "char_end": 398,
+        "support_sha256": "5a3a7dacb95f45172fe372daff66e214d841b8c23037aa455fe548668ac0eb00"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customers on platform",
+      "value": 4000,
+      "unit": "customer organizations",
+      "period": "At source date",
+      "qualifier": "More than 4k; paid/free split not specified",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/assembly",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 408,
+        "char_end": 429,
+        "support_sha256": "e7f3d43999199c215278a1521eea1be0e2d3062b52aeebf9de62fb5ec2d4fb89"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Gross margin",
+      "value": 94,
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Greater than 94%; company explicitly not yet net profitable",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/assembly#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 384,
+        "char_end": 409,
+        "support_sha256": "009d776de2364ee9f68ba2d86a0e9f55d638b9a5017312372dc6868ccc744d29"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Historical launch price",
+      "value": 3,
+      "unit": "money per person",
+      "period": "Initial recognition/rewards launch",
+      "currency": "unspecified_dollar",
+      "qualifier": "Billing period not explicit; not current price",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/assembly#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 568,
+        "char_end": 596,
+        "support_sha256": "25940eac3b15dff9991f83b9be7f5a979ca08a5119633d6cdbccf06e69956f36"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-31T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founders started while employed, limiting the MVP to recognition and rewards before adding communication and information features. Early stack was AWS, MongoDB, React and Java, with Slack and Teams recognition integrations. The newer AI-backed intranet’s model provider is not named.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/assembly#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2594,
+      "support_sha256": "f3c1cab038847e8a00807fe1119f5dfe50fc5191ab35578c1290a23d56b7eb2d"
+    }
+  },
+  "advantages": [
+    "Experience in a rapidly growing employer, early local company testers and later venture capital supported product expansion."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: high gross margin leaves sales, engineering and administration outside that figure; it is consistent with the disclosed current losses.",
+    "Paid comparison placement and search may work for this sales process, but the missing CAC and contract values prevent a transferable ad budget or payback estimate."
+  ],
+  "evidence_gaps": [
+    "No revenue, current prices, CAC, LTV, retention or net margin.",
+    "Early MVP profitability is historical, not current; engagement multiples lack cohort and period definitions."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

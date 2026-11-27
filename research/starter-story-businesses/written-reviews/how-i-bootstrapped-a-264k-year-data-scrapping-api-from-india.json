@@ -1,0 +1,404 @@
+{
+  "id": "story-how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india",
+  "business_name": "Scrapingdog",
+  "business_domain": "scrapingdog.com",
+  "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india",
+  "content_sha256": "35a3598e5cd9e2c7dcd5669c03e19922474d165f7257c6f307091ff598ce205c",
+  "source_published_at": "2022-03-24T00:00:00+00:00",
+  "source_word_count": 2436,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:16:44.332361+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 990,
+      "support_sha256": "7cddf75f322a0c2d79a1b46bebe5567598fcb0b63dd8f17fa9a6a2e254da7a0e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india",
+    "content_sha256": "35a3598e5cd9e2c7dcd5669c03e19922474d165f7257c6f307091ff598ce205c",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 16,
+            "char_end": 23,
+            "support_sha256": "1fc0c785332e80fb931c7a11323f27abb47a0a7f8bbdf23ffca3cac46497b21c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "express",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 28,
+            "char_end": 35,
+            "support_sha256": "008231aaf99956982ffbb132c5fe9d79272f6f109abdefb723afe455a4213765"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MongoDB",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 36,
+            "char_end": 43,
+            "support_sha256": "91231ff9ab6685fac02e3b2f8ec250c2c866b19be46ca7a195186b9c85e6fc69"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Nginx",
+        "role": "server",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 44,
+            "char_end": 49,
+            "support_sha256": "b0146d719a60b3088216ca975412829fce5fb9fa9f91f2b678539e2bffba56cb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Reactjs",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 50,
+            "char_end": 57,
+            "support_sha256": "d3655a4723a17cc2f2753763c79a14764f3e625d2573b27d7cabe42f4de868f9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Nextjs",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 58,
+            "char_end": 64,
+            "support_sha256": "0222a83f3e60b68c6cb3c8fd5c1aad2b004e083f30c178b66642a6f3dc1c7f52"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Digitalocean",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 65,
+            "char_end": 77,
+            "support_sha256": "21d23091d219cf2f4fdfbaa974cee0fa808d517487efb3205c9c7a044d30d504"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Github",
+        "role": "code hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 90,
+            "char_end": 96,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Drift",
+        "role": "customer communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 140,
+            "char_end": 145,
+            "support_sha256": "8b4c82401c9c9ecefe4d2553ed57913ccd5bb1449705931f1318d32478f9da4a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 146,
+            "char_end": 153,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahref",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 154,
+            "char_end": 159,
+            "support_sha256": "7e245f2e2e844499b54a8079ddce4da8bf44ef5d485cb0cc63c3407c0627433a"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Scrapingdog is Manthan Koolwal’s scraping API business, also operating MakCorps and FlightAPI. The 2022 article’s $22k monthly figure is explicitly company-wide, not securely attributable to Scrapingdog alone.",
+  "customer": "Developers and businesses needing web data; companion APIs serve travel agencies comparing hotel and flight prices.",
+  "problem": "Collecting data across websites and locations requires reliable infrastructure and proxy handling.",
+  "business_model": "Free-to-paid API plans with differing service levels; three products share company reporting.",
+  "pricing_at_source_date": "FREE, LITE and PRO plans named without prices.",
+  "acquisition": [
+    {
+      "channel": "SEO tutorials",
+      "status": "used",
+      "tactic": "First paid customer arrived in month two from a blog. Tutorials, backlinks and external developer publications became the core channel; hired writers and tracked keywords.",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1711,
+        "support_sha256": "6443fd62082fa5f9d3fd66ff3276881fb4f47b5a74fe8cc17b31b5fe4aedd3ea"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Developer communities and outreach",
+      "status": "used",
+      "tactic": "Product Hunt and forums supplied early feedback; later hired cold-email lead-generation services.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2716,
+        "support_sha256": "8539584277a6e3e3138dee836c0b6beae5af36fc3710bdd4e38f9b628aa72c4d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "stopped",
+      "tactic": "Stopped three months before interview after weak results and excessive cash burn.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 911,
+        "support_sha256": "615c0e9869c244ab2e2ffb8550f408ef32ef19554befd0bf025b3dabb0049909"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social posting",
+      "status": "stopped",
+      "tactic": "Instagram, Facebook and Twitter generated little traffic for the time spent; shifted focus toward search.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1900,
+        "support_sha256": "31487d325b091c167bbd012f0eb8008ada8aa39d43e80727243110caf694a41a"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Company monthly revenue",
+      "value": 22000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "approximately at March2022 interview, across described portfolio",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 946,
+        "char_end": 989,
+        "support_sha256": "5f24a3fb3f8d96fc0501dd1f141a10adf53127b1493c75e55d2a5df569171d97"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly running costs",
+      "value": {
+        "min": 7000,
+        "max": 8000
+      },
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "servers, proxies and SEO; scope not itemized",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 596,
+        "char_end": 613,
+        "support_sha256": "99facc35858a30264bf28899429b83d8b0d57cb613633f44cc3bd9a544ca2a7c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Gross margin",
+      "value": 68,
+      "unit": "percent",
+      "currency": null,
+      "period": "approximately at interview, accounting scope absent",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 681,
+        "char_end": 707,
+        "support_sha256": "8a1b2e99170d33d74644ed3dc50939f63e862b48341041cf4b2b3dff47ff8f55"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial launch investment",
+      "value": 180,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "approximately first-month MVP cost including marketing",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1267,
+        "char_end": 1300,
+        "support_sha256": "e5c54706dfe122bd930a3f0fdf53f3ef46252130f348706e2186d603817e7f31"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP build time",
+      "value": 5,
+      "unit": "months",
+      "currency": null,
+      "period": "solo initial product",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 101,
+        "char_end": 116,
+        "support_sha256": "9f3caebc26991182b330583cc4aefb685a4ef76a0d1e1ef6ab58a6cd42210762"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Learned coding as a student after a scraping task for another developer, then built a two-feature API in five months. Free launch traffic repeatedly overloaded servers, requiring improvements. Later added staff, reliability work and separate travel-data products.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/how-i-bootstrapped-a-264k-year-data-scrapping-api-from-india#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1711,
+      "support_sha256": "6443fd62082fa5f9d3fd66ff3276881fb4f47b5a74fe8cc17b31b5fe4aedd3ea"
+    }
+  },
+  "advantages": [
+    "Low initial cash needs rested on founder development labor and SEO training; technical content directly reached prospective API users."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: measure success rate and infrastructure costs on a specific data use case before promising broad coverage. This source favors content distribution and explicitly shows failed ad acquisition; portfolio revenue must be separated before estimating product economics."
+  ],
+  "evidence_gaps": [
+    "No product-level revenue split, CAC, churn or fully reconciled cost/margin definitions. Five-hundred-thousand ARR is a goal. Prior Railway API sale belongs to another person/product; claimed99% scrape success and animal-name SEO advantage unverified."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,266 @@
+{
+  "id": "story-the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months",
+  "business_name": "SparkToro",
+  "business_domain": "sparktoro.com",
+  "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months",
+  "content_sha256": "5774026775f54a7e68d6e144fcbc350c67baff4fb5718289900423a5679492ca",
+  "source_published_at": "2021-10-27T00:00:00+00:00",
+  "source_word_count": 1712,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:19:20.807316+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?.",
+    "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 909,
+      "support_sha256": "69cc5569130310eadc40d263ced8911cdf72dcf4576c7374b60869ba4411098e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months",
+    "content_sha256": "5774026775f54a7e68d6e144fcbc350c67baff4fb5718289900423a5679492ca",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Subscription payments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 28,
+            "support_sha256": "011a13ce497d65c1d39f76371352157ee72c7d956093e24ffc382a87c031505a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "Primary cloud platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 98,
+            "char_end": 130,
+            "support_sha256": "c636061bd1ec44493a6490bd82f593b3a95958011439b3dcc8358a4cbfb48d00"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Most marketing email.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 327,
+            "char_end": 354,
+            "support_sha256": "a53ce6604e6a9f0c5c0e5962f77cffba5340c51dd0a92a7ce5f095ef244ee8d2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailgun",
+        "role": "transactional email",
+        "status": "used",
+        "context": "API and cost reasons.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 274,
+            "char_end": 325,
+            "support_sha256": "ff106c69f7ce8edde26185ae2addcc140e3f65bef46bbd348c0bfabb9c35b90b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WordPress",
+        "role": "CMS",
+        "status": "used",
+        "context": "Company website.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 373,
+            "char_end": 393,
+            "support_sha256": "a92659cac60cc0f59ed8c8d99f3952b6acfccbf56b8b8d32c2ed2a670c0a82d5"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "SparkToro aggregates public social and web-profile signals into audience research. Marketers search a group to discover the publications, podcasts, social accounts and other sources that attract its attention.",
+  "customer": "Marketers, agencies and researchers trying to identify where a particular audience can be reached.",
+  "problem": "Discovering influence sources manually is slow, while search demand often occurs after awareness has already formed elsewhere.",
+  "business_model": "Subscription audience-research software. Use can be episodic, so management accepts substantial cancellation and looks for customers to return when they need research again.",
+  "pricing_at_source_date": "No plan prices are supplied. Reported recurring revenue is at the interview date, not necessarily reached within six months as the headline may suggest.",
+  "acquisition": [
+    {
+      "channel": "Existing audience and waitlist",
+      "status": "used",
+      "tactic": "The founders built awareness and validated demand through interviews, manual-data demos and beta cohorts before public launch.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 968,
+        "support_sha256": "6341348c9dea4a9796a3a42c8d74d1fb05db085a23b002c91376051b57976e00"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Niche influence sources",
+      "status": "used",
+      "tactic": "Podcasts, webinars, videos and publishers already reaching the target audience provided exposure through useful collaborations, generally without payment.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1355,
+        "support_sha256": "25542d3c6cd613d3bce0e72ca398e4925fbbeefc2a224e397938ea65764dd8d4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid media",
+      "status": "not_used",
+      "tactic": "Founder describes building the marketing engine without Google/Facebook; collaborations did not require incentives or payment.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 335,
+        "support_sha256": "68256035cd1ec4f85f9fd7ee81b707e3592d37ca247dd7b99ccf1cc9f35dde1e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 75000,
+      "unit": "money",
+      "period": "At October 2021 interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; not a six-month milestone",
+      "section": "Hello! Who are you and what business did you start?.",
+      "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 888,
+        "char_end": 908,
+        "support_sha256": "392aa01216c7305f75a858a9340aada834f5b6abf5a8d47fba66a12fce11e587"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-10-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Angel financing",
+      "value": 1300000,
+      "unit": "money",
+      "period": "Before full-time product build",
+      "currency": "unspecified_dollar",
+      "qualifier": "Financing, not revenue",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1906,
+        "char_end": 1951,
+        "support_sha256": "5d5ee90264d01a600d2098dda522ce194f95f9edf4465c0c92332d78eb7b4be0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-10-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customers subscribing more than once",
+      "value": 10,
+      "unit": "percent",
+      "period": "First 15 months after launch",
+      "qualifier": "Approximate repeat-subscription share, not retention rate",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1278,
+        "char_end": 1354,
+        "support_sha256": "872dc578e15156f798062639235b9745032a7493d9f4ccb28e4fa929ee33bdc5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-10-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team",
+      "value": 3,
+      "unit": "people",
+      "period": "At interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 393,
+        "char_end": 427,
+        "support_sha256": "944ecad1619588b2d457afa9b691bd4f20b3fa1af1641ba00eac3887ec87271c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-10-27T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A technical cofounder built the data product while Rand validated and developed distribution. The team spent a long prelaunch period on multiple versions and a redesign; public launch followed substantial validation rather than a weekend MVP.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/the-moz-co-founder-created-an-online-tool-that-reached-75k-mrr-in-just-6-months#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1000,
+      "support_sha256": "714aef652e217683e86730bc75bbf1bd7c803dc92681085752cd6f68e1d20ec8"
+    }
+  },
+  "advantages": [
+    "Experienced marketing founders, an established network and financing reduced cold-start constraints."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: occasional-use research can support a different subscription pattern from daily workflow software. Model reacquisition and repeat use rather than assuming low churn.",
+    "The founders’ reputation is a material distribution asset unavailable to most new entrants."
+  ],
+  "evidence_gaps": [
+    "No exact churn, pricing, CAC, LTV or net margin.",
+    "Profitability is self-reported; audience-data quality and privacy claims are not independently audited here."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

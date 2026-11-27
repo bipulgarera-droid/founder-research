@@ -1,0 +1,2773 @@
+{
+  "schema_version": 1,
+  "scope": "Fifteen additional full software/SaaS articles, selected for acquisition, pricing, retention and build evidence; not a representative success sample.",
+  "review_method": "Assistant read every saved main-article section. Source claims are historical and not independently audited. No network or paid model calls.",
+  "records": [
+    {
+      "id": "story-titlecapture",
+      "business_name": "TitleCapture",
+      "business_domain": "titlecapture.com",
+      "source_url": "https://www.starterstory.com/stories/titlecapture",
+      "content_sha256": "2e83721037adfeec80b2c2d95f39e80bc455c6c066fe7c49be9688132af8d0a2",
+      "source_published_at": "2023-11-20T00:00:00+00:00",
+      "source_word_count": 2442,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:36:23.286225+00:00",
+      "description_source": {
+        "section": "Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/titlecapture#who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 1716,
+          "support_sha256": "97022b14371f5c91453e509c4a13c36e245b02c8060bb9e92dc1fb2b119ad6a6"
+        }
+      },
+      "description": "White-label quoting software for US title companies, letting real-estate agents produce title quotes, seller net sheets and buyer estimates without waiting for staff.",
+      "customer": "US title companies serving real-estate agents and lenders",
+      "problem": "Agents need timely, accurate transaction-cost estimates that incorporate local fees and each title company's rules.",
+      "business_model": "B2B SaaS subscription; branded quoting applications",
+      "pricing_at_source_date": "Approximately $300 per month, according to the 2023 retention discussion.",
+      "acquisition": [
+        {
+          "channel": "Industry partnerships",
+          "status": "used",
+          "tactic": "An underwriter relationship formed at the 2013 ALTA trade show reportedly grew the customer base from one to over 150 in the first year, with demos and referrals supporting sales.",
+          "section": "Describe the process of launching the business",
+          "source_url": "https://www.starterstory.com/stories/titlecapture#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 1420,
+            "support_sha256": "46e6c5f50f1260df83bdf08bcd8d46d17e133b0301eefe4e192bf86d4ceb9b91"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Paid search and LinkedIn ads",
+          "status": "used",
+          "tactic": "The team moved toward Google and LinkedIn after Facebook reduced the B2B targeting options used in its earlier campaigns; no campaign costs or CAC are disclosed.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1663,
+            "support_sha256": "28a49a8509340814f354dcf9ad90a8995a8428f34793678f84229daa26d65c36"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Paid social",
+          "status": "used",
+          "tactic": "Historical Facebook campaigns targeted industry employers, job titles and an association audience. Those historical targeting conditions should not be assumed available now.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1663,
+            "support_sha256": "28a49a8509340814f354dcf9ad90a8995a8428f34793678f84229daa26d65c36"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 300000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Monthly at source date",
+          "qualifier": "More than; self-reported",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/titlecapture#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 33,
+            "char_end": 62,
+            "support_sha256": "41d09ed24f5bc41e1675c18ab78fdb6b65160a0a11efa477fd0cf0b952148e69"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2023-11-20T00:00:00+00:00"
+        },
+        {
+          "metric": "Average monthly churn",
+          "value": 0.7,
+          "unit": "percent",
+          "currency": null,
+          "period": "Monthly; historical averaging window unspecified",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1039,
+            "char_end": 1081,
+            "support_sha256": "e108f7c025f55ff11bc2a194b8c8a9638ff5ec3199507bed19b0897724f25410"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2023-11-20T00:00:00+00:00"
+        },
+        {
+          "metric": "Demo close rate",
+          "value": 70,
+          "unit": "percent",
+          "currency": null,
+          "period": "Unspecified historical period",
+          "qualifier": "More than; denominator and qualification process not supplied",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 966,
+            "char_end": 1006,
+            "support_sha256": "bfcd6a5813578115fda05598827326677a0746ee3d6a761d7402541e19cb766d"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2023-11-20T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "Initial product focused on two calculators and white-label branding. The founder learned Angular while using prior HTML/PHP knowledge and programmer friends; accurate state/local fee schedules and customer-specific inputs were substantial domain work.",
+        "section": "Take us through the process of building the first version of your product.",
+        "source_url": "https://www.starterstory.com/stories/titlecapture#take-us-through-the-process-of-building-the-first-version-of-your-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1739,
+          "support_sha256": "a733c302169d3f634c90f4026e03a453a63c3e21f3561f2aa3defc8dfe7fe786"
+        }
+      },
+      "advantages": [
+        "An existing large title-company client supplied the initial problem and paid validation.",
+        "Underwriter distribution, domain-specific calculation accuracy and agents' adoption made replacement harder."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: validate one expensive workflow with a domain customer before generalizing the product.",
+        "Include sales demos, integration of fee rules and ongoing accuracy requirements; this was not merely a generic calculator."
+      ],
+      "evidence_gaps": [
+        "The founder's zero-CAC partnership language excludes unpriced trade-show, sales and relationship work.",
+        "Ad spend and cohort payback are absent; revenue growth does not establish current paid-channel profitability.",
+        "The 2.5x growth target is a forecast, and the approximate 30% profitability claim has no accounting detail."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-ai-powered-free-ats-resume-builder",
+      "business_name": "Rezi",
+      "business_domain": "rezi.ai",
+      "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder",
+      "content_sha256": "2fdecf84544a0c143fd7fa59652d3651494441fb7c5f60b634497e0b2a26402f",
+      "source_published_at": "2024-08-08T00:00:00+00:00",
+      "source_word_count": 1811,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:36:23.286871+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 572,
+          "support_sha256": "d6216351cfe8a5188bd37734f5bbe0c9244c170d432dff8952f59c074c8493ff"
+        }
+      },
+      "description": "Resume-building software that helps job seekers format and tailor resumes, with AI-assisted writing in the workflow.",
+      "customer": "Job seekers preparing resumes for applications",
+      "problem": "Job seekers need usable formatting and tailored content that can be parsed by hiring systems.",
+      "business_model": "Consumer SaaS with subscription and promotional/deal distribution",
+      "pricing_at_source_date": "The former $3/month Basic plan was removed; current full plan prices are not specified.",
+      "acquisition": [
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "The founder says relevant resume-search keywords and an organized content team drive ongoing acquisition.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1091,
+            "support_sha256": "5723a92e0cb48d674cc0dd5d39d558dcd9f367a75263f81df434670d0af783f7"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Deal marketplaces and promotions",
+          "status": "used",
+          "tactic": "AppSumo and StackCommerce supported early distribution; a free-subscription promotion reportedly generated nearly 70,000 one-day signups, not necessarily paying customers.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1091,
+            "support_sha256": "5723a92e0cb48d674cc0dd5d39d558dcd9f367a75263f81df434670d0af783f7"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Paid advertising",
+          "status": "stopped",
+          "tactic": "After roughly 15K monthly spending for a year while trying to exceed 1x ROAS, the founder says ads were stopped. The currency is not explicit in that spend sentence.",
+          "excerpt": "We no longer run ads",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 0,
+            "char_end": 1187,
+            "support_sha256": "b2bc05ec91ba61fb4bca4c35c91f99a6baced6ea317cae1e3aaf9d3bfe3436b9"
+          }
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 215000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Monthly at source date",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 293,
+            "char_end": 315,
+            "support_sha256": "871190c985e0533dafe6360f9ecdae3851425b17e2ecaa7a0d6c50806da81ba3"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2024-08-08T00:00:00+00:00"
+        },
+        {
+          "metric": "Customer lifetime value",
+          "value": 101.9,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At source date; cohort calculation unspecified",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 899,
+            "char_end": 931,
+            "support_sha256": "0e09636e7ec36f06c73219cea897337746b441ecd941c365ffcdcc42f4f6ffe7"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2024-08-08T00:00:00+00:00"
+        },
+        {
+          "metric": "Reported profitability percentage",
+          "value": 54.97,
+          "unit": "percent",
+          "currency": null,
+          "period": "At source date; accounting basis unspecified",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 88,
+            "char_end": 106,
+            "support_sha256": "23698fccfce65314986dd9e0de660bcbe37c93c305c3a2c70e3a56405fa8b6c1"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2024-08-08T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "Started in 2015 with a Word resume template and guide sold for about $9.69. Financing and agency development preceded the 2019 SaaS launch; an in-house founding engineer then became important to the product. This was a multi-year path, not an instant AI wrapper.",
+        "section": "Take us through the process of building the first version of your product.",
+        "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#take-us-through-the-process-of-building-the-first-version-of-your-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 835,
+          "support_sha256": "241e2ecb504227c7f31e53ffefd0b86c9c82b45a9b9e6b6f5775526d2395b3aa"
+        },
+        "additional_sources": [
+          {
+            "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+            "source_url": "https://www.starterstory.com/stories/ai-powered-free-ats-resume-builder#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+            "evidence_location": {
+              "section_index": 7,
+              "char_start": 0,
+              "char_end": 2263,
+              "support_sha256": "0a7643533277946669aaca909f159437a49474295c2f14c8f479adbe233fc9b6"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Early resume-template demand and a distinctive founder story supported Reddit distribution.",
+        "The company already had a working product and AI integration before the broad ChatGPT demand surge."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: separate paid-acquisition losses from SEO-driven company profitability.",
+        "Test a lightweight paid solution to the underlying job-seeker problem before assuming a large software build is necessary."
+      ],
+      "evidence_gaps": [
+        "CAC is explicitly not measured; organic acquisition still has website and content costs.",
+        "Reported CLV, margin and anti-churn improvements lack cohort definitions and a quantified causal comparison.",
+        "The article's strongest claims about resume quality and interview outcomes are promotional and unaudited."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-this-self-taught-programmer-built-a-360k-year-gpt-3-app",
+      "business_name": "Nichesss",
+      "business_domain": "nichesss.com",
+      "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app",
+      "content_sha256": "e9ff0aeb5b87c62612376e6fdec161ecf8a7e78c6029c526a71469dde821ed6b",
+      "source_published_at": "2022-01-14T00:00:00+00:00",
+      "source_word_count": 2175,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:36:23.287518+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 409,
+          "support_sha256": "0e1bfb8208a166f1fc823c5d6b4af232ee7ad957782c3a09759beca4c8edff77"
+        }
+      },
+      "description": "AI-assisted idea and marketing-content generation for copywriters, small businesses and agencies.",
+      "customer": "Price-sensitive small businesses, copywriters and marketing agencies",
+      "problem": "Produce marketing copy and business-content drafts quickly through a simpler interface to an AI model.",
+      "business_model": "Paid software sold heavily through AppSumo deals; recurring versus lifetime-sale mix is not fully disclosed",
+      "pricing_at_source_date": "Exact current plan prices are not given; the founder describes discount positioning against competitors and AppSumo revenue shares.",
+      "acquisition": [
+        {
+          "channel": "Paid social and search",
+          "status": "stopped",
+          "tactic": "Early Facebook/Google campaigns brought initial sales; December 2020 Facebook ads reportedly returned about three dollars per dollar spent. Ads were not running at the interview date; restarting was a future plan.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1540,
+            "support_sha256": "ea4448a8b24890d4246bf894ddd44cc0fda09b5af5e9c6deeb676e545baf0ebe"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "AppSumo",
+          "status": "used",
+          "tactic": "AppSumo became the main distributor. The founder describes a 30% marketplace share or 50% for better placement, so this is not cost-free acquisition.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1540,
+            "support_sha256": "ea4448a8b24890d4246bf894ddd44cc0fda09b5af5e9c6deeb676e545baf0ebe"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Email and customer community",
+          "status": "used",
+          "tactic": "Product-update emails and a Facebook group supported feedback, upselling and launches; no causal retention effect is quantified.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1540,
+            "support_sha256": "ea4448a8b24890d4246bf894ddd44cc0fda09b5af5e9c6deeb676e545baf0ebe"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly business revenue",
+          "value": 30000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Monthly at dated source; not explicitly MRR",
+          "qualifier": "Approximately; self-reported",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 243,
+            "char_end": 284,
+            "support_sha256": "2daf84cb8b3b5864af1b4ec3b4b3940313db892bc1a55732e5f2fae8f154666c"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-01-14T00:00:00+00:00"
+        },
+        {
+          "metric": "First AppSumo month revenue after platform cut",
+          "value": 100000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "First AppSumo month, identified elsewhere as January 2021",
+          "section": "Advice for other entrepreneurs who want to get started or are just starting out?",
+          "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 1061,
+            "char_end": 1111,
+            "support_sha256": "fb6c8ba206b4c248901ef1610462f19c1ad8daee10b6f9df5a8a0439cce26579"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-01-14T00:00:00+00:00"
+        },
+        {
+          "metric": "Historical Facebook revenue-to-spend ratio",
+          "value": 3,
+          "unit": "revenue per ad dollar",
+          "currency": null,
+          "period": "December 2020 launch preparation",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 259,
+            "char_end": 294,
+            "support_sha256": "52ee253b233371242a038abcbf94c9254777c78f265b75c434f51623acf5f0a7"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2022-01-14T00:00:00+00:00"
+        },
+        {
+          "metric": "AI generation expense",
+          "value": 2000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Monthly at dated source",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 107,
+            "char_end": 137,
+            "support_sha256": "42b936acf7061780b0b883e381ba0ae5c138a7f703e11c37cca0f894994a3ff1"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-01-14T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "A self-taught developer/designer built the MVP from November to December 2020, using task-specific examples and structured inputs around GPT-3. Direct startup costs were described as domain/hosting, excluding the founder's own work.",
+        "section": "Take us through the process of designing and prototyping the app",
+        "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#take-us-through-the-process-of-designing-and-prototyping-the-app",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1480,
+          "support_sha256": "2e023ec74b2f656139957a1344e35cd833877948edbcbe57d01e2bf40176174d"
+        },
+        "additional_sources": [
+          {
+            "section": "What's your backstory and how did you come up with the idea?",
+            "source_url": "https://www.starterstory.com/stories/this-self-taught-programmer-built-a-360k-year-gpt-3-app#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+            "evidence_location": {
+              "section_index": 1,
+              "char_start": 0,
+              "char_end": 1453,
+              "support_sha256": "ec0243d848b9eacd2478eb55f67cf5124ffee2e5027996f18fbb2f970f014b86"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "The founder could build and design without outsourcing and had lower living costs after relocating.",
+        "An early affordable AI product aligned with an existing software-deal audience."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: model lifetime-service obligations and marketplace commissions before comparing deal sales with subscription MRR.",
+        "A historical 3x revenue/ad-spend result is not proof of today's paid-channel profitability or net profit."
+      ],
+      "evidence_gaps": [
+        "The source says no acquisition costs while also describing substantial marketplace revenue shares.",
+        "Lifetime-deal versus recurring revenue, support liabilities and founder compensation are unspecified.",
+        "Proposed ad restart, affiliate launch and new content products are future plans, not achieved outcomes."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-socialbu",
+      "business_name": "SocialBu",
+      "business_domain": "socialbu.com",
+      "source_url": "https://www.starterstory.com/stories/socialbu",
+      "content_sha256": "a23915d5e844bf31db699a2dc16d0c57c19d946bac63e1bfa8a1d1c88a941d93",
+      "source_published_at": "2022-12-03T00:00:00+00:00",
+      "source_word_count": 2177,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T07:49:45.846714+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/socialbu#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 654,
+          "support_sha256": "2661bc6ec86a933a854a624a1c0e10cf0319ee4277e0ae6dea463e591d9fd68e"
+        }
+      },
+      "description": "Social-media management software for scheduling posts, managing audience interactions and analyzing account performance.",
+      "customer": "Social-media managers, marketing agencies and small businesses",
+      "problem": "Managing multiple social accounts otherwise required several tools that the founder found expensive and insufficient.",
+      "business_model": "Bootstrapped SaaS with a free plan, trials and an early lifetime-deal campaign",
+      "pricing_at_source_date": "Current plan prices are not supplied. A predecessor scheduling tool charged $5/month, which should not be treated as current SocialBu pricing.",
+      "acquisition": [
+        {
+          "channel": "Google search ads",
+          "status": "used",
+          "tactic": "Google was the strongest reported paid channel; search campaigns outperformed display. The source cites $20–30 CAC in this discussion, but later gives a different overall acquisition-cost range.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/socialbu#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1715,
+            "support_sha256": "abbe5989dbb382615957dd69df6e877ff808ad3d1094387674c40f8be0978740"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Paid social",
+          "status": "used",
+          "tactic": "Facebook, LinkedIn, Reddit and Twitter campaigns reportedly converted poorly. The founder later describes wasted ad spending, without a complete platform-level profit calculation.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/socialbu#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1715,
+            "support_sha256": "abbe5989dbb382615957dd69df6e877ff808ad3d1094387674c40f8be0978740"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "SEO and content",
+          "status": "used",
+          "tactic": "The founder says most conversions come from organic traffic, supported by keyword research and social-media/digital-marketing articles.",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/socialbu#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 0,
+            "char_end": 1846,
+            "support_sha256": "d2b5ffa96168b899e98b7b78d45bebd11808d3f65cb8ca742a237175a37a058a"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Communities and lifetime deals",
+          "status": "used",
+          "tactic": "Community participation supplied early feedback and users; a small deal marketplace brought cash and testing opportunities.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/socialbu#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1715,
+            "support_sha256": "abbe5989dbb382615957dd69df6e877ff808ad3d1094387674c40f8be0978740"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "CAC in Google Ads discussion",
+          "value": "20–30",
+          "unit": "money",
+          "currency": "USD",
+          "period": "Historical campaigns; exact dates unspecified",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/socialbu#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1368,
+            "char_end": 1403,
+            "support_sha256": "9d23d9a050ab6eb2f871a8f3cebf70eb5fc9649c105f7b76e4b0449733b7f577"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-12-03T00:00:00+00:00"
+        },
+        {
+          "metric": "Later stated customer acquisition cost",
+          "value": "50–70",
+          "unit": "money",
+          "currency": "USD",
+          "period": "At source date; channel mix and costing unspecified",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/socialbu#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 179,
+            "char_end": 232,
+            "support_sha256": "16c02af5eab148bb67ac4d0622a30f6f85b0f2503d621a3938bc190a4cb132ee"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-12-03T00:00:00+00:00"
+        },
+        {
+          "metric": "Signup-to-trial rate",
+          "value": 10,
+          "unit": "percent",
+          "currency": null,
+          "period": "At source date",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/socialbu#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 277,
+            "char_end": 311,
+            "support_sha256": "8eed73f4d275bd13eb47e4d0e54e1a0face8f023ed9176483414a46348b540bc"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2022-12-03T00:00:00+00:00"
+        },
+        {
+          "metric": "Reported initial direct startup costs",
+          "value": 2000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Initial launch",
+          "qualifier": "Approximately; legal and infrastructure costs, not founder labor",
+          "section": "Take us through the process of designing and prototyping your first product.",
+          "source_url": "https://www.starterstory.com/stories/socialbu#take-us-through-the-process-of-designing-and-prototyping-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1146,
+            "char_end": 1186,
+            "support_sha256": "3753e2308ee5a1aa9c4e5785b574468bb312b05b2fbb5b09640f485f22a79796"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-12-03T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "An experienced full-stack freelancer began with Facebook/Twitter scheduling, gathered community feedback and designed the backend for additional integrations. The later restriction of Twitter/Instagram API access caused customer departures, showing material platform dependency.",
+        "section": "Take us through the process of designing and prototyping your first product.",
+        "source_url": "https://www.starterstory.com/stories/socialbu#take-us-through-the-process-of-designing-and-prototyping-your-first-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1186,
+          "support_sha256": "4713483a100f03e86e7bad635a952ca513cc65e2ac3a0ad13869e5ee58290313"
+        },
+        "additional_sources": [
+          {
+            "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+            "source_url": "https://www.starterstory.com/stories/socialbu#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+            "evidence_location": {
+              "section_index": 6,
+              "char_start": 0,
+              "char_end": 1460,
+              "support_sha256": "e1dc93095e929b4637a7262ae591d95f3fbd35e61af47ab9c7caf54d61b03ca6"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Prior work with social-media APIs and personal account-management experience informed the product.",
+        "Freelancing and part-time earnings helped fund a bootstrapped start."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: verify API access and support obligations before copying a social-management tool.",
+        "Separate trial starts from paid conversions and reconcile paid-channel CAC with company-wide acquisition cost."
+      ],
+      "evidence_gaps": [
+        "The $20–30 and $50–70 acquisition-cost figures are not reconciled by method or date.",
+        "The claimed 4–5x return lacks a measurement horizon and margin definition.",
+        "Lifetime-deal obligations, churn and current subscription prices are not quantified."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-folk",
+      "business_name": "Folk",
+      "business_domain": "folk.app",
+      "source_url": "https://www.starterstory.com/stories/folk",
+      "content_sha256": "19c2a41928cda88e0e6febbf22296473f354b6d7963c366b26bf93dc99da6125",
+      "source_published_at": "2025-01-31T00:00:00+00:00",
+      "source_word_count": 1327,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T07:49:45.847635+00:00",
+      "description_source": {
+        "section": "Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/folk#who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 714,
+          "support_sha256": "cf39b90acf58fbeaa9d121cf79f5a17dd2d9fb45e1e4cf4f31d629e8b9d0630c"
+        }
+      },
+      "description": "A collaborative CRM intended to bring leads and conversations from modern communication tools into a simpler sales workflow.",
+      "customer": "Teams managing leads and customer relationships across spreadsheets, messages and meetings",
+      "problem": "Existing CRM tools felt complex to configure and disconnected from the founder's everyday communication workflow.",
+      "business_model": "Per-seat B2B SaaS, initially venture-funded",
+      "pricing_at_source_date": "Per-seat billing began in September 2022; exact seat prices are not supplied.",
+      "acquisition": [
+        {
+          "channel": "LinkedIn and Product Hunt",
+          "status": "used",
+          "tactic": "Organic LinkedIn activity built the initial waitlist; a heavily prepared Product Hunt launch promoted the product after beta.",
+          "section": "How did you launch Folk and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/folk#how-did-you-launch-folk-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 595,
+            "support_sha256": "a7ea5717d012835d2f069df1424b3d200a769a0c8f0ac78ade2a3859246a639f"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Micro-influencers",
+          "status": "used",
+          "tactic": "The team invested in LinkedIn creators as recognizable people who could reassure CRM buyers.",
+          "section": "What was the growth strategy for Folk and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/folk#what-was-the-growth-strategy-for-folk-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 0,
+            "char_end": 1828,
+            "support_sha256": "7123d2b67377367c7f20dbe51d1b69ef017d88e3903f735abfd5c9c46faf5988"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Search content was one of a small number of sustained distribution investments; organic sources reportedly accounted for about half of revenue.",
+          "section": "What was the growth strategy for Folk and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/folk#what-was-the-growth-strategy-for-folk-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 0,
+            "char_end": 1828,
+            "support_sha256": "7123d2b67377367c7f20dbe51d1b69ef017d88e3903f735abfd5c9c46faf5988"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Affiliates",
+          "status": "used",
+          "tactic": "Sales coaches and agencies were recruited to introduce the product through their audiences; individual channel economics are not given.",
+          "section": "What was the growth strategy for Folk and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/folk#what-was-the-growth-strategy-for-folk-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 0,
+            "char_end": 1828,
+            "support_sha256": "7123d2b67377367c7f20dbe51d1b69ef017d88e3903f735abfd5c9c46faf5988"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Total funding raised",
+          "value": 9000000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Cumulative by source date",
+          "section": "Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/folk#who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 562,
+            "char_end": 587,
+            "support_sha256": "27aece30194a943119d3ee2915f41c3e507e1ecc07dd9ef24300f8765e06ca93"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2025-01-31T00:00:00+00:00"
+        },
+        {
+          "metric": "Overall CAC payback target",
+          "value": 6,
+          "unit": "months",
+          "currency": null,
+          "period": "Management target; not an achieved result",
+          "qualifier": "Target",
+          "section": "What was the growth strategy for Folk and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/folk#what-was-the-growth-strategy-for-folk-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1663,
+            "char_end": 1724,
+            "support_sha256": "c8d00aa3b8d5f010502af03b9c114501b5eff3b3dd9fbe73c6467547c1a6bcd3"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2025-01-31T00:00:00+00:00"
+        },
+        {
+          "metric": "Paid-channel CAC payback target",
+          "value": 12,
+          "unit": "months",
+          "currency": null,
+          "period": "Management target; not an achieved result",
+          "qualifier": "Target ceiling; wanted below 12 months",
+          "section": "What was the growth strategy for Folk and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/folk#what-was-the-growth-strategy-for-folk-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1776,
+            "char_end": 1827,
+            "support_sha256": "b580a9aeb5482fb067fc8fd3dd73bd4866a1d2cb1c8beeaad310b4d96de8648f"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2025-01-31T00:00:00+00:00"
+        },
+        {
+          "metric": "Revenue attributed to organic channels",
+          "value": 50,
+          "unit": "percent",
+          "currency": null,
+          "period": "At source date; attribution window unspecified",
+          "qualifier": "Approximately; self-reported",
+          "section": "What was the growth strategy for Folk and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/folk#what-was-the-growth-strategy-for-folk-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1736,
+            "char_end": 1774,
+            "support_sha256": "07b07dd7e056ae97b136f974d60f5c902c21d532ff4f6f04f8f11820439fd6c6"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2025-01-31T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "After a 10,000-signup landing-page test, the team designed in Figma and iterated with waitlist interviews, backed by a $2.5M pre-seed round. It delayed broad release until engagement/retention improved and later integrated self-service per-seat payments.",
+        "section": "How did you build the initial version of Folk?",
+        "source_url": "https://www.starterstory.com/stories/folk#how-did-you-build-the-initial-version-of-folk",
+        "evidence_location": {
+          "section_index": 3,
+          "char_start": 0,
+          "char_end": 1398,
+          "support_sha256": "e796b5f77285530d2b987ad9925f3b36aa0b9911e7d6609c9c30894176c99818"
+        },
+        "additional_sources": [
+          {
+            "section": "How do you come up with the idea for Folk?",
+            "source_url": "https://www.starterstory.com/stories/folk#how-do-you-come-up-with-the-idea-for-folk",
+            "evidence_location": {
+              "section_index": 2,
+              "char_start": 0,
+              "char_end": 1024,
+              "support_sha256": "ed6608e55ea83c1c880f162b737c7623d2d06ffbf7aaac0e42ef6f8808091cf9"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Access to an experienced startup founder/studio network, a technical cofounder and substantial early capital.",
+        "An established CRM buying category reduced the need to explain why businesses use the category, while creating strong competition."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: treat the payback numbers as goals, not verified profitable acquisition results.",
+        "A mature CRM challenger can require substantial integration and engineering work before buyers will switch; the funding context matters."
+      ],
+      "evidence_gaps": [
+        "Actual CAC, realized payback, gross margin, churn and per-seat prices are absent.",
+        "User/client counts and waitlist signups use different populations; they do not establish a conversion rate.",
+        "The title's $1.8M/year claim is not a dated financial statement in the main narrative."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-ktool",
+      "business_name": "KTool",
+      "business_domain": "ktool.io",
+      "source_url": "https://www.starterstory.com/stories/ktool",
+      "content_sha256": "2f5aa8bd4c5a837c394c8957fccdb608e6521436b394e8fc489a2b5d17469d2b",
+      "source_published_at": "2023-08-12T00:00:00+00:00",
+      "source_word_count": 1712,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T07:49:45.848414+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/ktool#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 646,
+          "support_sha256": "52a32cfd58de60dbbe2df3532cec63ceef51aa6c95709290eda0d78139f06539"
+        }
+      },
+      "description": "Sends articles, newsletters and RSS content to Kindle, including combined daily reading bundles.",
+      "customer": "Kindle-owning professionals seeking an alternative to reading more material on a computer or phone",
+      "problem": "Existing transfer tools did not support the founder's desired online-reading workflow well enough.",
+      "business_model": "Niche consumer SaaS; moved from lifetime deals to subscriptions",
+      "pricing_at_source_date": "Described as a $5/month product in the August 2023 source.",
+      "acquisition": [
+        {
+          "channel": "App-store optimization",
+          "status": "used",
+          "tactic": "The Mac App Store became the best reported traffic source, with strong ranking for a Kindle-related search term; mobile-store ranking was much weaker.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ktool#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2502,
+            "support_sha256": "5cb8979fbaf72e5e891d4891223c3d76ed6ab09ba1e27d287406859a57a4ff2c"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Paid search",
+          "status": "used_unprofitable",
+          "tactic": "Google Ads trials produced acquisition costs the founder considered too high for a $5/month product.",
+          "excerpt": "The CAC is too high for a $5/mo product like KTool.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ktool#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2502,
+            "support_sha256": "5cb8979fbaf72e5e891d4891223c3d76ed6ab09ba1e27d287406859a57a4ff2c"
+          }
+        },
+        {
+          "channel": "Newsletter sponsorships",
+          "status": "stopped",
+          "tactic": "Mixed results and excessive acquisition cost led the founder to stop pursuing sponsorships.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ktool#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2502,
+            "support_sha256": "5cb8979fbaf72e5e891d4891223c3d76ed6ab09ba1e27d287406859a57a4ff2c"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Twitter and Hacker News",
+          "status": "used",
+          "tactic": "Building publicly and sharing the founder's personal motivation generated feedback and sales; launch visibility was episodic.",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/ktool#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 1121,
+            "support_sha256": "fde1864f4fa4ea5f600d4a47f0e2b3478c644de135963e480edcc1d53ccf893c"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "SEO and free tools",
+          "status": "used",
+          "tactic": "Search content and free utilities were explored, with the founder warning that maintaining free tools is like running additional products.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ktool#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2502,
+            "support_sha256": "5cb8979fbaf72e5e891d4891223c3d76ed6ab09ba1e27d287406859a57a4ff2c"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 1000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Recently reached at source date",
+          "currency_basis": "USD explicitly stated in source",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/ktool#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 601,
+            "char_end": 645,
+            "support_sha256": "56d797d86f7206c7609ae15632cd529d6a895126c1de246b8ea0efcea659b627"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "source_published_at": "2023-08-12T00:00:00+00:00"
+        },
+        {
+          "metric": "Early lifetime-deal sales",
+          "value": 3000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Initial months before switching to subscriptions in July 2022",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/ktool#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 487,
+            "char_end": 514,
+            "support_sha256": "a4a58d46c270893331ee9099963be2ee9807f1606260c31579cdf134760fe1f4"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2023-08-12T00:00:00+00:00"
+        },
+        {
+          "metric": "Landing-page template expense",
+          "value": 59,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Initial product setup; not total build cost",
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/ktool#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 324,
+            "char_end": 367,
+            "support_sha256": "ca1173f1c89174e79514d0b6129f69a3980864dd2ea3852a354b02ebfb4394d5"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2023-08-12T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "The MVP was a simple URL submission form, with the first months focused on a parser converting articles into Kindle format. A browser extension followed once usage supported the core feature. The founder already had extensive consulting and side-project experience.",
+        "section": "Take us through the process of building the first version of your product.",
+        "source_url": "https://www.starterstory.com/stories/ktool#take-us-through-the-process-of-building-the-first-version-of-your-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 878,
+          "support_sha256": "1c18e55df12fe8e05d22f38c95b756107f5f92399ecc82262e9fba991c2141f1"
+        },
+        "additional_sources": [
+          {
+            "section": "What's your backstory and how did you come up with the idea?",
+            "source_url": "https://www.starterstory.com/stories/ktool#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+            "evidence_location": {
+              "section_index": 1,
+              "char_start": 0,
+              "char_end": 1349,
+              "support_sha256": "5b537be93ddc52804f29278431af1260d179ab77b16043680a4c05a2952fdb9b"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Personal familiarity with the reading problem and a supportive indie-maker network.",
+        "At the time, a less competitive Mac-store search niche than the mobile store."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: low pricing can make ads uneconomic even when a focused product has genuine users.",
+        "Account for maintenance of integrations/free tools and the cost of audience-building, not only the inexpensive landing page."
+      ],
+      "evidence_gaps": [
+        "No numerical CAC, retention or gross-margin data are supplied.",
+        "Other AI products were generating revenue used to reinvest in KTool, so standalone cash economics are unclear.",
+        "Historical store rankings and advertising results do not establish current conditions."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-talknotes-the-ai-voice-notes-app",
+      "business_name": "Talknotes",
+      "business_domain": "talknotes.io",
+      "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app",
+      "content_sha256": "ef741150cedef0919892c87ff8bce3203fb1ca6f11b7a65a104a2ef92f7598eb",
+      "source_published_at": "2024-04-04T00:00:00+00:00",
+      "source_word_count": 2088,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:31:02.783990+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 511,
+          "support_sha256": "7f0603f915fa10836ca1b2e188480e433647faa10fffdde7f50207459d1f5516"
+        }
+      },
+      "description": "Turns recorded voice notes into structured outputs such as outlines, lists and draft articles using AI transcription and rewriting.",
+      "customer": "Content creators and entrepreneurs who want to turn spoken ideas into usable material",
+      "problem": "Capture thoughts by speaking and organize them without manually typing and restructuring every note.",
+      "business_model": "Consumer/prosumer subscriptions, with discounted annual billing and an earlier one-time annual-access offer",
+      "pricing_at_source_date": "Exact current prices are absent; annual subscriptions were heavily discounted to improve upfront cash flow.",
+      "acquisition": [
+        {
+          "channel": "Paid advertising",
+          "status": "used",
+          "tactic": "Ads became the main acquisition channel, at roughly $50 per acquired customer. Annual upfront payments reportedly allowed ad break-even and reinvestment; complete profit accounting was not available.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 554,
+            "support_sha256": "133776cc540cdace3fe9e04936b1e7201a9d5cb847de8b81db098120bc983361"
+          },
+          "additional_sources": [
+            {
+              "section": "How are you doing today and what does the future look like?",
+              "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+              "evidence_location": {
+                "section_index": 5,
+                "char_start": 0,
+                "char_end": 1420,
+                "support_sha256": "86fdc2fa016e6bc4fd3afc444be81ee125432b0be5cc14ce6eddbd7a881e6e7e"
+              }
+            }
+          ],
+          "excerpt": null
+        },
+        {
+          "channel": "SEO and free tools",
+          "status": "used",
+          "tactic": "The founder reports only three blog-driven sales and free tools that generated traffic without conversion, so this did not become a reliable acquisition engine at the time.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 554,
+            "support_sha256": "133776cc540cdace3fe9e04936b1e7201a9d5cb847de8b81db098120bc983361"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Directories, Twitter and Product Hunt",
+          "status": "used",
+          "tactic": "The first launch generated over 1,000 free users and seven annual purchases; a Product Hunt launch two months later coincided with reaching $1K MRR.",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 1354,
+            "support_sha256": "d109cae123c9a39349d7a0d516e2060cdd15fa631907c954b6d13b99cbc0706c"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Reported MRR component",
+          "value": 4000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At source date",
+          "qualifier": "Source separately describes approximately $5K total receipts including annual payments; definitions are not reconciled",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 440,
+            "char_end": 477,
+            "support_sha256": "b7cbbbaea9abc84e12aae7df505a0fe18c54f472fbc1eeebd5bcb51592f99aee"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2024-04-04T00:00:00+00:00"
+        },
+        {
+          "metric": "Customer acquisition cost",
+          "value": 50,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At source date; cohort and attribution window unspecified",
+          "qualifier": "Approximately; self-reported",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 285,
+            "char_end": 325,
+            "support_sha256": "e30d1779ab1f56d515a038ac4b2c718c2df41fc749e2eb4e6ca62b4cfc0130ed"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2024-04-04T00:00:00+00:00"
+        },
+        {
+          "metric": "Reported churn upper bound",
+          "value": 10,
+          "unit": "percent",
+          "currency": null,
+          "period": "Period not specified in source",
+          "qualifier": "Under 10%; customer/revenue churn definition absent",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 443,
+            "char_end": 465,
+            "support_sha256": "0d0bf9bd180f4d08c2e20a0018679ab387c36d43c9f559146514ac1eb8ef4822"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2024-04-04T00:00:00+00:00"
+        },
+        {
+          "metric": "Prototype direct API cost",
+          "value": 10,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Prototype development only",
+          "qualifier": "Under $10; excludes founder labor and later operating costs",
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 428,
+            "char_end": 466,
+            "support_sha256": "b0adc8109e24f7272873fe74010f957f93315da8c40bc5fabc6a574538f7f238"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2024-04-04T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "The founder made the core recording-to-structured-text flow in three or four days, then polished a landing page. This followed learning to code, numerous app launches and an earlier sale that provided runway; the low API bill is not a complete startup cost.",
+        "section": "Take us through the process of building the first version of your product.",
+        "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#take-us-through-the-process-of-building-the-first-version-of-your-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 873,
+          "support_sha256": "a8909c1d2fcf0b7d41a18c513c5f098c4dacb26cecbb0476d30161e33de3df22"
+        },
+        "additional_sources": [
+          {
+            "section": "What's your backstory and how did you come up with the idea?",
+            "source_url": "https://www.starterstory.com/stories/talknotes-the-ai-voice-notes-app#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+            "evidence_location": {
+              "section_index": 1,
+              "char_start": 0,
+              "char_end": 1916,
+              "support_sha256": "7b0bf6ca11d785e8c488ec0e74ce9ec3ca771e6b100f8c3210c95074fc82fcec"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Prior ecommerce/freelance marketing experience and repeated product-launch practice.",
+        "Savings and proceeds from a previous app sale allowed experimentation without immediate income."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: annual cash collection may finance ads without establishing realized lifetime profit; model future service/API obligations.",
+        "Use paid demand as validation while measuring actual cohort retention and total costs, which this account does not fully report."
+      ],
+      "evidence_gaps": [
+        "The founder explicitly says actual profit and costs are unknown, despite calling the app profitable.",
+        "Revenue, annual cash receipts and MRR are presented with overlapping definitions.",
+        "Churn lacks a period and denominator; advertised break-even is not a complete net-margin calculation.",
+        "The founder warns the initial novelty had faded; the same launch conditions should not be assumed repeatable."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service",
+      "business_name": "Tiiny.host",
+      "business_domain": "tiiny.host",
+      "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service",
+      "content_sha256": "9608a0c4d16afc16012f19ca44bbbd10f78de3772c271dd763636de1f2ad3810",
+      "source_published_at": "2021-11-30T00:00:00+00:00",
+      "source_word_count": 2556,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:31:02.784801+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 812,
+          "support_sha256": "6d77c5f087c97f556fa76e23ef9fedfbdb9695e7f7cc86339e368e9fc229ae22"
+        }
+      },
+      "description": "Simple static-site hosting through file upload, designed for prototypes, demos, small projects and people unfamiliar with conventional hosting.",
+      "customer": "Designers, freelancers, agencies, students and developers needing simple hosting for custom content",
+      "problem": "Conventional hosting or website builders add complexity when someone only wants to upload and share a small web project.",
+      "business_model": "Freemium hosting SaaS with paid limits and features",
+      "pricing_at_source_date": "November 2021: Pro $14/month and Pro Plus $18/month, with annual-payment discounts.",
+      "acquisition": [
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "After trying numerous channels, the founder attributes about 80% of traffic to search. Low-competition keyword landing pages took around six months to begin delivering meaningful results.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2244,
+            "support_sha256": "ec5c14e500e3c563f528c30ee14beb6a67757d906fbcc969e4b5ffa890cabd51"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Communities",
+          "status": "used",
+          "tactic": "Reddit, Indie Hackers and startup Slack groups brought the first approximately 200 users and informed the paid feature set.",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 2118,
+            "support_sha256": "2c6fd348e72133e042004409380c0f4ac3f0ca58cd551dcc199c4617e2f61075"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Paid advertising",
+          "status": "not_used",
+          "tactic": "No ads were running at the source date. This does not mean acquisition was economically free: the article also lists growth contractors, tools and a marketing consultant.",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 0,
+            "char_end": 934,
+            "support_sha256": "c431da14abe173a1f63e3bc9e2cd69f9f0b955a4b067c444d40d28d178400da4"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 2000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At dated source",
+          "qualifier": "Approximately; self-reported",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 44,
+            "char_end": 85,
+            "support_sha256": "35f60416d6acee123731ea1e1996a04d1141bf8f54319d5d1f5613bab0a30e7e"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2021-11-30T00:00:00+00:00"
+        },
+        {
+          "metric": "Revenue remaining after infrastructure only",
+          "value": 95,
+          "unit": "percent",
+          "currency": null,
+          "period": "At source date; excludes other expenses",
+          "qualifier": "Approximately; not net profit margin",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 90,
+            "char_end": 163,
+            "support_sha256": "158b4972b220cb5375f6fca7f1b920b3485004c71e209eb77768d3cc96625755"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2021-11-30T00:00:00+00:00"
+        },
+        {
+          "metric": "Average customer lifetime value",
+          "value": 74,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At source date; method unspecified",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 465,
+            "char_end": 501,
+            "support_sha256": "3bb487e1c8927373bb52a06e72665a300d788e12acddb0c0271c91437d1820d2"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2021-11-30T00:00:00+00:00"
+        },
+        {
+          "metric": "Traffic attributed to SEO",
+          "value": 80,
+          "unit": "percent",
+          "currency": null,
+          "period": "After early channel testing; exact window unspecified",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1020,
+            "char_end": 1074,
+            "support_sha256": "23195911ba8950309763a9fc6ba6f36f8463bc56999db4b15d27215546997d4e"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2021-11-30T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "An experienced developer gave himself a one-month part-time deadline for a free, single-page ZIP-upload hosting tool. Login, site management, custom domains and password protection were added after repeated user requests and became premium features.",
+        "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+        "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1327,
+          "support_sha256": "ac9a767530f2a265824947d563cad50400d211a33a684e1d259bfd908e8d996d"
+        },
+        "additional_sources": [
+          {
+            "section": "Describe the process of launching the business.",
+            "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service#describe-the-process-of-launching-the-business",
+            "evidence_location": {
+              "section_index": 3,
+              "char_start": 0,
+              "char_end": 2118,
+              "support_sha256": "2c6fd348e72133e042004409380c0f4ac3f0ca58cd551dcc199c4617e2f61075"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Computer-science, web design and hosting experience before the project.",
+        "A deliberately narrow upload workflow and later help from a marketing consultant."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: focus paid tiers on repeatedly requested use cases rather than copying a full hosting platform.",
+        "Allow for a long search-discovery period and include content, contractor and founder costs when assessing profitability."
+      ],
+      "evidence_gaps": [
+        "The stated 95% figure excludes growth tools, services, contractors and founder labor; it is not complete net profit.",
+        "The zero-acquisition-cost statement omits the cost of creating and promoting search content.",
+        "The first year remained below $100 MRR; later doubling is historical, not a future growth guarantee."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-i-bootstrapped-a-3-6m-year-online-review-software-in-180-days",
+      "business_name": "ReputationStacker",
+      "business_domain": "reputationstacker.com",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days",
+      "content_sha256": "5e810ba18625e77ad9c5506146b5c557aee11e210fcb00ebb6d9618dfd925106",
+      "source_published_at": "2021-10-14T00:00:00+00:00",
+      "source_word_count": 3048,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:31:02.785597+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 2489,
+          "support_sha256": "300463e2af103a51a82b03b1380166445c09c814168caa2845456bf93c79eea3"
+        }
+      },
+      "description": "Automates customer feedback requests by email/text and aggregates online reviews into a business dashboard. The described historical workflow routes satisfied and dissatisfied customers differently.",
+      "customer": "Local and online businesses seeking more customer feedback and reviews, initially retail healthcare practices",
+      "problem": "Manually requesting, tracking and responding to customer feedback was repetitive and inconsistently completed.",
+      "business_model": "Subscription review-management software",
+      "pricing_at_source_date": null,
+      "acquisition": [
+        {
+          "channel": "Founder network and phone sales",
+          "status": "used",
+          "tactic": "Existing healthcare relationships supplied the first customers; subsequent cold calls refined the pitch and objections before paid advertising.",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 2370,
+            "support_sha256": "b1f519e74d48c7ff4d1bb1a64655d3a74cc73187601e9177a028722c30c7c31e"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Google Ads",
+          "status": "used",
+          "tactic": "Google became the retained paid channel after the founder funded experiments through early sales. Ads were later described as the largest expense, but CAC/ROAS figures are absent.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2771,
+            "support_sha256": "4b907ce7067522cf98dfaba0193ef3e983b419d67da60325eeaa3d240ee43ae0"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Facebook ads",
+          "status": "stopped",
+          "tactic": "The founder stopped after several months because campaign economics did not work.",
+          "excerpt": "I stopped running Facebook ads after a few months",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2771,
+            "support_sha256": "4b907ce7067522cf98dfaba0193ef3e983b419d67da60325eeaa3d240ee43ae0"
+          }
+        },
+        {
+          "channel": "SEO and helpful articles",
+          "status": "used",
+          "tactic": "Search terms from PPC campaigns informed practical review-related articles that continued attracting visitors years later.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2771,
+            "support_sha256": "4b907ce7067522cf98dfaba0193ef3e983b419d67da60325eeaa3d240ee43ae0"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly top-line revenue",
+          "value": 300000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At October 2021 source, after March 2016 launch",
+          "qualifier": "More than; self-reported revenue, not profit",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 2394,
+            "char_end": 2421,
+            "support_sha256": "760b1ed8ae5a9f399cd5c3de8fed0d64b92ff79c5c001cc7127ad0f6e5cc4056"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2021-10-14T00:00:00+00:00"
+        },
+        {
+          "metric": "Initial build and business setup spend",
+          "value": 30000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Nearly six-month initial launch process",
+          "qualifier": "A little under; excludes the value of founder time",
+          "section": "Take us through the process of designing your first MVP",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#take-us-through-the-process-of-designing-your-first-mvp",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1391,
+            "char_end": 1438,
+            "support_sha256": "e11b7b581e4f5159d5387ec4b079be743f8a7da01bc43d1befbffa7b7eccd084"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2021-10-14T00:00:00+00:00"
+        },
+        {
+          "metric": "Internal team size",
+          "value": 5,
+          "unit": "people",
+          "currency": null,
+          "period": "At source date; additional freelancers/agencies also used",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 889,
+            "char_end": 910,
+            "support_sha256": "504e8958846f4edb213245574e488e3f9fa1f7a60e1041536ed0cdd2efb6230e"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2021-10-14T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "The first two freelance developer attempts failed or moved too slowly; a third delivered a working app in eight weeks, at the end of nearly six months overall. Twilio handled communications, with a WordPress marketing site and custom application code.",
+        "section": "Take us through the process of designing your first MVP",
+        "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-3-6m-year-online-review-software-in-180-days#take-us-through-the-process-of-designing-your-first-mvp",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1863,
+          "support_sha256": "7a50370addc925ccb7398a68bec5dfcc1e73afb3c6be446b37fd54bed2f5c3a9"
+        }
+      },
+      "advantages": [
+        "Years of healthcare marketing experience and existing clients who had already tested the manual process.",
+        "Sales conversations supplied detailed objections and customer language before ad spending."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: validate the manual workflow and sales process before outsourcing a full product.",
+        "The title should not imply $300K monthly revenue was reached in 180 days: the article distinguishes the roughly six-month build from years of subsequent growth."
+      ],
+      "evidence_gaps": [
+        "Actual subscription prices, numerical churn, CAC, gross margin and payback are not disclosed.",
+        "Manual founder selling had a time cost even when advertising spend was zero.",
+        "The historical selective-review workflow is described, but compatibility with review-platform rules and customer-consent requirements is not assessed in this source."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-craftmypdf",
+      "business_name": "CraftMyPDF",
+      "business_domain": "craftmypdf.com",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "source_published_at": "2023-04-04T00:00:00+00:00",
+      "source_word_count": 2319,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:33:14.096752+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/craftmypdf#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 1613,
+          "support_sha256": "b19c2b14408caa7a428746f0d5d3561a3451634fcccba29eb529195883fe7f51"
+        }
+      },
+      "description": "Template-based PDF and image generation APIs. CraftMyPDF provides a visual editor for less-technical users, while the related APITemplate.io product also supports HTML-to-PDF workflows.",
+      "customer": "Businesses and no-code/low-code builders automating document and image generation",
+      "problem": "Generate repeatable documents inside automated workflows without rebuilding layouts manually or requiring every user to write HTML.",
+      "business_model": "B2B API subscriptions across two related products",
+      "pricing_at_source_date": null,
+      "acquisition": [
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Search became the main traffic source through regular posts, backlinks, guest articles and updates; the initial three-to-six-month period produced little traffic.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/craftmypdf#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1873,
+            "support_sha256": "04fa14bb0d21f4824cbc59b5cd1c40cc5e3e2bba4ebe14808c8478ebfb484d56"
+          },
+          "additional_sources": [
+            {
+              "section": "Describe the process of launching the business.",
+              "source_url": "https://www.starterstory.com/stories/craftmypdf#describe-the-process-of-launching-the-business",
+              "evidence_location": {
+                "section_index": 3,
+                "char_start": 0,
+                "char_end": 1705,
+                "support_sha256": "2876be1b23ad167770c4b59be4cf9e6cf76e41478eb73ade4d9238a3e289b8a9"
+              }
+            }
+          ],
+          "excerpt": null
+        },
+        {
+          "channel": "Google Ads",
+          "status": "stopped",
+          "tactic": "An initial one-month ad trial did not increase signups; the founder shifted effort toward SEO and explicitly allows that the campaign may have been poorly executed.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/craftmypdf#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1873,
+            "support_sha256": "04fa14bb0d21f4824cbc59b5cd1c40cc5e3e2bba4ebe14808c8478ebfb484d56"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Directories and Product Hunt",
+          "status": "used",
+          "tactic": "Listings supplied visibility/backlinks and a later Product Hunt launch generated exposure; attributable paid conversions are not supplied.",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/craftmypdf#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 1705,
+            "support_sha256": "2876be1b23ad167770c4b59be4cf9e6cf76e41478eb73ade4d9238a3e289b8a9"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Combined MRR: CraftMyPDF and APITemplate.io",
+          "value": 15000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At dated source; both products combined",
+          "currency_basis": "USD explicitly stated",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/craftmypdf#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 1431,
+            "char_end": 1503,
+            "support_sha256": "1c47ddd7948f27d27443e3cc04c7c0f94a94b4e16f9600e0854371e74562ff33"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "source_published_at": "2023-04-04T00:00:00+00:00"
+        },
+        {
+          "metric": "Reported churn",
+          "value": 5,
+          "unit": "percent",
+          "currency": null,
+          "period": "Described over the prior six months; rate interval and denominator unclear",
+          "qualifier": "Approximately; do not reinterpret as a verified monthly rate",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/craftmypdf#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 987,
+            "char_end": 1051,
+            "support_sha256": "056cb6fdb39a2d176c70d5372dc10da654f07ab5a9c8d3e1390efe7060a30a93"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2023-04-04T00:00:00+00:00"
+        },
+        {
+          "metric": "SaaS boilerplate purchase",
+          "value": 300,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Initial development; not total project cost",
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/craftmypdf#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 793,
+            "char_end": 831,
+            "support_sha256": "e0ddd8bd8ee13e9312eee2039fa212c33ff934845fead669eccb7eaa48a2498b"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2023-04-04T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "An experienced technical founder bought reusable billing/user-management code, built initial PDF functionality in one or two weeks, then spent about three months on integrations and AWS deployment. The visual editor and reusable-template workflow are meaningful product work beyond connecting an API.",
+        "section": "Take us through the process of building the first version of your product.",
+        "source_url": "https://www.starterstory.com/stories/craftmypdf#take-us-through-the-process-of-building-the-first-version-of-your-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1738,
+          "support_sha256": "4d4f30d32a6faa7627cfbe56feab4f342a6d94b6a3bf09060568ba516b933830"
+        }
+      },
+      "advantages": [
+        "The founder encountered document-generation problems in paid freelance work and had cloud/RPA experience.",
+        "No-code integrations addressed an existing automation workflow, with two products aimed at different technical audiences."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: validate document fidelity, editor usability and automation integration with real business workflows.",
+        "Use the failed ad trial as a case-specific observation; it does not prove search advertising cannot work for this category."
+      ],
+      "evidence_gaps": [
+        "The $15K MRR belongs to two products and cannot be assigned entirely to CraftMyPDF.",
+        "Launch-age statements in the introduction conflict, so a precise product-age comparison is unreliable.",
+        "Prices, margins, acquisition costs and paid-customer counts are absent; churn interval is ambiguous."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year",
+      "business_name": "Flipsnack",
+      "business_domain": "flipsnack.com",
+      "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year",
+      "content_sha256": "b44e66e8a5180a4215f6e9eb1ab437a2776f2ff8afb0338ab82a6b4535767364",
+      "source_published_at": "2022-03-14T00:00:00+00:00",
+      "source_word_count": 1600,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:33:14.097447+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 950,
+          "support_sha256": "153a83bf71f2e0b9479473b7e101beeaa34b26672e052dcd4067d955e015aaf4"
+        }
+      },
+      "description": "Turns PDFs and other uploaded materials into shareable or embeddable digital catalogs, magazines and other page-flip publications.",
+      "customer": "Marketers, businesses, designers and educators publishing digital materials",
+      "problem": "Create an interactive publication without technical knowledge or a complex publishing workflow.",
+      "business_model": "Subscription software; evolved from a bundled app suite toward a standalone B2B-focused offering",
+      "pricing_at_source_date": null,
+      "acquisition": [
+        {
+          "channel": "Existing product audience",
+          "status": "used",
+          "tactic": "The first launch primarily reached the existing Snacktools user database rather than starting with no distribution.",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 931,
+            "support_sha256": "f48f1f3b2b9689c4241304374d1ef047a967213eb7fc07bd5f46fca1598fde13"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Expanded from blog content to more than 100 targeted landing pages and external guest content.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1840,
+            "support_sha256": "29fd90a8206c0af2457abb8ff675e0d22cac8fcd604b49484ceab8e02aff7ab7"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Paid search",
+          "status": "used",
+          "tactic": "Google Adwords was an important channel and spending later grew substantially; the source does not isolate ad-specific CAC or marginal returns.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1840,
+            "support_sha256": "29fd90a8206c0af2457abb8ff675e0d22cac8fcd604b49484ceab8e02aff7ab7"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Lifecycle email",
+          "status": "used",
+          "tactic": "Messaging evolved from basic subscription/timezone segments to behavior-triggered emails and richer user attributes.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 1840,
+            "support_sha256": "29fd90a8206c0af2457abb8ff675e0d22cac8fcd604b49484ceab8e02aff7ab7"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Company LTV:CAC ratio",
+          "value": 4,
+          "unit": "LTV per CAC unit",
+          "currency": null,
+          "period": "At 2022 source; cohort/method unspecified",
+          "qualifier": "Approximately; not an ad-only ratio",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 211,
+            "char_end": 243,
+            "support_sha256": "c502d2860a7d753850e1b08bf80159ba93cb0891ac44998ded9e7573465fa8f7"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2022-03-14T00:00:00+00:00"
+        },
+        {
+          "metric": "Revenue growth",
+          "value": 50,
+          "unit": "percent",
+          "currency": null,
+          "period": "2020 to 2021",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 163,
+            "char_end": 209,
+            "support_sha256": "c82583936325738df14464f532d61f2a9e212bf4cff324fde099d4e8b49ac0d3"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2022-03-14T00:00:00+00:00"
+        },
+        {
+          "metric": "Monthly site visits after launch",
+          "value": 50000,
+          "unit": "visits",
+          "currency": null,
+          "period": "About six months after April 2011 launch",
+          "qualifier": "Approximately; traffic is not paying customers",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 577,
+            "char_end": 653,
+            "support_sha256": "0657be685744ddd7c8468aaaa43b44b64353d40ba67b97ac5346155932babb98"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2022-03-14T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "Flipsnack reused design patterns, technical resources and an existing 15–17-person Snacktools team. The simple upload/customize/publish flow was not built from a lone founder starting without assets.",
+        "section": "Take us through the process of designing your tool.",
+        "source_url": "https://www.starterstory.com/stories/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year#take-us-through-the-process-of-designing-your-tool",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1105,
+          "support_sha256": "78c65a72f29da0bea7daf8748865930e648fc729e5cb49a37c4084f9a01011b5"
+        }
+      },
+      "advantages": [
+        "An established related-product audience and reusable engineering/design resources.",
+        "Years of accumulated publishing expertise and later behavior-based customer messaging."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: account for inherited distribution and engineering when comparing launch speed or early profitability.",
+        "Separate the company-wide LTV:CAC claim from the efficiency of any individual paid campaign."
+      ],
+      "evidence_gaps": [
+        "The interview is a CMO account, not a founder's direct build history.",
+        "Absolute revenue in the title is not substantiated by a dated main-body financial statement.",
+        "Prices, CAC amounts, churn, margins and the cost of the original shared team are not supplied."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-i-built-a-smart-ad-creator-that-generates-1-14m-year",
+      "business_name": "ADYOUNEED",
+      "business_domain": "adyouneed.com",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year",
+      "content_sha256": "8f2f2a572375f9e88753a10a0145c187cfdc515cb2cc1952e2de166eb346c16c",
+      "source_published_at": "2021-10-11T00:00:00+00:00",
+      "source_word_count": 1371,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:33:14.098202+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 828,
+          "support_sha256": "b662db5fd9a73741bf7de3631393b0b6c2e6906286bae64731989bdb5d9c05d0"
+        }
+      },
+      "description": "A unified interface for creating and managing campaigns across major ad networks, aimed at reducing ad-manager complexity for smaller businesses.",
+      "customer": "Small businesses, startups, agencies and advertising professionals",
+      "problem": "Fragmented and complex ad platforms consume time or require costly specialist help.",
+      "business_model": "Monthly software subscription; customers' ad spend goes directly to the ad platforms",
+      "pricing_at_source_date": "A subscription fee is stated, but exact plan prices are not given.",
+      "acquisition": [
+        {
+          "channel": "Paid advertising",
+          "status": "used",
+          "tactic": "The experienced advertising team optimized campaigns for paid subscriptions and scaled those it considered first-month profitable. Claimed CAC varies by channel, without platform-specific cohorts.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 825,
+            "support_sha256": "a484f4cd18d2c00a7e3c78c178b2ae14ac265934903b484bbc8967929cc67953"
+          },
+          "additional_sources": [
+            {
+              "section": "How are you doing today and what does the future look like?",
+              "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+              "evidence_location": {
+                "section_index": 4,
+                "char_start": 0,
+                "char_end": 656,
+                "support_sha256": "e93d5c4e3dbf6122c9fda8e0121019d029ec269e99ae0884b3c5326a637b1811"
+              }
+            }
+          ],
+          "excerpt": null
+        },
+        {
+          "channel": "Referral incentives",
+          "status": "used",
+          "tactic": "Users could invite colleagues/friends in exchange for free subscription months; incentive cost and paid conversion are not quantified.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 825,
+            "support_sha256": "a484f4cd18d2c00a7e3c78c178b2ae14ac265934903b484bbc8967929cc67953"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "YouTube and customer community",
+          "status": "used",
+          "tactic": "Educational videos and a Facebook group were intended to improve retention, but no measured causal effect is supplied.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 0,
+            "char_end": 825,
+            "support_sha256": "a484f4cd18d2c00a7e3c78c178b2ae14ac265934903b484bbc8967929cc67953"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 95000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Monthly",
+          "as_of": "August 2021 explicitly stated in source",
+          "qualifier": "A little over; self-reported",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 700,
+            "char_end": 773,
+            "support_sha256": "c78341b0069c8e00228db7f884934e5070c47fcdc0434d039459f77d22b2ca21"
+          },
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2021-10-11T00:00:00+00:00"
+        },
+        {
+          "metric": "Reported CAC range",
+          "value": "14–50",
+          "unit": "money",
+          "currency": "USD",
+          "period": "At source date; varies by channel",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 65,
+            "char_end": 146,
+            "support_sha256": "d4e04feacf18205c99419b8d918d1cc3518352d4ae8235046224464360d284eb"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2021-10-11T00:00:00+00:00"
+        },
+        {
+          "metric": "Seed funding",
+          "value": 585000,
+          "unit": "money",
+          "currency": "EUR",
+          "currency_basis": "Euros explicitly stated; no currency conversion",
+          "period": "2020 funding round",
+          "section": "Take us through the process of building the MVP.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#take-us-through-the-process-of-building-the-mvp",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 970,
+            "char_end": 1001,
+            "support_sha256": "62cdb92244293dfd61633821d12ad753d7e3ba70d6a1aebecb03d37bf7e62e86"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "source_published_at": "2021-10-11T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "The team describes about nine months of intensive work on version two, integrating changing third-party ad APIs and optimization models. A 12-plus-person team, a €50K pre-seed round and a €585K seed round materially shaped the build.",
+        "section": "Take us through the process of building the MVP.",
+        "source_url": "https://www.starterstory.com/stories/i-built-a-smart-ad-creator-that-generates-1-14m-year#take-us-through-the-process-of-building-the-mvp",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1425,
+          "support_sha256": "4878e660259ba9fc89ff3aae97687746a86ba6ac85905a6f460606d2470cdab2"
+        }
+      },
+      "advantages": [
+        "Founder and team already had advertising and agency experience.",
+        "External capital supported specialized hiring across countries and a prolonged development cycle."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: distinguish subscription revenue from customers' pass-through ad budgets.",
+        "Assess API access, maintenance and advertising expertise before treating a unified ad interface as a simple low-cost build."
+      ],
+      "evidence_gaps": [
+        "First-acquisition profitability is asserted without prices, cohort retention, gross margin or complete CAC accounting.",
+        "The future Series A and new-product plans are forecasts, not achieved results.",
+        "Claims that inexperienced advertisers can obtain strong results are promotional, not independently demonstrated."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-aiapply",
+      "business_name": "AiApply",
+      "business_domain": "aiapply.co",
+      "source_url": "https://www.starterstory.com/stories/aiapply",
+      "content_sha256": "c217bce5a5f75524f5c2d63c9058e5ae79bdb6e43e316ecf709214f82140a2dc",
+      "source_published_at": "2024-04-18T00:00:00+00:00",
+      "source_word_count": 2257,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:35:19.533581+00:00",
+      "description_source": {
+        "section": "Hello! Who are you and what business did you start?",
+        "source_url": "https://www.starterstory.com/stories/aiapply#hello-who-are-you-and-what-business-did-you-start",
+        "evidence_location": {
+          "section_index": 0,
+          "char_start": 0,
+          "char_end": 1738,
+          "support_sha256": "3b6b3ad962e25fecd70878b65918ba726e546bd95a0ce9c580a5046362bb6c8f"
+        }
+      },
+      "description": "AI tools for job applications, including tailored resumes, cover letters, job matching and contact workflows.",
+      "customer": "Job seekers seeking help preparing and organizing applications",
+      "problem": "Preparing tailored applications and navigating recruiting processes is time-consuming and fragmented.",
+      "business_model": "Consumer software subscription",
+      "pricing_at_source_date": "$19/month in the April 2024 source.",
+      "acquisition": [
+        {
+          "channel": "Organic social demos",
+          "status": "used",
+          "tactic": "Twitter and TikTok demonstration videos generated attention and feedback; early extension adoption still proved hard to monetize.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/aiapply#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2196,
+            "support_sha256": "b174d9043e4df862a28cf98201e668632aa0a5c75852763d33117a0fcd17bbdd"
+          },
+          "additional_sources": [
+            {
+              "section": "Take us through the process of building the first version of your product.",
+              "source_url": "https://www.starterstory.com/stories/aiapply#take-us-through-the-process-of-building-the-first-version-of-your-product",
+              "evidence_location": {
+                "section_index": 2,
+                "char_start": 0,
+                "char_end": 1653,
+                "support_sha256": "b63c754501196cc1a3e39e0768bf0b07c4dcc3c9730d5ba79112993deba86c58"
+              }
+            }
+          ],
+          "excerpt": null
+        },
+        {
+          "channel": "Paid search and social",
+          "status": "used",
+          "tactic": "The founder names Google and Meta PPC within a mixed strategy, but supplies no ad spend, CAC, ROAS or attributed customer figures.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/aiapply#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2196,
+            "support_sha256": "b174d9043e4df862a28cf98201e668632aa0a5c75852763d33117a0fcd17bbdd"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Influencers and partnerships",
+          "status": "used",
+          "tactic": "HR/tech relationships and influencer collaborations reportedly broadened reach; channel-level contribution is not measured in the article.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/aiapply#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2196,
+            "support_sha256": "b174d9043e4df862a28cf98201e668632aa0a5c75852763d33117a0fcd17bbdd"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "SEO is described as a longer-term complement to immediate paid and creator-driven traffic, without specific keyword or conversion results.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/aiapply#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 0,
+            "char_end": 2196,
+            "support_sha256": "b174d9043e4df862a28cf98201e668632aa0a5c75852763d33117a0fcd17bbdd"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly revenue",
+          "value": 25000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At main-narrative source date; not explicitly MRR",
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/aiapply#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 705,
+            "char_end": 743,
+            "support_sha256": "ab1d5d0e0f9542a1b4b6793bd7cd2118523c70707d404be6975202081c9dd1ab"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2024-04-18T00:00:00+00:00"
+        },
+        {
+          "metric": "Gross margin",
+          "value": 98,
+          "unit": "percent",
+          "currency": null,
+          "period": "At source date; accounting inclusions unspecified",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/aiapply#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 27,
+            "char_end": 48,
+            "support_sha256": "9026fad712dc56aa9eb03333b0fb9622e2a1b650d8cd891ad80f5be750154367"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2024-04-18T00:00:00+00:00"
+        },
+        {
+          "metric": "Subscription price",
+          "value": 19,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Monthly at source date",
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/aiapply#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1800,
+            "char_end": 1843,
+            "support_sha256": "2309ef50965b57f0988e84f9c09bf0e08eaeddc242215df1afbbc13848f7bb0c"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "qualifier": "Self-reported, not independently verified",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2024-04-18T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "A video concept attracted a technical cofounder with extension experience. The first browser extension struggled with monetization and scale, prompting a web-app pivot and frequent feedback-driven releases; the later stack was primarily PHP. No precise development cost or duration is disclosed.",
+        "section": "Take us through the process of building the first version of your product.",
+        "source_url": "https://www.starterstory.com/stories/aiapply#take-us-through-the-process-of-building-the-first-version-of-your-product",
+        "evidence_location": {
+          "section_index": 2,
+          "char_start": 0,
+          "char_end": 1653,
+          "support_sha256": "b63c754501196cc1a3e39e0768bf0b07c4dcc3c9730d5ba79112993deba86c58"
+        },
+        "additional_sources": [
+          {
+            "section": "What platform/tools do you use for your business?",
+            "source_url": "https://www.starterstory.com/stories/aiapply#what-platform-tools-do-you-use-for-your-business",
+            "evidence_location": {
+              "section_index": 7,
+              "char_start": 0,
+              "char_end": 668,
+              "support_sha256": "c255a71eb8731e3961df0d11c3c61d32bd2c08ef998507ad3894c20adca3e960"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Founder experience in HR technology, recruitment product strategy and an earlier AI consumer-product sale.",
+        "Prior ventures supplied financial stability and a technical partner, reducing immediate runway pressure."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: use demos to test interest, then separately test willingness to pay and retention.",
+        "A high claimed gross margin does not establish profitable paid acquisition or net profit after marketing and labor."
+      ],
+      "evidence_gaps": [
+        "The title's $15K/month and narrative's $25K/month are not reconciled by measurement date.",
+        "CAC, churn, paid-channel cohorts and job-placement outcomes are not provided.",
+        "The 98% gross-margin claim has no cost breakdown or independent support."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-siteguru",
+      "business_name": "SiteGuru",
+      "business_domain": "siteguru.co",
+      "source_url": "https://www.starterstory.com/stories/siteguru",
+      "content_sha256": "828e7d78a85b3b393af2932d4d7aaaa639e87eeb1478c7d09d8bc483e338c4bb",
+      "source_published_at": "2022-11-25T00:00:00+00:00",
+      "source_word_count": 1197,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:35:19.534263+00:00",
+      "description_source": {
+        "section": "Hello again! Remind us who you are and what business you started.",
+        "source_url": "https://www.starterstory.com/stories/siteguru#hello-again-remind-us-who-you-are-and-what-business-you-started",
+        "evidence_location": {
+          "section_index": 1,
+          "char_start": 0,
+          "char_end": 727,
+          "support_sha256": "48821ed968e4ef9bccc7c252b707d423e64b48143a3b1a783ad95daf20c5bb59"
+        }
+      },
+      "description": "Website auditing and SEO task prioritization, combining actionable recommendations with search and analytics data in one dashboard.",
+      "customer": "In-house marketers, small-business owners and SEO agencies",
+      "problem": "Make SEO improvements understandable and manageable without requiring users to become experts or switch among several analytics tools.",
+      "business_model": "Software subscription; full founder-update source rather than an initial launch account",
+      "pricing_at_source_date": null,
+      "acquisition": [
+        {
+          "channel": "Content marketing",
+          "status": "used",
+          "tactic": "The founder describes continued content marketing and product improvements over several years, with a freelancer later taking content and social work off his plate.",
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/siteguru#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 0,
+            "char_end": 1575,
+            "support_sha256": "895f30f1197c7c19930af289eb05aae90bbb7903cf76465f08f64a749427ca2c"
+          },
+          "additional_sources": [
+            {
+              "section": "Advice for other entrepreneurs who might be struggling to grow their business?",
+              "source_url": "https://www.starterstory.com/stories/siteguru#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+              "evidence_location": {
+                "section_index": 7,
+                "char_start": 0,
+                "char_end": 959,
+                "support_sha256": "49f18173c8221c51af2138a9da38d363660a10ef586ecb32c640635226c2399e"
+              }
+            }
+          ],
+          "excerpt": null
+        },
+        {
+          "channel": "Social content",
+          "status": "used",
+          "tactic": "A freelancer was hired for social media alongside content marketing; no attributable acquisition result is supplied.",
+          "section": "Advice for other entrepreneurs who might be struggling to grow their business?",
+          "source_url": "https://www.starterstory.com/stories/siteguru#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 959,
+            "support_sha256": "49f18173c8221c51af2138a9da38d363660a10ef586ecb32c640635226c2399e"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 12000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At November 2022 update",
+          "qualifier": "Approximately; MRR label in introduction, dollar amount repeated in growth section",
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/siteguru#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 68,
+            "char_end": 112,
+            "support_sha256": "b803c46d91953c8fd36f076e9392c3350fb6c94b28bc56a98f28c6b07d941520"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-11-25T00:00:00+00:00"
+        },
+        {
+          "metric": "Prior-year monthly revenue",
+          "value": 2000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "Year before the 2022 update; exact month unspecified",
+          "qualifier": "Approximately; distinct from the $400 in an older original story",
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/siteguru#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 114,
+            "char_end": 150,
+            "support_sha256": "adbaf995d3552a2170efd0072286ec64689f48a4d369d12952ad2e5202d046d0"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2022-11-25T00:00:00+00:00"
+        },
+        {
+          "metric": "Pages crawled per day",
+          "value": 100000,
+          "unit": "pages per day",
+          "currency": null,
+          "period": "At source date",
+          "qualifier": "Approximately; operational scale, not customers",
+          "section": "What have been your biggest challenges in the last year?",
+          "source_url": "https://www.starterstory.com/stories/siteguru#what-have-been-your-biggest-challenges-in-the-last-year",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 145,
+            "char_end": 184,
+            "support_sha256": "0fbee212644ac670c9c4dc6ce459e0f72c09f526c6ad39d17d1311f4cf87a10c"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2022-11-25T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "The follow-up describes scaling a crawler from roughly 10,000 to 100,000 pages daily, resolving bottlenecks and adding broader SEO functions. It does not disclose the original build stack, budget or duration.",
+        "section": "What have been your biggest challenges in the last year?",
+        "source_url": "https://www.starterstory.com/stories/siteguru#what-have-been-your-biggest-challenges-in-the-last-year",
+        "evidence_location": {
+          "section_index": 3,
+          "char_start": 0,
+          "char_end": 650,
+          "support_sha256": "ad4bf77431cfed3a0b5a19aeb55c46e5f21972161ee8fa30cc3d224e3977689c"
+        },
+        "additional_sources": [
+          {
+            "section": "Tell us about what you’ve been up to. Has the business been growing?",
+            "source_url": "https://www.starterstory.com/stories/siteguru#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+            "evidence_location": {
+              "section_index": 2,
+              "char_start": 0,
+              "char_end": 1575,
+              "support_sha256": "895f30f1197c7c19930af289eb05aae90bbb7903cf76465f08f64a749427ca2c"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "Years of iterative development and direct customer feedback while preserving a simple interface.",
+        "Consulting projects provided outside interaction and further insight into customer workflows."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: account for crawling infrastructure, data-source integration and support as usage grows.",
+        "Use the multiyear trajectory as context, not evidence that persistence guarantees growth."
+      ],
+      "evidence_gaps": [
+        "Churn is described as low but not quantified.",
+        "No pricing, CAC, paid-ad outcomes, margin or profit figures are given.",
+        "The original $400 MRR and the prior-year $2K figure refer to different comparison points."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    },
+    {
+      "id": "story-how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year",
+      "business_name": "ConvertCalculator",
+      "business_domain": "convertcalculator.com",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year",
+      "content_sha256": "329e3af00ec86350d165f8a09b83d4091d8766ba28b7f1b9d7e19a7c37f32503",
+      "source_published_at": "2021-11-23T00:00:00+00:00",
+      "source_word_count": 1756,
+      "review_status": "assistant_read_full_source",
+      "reviewed_at": "2026-11-17T08:35:19.534883+00:00",
+      "description_source": {
+        "section": "Hello again! Remind us who you are and what business you started.",
+        "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#hello-again-remind-us-who-you-are-and-what-business-you-started",
+        "evidence_location": {
+          "section_index": 1,
+          "char_start": 0,
+          "char_end": 1220,
+          "support_sha256": "fbecb2b2d756580a54f525576d0bd92319e38283e953cc7610fd28b5edceeebf"
+        }
+      },
+      "description": "A no-code builder for calculation-based forms and websites, including quotes, bookings, savings calculators and product configuration.",
+      "customer": "Small and medium-sized businesses automating customer-facing calculation workflows",
+      "problem": "Turn user inputs into quotes or other tailored outputs without custom-coding every interactive form.",
+      "business_model": "Bootstrapped tiered SaaS; full follow-up update",
+      "pricing_at_source_date": "Current prices are not disclosed. A new higher-tier plan was planned for year-end, not yet shown to produce expansion revenue.",
+      "acquisition": [
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Search remained the principal acquisition channel, but a traffic drop exposed dependence on one source and prompted experiments elsewhere.",
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 0,
+            "char_end": 2436,
+            "support_sha256": "3065780abece5d96bcbf376fe72770f3f5c76948d56800bc25b1d9806b56dc36"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Capterra advertising",
+          "status": "stopped",
+          "tactic": "The founders closed the experiment because lead quality disappointed and they could not exclude mobile traffic, which was poorly suited to their web-app onboarding.",
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 0,
+            "char_end": 2436,
+            "support_sha256": "3065780abece5d96bcbf376fe72770f3f5c76948d56800bc25b1d9806b56dc36"
+          },
+          "excerpt": null
+        },
+        {
+          "channel": "Onboarding and templates",
+          "status": "used",
+          "tactic": "Reworking examples and help documentation reportedly improved onboarding conversion and supported lower churn; no isolated experiment results are supplied.",
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 0,
+            "char_end": 2436,
+            "support_sha256": "3065780abece5d96bcbf376fe72770f3f5c76948d56800bc25b1d9806b56dc36"
+          },
+          "excerpt": null
+        }
+      ],
+      "reported_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 24000,
+          "unit": "money",
+          "currency": "USD",
+          "period": "At November 2021 update",
+          "qualifier": "Approximately; self-reported",
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1121,
+            "char_end": 1146,
+            "support_sha256": "1ffedb79fd131848e2656ff5ac1413937d11ba1cd12a489f12db95a296a13b07"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": "Source displays dollars; USD convention, not independently currency-verified",
+          "source_published_at": "2021-11-23T00:00:00+00:00"
+        },
+        {
+          "metric": "Monthly churn upper bound",
+          "value": 3,
+          "unit": "percent",
+          "currency": null,
+          "period": "Monthly at source date",
+          "qualifier": "Below 3%; customer/revenue denominator not specified",
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1187,
+            "char_end": 1219,
+            "support_sha256": "60c284ae6e222a8a2c9eed6bae9b3ef269e438fdaadb171a594473fd0cf9c30d"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2021-11-23T00:00:00+00:00"
+        },
+        {
+          "metric": "New customers per month",
+          "value": 40,
+          "unit": "customers",
+          "currency": null,
+          "period": "Monthly at source date",
+          "qualifier": "Approximately; alongside roughly 400 new users, not a controlled cohort conversion rate",
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 58,
+            "char_end": 103,
+            "support_sha256": "2580c9e5caa95aefa0fbb871e0ef415b1ad0729b5eaf05ff4bb719b45afa916f"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2021-11-23T00:00:00+00:00"
+        },
+        {
+          "metric": "Capterra clicks described as unusable",
+          "value": 40,
+          "unit": "percent",
+          "currency": null,
+          "period": "Closed advertising experiment; exact dates unspecified",
+          "qualifier": "Founder assessment of mobile traffic, not a general platform conversion statistic",
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 933,
+            "char_end": 962,
+            "support_sha256": "80b1d076590697cf25785813f495aa386cd05329d1458d78e63c8e00ae43ce59"
+          },
+          "as_of": "At dated source; exact measurement date not independently established",
+          "excerpt": null,
+          "currency_basis": null,
+          "source_published_at": "2021-11-23T00:00:00+00:00"
+        }
+      ],
+      "build": {
+        "summary": "This update covers improving a drag-and-drop calculation builder, templates and help content. Adding a cofounder in 2021 separated product development from other operations; the original build budget, stack and duration are not supplied.",
+        "section": "What have been your biggest lessons learned in the last year?",
+        "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#what-have-been-your-biggest-lessons-learned-in-the-last-year",
+        "evidence_location": {
+          "section_index": 3,
+          "char_start": 0,
+          "char_end": 1198,
+          "support_sha256": "f41a6f1da39636fec6ab9d52c6ba0e4819739eaf61bf7609b490d05d46c49797"
+        },
+        "additional_sources": [
+          {
+            "section": "Hello again! Remind us who you are and what business you started.",
+            "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#hello-again-remind-us-who-you-are-and-what-business-you-started",
+            "evidence_location": {
+              "section_index": 1,
+              "char_start": 0,
+              "char_end": 1220,
+              "support_sha256": "fbecb2b2d756580a54f525576d0bd92319e38283e953cc7610fd28b5edceeebf"
+            }
+          },
+          {
+            "section": "Tell us about what you’ve been up to! Has the business been growing?",
+            "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+            "evidence_location": {
+              "section_index": 2,
+              "char_start": 0,
+              "char_end": 2436,
+              "support_sha256": "3065780abece5d96bcbf376fe72770f3f5c76948d56800bc25b1d9806b56dc36"
+            }
+          }
+        ]
+      },
+      "advantages": [
+        "A differentiated calculation workflow between simple calculators and general website builders.",
+        "An established customer base provided feedback for onboarding and planned higher-tier features."
+      ],
+      "replication_notes": [
+        "Analyst interpretation: match acquisition devices and intent to the actual onboarding flow before buying directory traffic.",
+        "Broadly flexible software may still require a specific use-case/customer segment for each acquisition campaign."
+      ],
+      "evidence_gaps": [
+        "Ad spend, CAC, LTV, profit margin and current prices are not provided.",
+        "Targets of $100K MRR in 2022 and $1M MRR later are forecasts, not achieved results in this source.",
+        "The proposed new pricing tier had not yet demonstrated expansion revenue."
+      ],
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed paraphrases and excerpts instead of generic quotations; preserve this source date and qualifications."
+    }
+  ],
+  "updated_at": "2026-11-17T08:36:23.287576+00:00"
+}

@@ -1,0 +1,471 @@
+[
+  {
+    "slug": "no-bs-startup-guide",
+    "business_type": "content_education",
+    "description": "No BS Startup Coach is a curated founder guide with checklists, procedures and resources, developed from the creator’s startup coaching practice. This is a digital information product rather than SaaS.",
+    "customer": "Early-stage founders seeking actionable validation, product and growth guidance.",
+    "problem": "Scattered startup content offers broad advice without a usable sequence of actions.",
+    "business_model": "Paid premium guide built on a free resource collection, with possible consulting cross-sell.",
+    "pricing_at_source_date": "Early access launched at $59. Buyers received a free thirty-minute consultation, but this had not converted as hoped.",
+    "acquisition": [
+      {
+        "channel": "Reddit community launch",
+        "status": "used",
+        "tactic": "Years of participation supplied credibility. Launch post exceeded fifty thousand impressions with more than thirty signups, but ongoing self-promotion limits slowed this channel.",
+        "section_index": 3
+      },
+      {
+        "channel": "Email and lead magnets",
+        "status": "used",
+        "tactic": "A part-time marketing assistant repurposed guide content into newsletters, blog posts and social posts; automated email promotions converted free signups.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid newsletter promotions",
+        "status": "planned",
+        "tactic": "Newsletter sponsorship, Product Hunt, Indie Hackers and podcast appearances were future plans, not demonstrated growth sources.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average revenue",
+        "value": 2000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "per month since February 2023 launch at June interview",
+        "section_index": 0,
+        "support": "averaged $2k/month in revenue since"
+      },
+      {
+        "metric": "Early access price",
+        "value": 59,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "one guide purchase at launch",
+        "section_index": 3,
+        "support": "priced at $59 originally"
+      }
+    ],
+    "build": {
+      "summary": "Resources were accumulated since 2012, organized in Notion and tested during one-to-one coaching. A free Reddit/Medium version appeared roughly two years before the paid guide. The launch therefore rested on years of curation and client learning, not simply a quick document upload.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Notion"
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Hubspot"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Apollo",
+        "role": "outreach",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Apollo"
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "WordPress"
+      }
+    ],
+    "advantages": [
+      "Prior startup experience, work with more than two hundred founders and an established Reddit reputation supplied content and distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: package a repeatedly useful client workflow after testing it with real users. The guide’s modest sales are evidence for a focused information product, not subscription retention or a software opportunity by themselves."
+    ],
+    "evidence_gaps": [
+      "No profit, advertising economics, refund rate, email-list size or durable subscription income. Title annualization differs from the reported monthly average; use the body figure."
+    ]
+  },
+  {
+    "slug": "from-developing-an-internal-solution-to-creating-an-online-business-proposal-saas",
+    "business_type": "software_product",
+    "description": "Offorte is Dennis Wiemer’s proposal software, combining rich-media document design with proposal workflow automation. The 2021 article describes slow, consultancy-funded growth without revenue figures.",
+    "customer": "Businesses and consultancies preparing customized multi-page proposals, initially in the Netherlands and Belgium.",
+    "problem": "Reusing text from old Word files is cumbersome, while static proposal tools lacked rich interactivity.",
+    "business_model": "SaaS proposal creation and process automation; exact billing terms absent.",
+    "pricing_at_source_date": "No prices, plan structure or trial terms disclosed.",
+    "acquisition": [
+      {
+        "channel": "SEO and paid search",
+        "status": "used",
+        "tactic": "Founder says SEO and SEA were the main working channels after trying partnerships, affiliates, referrals and social media. No comparative spend or conversion data.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer recommendations",
+        "status": "used",
+        "tactic": "Responsive support shaped the roadmap and encouraged customers to promote the product to their clients; churn called very low without a number.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Began as an internal project within the founder’s design/development consultancy, funded by client work for several slow years. Frontend evolved from plain JavaScript/jQuery to mixed AngularJS, vanilla JavaScript and React; backend used PHP, Node.js and microservices. PDF consistency was an early technical challenge.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "jQuery",
+        "role": "frontend",
+        "status": "former",
+        "context": "",
+        "section_index": 2,
+        "support": "plain javascript and jQuery"
+      },
+      {
+        "name": "AngularJS",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "old Angularjs"
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "vanilla JS"
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "and React"
+      },
+      {
+        "name": "PHP",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "backend php"
+      },
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "nodejs"
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Digital Ocean"
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Amazon AWS"
+      },
+      {
+        "name": "FullStory",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Fullstory"
+      },
+      {
+        "name": "Sanity.io",
+        "role": "CMS",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Sanity.io"
+      },
+      {
+        "name": "Gatsby",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Gatsby"
+      }
+    ],
+    "advantages": [
+      "Agency development experience and an existing proposal workload supplied both the initial need and cash to sustain a long transition."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test a specific proposal workflow and willingness to switch before building a general editor. Document rendering, migration and ongoing support can be substantial even when the concept looks simple; paid search must be tested against actual subscription margin."
+    ],
+    "evidence_gaps": [
+      "No revenue, customer count, CAC, churn percentage, margin, staffing or launch cost. European expansion was early and not proven."
+    ]
+  },
+  {
+    "slug": "quitting-my-full-time-agency-job-to-build-my-own-software-product",
+    "business_type": "services",
+    "description_section": 1,
+    "description": "OneSEO.io was Samer Awada’s productized blogger-outreach and link-building service with online ordering. Although described as software, the 2019 revenue primarily came from recurring service fulfillment; a later notice says it closed in 2023.",
+    "customer": "Digital agencies, SEO consultants and businesses seeking search visibility.",
+    "problem": "Finding relevant bloggers and arranging publication mentions consumes agency time.",
+    "business_model": "One-off service orders and discounted monthly service subscriptions; a broader SEO software membership was still planned.",
+    "pricing_at_source_date": "An early order should have cost $250; an initial Stripe cents mistake charged $2.50. Full plans and fulfillment margins absent.",
+    "acquisition": [
+      {
+        "channel": "Facebook ads",
+        "status": "used",
+        "tactic": "Built a five-hundred-person prelaunch list with a PDF lead magnet, then retargeted visitors. Facebook and email were the primary planned traffic-and-sales loop.",
+        "section_index": 4
+      },
+      {
+        "channel": "Email nurturing",
+        "status": "used",
+        "tactic": "Replaced aggressive pitches with value and offers of two to three hours of free help per qualified lead; email follow-up converted clients to recurring plans.",
+        "section_index": 5
+      },
+      {
+        "channel": "Live chat and Google search",
+        "status": "used",
+        "tactic": "First customer’s questions were answered in Tawk.to; later customers arrived through Facebook and search.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 15000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "within first year; recurring service subscriptions",
+        "section_index": 4,
+        "support": "$15k/month in monthly recurring revenue"
+      },
+      {
+        "metric": "Initial investment",
+        "value": 3763.96,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "total from day one at interview; accounting scope not detailed",
+        "section_index": 4,
+        "support": "about $3,763.96"
+      },
+      {
+        "metric": "Hosting expense",
+        "value": 80,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "per month at interview",
+        "section_index": 4,
+        "support": "about $80/month"
+      }
+    ],
+    "build": {
+      "summary": "Computer-science graduate with agency and freelance experience learned Ruby on Rails and built a beta in roughly three months. A database of hundreds of blogger relationships was a core delivery asset. Rank tracking and automated recommendations were later-stage plans, not the original revenue product.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "Ruby on Rails"
+      },
+      {
+        "name": "ConvertKit",
+        "role": "email marketing",
+        "status": "used",
+        "context": "",
+        "section_index": 8,
+        "support": "ConvertKit"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 8,
+        "support": "Stripe"
+      },
+      {
+        "name": "Balsamiq",
+        "role": "design",
+        "status": "used",
+        "context": "",
+        "section_index": 8,
+        "support": "Balsamiq"
+      },
+      {
+        "name": "Adobe Photoshop",
+        "role": "design",
+        "status": "used",
+        "context": "",
+        "section_index": 8,
+        "support": "Adobe Photoshop"
+      },
+      {
+        "name": "SEMRush",
+        "role": "keyword tracking",
+        "status": "used",
+        "context": "",
+        "section_index": 8,
+        "support": "SEMRush"
+      },
+      {
+        "name": "Heroku",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 8,
+        "support": "Heroku"
+      },
+      {
+        "name": "Tawk.to",
+        "role": "customer support",
+        "status": "used",
+        "context": "",
+        "section_index": 8,
+        "support": "Tawk.to"
+      }
+    ],
+    "advantages": [
+      "Existing SEO demand, agency relationships and blogger contacts reduced the need to invent a service market."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: distinguish recurring labor-based delivery from software margins. Price research, writing and outreach time explicitly; the founder’s sales process also required substantial unpaid lead support. Investigate later closure before copying the model."
+    ],
+    "evidence_gaps": [
+      "No channel CAC, paid return, staffing, blogger fees, churn or profit. Headline software framing overstates what had shipped; closure reason beyond shutdown absent."
+    ]
+  },
+  {
+    "slug": "opslyft",
+    "business_type": "software_product",
+    "description": "OpsLyft is Aayush’s cloud-cost management business for enterprise software companies. The 2022 account describes customer-funded development and seed investment; profitability remained a forecast.",
+    "customer": "Growing software companies with substantial cloud infrastructure and multiple engineering stakeholders.",
+    "problem": "Variable cloud bills are hard to attribute and reduce while developers prioritize product work.",
+    "business_model": "Enterprise cloud-management product with at least annual customer engagements; pricing basis undisclosed.",
+    "pricing_at_source_date": "No contract prices. The $20k/month title lacks a matching body revenue figure.",
+    "acquisition": [
+      {
+        "channel": "Customer referrals",
+        "status": "used",
+        "tactic": "First paid customer financed development upfront; asking customers for introductions secured the first five enterprise customers and remained the strongest channel.",
+        "section_index": 3
+      },
+      {
+        "channel": "Email and LinkedIn",
+        "status": "used",
+        "tactic": "Started conventional marketing once product capacity and value were clearer; no performance figures supplied.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Managed cloud investments",
+        "value": 100000000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "more than per year at interview; customer cloud spend, not revenue",
+        "section_index": 0,
+        "support": "more than 100 million dollars"
+      },
+      {
+        "metric": "Seed funding",
+        "value": 500000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "raised by interview; not operating revenue",
+        "section_index": 3,
+        "support": "$500K of seed funding"
+      },
+      {
+        "metric": "Team size",
+        "value": 25,
+        "unit": "people",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 5,
+        "support": "team of 25 people"
+      },
+      {
+        "metric": "Revenue growth",
+        "value": 100,
+        "unit": "percent",
+        "currency": null,
+        "period": "greater than quarter-over-quarter, base absent",
+        "section_index": 5,
+        "support": "more than a 100% growth rate quarter over quarter"
+      }
+    ],
+    "build": {
+      "summary": "Founder had two years of DevOps experience and had built an internal cloud-saving solution at a former employer. After six or seven months without customers, consulting for friends’ companies sustained the effort until an upfront customer contract funded the product. Growth brought a twenty-five-person team, so solo founder does not mean solo operation.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "HubSpot"
+      },
+      {
+        "name": "GSuite",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "GSuite"
+      }
+    ],
+    "advantages": [
+      "Hands-on exposure to large cloud bills, contacts inside potential buyers and customer investors supported enterprise access."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a paid diagnostic or implementation engagement can fund discovery, but enterprise procurement requires credibility with several stakeholders. Cloud spend under management is an opportunity measure, not evidence of pricing power or profit."
+    ],
+    "evidence_gaps": [
+      "No body revenue amount, cost structure, engineering stack, CAC, churn or independently verified savings. Profitability in one or two quarters was a forecast; $500k funding contradicts a simplistic purely bootstrapped interpretation."
+    ]
+  }
+]

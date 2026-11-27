@@ -1,0 +1,312 @@
+{
+  "id": "story-seojuice-io",
+  "business_name": "SEOJuice",
+  "business_domain": "seojuice.io",
+  "source_url": "https://www.starterstory.com/stories/seojuice-io",
+  "content_sha256": "37adb22f741f109e042ebf33ed4745ebc4dc01d6d0a2a446cc039afd95024199",
+  "source_published_at": "2025-05-31T00:00:00+00:00",
+  "source_word_count": 1439,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:17:57.952365+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/seojuice-io#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 700,
+      "support_sha256": "fefa440e2ca6cd69dc7d211e2887e4082de5eae3c0a04a0c0096196546c503f4"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/seojuice-io",
+    "content_sha256": "37adb22f741f109e042ebf33ed4745ebc4dc01d6d0a2a446cc039afd95024199",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How do you come up with the idea for SEOJuice?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 730,
+            "char_end": 744,
+            "support_sha256": "65a8038b67ef4ebb922a21efab601e848d3f94d98980590c12007d1abcb8263e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How do you come up with the idea for SEOJuice?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 712,
+            "char_end": 722,
+            "support_sha256": "223ae064762f1f11523def013f714e45a03feeb7911ae2af3ccc5103033f7c51"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript snippet",
+        "role": "website integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How do you come up with the idea for SEOJuice?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 518,
+            "char_end": 530,
+            "support_sha256": "a718a92550ec6f92cdf769133f4541dbd84c7c0f89210175abae8f97564ee8bf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bootstrap CSS",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How do you come up with the idea for SEOJuice?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 659,
+            "char_end": 672,
+            "support_sha256": "759fb3759bd6a5f38b151e2e9cb32e5912010d68c2c60a3a02e4173677d0e155"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flowbite",
+        "role": "landing page",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How do you come up with the idea for SEOJuice?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 977,
+            "char_end": 985,
+            "support_sha256": "e1b027b6c9a3500d56e49a442e96d41314a8c704478465b8a831540f559338c6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "former",
+        "context": "",
+        "evidence": {
+          "section": "How do you come up with the idea for SEOJuice?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 872,
+            "char_end": 887,
+            "support_sha256": "606e5a2c9f992e05e5af56998ed43aedbc9cd786e00a5be43dc9109b1d3b7471"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How do you come up with the idea for SEOJuice?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1981,
+            "char_end": 2000,
+            "support_sha256": "60f263732a112ec04300bb078e570f22d358793a3103b4c26816d6e70fe8db76"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Customer.io",
+        "role": "lifecycle email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What was the growth strategy for SEOJuice and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1053,
+            "char_end": 1074,
+            "support_sha256": "614c535d9a78dd87b1a478c455544ca798cdf2b946d9d60ffc720034c3a6757b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "SEOJuice is Vadim Kravcenko and Lida Stepul’s automated on-page SEO tool. The 2025 interview reports $8k MRR and profitability while explicitly acknowledging unresolved customer fit and roughly ten-percent churn.",
+  "customer": "Website owners who want internal linking and metadata improvements without manual work or agency retainers; larger sites appear stickier.",
+  "problem": "Maintaining links, image metadata and accessibility details across many pages is repetitive.",
+  "business_model": "Subscription optimization service using a backend and JavaScript snippet.",
+  "pricing_at_source_date": "No plan prices. Messaging and early customer interviews influenced pricing; larger referred clients chose higher plans.",
+  "acquisition": [
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Number-two product-of-day launch brought first paying customers after Show HN received a weaker response.",
+      "section": "How do you come up with the idea for SEOJuice?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 2001,
+        "support_sha256": "015ab73081719477d32a0570339cae987aec406f0191a5b7ff07979904f38ec7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Worked during initial six months but also wasted substantial money through poor campaign understanding; no profitable CAC demonstrated.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2164,
+        "support_sha256": "c1c9a54129957a8b4004cf312fec96e8995f6240d1c3ed1bb408c9a932b6e837"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals and newsletters",
+      "status": "used",
+      "tactic": "Later produced more conversions. Founder says referred users retain longer and choose higher plans; affiliate program included.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2164,
+        "support_sha256": "c1c9a54129957a8b4004cf312fec96e8995f6240d1c3ed1bb408c9a932b6e837"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reddit and social",
+      "status": "used",
+      "tactic": "Co-founder spends significant time engaging; considered second-best current channel after word of mouth.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2164,
+        "support_sha256": "c1c9a54129957a8b4004cf312fec96e8995f6240d1c3ed1bb408c9a932b6e837"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 8000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "approximately at May2025 interview",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 451,
+        "char_end": 468,
+        "support_sha256": "0ba5b35ecca1455b75c3abd0505334aa95b5bc5742beb063c8cf8c0ec1ccaf49"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-05-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported churn",
+      "value": 10,
+      "unit": "percent",
+      "currency": null,
+      "period": "around at interview; interval and logo/revenue definition unstated",
+      "section": "What were the biggest lessons learned from building SEOJuice?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-were-the-biggest-lessons-learned-from-building-seojuice",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 840,
+        "char_end": 856,
+        "support_sha256": "93e2d6e5e770f54b4d1dbdeb698f7c6dccb10d1ec74868caa01c38b60027d71d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-05-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Optimized pages",
+      "value": 10000000,
+      "unit": "pages",
+      "currency": null,
+      "period": "cumulative milestone, not customers",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1830,
+        "char_end": 1856,
+        "support_sha256": "f0bd147f4f58aa5b5183794659b213d5006c193d13b6272b2a276425678309a7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-05-31T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Developer first solved his own blog maintenance with Python, basic HTML and a JavaScript snippet instead of editing WordPress databases. Added a dashboard/payments and a single landing page. Lida joined roughly seven months later to lead operations and growth; founder still worked a main job.",
+    "section": "How do you come up with the idea for SEOJuice?",
+    "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 2001,
+      "support_sha256": "015ab73081719477d32a0570339cae987aec406f0191a5b7ff07979904f38ec7"
+    }
+  },
+  "advantages": [
+    "Developer’s own site supplied an initial test case; complementary co-founder handled positioning and marketing, with job income supporting continued work."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a one-time optimization need can undermine subscription retention. Validate recurring value for a narrow site size and workflow before scaling paid clicks; user-visible reports do not themselves prove ranking improvements."
+  ],
+  "evidence_gaps": [
+    "No profit amount, CAC, ad spend, churn period, prices or retained-cohort figures. Search-engine rendering and traffic benefits are founder claims. Mentioned React/Angular/NextJS examples are not confirmed stack usage."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

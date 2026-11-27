@@ -1,0 +1,402 @@
+{
+  "id": "story-bugraptors",
+  "business_name": "BugRaptors",
+  "business_domain": "bugraptors.com",
+  "source_url": "https://www.starterstory.com/stories/bugraptors",
+  "content_sha256": "a8e23eb86718246e4cfa30f8e0a6009318b57c3b5748f268fbed76078625652c",
+  "source_published_at": "2023-06-11T00:00:00+00:00",
+  "source_word_count": 2721,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:41:00.550868+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/bugraptors#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2140,
+      "support_sha256": "368c1ab007cfd1a2d0db40a2a5c16ae8ce5e1302f754f06a307bf5bcef3b701c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/bugraptors",
+    "content_sha256": "a8e23eb86718246e4cfa30f8e0a6009318b57c3b5748f268fbed76078625652c",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Laravel",
+        "role": "website framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 628,
+            "char_end": 635,
+            "support_sha256": "ab5d684a5cac66c6a7c902dda743fb642827b01b8bd4d9514d46834e4c425ff2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHP",
+        "role": "website backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 696,
+            "char_end": 699,
+            "support_sha256": "0a6a15345ad0c7e36ed9dc3ec9c8ce843af4bc765d1019eb6d563e0836b962f3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Selenium",
+        "role": "test automation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 397,
+            "char_end": 405,
+            "support_sha256": "e28a70b2356a8e991440ce970130ae0e0320978d93ebcf5c445cd048b8f1304a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Appium",
+        "role": "mobile testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 407,
+            "char_end": 413,
+            "support_sha256": "a0592265cdce637501f60bbcede04df4da63a9fcf72e3aa8998090539785d447"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JMeter",
+        "role": "performance testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 415,
+            "char_end": 421,
+            "support_sha256": "8abcfb6120885d0801de4a8db828fa3c2803615e7fa9de9d7a722f796bd89eb0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cucumber",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 423,
+            "char_end": 431,
+            "support_sha256": "bff0d9f9075b7096af62fb5a292f483f946c1cec702124f8e79e0549ce2f6779"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Katalon Studio",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 433,
+            "char_end": 447,
+            "support_sha256": "60a437af3d04ca0c69da32a82839f08787938cce9ef6c9bad3848de2bb018dc9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Postman",
+        "role": "API testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 449,
+            "char_end": 456,
+            "support_sha256": "213985e12832da8db677c8b4efe14a40f06d23892d3bf2db509dd57ea49044cc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AppScan",
+        "role": "security testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 458,
+            "char_end": 465,
+            "support_sha256": "3b541f191e230cf0e777cf49aa5a3547eb8ca7965035eb32722048e8730ca5f0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HPWebInspect",
+        "role": "security testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 467,
+            "char_end": 479,
+            "support_sha256": "70cd7bf2b255b91e5063cb6e831fbcf9bb29c5958947699688df630f90213c21"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LoadRunner",
+        "role": "load testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 481,
+            "char_end": 491,
+            "support_sha256": "ca68eaab10fb4c75a4de74aab42b014876bf099624681048abdf5942c7e68c82"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Neoload",
+        "role": "load testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 493,
+            "char_end": 500,
+            "support_sha256": "b0dbc4b66e385074b4ae5b49454e3b6e3e09a6d4a4a5e4077c333352375654de"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "test management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 593,
+            "char_end": 597,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubspot",
+        "role": "marketing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 599,
+            "char_end": 606,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bugraptors#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 608,
+            "char_end": 614,
+            "support_sha256": "9ecf0af4cbc14b1277457c6b5bcdd48558642c1114220250a3dbeea7e42f4654"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "BugRaptors provides software testing and quality-assurance services, with proprietary automation frameworks and device labs supporting client delivery.",
+  "customer": "Enterprises and SMEs across regulated and consumer industries needing application testing.",
+  "problem": "Validate functionality, performance, security and release quality across software and devices.",
+  "business_model": "Managed QA, outsourced testing and ongoing support engagements; proprietary frameworks are delivery tools, not established standalone SaaS revenue.",
+  "pricing_at_source_date": "Typical service cost US$13–$25 per hour, depending on scope.",
+  "acquisition": [
+    {
+      "channel": "Parent relationships / referrals",
+      "status": "used",
+      "tactic": "Seasia group supplied financing and first-customer access; word of mouth and service relationships drove early business.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/bugraptors#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1864,
+        "support_sha256": "823273b451fb33efaaf8a58427eb5b2ec4c8865252ece343fc71b09e150619c3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO / LinkedIn",
+      "status": "used",
+      "tactic": "Built an informative website and used targeted professional networking; most leads described as organic.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/bugraptors#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1653,
+        "support_sha256": "e6c33b706f37faaf2a7c5a039e9e50ddfdc9fc54b9dac033ee7a4777cfe6ecc3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email / PR / social",
+      "status": "used",
+      "tactic": "Continued outreach and promotional campaigns without channel-specific outcomes.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/bugraptors#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1653,
+        "support_sha256": "e6c33b706f37faaf2a7c5a039e9e50ddfdc9fc54b9dac033ee7a4777cfe6ecc3"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Hourly service price",
+      "value": {
+        "min": 13,
+        "max": 25
+      },
+      "unit": "money per hour",
+      "currency": "USD",
+      "period": "At June 2023 source",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/bugraptors#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 760,
+        "char_end": 779,
+        "support_sha256": "07b706f9871ef8c6c17645bc6e75d51557bfe1f48468b28e9980439bb357dfc2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-06-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Testers",
+      "value": 200,
+      "unit": "people",
+      "currency": null,
+      "period": "At source",
+      "qualifier": "More than; founder report",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/bugraptors#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 455,
+        "char_end": 483,
+        "support_sha256": "fb73c0a58df0e66bcf16da18a226dbc2363d32b3acc1d6b2ac89c1d6b8a743a7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-06-11T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced QA leadership assembled specialist teams with parent-company backing, developed internal automation frameworks and used mobile/IoT labs. Website described as Laravel/PHP. Broad delivery capabilities require skilled staffing and ongoing tool adaptation.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/bugraptors#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1982,
+      "support_sha256": "2474b4e7bd8e7cf8afacdd5525fe783b136a899088e3514211f9f53352aea104"
+    }
+  },
+  "advantages": [
+    "Parent-group capital, customer access, experienced delivery leaders and existing quality processes materially reduced startup risk."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: specialize in a defined testing requirement and calculate billable utilization, labor and tooling costs. This is a service-delivery opportunity, not evidence for cloning a subscription application."
+  ],
+  "evidence_gaps": [
+    "No body revenue figure confirms the $60K/month title. Profitable is asserted without margin, customer count, CAC or contract duration.",
+    "Time-to-market and zero-defect promises are unverified marketing claims, not reliable guarantees or measured cohort results."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

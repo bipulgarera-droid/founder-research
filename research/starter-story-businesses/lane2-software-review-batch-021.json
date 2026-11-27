@@ -1,0 +1,466 @@
+[
+  {
+    "slug": "how-i-achieved-1k-mrr-without-writing-a-single-line-of-code",
+    "business_type": "software_product",
+    "description": "Bluetick automates email follow-ups until recipients reply or complete an action, for sales, support and other customer-facing workflows.",
+    "customer": "Salespeople, customer-success teams, founders and agencies managing follow-up communication.",
+    "problem": "Important requests are forgotten, while manually tracking replies and actions consumes time and attention.",
+    "business_model": "Self-funded subscription SaaS; initial prepayments represented commitments rather than active recurring usage.",
+    "pricing_at_source_date": "Plan prices absent.",
+    "acquisition": [
+      {
+        "channel": "Network / prepaid validation",
+        "status": "used",
+        "tactic": "Interviewed contacts, asked for introductions, demoed wireframes and requested payment; some verbal supporters declined to pay.",
+        "section_index": 2
+      },
+      {
+        "channel": "Free utility / partner campaign",
+        "status": "used",
+        "tactic": "An email subject-line tester collected addresses; a campaign on an existing partner tool generated new leads, not proven customers.",
+        "section_index": 4
+      },
+      {
+        "channel": "Podcast / webinars",
+        "status": "used",
+        "tactic": "Founder’s own audience and guest appearances built awareness; partner webinars supplied qualified contacts.",
+        "section_index": 4
+      },
+      {
+        "channel": "Agencies / founder onboarding",
+        "status": "used",
+        "tactic": "Agency customers expanded usage with their own clients. Personal onboarding calls correlated with longer retention but were not randomized evidence.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Prepayment-derived nominal MRR",
+        "value": 1000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Before coding during validation",
+        "section_index": 0,
+        "support": "on paper, I had over $1,000 MRR",
+        "qualifier": "Over; prepayments, not active subscription run rate"
+      },
+      {
+        "metric": "Contractor expenditure",
+        "value": 15000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Early build",
+        "section_index": 2,
+        "support": "around $15k of my own money"
+      },
+      {
+        "metric": "Partner-campaign email leads",
+        "value": {
+          "min": 400,
+          "max": 500
+        },
+        "unit": "email addresses per month",
+        "currency": null,
+        "period": "While joint campaign ran",
+        "section_index": 4,
+        "support": "400-500 new email addresses/month"
+      },
+      {
+        "metric": "Onboarding-call retention association",
+        "value": 5,
+        "unit": "times longer",
+        "currency": null,
+        "period": "At source; cohorts unspecified",
+        "section_index": 4,
+        "support": "at least 5x longer",
+        "qualifier": "At least; association, not causal effect"
+      }
+    ],
+    "build": {
+      "summary": "Three contractors targeted three months; minimally functional product took four-to-five months, then another six-to-eight to become usable. Founder also coded and repeatedly rewrote mailbox storage. Azure infrastructure grew from one to four servers as mailbox synchronization loads varied widely.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Developer experience, consulting cash, a startup podcast/conference audience and personal network enabled validation and first customers."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: paid interest is stronger than compliments but still requires actual activation and renewals. Model synchronization, support and founder time; headline no-code wording describes pre-sales, not implementation."
+    ],
+    "evidence_gaps": [
+      "Founder explicitly says profitable only before valuing his time. No current MRR, plan prices, numeric churn, CAC or payback.",
+      "$5K and $10K MRR were future milestones. Unlimited beta delayed adoption despite prepayments."
+    ],
+    "tools": [
+      {
+        "name": "Microsoft Azure",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Microsoft Azure"
+      },
+      {
+        "name": "Azure Table / Blob / Queue",
+        "role": "storage and queues",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Azure’s Table, Blob and Queue services"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Stripe"
+      },
+      {
+        "name": "Drip",
+        "role": "email marketing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Drip"
+      },
+      {
+        "name": "Bluetick.io",
+        "role": "individual follow-ups",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Bluetick.io"
+      },
+      {
+        "name": "Teamwork",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Teamwork"
+      },
+      {
+        "name": "Teamwork Desk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Teamwork Desk"
+      }
+    ]
+  },
+  {
+    "slug": "we-bootstrapped-a-local-seo-tool-to-9m-arr",
+    "business_type": "software_product",
+    "description": "BrightLocal combines local-SEO software, done-for-you services and free training for marketers and agencies. Software monitors rankings and reputation while services handle labor-intensive tasks.",
+    "customer": "Marketers and agencies serving local businesses.",
+    "problem": "Analyze local search performance and complete recurring optimization work efficiently.",
+    "business_model": "Sixty percent SaaS subscriptions and forty percent services; total annual revenue is not entirely ARR.",
+    "pricing_at_source_date": "Fourteen-day trial without a card; subscription and service prices not given.",
+    "acquisition": [
+      {
+        "channel": "Organic search / word of mouth",
+        "status": "used",
+        "tactic": "Accounted for ninety-five percent of acquisition according to founder; long-running research, free findings and expert content built authority.",
+        "section_index": 4
+      },
+      {
+        "channel": "Research / free academy",
+        "status": "used",
+        "tactic": "Survey reports, webinars, podcasts and courses attracted links and educated customers.",
+        "section_index": 4
+      },
+      {
+        "channel": "Inbound sales / support",
+        "status": "used",
+        "tactic": "Self-serve funnel with a small team for larger prospects; phone support was associated with lower logo churn.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual total revenue",
+        "value": 9000000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "At October 2021 source",
+        "section_index": 0,
+        "support": "around US$9m a year",
+        "qualifier": "Approximate; mixed software and services"
+      },
+      {
+        "metric": "SaaS share of revenue",
+        "value": 60,
+        "unit": "percent",
+        "currency": null,
+        "period": "At source",
+        "section_index": 5,
+        "support": "60% of our revenue comes from SaaS subscriptions"
+      },
+      {
+        "metric": "Services share of revenue",
+        "value": 40,
+        "unit": "percent",
+        "currency": null,
+        "period": "At source",
+        "section_index": 5,
+        "support": "40% from services"
+      },
+      {
+        "metric": "Logo churn, earlier",
+        "value": 4.5,
+        "unit": "percent",
+        "currency": null,
+        "period": "Before phone-support improvement; interval unspecified",
+        "section_index": 4,
+        "support": "logo churn fall from 4.5% to 3.2%"
+      },
+      {
+        "metric": "Logo churn, later",
+        "value": 3.2,
+        "unit": "percent",
+        "currency": null,
+        "period": "After support change; interval unspecified",
+        "section_index": 4,
+        "support": "logo churn fall from 4.5% to 3.2%"
+      }
+    ],
+    "build": {
+      "summary": "Agency founders automated their own tasks, then spent two years releasing four tools despite expecting months. Agency revenue, a second job and freelancers financed development after failed fundraising. Expanded engineering in Ukraine and a service/support team in the Philippines.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Firsthand agency workflows, complementary cofounders and years of research-led authority supported gradual customer trust."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: identify repeat local-marketing tasks through service delivery, then separate software margin from labor-based services. Free research and education require expertise and sustained investment."
+    ],
+    "evidence_gaps": [
+      "Profitable since 2012, but exact margin, CAC, prices, churn intervals and subscription-only ARR absent.",
+      "Nearly half the revenue depends on services; a large global staff makes this unlike a small passive SaaS. Retention improvement is founder attribution, not controlled proof."
+    ],
+    "tools": [
+      {
+        "name": "Jira",
+        "role": "development management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Confluence"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "15five",
+        "role": "team feedback",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "15five"
+      }
+    ]
+  },
+  {
+    "slug": "bugraptors",
+    "business_type": "services",
+    "description": "BugRaptors provides software testing and quality-assurance services, with proprietary automation frameworks and device labs supporting client delivery.",
+    "customer": "Enterprises and SMEs across regulated and consumer industries needing application testing.",
+    "problem": "Validate functionality, performance, security and release quality across software and devices.",
+    "business_model": "Managed QA, outsourced testing and ongoing support engagements; proprietary frameworks are delivery tools, not established standalone SaaS revenue.",
+    "pricing_at_source_date": "Typical service cost US$13–$25 per hour, depending on scope.",
+    "acquisition": [
+      {
+        "channel": "Parent relationships / referrals",
+        "status": "used",
+        "tactic": "Seasia group supplied financing and first-customer access; word of mouth and service relationships drove early business.",
+        "section_index": 1
+      },
+      {
+        "channel": "SEO / LinkedIn",
+        "status": "used",
+        "tactic": "Built an informative website and used targeted professional networking; most leads described as organic.",
+        "section_index": 4
+      },
+      {
+        "channel": "Email / PR / social",
+        "status": "used",
+        "tactic": "Continued outreach and promotional campaigns without channel-specific outcomes.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Hourly service price",
+        "value": {
+          "min": 13,
+          "max": 25
+        },
+        "unit": "money per hour",
+        "currency": "USD",
+        "period": "At June 2023 source",
+        "section_index": 5,
+        "support": "US $13/hr to $25/hr"
+      },
+      {
+        "metric": "Testers",
+        "value": 200,
+        "unit": "people",
+        "currency": null,
+        "period": "At source",
+        "section_index": 0,
+        "support": "200+ ISTQB-certified testers",
+        "qualifier": "More than; founder report"
+      }
+    ],
+    "build": {
+      "summary": "Experienced QA leadership assembled specialist teams with parent-company backing, developed internal automation frameworks and used mobile/IoT labs. Website described as Laravel/PHP. Broad delivery capabilities require skilled staffing and ongoing tool adaptation.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Parent-group capital, customer access, experienced delivery leaders and existing quality processes materially reduced startup risk."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: specialize in a defined testing requirement and calculate billable utilization, labor and tooling costs. This is a service-delivery opportunity, not evidence for cloning a subscription application."
+    ],
+    "evidence_gaps": [
+      "No body revenue figure confirms the $60K/month title. Profitable is asserted without margin, customer count, CAC or contract duration.",
+      "Time-to-market and zero-defect promises are unverified marketing claims, not reliable guarantees or measured cohort results."
+    ],
+    "tools": [
+      {
+        "name": "Laravel",
+        "role": "website framework",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "Laravel"
+      },
+      {
+        "name": "PHP",
+        "role": "website backend",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "PHP"
+      },
+      {
+        "name": "Selenium",
+        "role": "test automation",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Selenium"
+      },
+      {
+        "name": "Appium",
+        "role": "mobile testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Appium"
+      },
+      {
+        "name": "JMeter",
+        "role": "performance testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "JMeter"
+      },
+      {
+        "name": "Cucumber",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Cucumber"
+      },
+      {
+        "name": "Katalon Studio",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Katalon Studio"
+      },
+      {
+        "name": "Postman",
+        "role": "API testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Postman"
+      },
+      {
+        "name": "AppScan",
+        "role": "security testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "AppScan"
+      },
+      {
+        "name": "HPWebInspect",
+        "role": "security testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "HPWebInspect"
+      },
+      {
+        "name": "LoadRunner",
+        "role": "load testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "LoadRunner"
+      },
+      {
+        "name": "Neoload",
+        "role": "load testing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Neoload"
+      },
+      {
+        "name": "Jira",
+        "role": "test management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Hubspot",
+        "role": "marketing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Hubspot"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Ahrefs"
+      }
+    ]
+  }
+]

@@ -1,0 +1,303 @@
+{
+  "id": "story-minimalist-phone-app",
+  "business_name": "Minimalist Phone",
+  "business_domain": "minimalistphone.com",
+  "source_url": "https://www.starterstory.com/stories/minimalist-phone-app",
+  "content_sha256": "c2ed16ebbf7e25c481d9cd6bd129fea7aff9cdf3bafe28f62d9830e70ea6a4a8",
+  "source_published_at": "2022-10-31T00:00:00+00:00",
+  "source_word_count": 2245,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:08:33.803236+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 809,
+      "support_sha256": "58bf8f8f976d377cc40170568a5baf97965e922144f29d4318c7580cdf497888"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/minimalist-phone-app",
+    "content_sha256": "c2ed16ebbf7e25c481d9cd6bd129fea7aff9cdf3bafe28f62d9830e70ea6a4a8",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Play",
+        "role": "distribution/payments",
+        "status": "used",
+        "context": "Sole distribution and purchase platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 30,
+            "char_end": 41,
+            "support_sha256": "027b1684683ad70355967d3b0f6c6366a02adee5db8fb5e0baddfa20521e4635"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Performance/crash reporting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 132,
+            "char_end": 140,
+            "support_sha256": "4f3a3e91015ed845f6eb5550bc3334001c9501620b1d75299234903fe95f527e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Impact Radius",
+        "role": "affiliate marketing",
+        "status": "used",
+        "context": "Affiliate experiment reported unprofitable.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 210,
+            "char_end": 223,
+            "support_sha256": "8b391360840d6a6c4f9bd73e02d74d01a04ad126e4f6a882c64d1002733f2086"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Internal tools.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 456,
+            "char_end": 472,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Ads",
+        "role": "marketing",
+        "status": "used",
+        "context": "Paid customer acquisition campaigns.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1847,
+            "char_end": 1857,
+            "support_sha256": "746b549f50629a502447ccacb8ccb6d5b9d98306e9ce4b9d6eeb559f16d8659d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Minimalist Phone is an Android home-screen application designed to reduce distracting phone use through a simplified interface and behavior-focused onboarding.",
+  "customer": "Android users who want to spend less time on social media and improve focus.",
+  "problem": "The founder found ordinary phone interfaces encouraged repeated checking and built a less visually stimulating alternative. Health and behavioral benefits remain founder claims, not clinical conclusions.",
+  "business_model": "Google Play in-app purchases offering subscriptions and one-time purchases with trial/refund arrangements. The app itself is ad-free, while customer acquisition uses ads.",
+  "pricing_at_source_date": "Actual purchase and subscription prices are not supplied.",
+  "acquisition": [
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Targeted campaigns to the Play Store outperformed homepage destinations. Founder initially ran slightly profitable small campaigns, then hired ePPC Digital and scaled with reported positive ROAS.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2858,
+        "support_sha256": "e0a219398e6904288ee4a05da1b728bdb5b4d5b366884f0857d341aaee9c9b85"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliate collaborations",
+      "status": "used_unprofitable",
+      "tactic": "Founder says flat-fee affiliate/influencer collaborations were not profitable; no detailed spending or cohorts provided.",
+      "section": "What platform/tools do you use for your business?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#what-platform-tools-do-you-use-for-your-business",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 474,
+        "support_sha256": "50adbef12cc7cce03e5e899b55c66f992936528844c39a459f861e186517b5a8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community and earned media",
+      "status": "used",
+      "tactic": "Used Reddit, social communities, reviews, interviews and customer support alongside paid distribution.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2858,
+        "support_sha256": "e0a219398e6904288ee4a05da1b728bdb5b4d5b366884f0857d341aaee9c9b85"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 20000,
+      "unit": "money per month",
+      "period": "October 2022 interview",
+      "currency": "USD",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 22,
+        "char_end": 56,
+        "support_sha256": "eb71e2ce54c4adb50d6955ca488f6d7b9daae879f960030e68a994890b86f629"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average monthly profit",
+      "value": 6500,
+      "unit": "money per month",
+      "period": "At source date",
+      "currency": "USD",
+      "qualifier": "Founder-reported profit; compensation/tax accounting not specified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 122,
+        "char_end": 165,
+        "support_sha256": "ba84d14d2d31939a673a60c99e1fd76875f11f79ea7f3468b3d940ba76b42464"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue reinvested in ads",
+      "value": 65,
+      "unit": "percent",
+      "period": "At source date",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 69,
+        "char_end": 113,
+        "support_sha256": "0724d1233f1e94706f499b02e27dd2bc70ed927596d08c98eb6b14ad3de7d433"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported total ROAS",
+      "value": 200,
+      "unit": "percent",
+      "period": "Eight-month agency-managed scaling period",
+      "qualifier": "Attributed revenue/ad spend; not profit margin; dates and attribution method unspecified",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 2681,
+        "char_end": 2725,
+        "support_sha256": "fcabf5be1b2b6b78197a7f04fe2a2d4a140e780c6b5c9977108510e992d59c87"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Time to profitability",
+      "value": 24,
+      "unit": "months",
+      "period": "From initial launch",
+      "section": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 327,
+        "char_end": 360,
+        "support_sha256": "ac461f78871409ab278b044d9b0f2748f4669c3f50f67495a3787edbbdc03296"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Website project cost",
+      "value": 3000,
+      "unit": "money",
+      "period": "Launch preparation",
+      "currency": "USD",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 688,
+        "char_end": 705,
+        "support_sha256": "2a94996840509d31f478506483af95f29a939ee84c755cea6db1435ca8a328e5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-31T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced developer conducted surveys and interviews, then built a basic MVP in eight weeks. Later A/B testing favored onboarding that explained product value over feature instruction. External designers built the site; the small team later used marketing contractors. Application framework is not named.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/minimalist-phone-app#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1896,
+      "support_sha256": "3290da977fd17918050cd7fa1caacd6f6b6ecf711883c0ce90752c16809a5d84"
+    }
+  },
+  "advantages": [
+    "Founder could build the product himself, incorporate user feedback and sustain a long development runway alongside employment."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this is useful paid-acquisition evidence, but its historical ROAS cannot guarantee returns for another app or market.",
+    "Campaign targeting, Play Store destination, review-style video creative and specialist management changed together, so the narrative does not isolate one causal improvement. Download growth is not growth in paying customers."
+  ],
+  "evidence_gaps": [
+    "No CAC, LTV, purchase prices, paid-user counts or exact retention rates.",
+    "Reported profit and earlier slightly profitable campaigns use different stages; nearly half a million downloads was not a paid-subscriber milestone."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

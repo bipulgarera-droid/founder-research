@@ -1,0 +1,263 @@
+{
+  "id": "story-recall",
+  "business_name": "Recall",
+  "business_domain": "recall.wiki",
+  "source_url": "https://www.starterstory.com/stories/recall",
+  "content_sha256": "9c87abad97366719a9232dc07898b697e936a544393d2047aa67ad07b290cc6a",
+  "source_published_at": "2023-10-19T00:00:00+00:00",
+  "source_word_count": 2945,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:14:08.084124+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/recall#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1056,
+      "support_sha256": "7b82e814078463764b1b2c723ee4c3c2189cbc315309d91085b4397002666763"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/recall",
+    "content_sha256": "9c87abad97366719a9232dc07898b697e936a544393d2047aa67ad07b290cc6a",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "SemRush",
+        "role": "SEO",
+        "context": "Keyword and search-behavior research.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/recall#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 174,
+            "char_end": 181,
+            "support_sha256": "9eb35b16ae0e5dc80169220d784a318072a9e8cc09056b7d72e7b59fe493e0dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe Atlas",
+        "role": "company formation",
+        "context": "US company registration.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/recall#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 517,
+            "char_end": 529,
+            "support_sha256": "f823d9115b544d16b828cfada8d0eab406b62bcfe5e447d4e8689ddb56a84eb3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/recall#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 663,
+            "char_end": 710,
+            "support_sha256": "c852cd14c347ebc32dd0437b62d5a46b857a82b89dc60694838a78c8625a9f3a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Twitter API",
+        "role": "marketing automation",
+        "context": "Summary-posting bot became unprofitable after price changes.",
+        "status": "former",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/recall#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1752,
+            "char_end": 1763,
+            "support_sha256": "7f086145c391e2b3d744638d20954a754cce3ae7a53edad4fcad5f6c4af52460"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Recall is an AI-assisted browser extension that summarizes saved content and connects it in a personal knowledge graph.",
+  "customer": "People consuming substantial online content who want saved material to become useful again.",
+  "problem": "Conventional bookmarks and notes are rarely revisited; related content remains disconnected.",
+  "business_model": "Consumer/prosumer SaaS subscriptions, supported by venture funding after an initial side-project period.",
+  "pricing_at_source_date": "No subscription prices disclosed. Charging was delayed until an existing free-user base had formed.",
+  "acquisition": [
+    {
+      "channel": "Product Hunt",
+      "tactic": "Generated early signups and approximately twenty initial paying users, but the original product struggled with retention.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/recall#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2257,
+        "support_sha256": "7a80f649527e3b63575c6bbe6573e8c4d1f9695a956faed282301c53ea51db08"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Hacker News",
+      "tactic": "An honest post about the project’s difficulties attracted traffic and an investor; financing did not resolve retention.",
+      "status": "used",
+      "section": "The Post that Changed Everything:",
+      "source_url": "https://www.starterstory.com/stories/recall#the-post-that-changed-everything",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1753,
+        "support_sha256": "9f498f2ecd01d81129d9b48791a0580bae260cbb8019ac39e3d233a4897e08b5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "AI directories",
+      "tactic": "Listed on directories and bought advertising on some; no attributable spend or return supplied.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/recall#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2257,
+        "support_sha256": "7a80f649527e3b63575c6bbe6573e8c4d1f9695a956faed282301c53ea51db08"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter automation",
+      "tactic": "A bot posted article summaries under relevant tweets and attracted traffic; higher API pricing made this strategy unprofitable.",
+      "status": "used_unprofitable",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/recall#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2257,
+        "support_sha256": "7a80f649527e3b63575c6bbe6573e8c4d1f9695a956faed282301c53ea51db08"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO content",
+      "tactic": "Began publishing use-case articles on summarization and recall practices.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/recall#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2257,
+        "support_sha256": "7a80f649527e3b63575c6bbe6573e8c4d1f9695a956faed282301c53ea51db08"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported recurring revenue",
+      "value": 9000,
+      "unit": "MRR",
+      "currency": "USD",
+      "period": "at October 2023 interview",
+      "qualifier": "Source opening typo MMR; later explicitly describes MRR just under USD10,000",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/recall#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 977,
+        "char_end": 987,
+        "support_sha256": "ca9c70ab361f7e40d13b287add9b16e19047544c910f0a12af6750bd60843eca"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Venture investment",
+      "value": 120000,
+      "unit": "funding",
+      "currency": "USD",
+      "period": "November 2022",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "The Post that Changed Everything:",
+      "source_url": "https://www.starterstory.com/stories/recall#the-post-that-changed-everything",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1206,
+        "char_end": 1228,
+        "support_sha256": "94796fa7013ebd519fcbf2fbe45ffaed7ef70ea97cf294922260a53eb1c726f7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Full-time employees",
+      "value": 3,
+      "unit": "people",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/recall#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 183,
+        "char_end": 204,
+        "support_sha256": "6480fa95aa307d2575549e9f478b723149a2f2a62738b50f99516f94076f4d6d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-10-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder used prior link-analysis software experience to build an MVP over several months in 2022 while freelancing. After poor retention he paused, later obtained funding and recruited a technical cofounder. Watching users attempt onboarding exposed problems that survey forms had not revealed.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/recall#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 2896,
+      "support_sha256": "4fe8029b1170d077d704a0e6bfb8febbc4bcb492bf4604ca3baaa1513474c81e"
+    }
+  },
+  "advantages": [
+    "Relevant graph/link-analysis expertise and freelance income enabled experimentation.",
+    "Funding provided runway and a complementary developer increased capacity."
+  ],
+  "replication_notes": [
+    "A viral post and rapid investment are exceptional events, not a repeatable acquisition forecast.",
+    "Observe users reaching a useful first result before scaling paid traffic.",
+    "API pricing changes can destroy a previously cheap distribution tactic."
+  ],
+  "evidence_gaps": [
+    "Not yet profitable; salaries were the largest expense and covering them was a future goal.",
+    "No quantified churn improvement, CAC, paid ad return or cohort retention.",
+    "Current production AI model and technical architecture are not named."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

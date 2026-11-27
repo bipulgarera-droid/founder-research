@@ -1,0 +1,364 @@
+{
+  "id": "story-suggestion-ox",
+  "business_name": "Suggestion Ox",
+  "business_domain": "suggestionox.com",
+  "source_url": "https://www.starterstory.com/stories/suggestion-ox",
+  "content_sha256": "e293e5407d076d9f58bf81e133275735461ae78428ee03d4b4cfe686710f7bbc",
+  "source_published_at": "2022-04-08T00:00:00+00:00",
+  "source_word_count": 2234,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:52:25.514557+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/suggestion-ox",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1206,
+      "support_sha256": "7fc42f51ad81adf28265df59b309b9c5a3aacf8bbc61d7f0fae81242ef06f099"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/suggestion-ox",
+    "content_sha256": "e293e5407d076d9f58bf81e133275735461ae78428ee03d4b4cfe686710f7bbc",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "Application framework.",
+        "status": "used",
+        "context": "Application framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 121,
+            "char_end": 126,
+            "support_sha256": "5a5cbc0f60a8f0f9982271c6d472ef9ee4c1b5249b4bd246f97c5e94465b1119"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Heroku",
+        "role": "Hosting.",
+        "status": "used",
+        "context": "Hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 141,
+            "char_end": 147,
+            "support_sha256": "daa4f9df1d6110db4a3241843b0e03773e623cb6c9f470b1d334a6ebe404e47b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon S3",
+        "role": "Storage.",
+        "status": "used",
+        "context": "Storage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 156,
+            "char_end": 165,
+            "support_sha256": "a4f63529d272ecf5bba3d81a58b532085e4b93dab1f81bbc7cbd6519460a4a9d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments.",
+        "status": "used",
+        "context": "Payments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 179,
+            "char_end": 185,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Chargebee",
+        "role": "Subscriptions.",
+        "status": "used",
+        "context": "Subscriptions.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 210,
+            "char_end": 219,
+            "support_sha256": "7bf1402c8c160b976e4ed7e32e8c9d45e981542d82c657406205826c6c360f41"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mandrill",
+        "role": "Transactional email via Mailchimp.",
+        "status": "used",
+        "context": "Transactional email via Mailchimp.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 260,
+            "char_end": 268,
+            "support_sha256": "2d734974bc0e037db2ba4c1800f79e9af98daffe08221a108214153240c18987"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Help Scout",
+        "role": "Support.",
+        "status": "used",
+        "context": "Support.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 300,
+            "char_end": 310,
+            "support_sha256": "3434d1f753be9396561a809e8582348bf6e36a7fbfc78dae20404f2c98d28be0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Segment",
+        "role": "Analytics data routing.",
+        "status": "used",
+        "context": "Analytics data routing.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 336,
+            "char_end": 343,
+            "support_sha256": "29ee089ccecadf9d4eaccb22512a3eece8cb15230412bda3b5d648c92abe154e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Analytics.",
+        "status": "used",
+        "context": "Analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 362,
+            "char_end": 378,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Analytics.",
+        "status": "used",
+        "context": "Analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 380,
+            "char_end": 388,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Drip",
+        "role": "Lifecycle tool.",
+        "status": "used",
+        "context": "Lifecycle tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 394,
+            "char_end": 398,
+            "support_sha256": "4b841ee399ae9ddd270d184f925054bc95610c149c8e9ca646109fb4c3e92ca9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jekyll",
+        "role": "Marketing site.",
+        "status": "used",
+        "context": "Marketing site.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 433,
+            "char_end": 439,
+            "support_sha256": "a327ee463fa784b18949914a7ca6840893fc9cd9f3eb87d8251e1fd4f87f4ddf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Render",
+        "role": "Marketing hosting.",
+        "status": "used",
+        "context": "Marketing hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 454,
+            "char_end": 460,
+            "support_sha256": "6d89eb7d0938564938636b4a5ee73c09e55c2e6e5aaa9e3016781bf54805e8d3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Site Optimizer",
+        "role": "A/B testing as named in historical source.",
+        "status": "used",
+        "context": "A/B testing as named in historical source.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/suggestion-ox#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 496,
+            "char_end": 517,
+            "support_sha256": "045662609dc98620fa1d2524e456089ccc7cff2b039237fc287b22b21114c45e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Anonymous employee feedback and misconduct-reporting SaaS with two-way anonymous conversations.",
+  "customer": "Companies, associations, government agencies and nonprofits.",
+  "problem": "Need candid reports and follow-up without exposing respondent identities.",
+  "business_model": "Paid subscriptions; selected nonprofit/arts users free.",
+  "pricing_at_source_date": "Plan prices undisclosed; flexible trials sometimes extended to three months.",
+  "build": {
+    "summary": "Founder started side project in 2011, refined business use cases through feedback, kept it free for five years and monetized in 2016; contracted development/security/support expertise later.",
+    "section": "How and when did you create Suggestion Ox?",
+    "source_url": "https://www.starterstory.com/stories/suggestion-ox#how-and-when-did-you-create-suggestion-ox",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2315,
+      "support_sha256": "796ba7142b5a605684af33a4575e4087fed6d6a261a822a8ba538407b36cae4e"
+    }
+  },
+  "advantages": [
+    "Experienced TeamSnap cofounder and developer, with another business supporting long free incubation."
+  ],
+  "replication_notes": [
+    "A narrow anonymous-feedback workflow can use conventional infrastructure.",
+    "Five years of free audience-building and founder experience are substantial starting advantages."
+  ],
+  "evidence_gaps": [
+    "No revenue, paid subscriber count, CAC or margin.",
+    "60,000 customers may include free/history; not confirmed active paying organizations.",
+    "Privacy/security claims not audited; tools must be interpreted within source date and configuration."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Content marketing",
+      "status": "used",
+      "tactic": "Increased content work after founder left TeamSnap.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/suggestion-ox#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1016,
+        "support_sha256": "ca747ee0da85ad4655e5f7cae04647334d3de4f2e2b7945b26c02572de2b86ff"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free product conversion",
+      "status": "used",
+      "tactic": "Existing and new users accepted paid plans after long free beta.",
+      "section": "How and when did you create Suggestion Ox?",
+      "source_url": "https://www.starterstory.com/stories/suggestion-ox#how-and-when-did-you-create-suggestion-ox",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2315,
+        "support_sha256": "796ba7142b5a605684af33a4575e4087fed6d6a261a822a8ba538407b36cae4e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Support and trial extensions",
+      "status": "used",
+      "tactic": "Flexible trials and responsive pre-sales help reduce uncertainty.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/suggestion-ox#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1472,
+        "support_sha256": "cd05edab78259feb5dff23c4f995e4089092d3a3a16ae347ae930f8af8024ca0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported customers",
+      "value": 60000,
+      "unit": "customers",
+      "period": "since launch to source date",
+      "qualifier": "More than threshold; cumulative/free versus active paid scope unclear",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/suggestion-ox",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1087,
+        "char_end": 1108,
+        "support_sha256": "18af2edd702e48a0bbde5af750c5287e3d1ee8cc54f966e01573000ec2407e11"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-08T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

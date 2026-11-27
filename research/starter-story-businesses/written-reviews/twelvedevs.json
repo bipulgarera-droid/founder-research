@@ -1,0 +1,367 @@
+{
+  "id": "story-twelvedevs",
+  "business_name": "Twelvedevs",
+  "business_domain": "twelvedevs.com",
+  "source_url": "https://www.starterstory.com/stories/twelvedevs",
+  "content_sha256": "7ace2db5e060bce916dbdcd954dce4bfc95b173ccafdcfcbcc5fce6645ec93b2",
+  "source_published_at": "2022-04-06T00:00:00+00:00",
+  "source_word_count": 1988,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:45:06.780390+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/twelvedevs#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1088,
+      "support_sha256": "fa264fc9ada23709f7007df37a888e08dde66c675e99e9c0e483b066c2e385d7"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/twelvedevs",
+    "content_sha256": "7ace2db5e060bce916dbdcd954dce4bfc95b173ccafdcfcbcc5fce6645ec93b2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "JavaScript",
+        "role": "Agency website language.",
+        "status": "used",
+        "context": "Agency website language.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 8,
+            "char_end": 18,
+            "support_sha256": "b27ad06d123c6145fba7e9217a4cfbf2488b4743810ed8c8ff14ad01a5bbe515"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Next.js",
+        "role": "Agency website framework.",
+        "status": "used",
+        "context": "Agency website framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 27,
+            "char_end": 34,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM.",
+        "status": "used",
+        "context": "CRM.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 129,
+            "char_end": 136,
+            "support_sha256": "5f5f6ddd5dbf171077a052fe33f2d349f2b3ee91a732c461fb380d801a482d3e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft 365",
+        "role": "Internal communication.",
+        "status": "used",
+        "context": "Internal communication.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 139,
+            "char_end": 149,
+            "support_sha256": "bc149292c265523e458eaf6099ee0e87a3fcd86318319966d3de7e446ff1796c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "Task management.",
+        "status": "used",
+        "context": "Task management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 178,
+            "char_end": 182,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Asana",
+        "role": "Task management.",
+        "status": "used",
+        "context": "Task management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 187,
+            "char_end": 192,
+            "support_sha256": "ca96ecb62e7bfb333671f467cd2b0f8dccbc211153e41f6aa7c47ac391c62d6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "Document management.",
+        "status": "used",
+        "context": "Document management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 214,
+            "char_end": 224,
+            "support_sha256": "44582e0db5b0835aeb455646b18712a06999a8d89d8141f78b3ae3b3772f3c27"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Drive",
+        "role": "Document management.",
+        "status": "used",
+        "context": "Document management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 227,
+            "char_end": 239,
+            "support_sha256": "915ef4bad59a1329e2b742f2dc86cb9ee60a906fb8bde81ceeb9d16f63ea4cbd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn",
+        "role": "Hiring.",
+        "status": "used",
+        "context": "Hiring.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twelvedevs#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 269,
+            "char_end": 277,
+            "support_sha256": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Custom software-development and IT consulting agency specializing in fintech and logistics.",
+  "customer": "US-focused SMBs and enterprises commissioning software.",
+  "problem": "Need external engineering, design and modernization capacity.",
+  "business_model": "Client project/service contracts.",
+  "pricing_at_source_date": "Project pricing not disclosed.",
+  "build": {
+    "summary": "Two programmers converted freelance client work into a company, invested $3,000 and grew delivery teams around senior specialists.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/twelvedevs#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1958,
+      "support_sha256": "e7837329e67df9817edd114dce7d89f70f7e66bf23b6aa0b9ed4602acbbd6a82"
+    }
+  },
+  "advantages": [
+    "Founders’ engineering background and a pre-existing US freelance customer.",
+    "Long-standing client and subcontractor partnerships."
+  ],
+  "replication_notes": [
+    "This revenue requires a delivery team and contracts rather than one recurring SaaS app.",
+    "Referrals and credible project reviews matter where search-ad clicks are expensive."
+  ],
+  "evidence_gaps": [
+    "No gross margin, client concentration, ad conversions or CAC disclosed.",
+    "$40–80 CPC is a reported target-keyword range, not a profitable acquisition cost."
+  ],
+  "business_type": "services",
+  "acquisition": [
+    {
+      "channel": "Existing freelance clients",
+      "status": "used",
+      "tactic": "First company contract came from a prior US client.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1958,
+        "support_sha256": "e7837329e67df9817edd114dce7d89f70f7e66bf23b6aa0b9ed4602acbbd6a82"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals and partners",
+      "status": "used",
+      "tactic": "Most customers arrived through business partners and past-client recommendations.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1461,
+        "support_sha256": "e96fa0650df6ecd10216fb57fdf5673fa20e6ab36de6b6395d6058fa8522a4ef"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Clutch reviews",
+      "status": "used",
+      "tactic": "Project reviews and expertise attracted leads.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1461,
+        "support_sha256": "e96fa0650df6ecd10216fb57fdf5673fa20e6ab36de6b6395d6058fa8522a4ef"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and content",
+      "status": "used",
+      "tactic": "Developing internal inbound marketing.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1461,
+        "support_sha256": "e96fa0650df6ecd10216fb57fdf5673fa20e6ab36de6b6395d6058fa8522a4ef"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook and Google ads",
+      "status": "used",
+      "tactic": "Used for brand awareness; high keyword costs discouraged acquisition-heavy advertising.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1461,
+        "support_sha256": "e96fa0650df6ecd10216fb57fdf5673fa20e6ab36de6b6395d6058fa8522a4ef"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 100000,
+      "unit": "money",
+      "period": "monthly at source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "More than stated amount; agency revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 994,
+        "char_end": 1022,
+        "support_sha256": "89a95be296788da0a154989999420dba5eab1a09093cceeefc8392c8077347ce"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-06T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Startup costs",
+      "value": 3000,
+      "unit": "money",
+      "period": "2012 launch",
+      "currency": "unspecified_dollar",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1083,
+        "char_end": 1114,
+        "support_sha256": "a4111e4707c09cf7435c454cd7744414c04db9ede1e34115cb41252625d0d9c3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-04-06T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Employees",
+      "value": 50,
+      "unit": "people",
+      "period": "at source date",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1024,
+        "char_end": 1039,
+        "support_sha256": "4a3065d57eb917d18cdcb40d147170288c58d7d924fccd3c080af38582d1d011"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-04-06T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Target search click bids",
+      "value": {
+        "min": 40,
+        "max": 80
+      },
+      "unit": "money",
+      "period": "per click at source period",
+      "currency": "unspecified_dollar",
+      "qualifier": "Quoted bid range, not measured CAC",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twelvedevs#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 799,
+        "char_end": 828,
+        "support_sha256": "1bf5f85fd7835074ce0efe5615cdeacd03d0618b9e23340f6df8db9f065483d3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-06T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

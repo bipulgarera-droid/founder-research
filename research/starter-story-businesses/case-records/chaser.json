@@ -1,0 +1,145 @@
+{
+  "id": "story-chaser",
+  "source_url": "https://www.starterstory.com/stories/chaser",
+  "retrieved_at": "2026-11-16T21:46:06.943350+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "I Was Tired Of Chasing People Down At Work, So I Built A Slack Bot To Do It For Me",
+  "business_name": "Chaser",
+  "business_url": "https://try.chaseforme.com",
+  "business_domain": "try.chaseforme.com",
+  "founder": "Josh Martow",
+  "published_at": "2023-11-29T00:00:00+00:00",
+  "modified_at": "2025-04-17T18:46:07+00:00",
+  "displayed_date": null,
+  "location": "San Francisco, CA, USA",
+  "started": "February 2023",
+  "current_profile_revenue_usd_month": null,
+  "current_profile_revenue_raw": null,
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 4,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Chaser.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "My name’s Josh. My startup is Chaser , the world’s first Delegation Solution.\n\nWe created Chaser because we believe people spend too much of their day following up with coworkers to make sure things get done. The project management tools out there are great until you realize most people don’t care enough to keep it constantly updated.\n\nIs it surprising that 2 in 3 people are not satisfied with their project management tooling?\n\nThis is why we built the first delegation solution that doesn’t burden your whole team with adopting a new tool - perfect for anyone who wants to stay organized but doesn’t want to force their colleagues to spend half their day updating Trello.\n\nChaser works even if your coworkers never open it. They don’t need to sign up - they don't even need to know what Chaser is! Chaser messages them on Slack to share action items, collect progress updates, and remind them of the things they need to do, and you can track all the progress on a live dashboard while Chaser does the annoying follow-up work.\n\nIn just a few months over 100 companies have used Chaser, and they’re telling us it changes the way their team operates.\n\nYour early adopters are going to be the people who have the strongest burning need for a solution to this problem - the people who feel the problem the most. Those who push through your bad messaging and mediocre MVP are the ones who are desperate for a solution.",
+      "source_url": "https://www.starterstory.com/stories/chaser"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I was hired as the first employee at a startup and helped grow it to 160 employees and $60M ARR. Over my 5 years there I had the chance to build a sales team, product team, and data team, and no matter what role I was in I found myself spending half my day chasing people down to make sure things got done. I was pretty vocal about how much I hated this and a lot of my old work friends are now laughing that I’m building a startup to solve this problem that I hated so much. I think they’ll thank me later.\n\nAfter 5 years there I got my MBA from Berkeley Haas and got started on Chaser while in school. It took some time to nail our solution to the problem and we had some bad solutions along the way (including a web app for collecting approvals on documents).\n\nAt the start, we built too much before validating our designs with users, and we wasted a lot of time. After getting burned by building some products no one wanted, we started taking user research a lot more seriously.\n\nThe first thing I did was read The Mom Test, which I now consider mandatory reading for founders. It taught me how to conduct user interviews to consistently glean valuable insights, rather than asking questions that in retrospect I already knew the answers to and waste time showing off our product/designs. It also meant stepping out of my comfort zone and asking strangers to give me their time (quick tip: using LinkedIn to filter for people who have a relevant job title and graduated from the same school as you works well).\n\nOnce we figured out how to integrate Chaser into people’s workflows and started focusing on creating a “mental handoff” for our users that alleviates the burden of keeping track of everything they’re waiting on, we started to get a lot more excitement about what we’re building.",
+      "source_url": "https://www.starterstory.com/stories/chaser#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "We raised $100k from a VC (they liked my pitch at a Berkeley-affiliated pitch competition) and set out to build our product. My co-founder and I worked for free but we hired a pair of awesome developers to join the team.\n\nI read The Lean Startup so we started by focusing on making an extremely slim MVP. This was a good way to get something in the hands of users, but we soon realized that a task management tool that can only handle 1-2 use cases is pretty useless; when someone adopts a productivity tool they usually want to fully adopt it.\n\nWith this in mind, we set up to build a comprehensive solution that can handle every possible situation:\n\nAssigning a task with a due date and making sure the due date isn’t missed Assigning a task with no specific due date but making sure it doesn’t fall off the radar Assigning a task to a group of people, where everyone needs to do it individually (with or without a due date) Sending a task out to a group of people and asking for a volunteer (with or without a due date) Creating a task for yourself (with or without a due date)\n\nAfter coming to this realization, we built a massive flow chart that mapped out how Chaser would handle every possible situation, all possible interactions with the assignee and assigner, and how Chaser would react to each.\n\nRather than integrate with other productivity tools, we wanted to build something that stands on its own and can handle any situation you throw at it. This allows us to build the best possible end-to-end experience for our users.",
+      "source_url": "https://www.starterstory.com/stories/chaser#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "We ran into a big problem trying to get initial users. Our product is relevant to almost anyone (most people collaborate with others), which sounds like a good thing, but it ended up being a major distraction. I would tell friends about Chaser and ask them to give it a try, but the enthusiasm was just not there. Some would try it but it never stuck. After the 10th fizzled user we realized we needed a new strategy.\n\nWe launched an ad on Facebook & Instagram and started seeing much better results. People wanted what we were building, and they continued using the product.\n\nIn retrospect this makes sense: the people clicking your ad of course are much more “qualified”. They want what you’re building. My friends were just trying it out as a favor and so their excitement was never there.\n\nThis helped me understand the “early adopter” problem that I’ve heard about my whole life. Your early adopters are going to be the people who have the strongest burning need for a solution to this problem - the people who feel the problem the most. Once your product and messaging improve you’ll be able to bring in more users, but the people who will push through your bad messaging and mediocre MVP are the ones who are desperate for a solution.\n\nHowever much time you think you need to spend on user research/interviews, it’s 10x that. It’s easy to think your vision for a product makes sense and to rush into building it, but it’s important to have some humility and go out there and talk to people about it.",
+      "source_url": "https://www.starterstory.com/stories/chaser#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "Our most consistent channel has been social ads. We took an engineering approach to figuring out what copy works. These were the steps:\n\nCreate a bunch of plain ads that each highlight one pain point that you solve. Run them simultaneously and see which gets the highest click-through rate. (For example: “I hate nagging my coworkers to get things done”) Take the top performers and convert those ads into a coherent sentence about how your product solves this pain point (“Unlock the delegation solution so you don’t have to nag your coworkers to get things done”) Take the top performers and add an offer to it (“Get the Free Slack App”) Take the top performers and add an image Take the top performers and add a description\n\nAfter all this, we got a pretty janky ad, but it does perform:\n\nThe other approach that has worked great is posting to my LinkedIn profile . I was shocked that my first-ever LinkedIn post got over 200 likes and 20k impressions. Now I’m using LinkedIn to tell the story of building Chaser and bringing in tons of attention from both users & investors along the way.",
+      "source_url": "https://www.starterstory.com/stories/chaser#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "We haven’t started charging users for our product yet because we are focused on transitioning our product from a single-user delegation tool into an Enterprise solution. We’re focused on building out our feature set while engaging with our top users to understand their needs, help them get wider adoption in their organizations, and understand how to build a product that solves bigger and bigger problems for them.",
+      "source_url": "https://www.starterstory.com/stories/chaser#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "Slack (of course) Heroku (servers/hosting) Google Suite Unbounce (landing pages, though we are moving to Webflow to build a more robust web presence) Mixpanel (user behavior analytics)",
+      "source_url": "https://www.starterstory.com/stories/chaser#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "Lenny’s Podcast is my absolute favorite. So much insight, I wish I had time to listen to them all.\n\nAlso, I would say The Mom Test is a mandatory reading for all founders. It explains how to do user interviews in a way that gets you useful data.",
+      "source_url": "https://www.starterstory.com/stories/chaser#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "However much time you think you need to spend on user research/interviews, it’s 10x that. It’s easy to think your vision for a product makes sense and to rush into building it, but it’s important to have some humility and go out there and talk to people about it.\n\nStart by making sure the problem is real and people care enough about it to spend time/energy/money fixing it. Then make sure your solution makes sense (do not talk about your solution until you’ve completed step 1). Then build a prototype (I recommend Figma , but that might be overkill for some simpler prototypes). Then you can think about building a product.\n\nYou should not move on to the next step until you’re predicting every answer that your interviewees say before they say them because you’ve heard it so many times before.",
+      "source_url": "https://www.starterstory.com/stories/chaser#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "We’re looking for marketing support! We’re open to hiring a CMO, Marketing Director, or even Marketing Manager. Reach out if you’re a superstar marketer excited to reinvent delegation: [email protected]",
+      "source_url": "https://www.starterstory.com/stories/chaser#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Chaser Website LinkedIn Facebook\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/chaser#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1759,
+  "content_sha256": "8ff368b4d138b404b350c876cb7216753eb55dae5300810a953bfb1b5a3825d0",
+  "raw_text_path": "articles/chaser.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "I was hired as the first employee at a startup and helped grow it to 160 employees and $60M ARR. Over my 5 years there I had the chance to build a sales team, product team, and data team, and no matter what role I was in I found myself spending half my day chasing people down to make sure things got done. I was pretty vocal about how much I hated this and a lot of my old work friends are now laughing that I’m building a startup to solve this problem that I hated so much. I think they’ll thank me later.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/chaser#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Facebook",
+      "excerpt": "After the 10th fizzled user we realized we needed a new strategy.\n\nWe launched an ad on Facebook & Instagram and started seeing much better results.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/chaser#describe-the-process-of-launching-the-business",
+      "match_start": 440,
+      "match_end": 448
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "We ran into a big problem trying to get initial users. Our product is relevant to almost anyone (most people collaborate with others), which",
+    "source_url": "https://www.starterstory.com/stories/chaser#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": "Start A Saas Company",
+  "business_idea_url": "https://www.starterstory.com/ideas/saas-company",
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/chaser#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/chaser#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "business_url_raw": "https://try.chaseforme.com",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

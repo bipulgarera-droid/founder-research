@@ -1,0 +1,202 @@
+{
+  "research_date": "2026-11-26",
+  "target_market": "United States",
+  "research_spend_inr": 0,
+  "total_build_and_test_budget_cap_inr": 50000,
+  "advertising_included": true,
+  "scope": "Nine current app/software categories, US keyword and Trends checks, Reddit first-person payment/problem accounts, current competitor overlap, and selected saved founder case studies. This is a new screen under the user's rising-demand and visual-content criteria; it does not overwrite earlier research.",
+  "verdict": "No candidate was established as both a currently growing paid market and a specific untapped product need. Needlepoint and collectible-card apps have the strongest sustained-demand signals in this batch. Needlepoint professional authoring is a validation hypothesis, not a build recommendation; card profit tracking is already extensively served.",
+  "filters": [
+    "Evidence of actual payment, distinguished from wish lists and vendor price lists.",
+    "US absolute keyword estimates, with narrow-task demand separated from broad-category interest.",
+    "Google Trends with independently measured benchmarks; trailing 12 months and latest three months against matching prior-year periods.",
+    "Fresh first-person problem accounts and dates, with location and self-report limitations.",
+    "Current competing features and free substitutes, including launches after the complaint.",
+    "A concrete workflow advantage that is more useful than a standalone Gemini conversation.",
+    "Potential for a visible before/after demo and exact-task YouTube discovery.",
+    "Self-build scope and full testing/acquisition cost within ₹50,000."
+  ],
+  "evidence_file": "us-trend-demand-evidence.json",
+  "opportunities": [
+    {
+      "id": "needlepoint_authoring",
+      "market_priority": 1,
+      "status": "Strong market signal; exact software gap unvalidated",
+      "product": "A browser tool for designers to draw original stitch sequences, assign stitches and threads to canvas areas, and export clear printable and animated instructions.",
+      "customer": "Needlepoint teachers and designers who sell guides.",
+      "demand": "Needlepoint 110,000 US monthly estimate; stitch guide 1,600. These do not directly measure authoring software demand. Broad needlepoint Trends mean about 2.18× prior year; latest three months 1.60× matching 2025 months.",
+      "paid_evidence": "An April 2026 commenter reports purchasing about three programs without finding a fit. Independent buyers complain about purchased guides that omit diagrams or fail to identify canvas areas. This supports real spending and inadequate instructions, but not a validated subscription for another authoring tool.",
+      "gap_check": "Meshmerize launched November 2026 with custom stitches, thread lists and PDF guides; Needlepoint Studio added canvas mapping, animated lessons and PDF guides in September 2026. StitchGraph already handles custom static diagrams; free Stitch & Mesh supplies animated diagrams. Browser custom authoring/ease-of-use remains a hypothesis.",
+      "content": "Original stitch tutorial → clear numbered diagram → actual stitched result; workflow videos for designers. Requires real craft expertise and physical accuracy checks.",
+      "budget_fit": "A narrow editor could be self-built, but a reliable stitch engine and expert validation must be scoped first. No development allocation recommended yet.",
+      "sources": [
+        "https://www.reddit.com/r/Needlepoint/comments/1prddlj/printed_patterns_necessary/",
+        "https://www.reddit.com/r/NeedlepointSnark/comments/1uu4xxn/super_annoyed_with_a_30_stitch_guide_is_this/",
+        "https://www.reddit.com/r/Needlepoint/comments/1vuk94c/stitch_guide_question/",
+        "https://apps.apple.com/us/app/meshmerize-needlepoint/id6820094587",
+        "https://apps.apple.com/us/app/needlepoint-studio/id6789350184",
+        "https://www.ursasoftware.com/StitchGraphManual.pdf",
+        "https://stitchandmesh.com/"
+      ]
+    },
+    {
+      "id": "card_tools",
+      "market_priority": 2,
+      "status": "Strong app-category demand; proposed dealer-profit gap already served",
+      "product": "Originally considered a simple card-lot purchase, partial-sale and profit tracker. Do not use scanner demand to claim demand for accounting.",
+      "customer": "Card collectors and small card dealers, which are distinct segments.",
+      "demand": "Pokémon card scanner 14,800 US monthly estimate; card inventory software 10. Scanner Trends mean about 2.06× prior year and 2.35× in latest matching three-month comparison.",
+      "paid_evidence": "Saved 2026 collector-app interview reports paid subscriptions; a current Card Dealer Pro user reports paying and still manually pricing cards. Separate dealer inventory/cost-basis threads establish pain but not payment for this proposed tool.",
+      "gap_check": "CardFlowOS, whatROI, GavelMath and TCG HQ already advertise lots, cost allocation and profitability. GavelMath advertises $9/month Pro. No remaining exact failure verified.",
+      "content": "Scan an identifiable card; explain variants and realistic value. Dealer videos could show net proceeds after fees, but that is a different search intent.",
+      "budget_fit": "CSV-only tools are feasible to prototype; dependable card valuation data and marketplace integrations may exceed the budget. Data rights/costs unresolved.",
+      "sources": [
+        "https://www.youtube.com/watch?v=xWnqY2Mav4s",
+        "https://www.reddit.com/r/sportscards/comments/1wvh17n/card_dealer_pro_market_pricing/",
+        "https://www.reddit.com/r/mtgfinance/comments/1vuyfal/how_do_you_assign_cost_basis_to_cards_you_cracked/",
+        "https://www.reddit.com/r/whatnotapp/comments/1rhzgrz/tracking_inventory_and_expenses_as_a_tcgsports/",
+        "https://cardflowos.com/",
+        "https://www.whatroi.com/",
+        "https://gavelmath.com/",
+        "https://tcghq.ai/compare/card-dealer-pro"
+      ]
+    },
+    {
+      "id": "cross_stitch",
+      "status": "Growing app interest; claimed platform gap covered",
+      "product": "PDF pattern tracking and stitch progress synchronization.",
+      "demand": "Cross stitch app 1,000 US monthly estimate; Trends direction up but index is small (roughly 3–6), so precise growth percentages are unreliable.",
+      "paid_evidence": "Users report paying for Pattern Keeper and Markup and sometimes buying an Android tablet for the workflow.",
+      "gap_check": "Crosstela already offers free Apple-platform pattern import, backstitch and iCloud support; do not pitch iOS access as missing.",
+      "content": "Track a difficult pattern visibly; demonstrate continuity between devices.",
+      "sources": [
+        "https://www.reddit.com/r/CrossStitch/comments/1u7q8h2/chatwhat_app_for_cross_stitch_is_the_best_and/",
+        "https://www.reddit.com/r/CrossStitch/comments/1vpc5fh/chat_new_stitcher_here_how_do_you_track_progress/",
+        "https://patternkeeper.app/faq/",
+        "https://crosstela.com/"
+      ]
+    },
+    {
+      "id": "wardrobe_owned_outfits",
+      "status": "Credible user frustration; current acceleration weak and features already exist",
+      "product": "Recreate an inspiration outfit from clothes a person already owns; respect weather, layers and occasion without pushing more shopping.",
+      "demand": "Digital closet app 590; digital wardrobe apps 1,300; outfit planner 1,300; outfit planner app 720 US monthly estimates. Do not add overlapping terms. Closet Trends had a 2026 spring peak then cooled to low/sparse indices.",
+      "paid_evidence": "One user reports paying $29/year for Acloset for inventory/logging; others tried several apps and describe wrong-weather outfits, poor matching and bugs. Paid organization does not prove willingness to buy another AI styling feature.",
+      "gap_check": "Whering already supports weather/occasion filters; Alta already offers inspiration matching. This would compete on measured quality and setup effort. Many users also report satisfaction with free/existing tools.",
+      "content": "Recreate a look without buying anything; ten owned pieces into a travel capsule.",
+      "sources": [
+        "https://www.reddit.com/r/capsulewardrobe/comments/1qpvlud/reco_for_visualizing_wardrobe_and_creating_outfits/",
+        "https://www.reddit.com/r/femalefashionadvice/comments/1s242ng/digital_wardrobe_apps/",
+        "https://whering.zendesk.com/hc/en-gb/articles/5917628439327-How-do-I-filter-what-s-used-to-build-my-outfits",
+        "https://www.myindyx.com/"
+      ]
+    },
+    {
+      "id": "selective_app_blocker",
+      "status": "Proven spending; current exact feature exists and platform risk",
+      "product": "Keep necessary Instagram messages while blocking distracting Reels.",
+      "demand": "App blocker 4,400 US monthly estimate; trailing-year Trends up about 58%, latest three months about 3% above prior year, effectively flat.",
+      "paid_evidence": "Opal users report paying approximately $100/year and frustration with updates. Main reported regressions were subsequently fixed; not an open gap.",
+      "gap_check": "Dam advertises DM-preserving Reels blocking on Android. iOS implementation feasibility is unresolved.",
+      "content": "A clear before/after of retained communication and blocked feed.",
+      "sources": [
+        "https://www.reddit.com/r/digitalminimalism/comments/1peeiou/please_tell_me_there_is_a_way_to_block_apps_based/",
+        "https://www.reddit.com/r/opalapp/comments/1ucz4jw/new_update_concerns/",
+        "https://opalapp.com/pricing",
+        "https://dam-it.io/guides/block-instagram-reels-android"
+      ]
+    },
+    {
+      "id": "caption_finishing",
+      "status": "Paid pain and large category; specific capability gap closed",
+      "product": "Use an original script to repair and align video captions, then export consistent branded captions.",
+      "demand": "Auto captions 2,900 US monthly estimate. Trailing-year Trends 2.26×, but latest matching three months only 1.06×, following a spring peak.",
+      "paid_evidence": "A recent CapCut discussion includes a user reporting $7.99 then $19.99 payment; another describes substantial time repairing missing subtitles. These are separate accounts, not one combined buyer.",
+      "gap_check": "Submagic and Descript are paid; VantorKit advertises original-script alignment, and KillerSubtitles is local/free. Batch quality or workflow could differentiate, but this has not been demonstrated.",
+      "content": "Repair visibly broken captions on the same clip, then show time saved.",
+      "budget_fit": "A narrow local workflow is more plausible under the budget than a full cloud/mobile video editor.",
+      "sources": [
+        "https://www.reddit.com/r/CapCut/comments/1xj9k54/canceled/",
+        "https://www.reddit.com/r/CapCut/comments/1xlrh1j/capcuts_subtitles_are_so_fucking_dogshit_its/",
+        "https://www.submagic.co/pricing",
+        "https://www.descript.com/tools/add-subtitles-video",
+        "https://vantorkit.com/tools/auto-captions.html",
+        "https://github.com/glenwrhodes/KillerSubtitles"
+      ]
+    },
+    {
+      "id": "embroidery_digitizing",
+      "status": "Strong paid-category evidence; weak current momentum and difficult build",
+      "product": "Turn artwork into machine-ready embroidery instructions with dependable physical stitch output.",
+      "demand": "Embroidery digitizing software 5,400 US monthly estimate. Trends last12 about 1.28× but latest3 about 0.79× prior year; small indices warrant caution.",
+      "paid_evidence": "Users report buying expensive Hatch software, including roughly $900/$1,200 purchases/installments, and frustration with capabilities.",
+      "gap_check": "BoldBobbin offers browser digitizing at $25/month; Ink/Stitch is free. Full digitizing correctness needs real machine tests and specialist expertise.",
+      "content": "Artwork → correct stitched output; show physical defects avoided.",
+      "budget_fit": "Full engine and machine QA are poor fits for the current ₹50,000 budget.",
+      "sources": [
+        "https://www.reddit.com/r/Machine_Embroidery/comments/1pgggqb/are_there_any_affordable_payasyougo_digitizer/",
+        "https://www.reddit.com/r/MachineEmbroidery/comments/1wec7oe/thoughts_on_hatch/",
+        "https://boldbobbin.com/pricing"
+      ]
+    },
+    {
+      "id": "color_analysis",
+      "status": "Current momentum weakened; no verified gap",
+      "product": "Apply an existing personal palette to owned clothing or shopping rather than repeatedly guessing a person's season.",
+      "demand": "Color analysis app 2,900 US monthly estimate; latest three-month Trends mean approximately 64% below matching 2025 months despite a higher trailing year.",
+      "paid_evidence": "There is older paid-report evidence and current paid-app reviews, but strong fresh payment evidence for this specific new workflow is missing.",
+      "gap_check": "Dressika already advertises clothes matching/try-on. Lighting and measurement consistency remain difficult; complaints do not prove an easy fix.",
+      "content": "Side-by-side clothing/palette demonstrations, with consistent lighting.",
+      "sources": [
+        "https://www.reddit.com/r/coloranalysis/comments/1vilqvh/why_do_online_color_analysis_apps_suck/",
+        "https://apps.apple.com/us/app/color-analysis-dressika/id1536745174?platform=iphone&see-all=reviews",
+        "https://www.reddit.com/r/coloranalysis/comments/1eymypy/does_anyone_use_an_app_for_color_analysis_i_wish/"
+      ]
+    },
+    {
+      "id": "floor_plans",
+      "status": "Measured demand but declining; free incumbent and weak relevant buyer evidence",
+      "product": "Create usable floor plans for property listings.",
+      "demand": "Floor plan creator 33,100 US monthly estimate; recent Trends down about one-third year on year.",
+      "paid_evidence": "The reviewed recent request was Canadian/free-seeking, not verified US payment evidence.",
+      "gap_check": "CubiCasa already offers free US basic floor plans up to the published size limit. Accurate geometry and capture reliability make this a difficult small-budget build.",
+      "sources": [
+        "https://www.reddit.com/r/RealEstatePhotography/comments/1rpp1aq/best_floorplan_app_for_price_free/",
+        "https://www.cubi.casa/pricing/lite/"
+      ]
+    }
+  ],
+  "saved_case_lessons": [
+    {
+      "video_id": "W48emwbUlUE",
+      "published_at": "2026-02-11",
+      "name": "Bulk Mockup",
+      "observation": "Founder reports one exact-problem YouTube tutorial with 370 views produced three $15/month customers; support questions and custom tutorials supplied future content topics.",
+      "application": "Make a demonstration that resolves a narrow buyer task, with the product completing the workflow. Large audiences are not always required.",
+      "qualification": "Founder attribution, not audited causality or expected conversion. Reported revenue is not profit.",
+      "source": "https://www.youtube.com/watch?v=W48emwbUlUE&t=343s"
+    },
+    {
+      "video_id": "xWnqY2Mav4s",
+      "published_at": "2026-06-07",
+      "name": "Collectible-card app portfolio (caption spellings Cardstock/Scanon)",
+      "observation": "Reports Reddit launch updates bringing early downloads and repeatable TikTok slideshow formats balancing views and conversions.",
+      "application": "Use hobby-specific visual examples and native community problem knowledge; do not assume an unrelated accounting tool shares collector search demand.",
+      "qualification": "Portfolio headline $120k/month differs from detailed $75k+$17k MRR. Do not reconcile silently or call profit. Second one-day MVP followed years of related experience and data work.",
+      "source": "https://www.youtube.com/watch?v=xWnqY2Mav4s"
+    }
+  ],
+  "limitations": [
+    "Reddit payment accounts are anonymous self-reports, not receipts, and poster country is generally unknown.",
+    "Current competitor descriptions were inspected publicly, not validated by installing or purchasing every product.",
+    "No private demand data, paid keyword API, paid app account, customer interview, outreach, preorder, ad or prototype test was used.",
+    "A competitor does not prove a market is unwinnable; it does refute claims that the advertised feature is absent.",
+    "No numeric likelihood of success or millionaire outcome is estimated from a survivor-selected founder dataset.",
+    "Known search volume and upward trend do not validate a narrow product merely adjacent to that query."
+  ],
+  "next_recommended_action": {
+    "owner": "assistant",
+    "action": "Benchmark one original small needlepoint guide-authoring workflow against current products and document a concrete buyer-visible shortcoming before deciding whether a prototype is justified.",
+    "reason": "This market has the strongest emerging signal, but current products already cover the obvious features. Avoid spending build or ad budget on a gap that has not been established."
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "analysis_date": "2026-11-25",
+  "status": "Revised after user challenge: generic catalogue automation build recommendation withdrawn; service-assisted workflow is only an unvalidated discovery target",
+  "constraints": {
+    "research_spend_inr": 0,
+    "three_month_business_budget_inr": "under 50000, including advertising, build tools and operations",
+    "build_assumption": "Founder builds with AI assistance and existing computer; no hired developer or founder salary included",
+    "sales_preference": "Direct sales or ads are acceptable"
+  },
+  "evidence_scope": {
+    "directory_records_screened": 2637,
+    "businesses_with_saved_detailed_reviews": 732,
+    "saved_detailed_source_reviews": 857,
+    "written_reviews": 657,
+    "regular_video_reviews": 200,
+    "index_only_businesses": 1905,
+    "method": "Whole-directory metadata screening; comparison of saved source analyses, fresh full-source reads of shortlisted cases, and current competitor checks. Not a new full reading of every original source.",
+    "probability_limit": "Successful founder interviews do not provide the denominator of comparable failed attempts, standardized outcomes, or a calibrated probability of success for this founder. Rankings below are judgments about inexpensive validation, not measured success rates.",
+    "finance_limit": "Historic founder-reported revenue is not current verified profit. Publication date is not automatically a financial measurement date."
+  },
+  "recommendation": {
+    "business": "E-commerce catalogue workflow automation, initially sold with paid setup and hands-on delivery",
+    "first_customer_segment": "Small e-commerce agencies managing repeated catalogue updates for multiple stores",
+    "plain_language_offer": "Turn the customer's spreadsheet, product images and approved templates into correctly named, sized image batches and an upload file, with missing assets flagged for review.",
+    "initial_scope": [
+      "One customer-supplied input format",
+      "One approved template family",
+      "Deterministic rendering and resizing",
+      "SKU naming and missing-file checks",
+      "Downloadable image batch and upload file"
+    ],
+    "initial_exclusions": [
+      "A general design editor",
+      "Automatic store publishing",
+      "Unbounded custom integrations",
+      "AI-generated product claims or invented product imagery"
+    ],
+    "why_first": "Earlier provisional priority used visible before/after output and Bulk Mockup first-payment evidence. This was insufficient to establish current differentiation and is superseded by the AI-substitution audit.",
+    "not_established": [
+      "That this segment has an unmet recurring need",
+      "That the proposed prices will be accepted",
+      "That Bipul has access to these buyers",
+      "That paid acquisition can be profitable",
+      "That the workflow can be standardized across customers"
+    ],
+    "competition": "Bulk Mockup already sells browser and Photoshop batch tools, including naming/export features. Abyssale already generates visuals from spreadsheets. The offer must earn its fee through customer-specific setup and a working end-to-end process; generic batch-image generation is not a discovered market gap.",
+    "proposed_price_test_inr": {
+      "paid_setup_pilot": 5000,
+      "monthly_repeat_workflow": 3000
+    },
+    "price_status": "Test proposals, not observed willingness to pay or competitor quotations. Do not charge or project a subscription if the job is one-off.",
+    "software_productization_gate": "At least three unrelated paying customers need substantially the same recurring workflow and at least two pay for a repeat cycle. Bespoke work for three unrelated tasks is service revenue, not product validation.",
+    "decision_status": "Do not build a generic catalogue/image tool or spend on its ads. Reassess with recency, cheap substitutes and AI DIY capability before selecting a paid pilot.",
+    "ranking_status": "Earlier validation order is not a current build ranking. See recency-filter-audit.json and current filter gate results."
+  },
+  "ranked_validation_targets": [
+    {
+      "rank": 1,
+      "idea": "Catalogue asset workflow with paid setup",
+      "anchor": "Bulk Mockup",
+      "main_strength": "Demonstrable output and historical first-payment evidence",
+      "main_risk": "Cheap existing tools; ongoing support and customization may prevent SaaS economics",
+      "status": "Generic generation/batching rejected; workflow ownership only unvalidated hypothesis"
+    },
+    {
+      "rank": 2,
+      "idea": "One recurring agency report assembled from customer-supplied exports",
+      "anchor": "Data Fetcher / Gorilla ROI",
+      "main_strength": "Repeated operational need and higher-value business buyer",
+      "main_risk": "Domain expertise and data correctness; live API sync adds maintenance and platform dependence",
+      "status": "Generic CSV reporting also high DIY substitution; specific ongoing integration must show paid demand"
+    },
+    {
+      "rank": 3,
+      "idea": "One WooCommerce workflow requested by several store-building agencies",
+      "anchor": "Studio Wombat",
+      "main_strength": "Concentrated buyer access through agencies",
+      "main_risk": "Compatibility and support; low annual pricing can make paid ads unattractive",
+      "status": "Needs demonstrated missing workflow, platform maintenance skill and current buyer access"
+    }
+  ],
+  "downgraded_candidates": [
+    {
+      "idea": "Basic CCTV quoting",
+      "reason": "Current niche vendors already offer catalogues, packages, revisions and reminders; Zoho offers free generic quoting. No supported reason for an Indian installer to pay more for a narrower clone was found."
+    },
+    {
+      "idea": "Generic PDF or bank-statement converter",
+      "reason": "Established low-price competitors, extraction/reliability burdens, and adverse historical ad results; an attractive revenue headline is insufficient."
+    },
+    {
+      "idea": "Broad consumer AI app funded by cold ads",
+      "reason": "The reviewed winners often depended on existing audiences, sustained creative production or larger ad spending. No transferable profitable acquisition system was demonstrated within this budget."
+    }
+  ],
+  "three_month_cash_plan_inr": {
+    "prototype_site_domain_email": 5000,
+    "software_tools_hosting": 7000,
+    "direct_customer_discovery_and_demos": 3000,
+    "conditional_ad_tests": 15000,
+    "uncommitted_fixes_refunds_contingency": 15000,
+    "total_capital_envelope": 45000,
+    "planned_spend_excluding_reserve": 30000,
+    "initial_validation_ceiling": 5000,
+    "interpretation": "Planning allocations, not vendor quotes or permission to spend. Initial validation is part of the envelope, not an additional cost. Reserve is to remain unspent unless needed. Founder living costs, salary and a hired developer are excluded. New tool subscriptions must fit the listed allowance.",
+    "release_status": "Historical proposed allocation retained for audit only. At present only a future validation ceiling of INR5000 is recommended; ad allocation remains uncommitted and no spending has been authorized."
+  },
+  "validation_sequence": [
+    {
+      "stage": "First two weeks",
+      "action": "Seek 20 qualified buyer conversations and actual recent files. Demonstrate one before/after batch and offer a scoped paid pilot. No ads needed for this phase.",
+      "gate": "Obtain three paid pilots with substantially shared requirements; otherwise revise the offer before a larger build. Counts are decision rules, not predicted conversion."
+    },
+    {
+      "stage": "Following month",
+      "action": "Deliver the paid work, record time saved, errors, delivery costs and support time; ask customers to pay for a repeat cycle.",
+      "gate": "At least two repeat payments and repeatable delivery before a subscription product or ads expansion. A one-time purchase does not establish retention."
+    },
+    {
+      "stage": "Conditional ad test",
+      "action": "Release the first INR3000 of the INR15000 ad allowance to one narrowly targeted campaign and offer; measure paying customers, not signups.",
+      "gate": "Pause after the test limit if no paid customer. Release subsequent budget only when acquisition cost fits actual contribution from early customer payments, with refunds and delivery costs included. A tiny test is directional, not statistically conclusive."
+    }
+  ],
+  "revenue_arithmetic": {
+    "monthly_price_inr": 3000,
+    "ten_customers_monthly_revenue_inr": 30000,
+    "thirty_four_customers_monthly_revenue_inr": 102000,
+    "basis": "Illustrative gross recurring revenue at the unvalidated proposed price. Excludes one-off setup fees. Not profit, an income guarantee, or a three-month forecast. Deduct delivery/support labor, software, refunds, fees, acquisition and taxes."
+  },
+  "key_evidence": [
+    {
+      "business": "Bulk Mockup",
+      "publication_date": "2026-02-11",
+      "source_url": "https://www.youtube.com/watch?v=W48emwbUlUE",
+      "finding": "Founder reports a freelance client paid $300 after seeing 1800 mockups automated. Rough product packaging took two months, with lifetime sales for years before the later $12-13k monthly revenue claim. Photoshop experience and customer access were prior advantages. No profitable ad CAC is established."
+    },
+    {
+      "business": "Bank Statement Converter",
+      "publication_date": "2025-07-20",
+      "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM",
+      "finding": "Founder described roughly $300 sales per $1000 ad spend and stopping ads. This is a historical account with incomplete cohort economics, not a universal ad benchmark."
+    },
+    {
+      "business": "CraftMyPDF",
+      "publication_date": "2023-04-04",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "finding": "A one-month Google Ads trial did not increase signups; founder acknowledged execution may have been poor. SEO took months. The reported $15k MRR covered two products."
+    },
+    {
+      "business": "Bulk Mockup current pricing",
+      "checked_at": "2026-11-25",
+      "source_url": "https://www.bulkmockup.com/pricing/",
+      "finding": "Browser plan advertises $10/month billed monthly; Photoshop plugin $19/month billed monthly. This removes any basis for treating basic batch mockups as an unserved feature."
+    },
+    {
+      "business": "Abyssale current pricing",
+      "checked_at": "2026-11-25",
+      "source_url": "https://www.abyssale.com/pricing",
+      "finding": "Spreadsheet generation and API/MCP integrations are listed on Pro, advertised at $36 per seat per month billed annually. Annual cash commitment differs from monthly equivalent."
+    },
+    {
+      "business": "Zoho Invoice",
+      "checked_at": "2026-11-25",
+      "source_url": "https://www.zoho.com/us/invoice/pricing/",
+      "finding": "Free quotes, invoices, reminders and customer portal within plan limits."
+    },
+    {
+      "business": "TaskMigo",
+      "checked_at": "2026-11-25",
+      "source_url": "https://taskmigo.in/",
+      "finding": "Official page advertises CCTV catalogues, package templates, revisions, PDF/WhatsApp sharing, AMC features and a free entry plan. Feature claims were read, not tested."
+    }
+  ],
+  "next_action": {
+    "owner": "User",
+    "action": "Before spending more than INR5000, show a real recurring workflow to potential buyers and establish why existing AI or low-cost software is insufficient and whether they will pay.",
+    "reason": "The archive identifies patterns but has not validated demand for this proposed entrant."
+  },
+  "recommendation_revision": {
+    "trigger": "User asks for recency filtering and challenges Gemini DIY substitution",
+    "conclusion": "Past founder success and a buildable workflow do not establish a present-day opportunity. No shortlisted product currently merits a full-build or ads commitment on the reviewed evidence.",
+    "ai_sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/",
+        "published": "2026-04-29",
+        "finding": "Google states Gemini can create PDFs, Excel, CSV and other files for all users."
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
+        "published": "2026-10-29",
+        "finding": "Google states users can generate, preview and edit documents, spreadsheets and code inside chat."
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/aistudio-build-mode",
+        "checked": "2026-11-25",
+        "finding": "Prompt-built full-stack apps can be exported for local development."
+      }
+    ],
+    "testing_limit": "Official capability descriptions and incumbent pages were checked; no real buyer workflow or fresh Gemini task-completion benchmark was run."
+  }
+}

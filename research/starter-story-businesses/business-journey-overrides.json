@@ -1,0 +1,1060 @@
+{
+  "schema_version": 1,
+  "scope": "Manually synthesized business-level journeys, not source-level review replacements. Financial statements are founder reports. Lessons are analyst interpretation of the linked evidence.",
+  "hash_method": "SHA-256 of UTF-8 json.dumps(original_analysis_record, sort_keys=True, separators=(',', ':'), ensure_ascii=False); source hashes bind original transcript text or archived article text bytes.",
+  "records": [
+    {
+      "business_id": "b-d7f1b9eec296d4ff",
+      "business_name": "PeptIQ (caption variants: Peptide IQ / Pept IQ)",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "A specific gap in an existing market",
+          "text": "The founder wanted better peptide information himself. Growing search interest and community discussions suggested broader demand. Existing apps concentrated on weight-loss peptides; PeptIQ offered tracking, schedules, journals and calculators across a wider range.",
+          "source_url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+          "source_published_at": "2026-11-15"
+        },
+        {
+          "stage": "build",
+          "label": "One week, backed by 25 years of experience",
+          "text": "He built the first working app in about a week using AI-assisted development, while working as a fractional CTO. That speed followed roughly 25 years of programming. The stack included React Native, Supabase and RevenueCat.",
+          "source_url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+          "source_published_at": "2026-11-15"
+        },
+        {
+          "stage": "traction",
+          "label": "Search content needed months to work",
+          "text": "He launched a question-focused website early and waited six to seven months before SEO paid off. Articles answered recurring audience questions; embedded calculators let readers save their work into an app account. The first paying customer is not identified.",
+          "source_url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+          "source_published_at": "2026-11-15"
+        },
+        {
+          "stage": "growth",
+          "label": "No ads; search became the main route",
+          "text": "He reports using no paid ads or influencers and attributes about 70% of clicks and revenue to Google. Content came from his own writing, AI and hired writers. Subscriptions cost about $30 monthly or $130 annually.",
+          "source_url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+          "source_published_at": "2026-11-15"
+        },
+        {
+          "stage": "result",
+          "label": "Three different revenue measures",
+          "text": "In the November 2026 video, he reports more than $115,000 year-to-date revenue. The demonstrated dashboard shows about $22,000 over the last 28 days and almost $15,000 MRR. These are separate measures, not interchangeable monthly profit figures.",
+          "source_url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+          "source_published_at": "2026-11-15"
+        },
+        {
+          "stage": "lesson",
+          "label": "The transferable idea",
+          "text": "Match a narrow product to recurring search questions, then connect useful content directly to a product action. This case supports patient organic acquisition; it provides no paid-ad economics. Its health features are described, not clinically validated.",
+          "source_url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+          "source_published_at": "2026-11-15"
+        }
+      ],
+      "scope_note": "One founder interview. Publication date identifies the source, not an audited financial reporting date. Revenue and attribution are founder reports; profit, churn and CAC are undisclosed.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+          "source_content_sha256": "4f942a1a69f6bf4addc896cec24ee69e030bdf50562f66fc0de5fcedefba8d00",
+          "source_locator": "research/starter-story-businesses/transcripts/B7b_2LaWOzs.json#/text",
+          "analysis_sha256": "0c843de7ac2597844c95e8f90362072c3dfd16dbbaca4aaa70d416c43feebea8",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/0"
+        }
+      ]
+    },
+    {
+      "business_id": "b-2089bd3c49ac4ac5",
+      "business_name": "GetEbook AI",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Turn a repeated agency task into software",
+          "text": "Bogdan and his wife already sold ebooks through an agency. GetEbookAI automated the research, writing and formatting needed for ebooks, workbooks and lead magnets, giving him an existing workflow and customer context before building.",
+          "source_url": "https://www.youtube.com/watch?v=P3RVeg8YCg0",
+          "source_published_at": "2026-11-11"
+        },
+        {
+          "stage": "build",
+          "label": "The first builder eventually became a constraint",
+          "text": "He first built with Lovable, then moved to Claude Code when the growing codebase became hard to manage. The product combined generated content with publishing-oriented formats. The source does not establish a reliable end-to-end build duration.",
+          "source_url": "https://www.youtube.com/watch?v=P3RVeg8YCg0",
+          "source_published_at": "2026-11-11"
+        },
+        {
+          "stage": "traction",
+          "label": "Sell a subscription plus useful extras",
+          "text": "Plans started around $29 per month, with credits, tutorials and digital-product upsells. Paid acquisition became a major sales route; the interview does not identify the first individual buyer or separate each offer’s conversion rate.",
+          "source_url": "https://www.youtube.com/watch?v=P3RVeg8YCg0",
+          "source_published_at": "2026-11-11"
+        },
+        {
+          "stage": "growth",
+          "label": "Ads required continuous testing",
+          "text": "He began around $200 a day and later reported $20,000–$30,000 monthly ad spending. Meta campaigns tested creative angles, audiences, offers and landing pages. Upsells increased spending capacity; tired creatives had to be replaced rather than scaled indefinitely.",
+          "source_url": "https://www.youtube.com/watch?v=P3RVeg8YCg0",
+          "source_published_at": "2026-11-11"
+        },
+        {
+          "stage": "result",
+          "label": "Strong sales, incomplete unit economics",
+          "text": "He reports more than $130,000 revenue in roughly the first four months of sales and a 40–50% monthly profit margin, with the cost definition unspecified. The lesson is to validate the complete offer and acquisition costs, not assume every AI tool can buy growth.",
+          "source_url": "https://www.youtube.com/watch?v=P3RVeg8YCg0",
+          "source_published_at": "2026-11-11"
+        }
+      ],
+      "scope_note": "One interview; reported sales and margins are unaudited. CAC, churn and refunds are missing. A corrupted MRR caption is deliberately excluded.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.youtube.com/watch?v=P3RVeg8YCg0",
+          "source_content_sha256": "903cad3e4625aecbb88645aafc99854d4c8626ab3df43e119899a2be9ba4f561",
+          "source_locator": "research/starter-story-businesses/transcripts/P3RVeg8YCg0.json#/text",
+          "analysis_sha256": "4615cf7ffce793b07b0efbf06ba2735216a8a9abe4314b123439bd981f3d6ab0",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/1"
+        }
+      ]
+    },
+    {
+      "business_id": "b-34fbbfb0482085be",
+      "business_name": "Sanskar's micro-app portfolio",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Many narrow tools, not one breakthrough app",
+          "text": "Sanskar built small products around existing workflows, including slide creation, spreadsheet assistance and browser utilities. This is a portfolio story: different tools served different needs, so its combined earnings cannot be assigned to a single app idea.",
+          "source_url": "https://www.youtube.com/watch?v=X2T92MVx7xs",
+          "source_published_at": "2026-11-08"
+        },
+        {
+          "stage": "build",
+          "label": "Repeated shipping included many failures",
+          "text": "He says he built more than 30 apps and only eight earned money. His first two years produced no revenue. The useful context is repeated development and distribution experiments, not a single effortless launch followed by immediate income.",
+          "source_url": "https://www.youtube.com/watch?v=X2T92MVx7xs",
+          "source_published_at": "2026-11-08"
+        },
+        {
+          "stage": "first_customers",
+          "label": "The first sale came from a relevant group",
+          "text": "He found his first paying customer through a Facebook group related to the product. Later AppSumo lifetime deals supplied another sales route. These channels reached existing audiences; the interview does not give comparable costs or retention for each.",
+          "source_url": "https://www.youtube.com/watch?v=X2T92MVx7xs",
+          "source_published_at": "2026-11-08"
+        },
+        {
+          "stage": "growth",
+          "label": "Give every product its own demonstrations",
+          "text": "He created separate YouTube channels for products, publishing practical demonstrations that continued attracting customers long after upload. Simple Instagram demonstrations were another experiment. The account supports persistent product-specific distribution, without proving that every channel worked for every app.",
+          "source_url": "https://www.youtube.com/watch?v=X2T92MVx7xs",
+          "source_published_at": "2026-11-08"
+        },
+        {
+          "stage": "result",
+          "label": "Read the million-dollar headline over six years",
+          "text": "He reports about $1 million cumulative revenue across six years and roughly 1,000 monthly paying customers. Current portfolio MRR, profit and product-level results are not established. The lesson is to budget for failed attempts and reusable distribution skills.",
+          "source_url": "https://www.youtube.com/watch?v=X2T92MVx7xs",
+          "source_published_at": "2026-11-08"
+        }
+      ],
+      "scope_note": "Portfolio-level founder interview. Product-level revenue and acquisition economics are unavailable; cumulative sales are not annual revenue or profit.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.youtube.com/watch?v=X2T92MVx7xs",
+          "source_content_sha256": "5dcda8f5ef5f9a40f5a1d7d088f5db8cc9ef50e8ef6af6ecec91a4889a9c2bab",
+          "source_locator": "research/starter-story-businesses/transcripts/X2T92MVx7xs.json#/text",
+          "analysis_sha256": "4d85a805d1990677b1ad63e957dcb308055b43c255d6252a8bfc0d71e20cd005",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/2"
+        }
+      ]
+    },
+    {
+      "business_id": "b-f47a5df0a2f4b603",
+      "business_name": "Canary",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Language practice built around songs",
+          "text": "Canary turns songs into language lessons through translated lyrics, vocabulary practice and conversation features. Ben tested interest with song-translation content before relying on an app. He also arrived with prior business experience and a large existing social audience.",
+          "source_url": "https://www.youtube.com/watch?v=KgS3hbpxTzE",
+          "source_published_at": "2026-11-04"
+        },
+        {
+          "stage": "build",
+          "label": "Content demand came before the MVP",
+          "text": "A dedicated Instagram page grew to roughly 200,000 followers. He hired a developer for an initial app built in about a month, then later used AI coding himself. Neither the audience nor the development support should disappear from the startup story.",
+          "source_url": "https://www.youtube.com/watch?v=KgS3hbpxTzE",
+          "source_published_at": "2026-11-04"
+        },
+        {
+          "stage": "traction",
+          "label": "Convert the audience into subscriptions",
+          "text": "Subscriptions cost about $10 monthly or $79 annually, with annual plans accounting for roughly 60% of subscribers. Social content and automated direct-message flows sent people toward the product. The interview does not identify the first individual paying customer.",
+          "source_url": "https://www.youtube.com/watch?v=KgS3hbpxTzE",
+          "source_published_at": "2026-11-04"
+        },
+        {
+          "stage": "growth",
+          "label": "Use organic winners as ad candidates",
+          "text": "He boosted successful organic content through Meta, tested variants and audiences, and stopped weaker campaigns. Google ads were tried without useful results. This describes a working process, but supplies no ad budget, CAC or profit attributable to those campaigns.",
+          "source_url": "https://www.youtube.com/watch?v=KgS3hbpxTzE",
+          "source_published_at": "2026-11-04"
+        },
+        {
+          "stage": "result",
+          "label": "Cash receipts were higher than MRR",
+          "text": "He reports around 2,000 paying users, almost $14,000 MRR and $25,000 revenue over the last 28 days. Annual purchases help explain the difference. The lesson is to test content demand early while judging ads on economics beyond headline receipts.",
+          "source_url": "https://www.youtube.com/watch?v=KgS3hbpxTzE",
+          "source_published_at": "2026-11-04"
+        }
+      ],
+      "scope_note": "One interview. Existing audience is a material starting advantage. Margin, retention and music-rights arrangements are not established.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.youtube.com/watch?v=KgS3hbpxTzE",
+          "source_content_sha256": "a2f450f627c0a661e062a6268c9340c4c4cc913c8586d570f92942f295664dc8",
+          "source_locator": "research/starter-story-businesses/transcripts/KgS3hbpxTzE.json#/text",
+          "analysis_sha256": "39311ddafea938350a254e2ee75717272e70c05e5c2eea8b1b6bd104f29bdca6",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/3"
+        }
+      ]
+    },
+    {
+      "business_id": "b-cc8a77c0e1a814fa",
+      "business_name": "Brain Rot",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Make screen time feel consequential",
+          "text": "BrainRot gives users a digital brain pet that deteriorates when they spend time in distracting apps. Its appeal combines a familiar self-control problem with visible feedback and friction before opening those apps, rather than another passive usage dashboard.",
+          "source_url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
+          "source_published_at": "2026-11-01"
+        },
+        {
+          "stage": "build",
+          "label": "An engineer built before adding a partner",
+          "text": "The founder spent roughly a month focused on the initial build and launched in summer 2025. He came from corporate software engineering; a cofounder joined later. The interview does not establish that a novice could reproduce the same build speed.",
+          "source_url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
+          "source_published_at": "2026-11-01"
+        },
+        {
+          "stage": "traction",
+          "label": "An audience was waiting at launch",
+          "text": "Before release, Instagram content had accumulated roughly 100,000–150,000 followers and a waitlist. The founders report around $10,000 on launch day. That result followed audience-building and anticipation; it was not evidence of instant demand from an unknown app.",
+          "source_url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
+          "source_published_at": "2026-11-01"
+        },
+        {
+          "stage": "growth",
+          "label": "Content and paid distribution came with iteration",
+          "text": "Influencer content and paid ads supported expansion, while the team studied cohorts and changed onboarding. The business relied heavily on annual plans. The source does not disclose spend, creative production costs or a reproducible acquisition payback calculation.",
+          "source_url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
+          "source_published_at": "2026-11-01"
+        },
+        {
+          "stage": "result",
+          "label": "A large revenue claim, with important gaps",
+          "text": "The interview reports about $400,000 monthly revenue, not audited MRR or profit. The transferable lesson is to connect a memorable product interaction with distribution before launch, then measure retained usage and acquisition costs rather than treating a viral launch as durable demand.",
+          "source_url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
+          "source_published_at": "2026-11-01"
+        }
+      ],
+      "scope_note": "One interview; launch and monthly figures are founder/interviewer reports. Prices, ad economics, churn and profit are not disclosed.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
+          "source_content_sha256": "98e60374449b49a5ad71111fb66114adb8dc48809bd03d42e50491f6db877387",
+          "source_locator": "research/starter-story-businesses/transcripts/hnxn16HtLIk.json#/text",
+          "analysis_sha256": "924209dcd47aa3e18285915d596a606d3a7b51e27a6b244abe639e081270f85c",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/4"
+        }
+      ]
+    },
+    {
+      "business_id": "b-cfc3627189febf20",
+      "business_name": "Excel Exercises",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Replace passive Excel teaching with practice",
+          "text": "Jake’s finance work exposed a gap between watching Excel lessons and using spreadsheets confidently. Excel Exercises put drills and realistic simulations in the browser, providing immediate feedback for individual learners and later organizations training their staff.",
+          "source_url": "https://www.youtube.com/watch?v=pwvnH9S4j60",
+          "source_published_at": "2026-10-28"
+        },
+        {
+          "stage": "build",
+          "label": "A patient build alongside learning to code",
+          "text": "He taught himself programming and spent months producing the first version. The business developed over roughly five to six years. Free exercises demonstrated the learning experience before a paywall, with monthly, annual and team offerings.",
+          "source_url": "https://www.youtube.com/watch?v=pwvnH9S4j60",
+          "source_published_at": "2026-10-28"
+        },
+        {
+          "stage": "traction",
+          "label": "Search established the first revenue base",
+          "text": "He attributes the climb to roughly $10,000 monthly revenue mainly to SEO. The interview does not identify the first paying customer. Learners also recommended the product to employers, creating a route into university and corporate purchases.",
+          "source_url": "https://www.youtube.com/watch?v=pwvnH9S4j60",
+          "source_published_at": "2026-10-28"
+        },
+        {
+          "stage": "growth",
+          "label": "Ads worked differently for different plans",
+          "text": "Paid advertising helped the next stage toward roughly $30,000 monthly revenue. But monthly subscribers were barely profitable under earlier pricing despite attractive blended metrics; their payback took four to five months. Annual subscribers had stronger economics.",
+          "source_url": "https://www.youtube.com/watch?v=pwvnH9S4j60",
+          "source_published_at": "2026-10-28"
+        },
+        {
+          "stage": "result",
+          "label": "Judge the cohort, not just the average",
+          "text": "He reports roughly $30,000–$35,000 monthly revenue and 2,500 active paying customers. The practical lesson is to validate an exercise users finish, then compare acquisition cost and retention by plan. Low hosting costs alone do not establish net profit.",
+          "source_url": "https://www.youtube.com/watch?v=pwvnH9S4j60",
+          "source_published_at": "2026-10-28"
+        }
+      ],
+      "scope_note": "One interview. Reported cohort differences matter more than blended claims; exact CAC, LTV, current prices, ad spend and net margin are missing.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.youtube.com/watch?v=pwvnH9S4j60",
+          "source_content_sha256": "ab9837cee37c417e03ad630693c0bf83e70cf21ab9e2c881d3b3506d716eccb5",
+          "source_locator": "research/starter-story-businesses/transcripts/pwvnH9S4j60.json#/text",
+          "analysis_sha256": "35d04dc3b8c59e2a6e570213f6d7e25d590309472fb0e5f68e7780e147be501f",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/5"
+        }
+      ]
+    },
+    {
+      "business_id": "b-df70f281a13e3b69",
+      "business_name": "Bank Statement Converter",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Start with a painful personal task",
+          "text": "Angus wanted to analyze his finances, but his bank supplied statements as PDFs. He wrote an extraction script, then saw a product opportunity for accountants and small businesses that repeatedly needed clean transaction data in spreadsheets.",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+          "source_published_at": "2023-11-23"
+        },
+        {
+          "stage": "build",
+          "label": "A week to launch, years to improve",
+          "text": "An experienced developer with substantial savings, he and a friend launched a simple upload-and-download website within a week in 2021. It lacked payments and reliable support for many banks. Real customer statements drove continual format-specific fixes.",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+          "source_published_at": "2023-11-23"
+        },
+        {
+          "stage": "traction",
+          "label": "Ads proved interest but lost money",
+          "text": "Google ads immediately attracted uploads, yet roughly $1,000 monthly spending exceeded revenue through the first six months. He stopped the ads. More than 1,000 cold emails produced one subscription; a popular technical article produced no additional paid users.",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+          "source_published_at": "2023-11-23"
+        },
+        {
+          "stage": "growth",
+          "label": "Accuracy mattered more than attention",
+          "text": "He improved bank-format support whenever customers reported failures. Months of tailored work won a high-volume fintech subscription and improved conversion for other users. The November 2023 article reported $12,500 USD MRR; recurring accountant work offered more retention than one-off conversion jobs.",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+          "source_published_at": "2023-11-23"
+        },
+        {
+          "stage": "result",
+          "label": "The later interview reports a larger business",
+          "text": "The video reports $40,000 USD MRR and continued organic signups after advertising stopped. It also says revenue took two to three years to cover rent. The initial one-week build therefore describes a prototype, not the time needed to earn a living.",
+          "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM",
+          "source_published_at": "2025-07-20"
+        },
+        {
+          "stage": "lesson",
+          "label": "Demand is not the same as profitable ads",
+          "text": "The useful pattern is a narrow, valuable task plus years of reliability improvements. This case directly challenges the idea that successful software automatically supports paid acquisition: his campaigns failed even though the product later became a substantial business.",
+          "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM",
+          "source_published_at": "2025-07-20"
+        }
+      ],
+      "scope_note": "Combines the November 2023 written interview and a later video; each financial figure retains its source period. Organic attribution and complete profit accounting are unresolved.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+          "source_content_sha256": "7461ee4ad7746fe56b41cd47ead4c889f3357c41d1bea6d817f24c5eff8949bf",
+          "source_locator": "research/starter-story-businesses/articles/bankstatementconverter.txt",
+          "analysis_sha256": "e12e004eb051643f0384dfe194a5eb4ad8715941821ab31f276291da8ad6c92c",
+          "analysis_locator": "research/starter-story-businesses/article-case-analysis.json#/records/0"
+        },
+        {
+          "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM",
+          "source_content_sha256": "a3624edd20bc78eab99c5646bc22d006c4ff2fbe60dbb5e95c1be6617f43e0e5",
+          "source_locator": "research/starter-story-businesses/transcripts/EF3uyvHHBfM.json#/text",
+          "analysis_sha256": "ca1537fdb79ddf34e90167c29788bc8c70c2e8abf2dc9857942cd5e71e3052b3",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/124"
+        }
+      ]
+    },
+    {
+      "business_id": "b-c7fd075741fa2698",
+      "business_name": "Data Fetcher",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Improve a tool customers already use",
+          "text": "Data Fetcher imports external API data into Airtable, saving users from repeated exports or custom integrations. Andy already knew JavaScript and React, and proceeds from an earlier product sale gave him living-expense runway while building the extension.",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+          "source_published_at": "2022-03-07"
+        },
+        {
+          "stage": "build",
+          "label": "A month of building was only part of launch",
+          "text": "He built the initial app in about a month, followed by a much longer marketplace review. Airtable lacked native app billing, so he added his own. Later versions made integrations easier for people without API knowledge.",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+          "source_published_at": "2022-03-07"
+        },
+        {
+          "stage": "first_customers",
+          "label": "An early marketplace supplied buyers",
+          "text": "The later video recalls a first customer within days, benefiting from early entry into Airtable’s marketplace. Repeated customer use cases became integration tutorials and then simpler connectors. This combined product support, onboarding and discovery rather than treating content as unrelated promotion.",
+          "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c",
+          "source_published_at": "2025-08-13"
+        },
+        {
+          "stage": "result",
+          "label": "The first written snapshot",
+          "text": "The March 2022 article reported $6,500 MRR and 190 paying customers, with roughly 70–80% of customers attributed to the marketplace. About $500 monthly server and tool costs excluded founder salary; the stated margin was not labor-adjusted net profit.",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+          "source_published_at": "2022-03-07"
+        },
+        {
+          "stage": "growth",
+          "label": "Expand integrations and the upgrade path",
+          "text": "By the April 2024 update, the founder reported $23,000 MRR. Free access let users learn before paying for business use; tutorials, support calls and documentation helped. Annual-plan changes accompanied lower reported churn, but the source does not establish comparable cohort periods.",
+          "source_url": "https://www.starterstory.com/stories/data-fetcher",
+          "source_published_at": "2024-04-12"
+        },
+        {
+          "stage": "lesson",
+          "label": "Borrow distribution, accept dependence",
+          "text": "A useful extension can meet buyers inside an established workflow. The tradeoff is reliance on the platform’s approvals, APIs and future features. The sources support marketplace and tutorial-led growth; they do not demonstrate profitable paid acquisition.",
+          "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c",
+          "source_published_at": "2025-08-13"
+        }
+      ],
+      "scope_note": "Two dated written sources and a later video. Different milestones remain separate; no current paid-ad economics or standardized churn calculation is established.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+          "source_content_sha256": "e988013bbc80aa9274ad0efe1fffba08ca518d1a6497aa2117835d3878f034d1",
+          "source_locator": "research/starter-story-businesses/articles/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year.txt",
+          "analysis_sha256": "a55401eb9466f63c9ec6338d13d8c468b0ffdee292564b98c21a99e564c21faf",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year.json#"
+        },
+        {
+          "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c",
+          "source_content_sha256": "ea16d517fcacae546965a5644655696026be7f7fd9d3e711dd57ba6afe7db94b",
+          "source_locator": "research/starter-story-businesses/transcripts/NvtsM8Nk72c.json#/text",
+          "analysis_sha256": "1a1dc7e24dd515fb3790afacd7405809869d4ecc6582d8908f58fce7fd4aba34",
+          "analysis_locator": "research/starter-story-businesses/video-case-analysis.json#/records/118"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/data-fetcher",
+          "source_content_sha256": "4c764475ee6ed694b527d1757c799bcc910a38352819961508b1bbe24fc926c4",
+          "source_locator": "research/starter-story-businesses/articles/data-fetcher.txt",
+          "analysis_sha256": "e6b2ff7783ebea9c3e4d5831ef6a6469818d6cd3d5f360bc3180714c62e3fba9",
+          "analysis_locator": "research/starter-story-businesses/additional-article-case-analysis.json#/records/6"
+        }
+      ]
+    },
+    {
+      "business_id": "b-36710d875da84fc0",
+      "business_name": "Checkout Page",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Make taking a payment less technical",
+          "text": "Checkout Page gave independent businesses payment links and embedded checkout forms without custom development. Customers could sell through websites, chats or social channels. Sander built it alongside freelance work, aiming at a narrow payment task rather than a complete commerce platform.",
+          "source_url": "https://www.starterstory.com/stories/how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions",
+          "source_published_at": "2022-03-22"
+        },
+        {
+          "stage": "build",
+          "label": "A small checkout grew through support",
+          "text": "With frontend experience and limited backend experience, he built a focused MVP and learned from customer questions. Neutral styling helped checkout fit different brands. A designer later joined as cofounder to improve decisions and the experience beyond a solo side project.",
+          "source_url": "https://www.starterstory.com/stories/how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions",
+          "source_published_at": "2022-03-22"
+        },
+        {
+          "stage": "traction",
+          "label": "Launch signups did not equal active merchants",
+          "text": "Product Hunt and answers to relevant Quora questions were the strongest reported routes. Generic search traffic often failed to activate; integration-specific pages brought better prospects at small volume. Personal support helped solve merchant problems, but no measured retention lift was supplied.",
+          "source_url": "https://www.starterstory.com/stories/how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions",
+          "source_published_at": "2022-03-22"
+        },
+        {
+          "stage": "result",
+          "label": "Payment volume was not company revenue",
+          "text": "The March 2022 article reported more than $1 million processed during 2021, producing about $13,000 company revenue. Monthly revenue was roughly $1,200 from transaction fees. Approximately $200 operating costs excluded founder salaries, so the gap was not complete net profit.",
+          "source_url": "https://www.starterstory.com/stories/how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions",
+          "source_published_at": "2022-03-22"
+        },
+        {
+          "stage": "growth",
+          "label": "The later update shows a team taking shape",
+          "text": "The June 2025 update says MRR doubled during 2024 and three people joined after TinySeed. Development, support and SEO capacity expanded. It supplies no current MRR amount; $30,000 MRR was an end-of-2025 goal. The lesson is to validate merchant activation before celebrating payment volume.",
+          "source_url": "https://www.starterstory.com/stories/checkout-page-11cb35ad-5da8-4c4e-bd41-ccd8d65085bd",
+          "source_published_at": "2025-06-29"
+        }
+      ],
+      "scope_note": "Combines March 2022 and June 2025 sources. Transaction-fee revenue and later MRR terminology are preserved; the pricing-model transition is not explained. Dollar currency is unspecified.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions",
+          "source_content_sha256": "eb6430545b00eac5c3f6865eff893ed7358b931a09ff4e8933696e8172227d76",
+          "source_locator": "research/starter-story-businesses/articles/how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions.txt",
+          "analysis_sha256": "a1ea1a5d38454b3f0f1650e2578dddb58e6adc02322c7ad2f2b6e5825d02da3d",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions.json#"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/checkout-page-11cb35ad-5da8-4c4e-bd41-ccd8d65085bd",
+          "source_content_sha256": "c175b7f345584d791bd4dda08f058f8e669eba05b3fda5163f62283c634b9a30",
+          "source_locator": "research/starter-story-businesses/articles/checkout-page-11cb35ad-5da8-4c4e-bd41-ccd8d65085bd.txt",
+          "analysis_sha256": "e10377a5cd6fad3fd8764d5a63cf80f9102af972d9b1bad4b48bf9a95de802af",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/checkout-page-11cb35ad-5da8-4c4e-bd41-ccd8d65085bd.json#"
+        }
+      ]
+    },
+    {
+      "business_id": "b-ff94dd6889081ba1",
+      "business_name": "Novel Factory",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Give novelists structure, not another blank document",
+          "text": "Novel Factory organized drafts, characters, settings and plot planning around a guided writing roadmap. The founder found generic documents awkward and existing software confusing, then turned her writing research into an interactive tool for other novelists.",
+          "source_url": "https://www.starterstory.com/stories/how-i-created-a-60k-year-software-for-novel-writers",
+          "source_published_at": "2022-02-02"
+        },
+        {
+          "stage": "build",
+          "label": "Several rebuilds, supported by an existing business",
+          "text": "A developer built the first prototype from her designs; software-services work helped support the company. Windows-only limitations prompted a web rebuild. Improved finances later funded a technical partner full-time for a six-month version-three development effort, launched in September 2021.",
+          "source_url": "https://www.starterstory.com/stories/how-i-created-a-60k-year-software-for-novel-writers",
+          "source_published_at": "2022-02-02"
+        },
+        {
+          "stage": "traction",
+          "label": "Useful writing resources built an audience",
+          "text": "Free guides and a character questionnaire attracted readers and email subscribers. The version-three launch could reach an established list of about 30,000, supported by webinars and partnerships. Google and magazine ads had shown little success and were stopped.",
+          "source_url": "https://www.starterstory.com/stories/how-i-created-a-60k-year-software-for-novel-writers",
+          "source_published_at": "2022-02-02"
+        },
+        {
+          "stage": "growth",
+          "label": "Subscriptions had to fund continued upkeep",
+          "text": "By April 2023, the founder reported about $10,000 monthly revenue, versus roughly $5,000 a year earlier. Lifetime licensing had been abandoned because it did not support maintenance and service. A cross-platform app, better guidance and a marketing partner supported the next phase.",
+          "source_url": "https://www.starterstory.com/stories/novel-factory",
+          "source_published_at": "2023-04-04"
+        },
+        {
+          "stage": "lesson",
+          "label": "A content advantage still needs resilience",
+          "text": "The March 2025 update reports roughly 50% growth since the previous check-in, but also damage from Google changes in 2024. New advertising tests were unproven. The lesson is to pair niche education with useful software while budgeting ongoing support and diversifying distribution.",
+          "source_url": "https://www.starterstory.com/stories/novel-factory-5fc2b212-09ec-497b-aca0-3a84fdbdd2d6",
+          "source_published_at": "2025-03-18"
+        }
+      ],
+      "scope_note": "Three written sources spanning 2022–2025. Growth is founder-reported; dates, unspecified dollar currency and unknown ad economics are retained. The first customer is not identified.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/how-i-created-a-60k-year-software-for-novel-writers",
+          "source_content_sha256": "2d8c5e2fbddb00c48bcd430cf80aa9889ea5826e179a7e73276c694eb95b86bd",
+          "source_locator": "research/starter-story-businesses/articles/how-i-created-a-60k-year-software-for-novel-writers.txt",
+          "analysis_sha256": "187b7a3dc7c020234fefbf4845c5548f76caf37b1bec8be22bf837b432a5bb99",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/how-i-created-a-60k-year-software-for-novel-writers.json#"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/novel-factory",
+          "source_content_sha256": "cf892e27c13431fd8cae3a4719770d9ce8876c3da78ccd0f5d6ffb455eb2369f",
+          "source_locator": "research/starter-story-businesses/articles/novel-factory.txt",
+          "analysis_sha256": "3bc9d732d8b71e9375e04f2f587b407f3459584782aed3d3e3d8a70e3b188e85",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/novel-factory.json#"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/novel-factory-5fc2b212-09ec-497b-aca0-3a84fdbdd2d6",
+          "source_content_sha256": "7a6bffe95389e7c70b729e722a3c510a84de34a9bb284ebed82256251af52fcf",
+          "source_locator": "research/starter-story-businesses/articles/novel-factory-5fc2b212-09ec-497b-aca0-3a84fdbdd2d6.txt",
+          "analysis_sha256": "464ad40967c31688b897b23ae6d10c82c7c7e7400a9617e2d0fccf34bf318fd1",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/novel-factory-5fc2b212-09ec-497b-aca0-3a84fdbdd2d6.json#"
+        }
+      ]
+    },
+    {
+      "business_id": "b-8dcba4cc5e1484e4",
+      "business_name": "ZenMaid",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Build for the work of a cleaning company",
+          "text": "ZenMaid specialized in recurring cleaning schedules and customer communications. The founder had run a maid service and sold software by phone, giving him direct understanding of the operators’ daily problems before building a subscription product.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+          "source_published_at": "2019-06-11"
+        },
+        {
+          "stage": "build",
+          "label": "Keep the first workflow narrow",
+          "text": "The technical cofounder learned Ruby and Rails; a prototype took almost six months around other commitments. Both founders kept full-time obligations for more than two years. Recurring appointments and automated communications came before a broad feature set.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+          "source_published_at": "2019-06-11"
+        },
+        {
+          "stage": "first_customers",
+          "label": "Sell while learning the problem",
+          "text": "The founder called cleaning operators during development, then returned to those contacts at launch. The first customer paid $1,000 for lifetime access over four months. Later monthly plans started at $49, replacing those early exceptional deals with recurring revenue.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+          "source_published_at": "2019-06-11"
+        },
+        {
+          "stage": "growth",
+          "label": "Education supported a longer sales process",
+          "text": "A useful keyword spreadsheet led into educational email; a free community built feedback and consultant relationships. Paid channels also supplied leads. By June 2019, the founder reported more than $500,000 annual revenue, but disclosed no campaign-level profit or CAC.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+          "source_published_at": "2019-06-11"
+        },
+        {
+          "stage": "result",
+          "label": "Growth included a severe interruption",
+          "text": "The later update describes a pandemic downturn before recovery, and over $120,000 MRR specifically in July 2021. A free tier and industry summit widened reach. That financial period remains July 2021 even though the article was published in February 2022.",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-120k-mrr-in-2021",
+          "source_published_at": "2022-02-22"
+        },
+        {
+          "stage": "lesson",
+          "label": "Reliability is part of the product",
+          "text": "A poorly tested release had previously cost almost 30% of revenue. The lesson is to combine direct customer access with dependable operations: a simple vertical product still needs careful releases, support and paid-acquisition measurement, not merely a feature checklist.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+          "source_published_at": "2019-06-11"
+        }
+      ],
+      "scope_note": "Uses the original June 2019 interview and the update published February 2022, whose main MRR measurement is July 2021. Dollar currency is unspecified; no profitable-ad guarantee is established.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+          "source_content_sha256": "615f07591b5c14a95444482561f02de705c9f05c62465cc8137e5a10ac748f93",
+          "source_locator": "research/starter-story-businesses/articles/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year.txt",
+          "analysis_sha256": "482be9bccefefddca76c08dc87630a27308728f0a37f3713fada36da26d312de",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year.json#"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-120k-mrr-in-2021",
+          "source_content_sha256": "96a00468bb8e1931e41ba97c342409ca361500e34905f82e3d73a9e1a1bf6fc9",
+          "source_locator": "research/starter-story-businesses/articles/how-we-grew-120k-mrr-in-2021.txt",
+          "analysis_sha256": "d831345c43cb7acc731db801d98c631fff246e738037b6e32977d77ddd7d491d",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/how-we-grew-120k-mrr-in-2021.json#"
+        }
+      ]
+    },
+    {
+      "business_id": "b-3d8214897b0d43a1",
+      "business_name": "PDFShift",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Remove a small but recurring developer headache",
+          "text": "PDFShift converts HTML into PDFs through an API. Cyril saw existing alternatives as complicated, expensive or inconsistent, and focused on developers who needed reliable rendering inside their own products. The saved sources begin with updates, not a complete original launch account.",
+          "source_url": "https://www.starterstory.com/stories/how-i-doubled-revenue-to-6-5k-month-in-one-year",
+          "source_published_at": "2021-04-16"
+        },
+        {
+          "stage": "build",
+          "label": "Sustainability took years",
+          "text": "He kept improving rendering and the API while also working on a separate software business. PDFShift took about two and a half years to support his salary, reaching that point in September 2020. The original build duration and first buyer are not established.",
+          "source_url": "https://www.starterstory.com/stories/how-i-doubled-revenue-to-6-5k-month-in-one-year",
+          "source_published_at": "2021-04-16"
+        },
+        {
+          "stage": "result",
+          "label": "Small recurring gains became a living",
+          "text": "The 2021 update reports $6,500 MRR in January 2021 and roughly 15–20 net new subscriptions monthly. Optional usage overages helped customers with uneven demand avoid a full plan upgrade. An affiliate program did not work as hoped.",
+          "source_url": "https://www.starterstory.com/stories/how-i-doubled-revenue-to-6-5k-month-in-one-year",
+          "source_published_at": "2021-04-16"
+        },
+        {
+          "stage": "growth",
+          "label": "Stopping ads exposed an attribution problem",
+          "text": "By the May 2024 update, he described stopping agency-managed Google ads after tracked conversions looked uneconomic, then restarting in February. He reports roughly 8–9% monthly customer growth afterward, while noting that delayed conversions could appear organic.",
+          "source_url": "https://www.starterstory.com/stories/pdfshift",
+          "source_published_at": "2024-05-27"
+        },
+        {
+          "stage": "lesson",
+          "label": "Test search intent with complete measurement",
+          "text": "Developers often seek an API when an immediate task arises, making search a plausible route. But simultaneous changes prevent clean attribution here, and CAC or payback is undisclosed. The mature product’s roughly two-hour weekly workload is not a startup effort estimate.",
+          "source_url": "https://www.starterstory.com/stories/pdfshift",
+          "source_published_at": "2024-05-27"
+        }
+      ],
+      "scope_note": "Partial journey from two follow-up articles. Revenue periods are explicit, dollar currency unspecified, and neither profitable ads nor an effortless original build is established.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/how-i-doubled-revenue-to-6-5k-month-in-one-year",
+          "source_content_sha256": "95c85447f70633fa91f23e2f1c5313f8f231f9006c0b4e021fd8f87374af6469",
+          "source_locator": "research/starter-story-businesses/articles/how-i-doubled-revenue-to-6-5k-month-in-one-year.txt",
+          "analysis_sha256": "ca4153f9da3bb992c6f9c929ad40b59ff5ee5de29682ff6f0da4b4a0d0021520",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/how-i-doubled-revenue-to-6-5k-month-in-one-year.json#"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/pdfshift",
+          "source_content_sha256": "1ccc71ec0e0fc19a1ab2c5cc9993b21aa9dd9e00cb197d92eb9e5d6527285976",
+          "source_locator": "research/starter-story-businesses/articles/pdfshift.txt",
+          "analysis_sha256": "b004d10b25bf3c85b105e02f3d1f8fb80b030a7f7c6fdd0720502cfda1ad763d",
+          "analysis_locator": "research/starter-story-businesses/additional-article-case-analysis.json#/records/3"
+        }
+      ]
+    },
+    {
+      "business_id": "b-44767514ce9c9b25",
+      "business_name": "Tiiny.host",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Let someone share a file without learning hosting",
+          "text": "Tiiny.host simplified publishing a small web project: upload a ZIP and get a link. Conventional hosting was too complex for many designers, students and freelancers. Its founder already had computer-science, web-design and hosting experience.",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service",
+          "source_published_at": "2021-11-30"
+        },
+        {
+          "stage": "build",
+          "label": "Ship one useful action before paid features",
+          "text": "He set a one-month, part-time deadline for a free single-page tool. Early community users repeatedly requested logins, site management, custom domains and password protection. Those requests shaped premium features rather than a large speculative hosting platform.",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service",
+          "source_published_at": "2021-11-30"
+        },
+        {
+          "stage": "traction",
+          "label": "Communities first, search later",
+          "text": "Reddit, Indie Hackers and startup Slack groups supplied roughly the first 200 users. Search-focused pages needed about six months to gain traction. The first year stayed below $100 MRR; by November 2021, he reported roughly $2,000 MRR with no ads running.",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service",
+          "source_published_at": "2021-11-30"
+        },
+        {
+          "stage": "growth",
+          "label": "Watch what users are trying to accomplish",
+          "text": "Users were converting PDFs into HTML just to share them. Adding direct PDF hosting removed that workaround; the founder later attributed around 40% of revenue to it. A continuing free tier with branded links also turned shared files into discovery.",
+          "source_url": "https://www.starterstory.com/stories/tiiny-host",
+          "source_published_at": "2024-01-05"
+        },
+        {
+          "stage": "result",
+          "label": "A broader audience grew from a simpler workflow",
+          "text": "The January 2024 update reports just over $15,000 MRR. Search articles, evergreen tutorials and a lower entry tier supported growth. The lesson is to observe customer workarounds and simplify them, while accounting for moderation, infrastructure and marketing costs.",
+          "source_url": "https://www.starterstory.com/stories/tiiny-host",
+          "source_published_at": "2024-01-05"
+        }
+      ],
+      "scope_note": "Two written sources. Older no-ad and infrastructure-margin claims do not prove later acquisition is free or profitable. The January 2024 dollar currency is unspecified.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service",
+          "source_content_sha256": "9608a0c4d16afc16012f19ca44bbbd10f78de3772c271dd763636de1f2ad3810",
+          "source_locator": "research/starter-story-businesses/articles/how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service.txt",
+          "analysis_sha256": "e57c0a86c112c73e3863f8b364094bc8385b929b8dcb2ef5b214269ed3f8494d",
+          "analysis_locator": "research/starter-story-businesses/software-article-analysis.json#/records/7"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/tiiny-host",
+          "source_content_sha256": "464630f2f6079ae6475c35c101068fe2b28922fca5b340d78fad3c6002e66c64",
+          "source_locator": "research/starter-story-businesses/articles/tiiny-host.txt",
+          "analysis_sha256": "f129426ff52b5741ba67ac4b56a28a3f13b26b68a44cecd32c62424c335de9bc",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/tiiny-host.json#"
+        }
+      ]
+    },
+    {
+      "business_id": "b-1321eb8ae2e49e19",
+      "business_name": "Morningscore",
+      "journey": [
+        {
+          "stage": "problem",
+          "label": "Make SEO understandable to business owners",
+          "text": "After years of consultancy, the founder saw clients struggling to judge SEO work. Morningscore turned website improvements into game-like missions. The team began with agency experience, but initially built without customer validation and underestimated development time by a factor of eight.",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+          "source_published_at": "2021-12-24"
+        },
+        {
+          "stage": "traction",
+          "label": "A large free beta yielded few initial buyers",
+          "text": "The early beta attracted roughly 4,000 users and produced 30 initial customers. Outreach, a sponsored newsletter and small ad spending helped reach people. Angel and founder money funded the work; lack of venture capital did not mean a cost-free launch.",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+          "source_published_at": "2021-12-24"
+        },
+        {
+          "stage": "result",
+          "label": "Early growth did not guarantee cash independence",
+          "text": "The December 2021 source reported about $40,000 MRR, but cash-flow-positive targets had been missed. Stated aggregate CAC and lifetime value looked promising without establishing profitable paid-ad cohorts. Significant financing supported the business while product and distribution developed.",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+          "source_published_at": "2021-12-24"
+        },
+        {
+          "stage": "setback",
+          "label": "More ad spending stopped producing enough customers",
+          "text": "The 2022 account reports $575,000 ARR but weaker growth than planned. Roughly $10,000 monthly ad spending needed nearly another $10,000 in setup, optimization and content. With CAC approaching lifetime value, the team stopped the program and reduced headcount.",
+          "source_url": "https://www.starterstory.com/stories/morningscore",
+          "source_published_at": "2023-02-15"
+        },
+        {
+          "stage": "lesson",
+          "label": "Efficiency improved after changing the approach",
+          "text": "The 2024 update reports $720,000 ARR for 2023 and a cash-positive year end after renewed organic focus. The lesson is to track the full cost of growth and maintain search assets; rising revenue can coexist with failing advertising economics.",
+          "source_url": "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a",
+          "source_published_at": "2024-02-07"
+        }
+      ],
+      "scope_note": "Three sources, with 2022 and 2023 results preserved as those periods. Reported CAC/LTV methods are not independently verified. No forecast is presented as achieved revenue.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+          "source_content_sha256": "5804ecd9b8948eb22030d88b21051e9485a051b5685aceb768ec01fc1e5bd744",
+          "source_locator": "research/starter-story-businesses/articles/we-created-a-420k-year-seo-tool-with-fun-game-mechanics.txt",
+          "analysis_sha256": "e976490bc9991cd9bf2202cf52456ba38c6e46f4fb03b3069427a3e423071fe5",
+          "analysis_locator": "research/starter-story-businesses/article-case-analysis.json#/records/10"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/morningscore",
+          "source_content_sha256": "b0180f0892e675a247e73d5583ecd827196ec3563dcb33f96bee552a820843b0",
+          "source_locator": "research/starter-story-businesses/articles/morningscore.txt",
+          "analysis_sha256": "13607494501b13e175ce89d44cd0450dc907467233d893457856ace736a62b23",
+          "analysis_locator": "research/starter-story-businesses/article-case-analysis.json#/records/11"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a",
+          "source_content_sha256": "b087c0bc789898f901d9f15ffbd1cc56eacc47ed865140b97cf80daef80154f0",
+          "source_locator": "research/starter-story-businesses/articles/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a.txt",
+          "analysis_sha256": "884b3f29515391c70ba8623c5cc873688c1cea73bf6b3d608a5831d632c83843",
+          "analysis_locator": "research/starter-story-businesses/article-case-analysis.json#/records/12"
+        }
+      ]
+    },
+    {
+      "business_id": "b-4d3722645b49993f",
+      "business_name": "Wolfpack Digital",
+      "headline": "Wolfpack Digital designs, builds and scales custom web platforms and mobile apps for startups, growing companies and large organizations.",
+      "headline_source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+      "headline_source_published_at": "2022-04-09",
+      "headline_evidence_ref": {
+        "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+        "content_sha256": "38e5ffa3291bce0a0b3b54dd88c95bc7f273277af5fa8b634141261c9d8d4ce3",
+        "section_index": 1,
+        "section": "Hello again! Remind us who you are and what business you started."
+      },
+      "identity_sections": [
+        {
+          "key": "customer",
+          "label": "Who pays and why",
+          "items": [
+            {
+              "text": "Startups, growing businesses and large organizations hire the agency to design, develop and scale custom apps. The 2022 account names finance, healthcare, transport, entertainment, education and beauty among its markets.",
+              "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+              "source_published_at": "2022-04-09",
+              "evidence_ref": {
+                "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+                "content_sha256": "38e5ffa3291bce0a0b3b54dd88c95bc7f273277af5fa8b634141261c9d8d4ce3",
+                "section_indices": [
+                  1
+                ],
+                "section_titles": [
+                  "Hello again! Remind us who you are and what business you started."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "key": "monetization",
+          "label": "How it makes money",
+          "items": [
+            {
+              "text": "Custom software-development services delivered by project teams. The saved sources do not disclose hourly rates, project fees or contract structure. Client apps such as Voxa are delivery work, not evidence of Wolfpack selling its own SaaS subscriptions.",
+              "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+              "source_published_at": "2022-04-09",
+              "evidence_ref": {
+                "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+                "content_sha256": "38e5ffa3291bce0a0b3b54dd88c95bc7f273277af5fa8b634141261c9d8d4ce3",
+                "section_indices": [
+                  2
+                ],
+                "section_titles": [
+                  "Tell us about what you’ve been up to! Has the business been growing?"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "journey": [
+        {
+          "stage": "business",
+          "label": "A custom development agency, founded in 2015",
+          "text": "Gina founded Wolfpack Digital in Romania in 2015. It designs, builds and scales clients’ web platforms and mobile apps, serving startups through large organizations. It sells development services; the saved updates do not identify the first customer.",
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+          "source_published_at": "2022-04-09",
+          "evidence_ref": {
+            "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+            "content_sha256": "38e5ffa3291bce0a0b3b54dd88c95bc7f273277af5fa8b634141261c9d8d4ce3",
+            "section_indices": [
+              1,
+              4
+            ],
+            "section_titles": [
+              "Hello again! Remind us who you are and what business you started.",
+              "What’s in the plans for the upcoming year, and the next 5 years?"
+            ]
+          }
+        },
+        {
+          "stage": "early_snapshot",
+          "label": "An established team adapted to changing clients",
+          "text": "In March 2021, the agency reported 60 people and 30% revenue growth since its previous interview. Teams changed development plans for existing clients and pursued digital-transformation proposals during the pandemic. The source does not provide an absolute revenue amount.",
+          "source_url": "https://www.starterstory.com/stories/how-we-focused-on-customer-experience-and-grew-revenue-by-30",
+          "source_published_at": "2021-03-09",
+          "evidence_ref": {
+            "source_url": "https://www.starterstory.com/stories/how-we-focused-on-customer-experience-and-grew-revenue-by-30",
+            "content_sha256": "2291054683d9060ec00de2d6a9276493be4652ab31d9f7c75883c9ba515a26c8",
+            "section_indices": [
+              1,
+              2
+            ],
+            "section_titles": [
+              "Hello again! Remind us who you are and what business you started.",
+              "Tell us about what you’ve been up to! Has the business been growing?"
+            ]
+          }
+        },
+        {
+          "stage": "growth",
+          "label": "Client success brought larger projects and referrals",
+          "text": "The April 2022 update says revenue had doubled over roughly two years, with almost 80 staff. Most new collaborations came through client referrals; successful client products needed larger teams. Deliveries included audiobook and asset-management platforms.",
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+          "source_published_at": "2022-04-09",
+          "evidence_ref": {
+            "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+            "content_sha256": "38e5ffa3291bce0a0b3b54dd88c95bc7f273277af5fa8b634141261c9d8d4ce3",
+            "section_indices": [
+              1,
+              2
+            ],
+            "section_titles": [
+              "Hello again! Remind us who you are and what business you started.",
+              "Tell us about what you’ve been up to! Has the business been growing?"
+            ]
+          }
+        },
+        {
+          "stage": "scale",
+          "label": "A larger portfolio still faced customer-budget pressure",
+          "text": "In March 2023, the agency reported almost 90 people and more than 100 apps launched cumulatively. Revenue had increased only slightly in 2022 as some clients reduced plans or teams. Recommendations remained the strongest reported acquisition route.",
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital-88de68c5-be24-43ea-91a5-f1d18abd0013",
+          "source_published_at": "2023-03-18",
+          "evidence_ref": {
+            "source_url": "https://www.starterstory.com/stories/wolfpack-digital-88de68c5-be24-43ea-91a5-f1d18abd0013",
+            "content_sha256": "b2a5bd308604460bf7779c5614ba6add4bc3b64dc9a3d93f3aa89b85396b2e23",
+            "section_indices": [
+              1,
+              2
+            ],
+            "section_titles": [
+              "Hello again! Remind us who you are and what business you started.",
+              "Tell us about what you’ve been up to. Has the business been growing?"
+            ]
+          }
+        },
+        {
+          "stage": "latest_state",
+          "label": "Profitability mattered more than growth in 2024",
+          "text": "The March 2025 update says the preceding year brought no growth but remained profitable. Staff numbers fell, mobile-development demand weakened and web work increased. The company diversified projects and invested in AI-assisted delivery, without measured productivity gains.",
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital-8cd2a961-1819-4fda-8989-72bac0533e0b",
+          "source_published_at": "2025-03-20",
+          "evidence_ref": {
+            "source_url": "https://www.starterstory.com/stories/wolfpack-digital-8cd2a961-1819-4fda-8989-72bac0533e0b",
+            "content_sha256": "c7e43d4607346663c4f9a84e0e455dc416a01ed69fbe303ee2029b01afee26e9",
+            "section_indices": [
+              1
+            ],
+            "section_titles": [
+              "Tell us about what you’ve been up to! Has the business been growing?"
+            ]
+          }
+        },
+        {
+          "stage": "lesson",
+          "label": "Replication means building a delivery organization",
+          "text": "This is a people-intensive services business. Strong work can generate referrals and expansion, but client failures can suddenly leave teams unassigned. The useful lesson is to develop dependable delivery and manage staffing risk. Profitable paid advertising is not established.",
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+          "source_published_at": "2022-04-09",
+          "evidence_ref": {
+            "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+            "content_sha256": "38e5ffa3291bce0a0b3b54dd88c95bc7f273277af5fa8b634141261c9d8d4ce3",
+            "section_indices": [
+              2,
+              3
+            ],
+            "section_titles": [
+              "Tell us about what you’ve been up to! Has the business been growing?",
+              "What have been your biggest lessons learned in the last year?"
+            ]
+          }
+        }
+      ],
+      "scope_note": "All four complete saved sources were read. They are follow-up updates from 2021–2025, not the original founding interview. First-customer details and absolute dated revenue are unavailable; no growth in 2024 is the latest reported operating result, alongside qualitative profitability.",
+      "content_hashes": [
+        {
+          "source_url": "https://www.starterstory.com/stories/how-we-focused-on-customer-experience-and-grew-revenue-by-30",
+          "source_content_sha256": "2291054683d9060ec00de2d6a9276493be4652ab31d9f7c75883c9ba515a26c8",
+          "source_locator": "research/starter-story-businesses/articles/how-we-focused-on-customer-experience-and-grew-revenue-by-30.txt",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/how-we-focused-on-customer-experience-and-grew-revenue-by-30.json#",
+          "analysis_sha256": "743f46377e952a3f5e4aa1304cca57077a6da510c0c372d3637b308053641bb3"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital",
+          "source_content_sha256": "38e5ffa3291bce0a0b3b54dd88c95bc7f273277af5fa8b634141261c9d8d4ce3",
+          "source_locator": "research/starter-story-businesses/articles/wolfpack-digital.txt",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/wolfpack-digital.json#",
+          "analysis_sha256": "4ef9e698208eca9b3f1a8b27dbc0fba36104c758f4a63bc0510addda63acf458"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital-88de68c5-be24-43ea-91a5-f1d18abd0013",
+          "source_content_sha256": "b2a5bd308604460bf7779c5614ba6add4bc3b64dc9a3d93f3aa89b85396b2e23",
+          "source_locator": "research/starter-story-businesses/articles/wolfpack-digital-88de68c5-be24-43ea-91a5-f1d18abd0013.txt",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/wolfpack-digital-88de68c5-be24-43ea-91a5-f1d18abd0013.json#",
+          "analysis_sha256": "5efcb6bd39b81190951ef6cc7271b30167f4e73c57156a9cb9b032317aca6c0d"
+        },
+        {
+          "source_url": "https://www.starterstory.com/stories/wolfpack-digital-8cd2a961-1819-4fda-8989-72bac0533e0b",
+          "source_content_sha256": "c7e43d4607346663c4f9a84e0e455dc416a01ed69fbe303ee2029b01afee26e9",
+          "source_locator": "research/starter-story-businesses/articles/wolfpack-digital-8cd2a961-1819-4fda-8989-72bac0533e0b.txt",
+          "analysis_locator": "research/starter-story-businesses/written-reviews/wolfpack-digital-8cd2a961-1819-4fda-8989-72bac0533e0b.json#",
+          "analysis_sha256": "656296f2a6d51f22f17d34a9f8f60eb21c6ea81f4522087807061debeb0ee3b0"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "business_count": 15,
+    "video_only_businesses": 6,
+    "mixed_written_video_businesses": 2,
+    "written_only_software_businesses": 6,
+    "steps_per_business": "4–6",
+    "max_words_per_step": 45,
+    "journey_words_range": [
+      150,
+      230
+    ],
+    "ids_exist_in_dashboard": true,
+    "all_analysis_hashes_bound": true,
+    "all_source_content_hashes_verified": true,
+    "all_source_dates_present": true,
+    "chronology_and_financial_periods_manually_reviewed": true,
+    "additional_written_services_businesses": 1,
+    "written_only_businesses": 7,
+    "wolfpack_all_four_saved_sources_read": true
+  },
+  "blog_inventory_note": {
+    "count": 86,
+    "inspection_scope": "All saved blog titles and section structures inspected, with selected introductions. This is an inventory, not full-source review of all 86.",
+    "finding": "Mixed archive: genuine founder Q&A stories, operating diaries and specific marketing experiments alongside general tutorials, tool lists and promotional resources. Do not classify every blog as a complete founder journey or as a generic resource.",
+    "confirmed_founder_case_candidates": [
+      "failory",
+      "kreatix",
+      "storeo",
+      "trefiel",
+      "building-a-personal-fitness-blog-interviewing-250-fitness-influencers"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "story-on-creating-a-digital-wallet-app",
+  "business_name": "ZenGo",
+  "business_domain": "zengo.com",
+  "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app",
+  "content_sha256": "4ef22bf1a13476eb4b4d8e26b51029e80886d443345287cde6f2a080bd25e8eb",
+  "source_published_at": "2022-02-23T00:00:00+00:00",
+  "source_word_count": 1795,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:13:06.510867+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1601,
+      "support_sha256": "e08f637eb45cd21ee74a88bc73d5dee8181eeda96536d9d6841f9bb25dfcc43f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app",
+    "content_sha256": "4ef22bf1a13476eb4b4d8e26b51029e80886d443345287cde6f2a080bd25e8eb",
+    "review_status": "stack_passages_reviewed",
+    "tools": [],
+    "note": "No named implementation or support software disclosed."
+  },
+  "description": "Non-custodial crypto wallet designed to reduce the complexity of self-custody and recovery; security claims are the founder’s description.",
+  "customer": "People seeking a simpler way to access crypto and Web3 services",
+  "problem": "Complex interfaces and the risk of losing access through conventional private-key recovery workflows.",
+  "business_model": "Venture-funded wallet; revenue mechanics and fee model are not disclosed.",
+  "pricing_at_source_date": "Not disclosed.",
+  "build": {
+    "summary": "Team spent a year reaching an MVP using a different cryptographic approach, then further work on performance, backend and usability. Founder reports patents and proprietary work.",
+    "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+    "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2902,
+      "support_sha256": "961432261cf3993da325860116603bb651b55ee95e9fd71c14ccaff72084ab44"
+    }
+  },
+  "advantages": [
+    "Founder had more than twenty years in entrepreneurship and investing.",
+    "Specialist team, intellectual property and a reported $20m Series A support a technically demanding product."
+  ],
+  "replication_notes": [
+    "A security-critical wallet requires specialist cryptography, reliable recovery and operational support. The story is not evidence that copying its interface reproduces safety.",
+    "Funding and assets moved are not company revenue or profit. No ad economics are established.",
+    "Twenty-four-hour human support and mandatory employee support training were central to learning and customer trust."
+  ],
+  "evidence_gaps": [
+    "No realized revenue, margin, fees, CAC, retention or unit economics.",
+    "Cryptographic scheme, implementation language, infrastructure and external security audit details absent.",
+    "Claims that funds cannot be lost are promotional and not independently verified."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Customer support and advocacy",
+      "status": "used",
+      "tactic": "Live in-app support and direct founder participation reportedly turned customers into advocates.",
+      "section": "What platform/tools do you use for your business?",
+      "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app#what-platform-tools-do-you-use-for-your-business",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 794,
+        "support_sha256": "b52115a33d8b85693d08b7c100c828cd48f3dfae3fad4c7c19f675c9b0f1913b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Influencers and affiliates",
+      "status": "used",
+      "tactic": "Works with influencers and affiliates to expand reach; no results quantified.",
+      "section": "Are you looking to hire for certain positions right now?",
+      "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app#are-you-looking-to-hire-for-certain-positions-right-now",
+      "evidence_location": {
+        "section_index": 8,
+        "char_start": 0,
+        "char_end": 394,
+        "support_sha256": "6e9761dba161c88bcf8607803a5307da011f9b8831b1733366d726f979c3ff1c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter networking",
+      "status": "used",
+      "tactic": "Founder describes interaction with users, peers, investors and community.",
+      "section": "What have been the most influential books, podcasts, or other resources?",
+      "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app#what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 724,
+        "support_sha256": "332559d409694d0b2c45f809eecafdaa685237ef54df40a4b0ac45a45fb61441"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Series A funding",
+      "value": 20000000,
+      "unit": "money",
+      "period": "Round described as six months before account",
+      "currency": "unspecified_dollar",
+      "qualifier": "Investment, not customer revenue.",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-wallet-app",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 584,
+        "char_end": 603,
+        "support_sha256": "130821fd2e62149e84ac17085387ae33ae6947e52ba87b26adc929182800618e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-02-23T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

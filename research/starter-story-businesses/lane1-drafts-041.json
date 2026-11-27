@@ -1,0 +1,483 @@
+[
+  {
+    "slug": "onehash-inc",
+    "business_type": "software_product",
+    "description": "OneHash offers small-business CRM and a separate OneChat customer-support product, positioning open-source-based hosted software as an affordable alternative to larger enterprise systems.",
+    "customer": "Small businesses across industries, with healthcare and manufacturing emphasized.",
+    "problem": "Smaller firms need sales reporting, pipeline management and support workflows without enterprise-level spending.",
+    "business_model": "Hosted commercial software built around a FOSS-as-a-service concept. The company moved away from implementation projects toward a DIY recurring model.",
+    "pricing_at_source_date": "CRM listed at USD99 for unlimited users and OneChat at USD27; billing intervals are not stated. Broad comparative savings claims are promotional, not a verified price comparison.",
+    "acquisition": [
+      {
+        "channel": "Social media, interviews and content",
+        "status": "used",
+        "tactic": "Used Twitter, LinkedIn, Facebook, Instagram and media interviews for visibility; blog acquisition is discussed without measurable attribution.",
+        "section_index": 4
+      },
+      {
+        "channel": "Trials, tutorials and support",
+        "status": "used",
+        "tactic": "Free trials, explanatory videos and responsive support helped address buyer trust and product understanding.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No campaign or ad economics documented.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported monthly revenue",
+        "value": 12000,
+        "unit": "money per month",
+        "period": "At May 2022 interview",
+        "section_index": 1,
+        "support": "monthly revenue of $12,000",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Prior financial-year revenue",
+        "value": 100000,
+        "unit": "money per year",
+        "period": "Last financial year; exact dates unspecified",
+        "section_index": 1,
+        "support": "last financial year, we acquired $100,000",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "CRM advertised price",
+        "value": 99,
+        "unit": "money per plan",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "USD 99 for unlimited users",
+        "currency": "USD",
+        "qualifier": "Unlimited users; billing period unspecified"
+      },
+      {
+        "metric": "OneChat advertised price",
+        "value": 27,
+        "unit": "money per plan",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "OneChat is priced at USD 27",
+        "currency": "USD",
+        "qualifier": "Billing period unspecified"
+      }
+    ],
+    "build": {
+      "summary": "Prototype work preceded formal incorporation, followed by in-house CRM development and a later support product. Implementation-led launch struggled and shifted toward self-service. Source names the open-source concept but not its underlying framework or hosting.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founders brought prior finance/technology ventures and their own funding; affordability and extensibility were the stated differentiators."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: low prices alone do not establish attractive margins when onboarding and support are substantial.",
+      "The 2028 sales goal is a forecast. Signups appear as both 410,000 and 41,000, so neither is safe for quantitative comparison without reconciliation. The stated two-million-dollar founder investment is not independently confirmed."
+    ],
+    "evidence_gaps": [
+      "No profit, CAC, LTV, churn, development cost breakdown or ad returns.",
+      "Timeline begins with a 2015 prototype despite a pandemic-origin story; source claims of global reach and category primacy are unverified."
+    ],
+    "tools": [
+      {
+        "name": "Sendible",
+        "role": "social management",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Sendible"
+      },
+      {
+        "name": "OneHash CRM",
+        "role": "internal CRM",
+        "status": "used",
+        "context": "Company uses its own CRM and HR/accounting tools.",
+        "section_index": 7,
+        "support": "our own CRM"
+      },
+      {
+        "name": "Slack",
+        "role": "product integration",
+        "status": "used",
+        "context": "OneChat integration, not internal operating use.",
+        "section_index": 0,
+        "support": "Slack"
+      },
+      {
+        "name": "Shopify",
+        "role": "product integration",
+        "status": "used",
+        "context": "OneChat integration, not internal operating use.",
+        "section_index": 0,
+        "support": "Shopify"
+      },
+      {
+        "name": "Woo Commerce",
+        "role": "product integration",
+        "status": "used",
+        "context": "OneChat integration, not internal operating use.",
+        "section_index": 0,
+        "support": "Woo Commerce"
+      },
+      {
+        "name": "Calendly",
+        "role": "product integration",
+        "status": "used",
+        "context": "OneChat integration, not internal operating use.",
+        "section_index": 0,
+        "support": "Calendly"
+      },
+      {
+        "name": "Stripe",
+        "role": "product integration",
+        "status": "used",
+        "context": "OneChat integration, not internal operating use.",
+        "section_index": 0,
+        "support": "Stripe"
+      }
+    ],
+    "stack_note": "Underlying FOSS package and application architecture are not named."
+  },
+  {
+    "slug": "my-personal-crisis-fueled-me-to-build-an-840k-year-piano-tutorial-app",
+    "business_type": "software_product",
+    "description": "OnlinePianist offers interactive piano-song tutorials on web, iOS and Android, emphasizing playing favorite songs rather than a complete music-theory curriculum.",
+    "customer": "People seeking guided song practice with controls for hands, finger positions and difficult sections.",
+    "problem": "Ordinary video tutorials provide limited interaction, making it harder to practice specific sections at a suitable pace.",
+    "business_model": "Initially free ad-supported tutorials, later a premium product. Source does not establish current subscription prices or billing arrangements.",
+    "pricing_at_source_date": "No premium prices supplied.",
+    "acquisition": [
+      {
+        "channel": "SEO and YouTube tutorials",
+        "status": "used",
+        "tactic": "Built search-friendly pages and published timely song tutorials linking to the product, using a growing content catalog to attract relevant users.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid marketing",
+        "status": "planned",
+        "tactic": "Source says all current traffic is organic and paid acquisition is a future goal requiring resources and targeting work.",
+        "section_index": 5
+      },
+      {
+        "channel": "Earned media",
+        "status": "used",
+        "tactic": "Unexpected television coverage brought a traffic spike; source also reports losing YouTube content during a hacking incident.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 70000,
+        "unit": "money per month",
+        "period": "October 2021 interview",
+        "section_index": 0,
+        "support": "monthly revenue of $70k",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Reported gross margin",
+        "value": 23,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "Gross margin - 23%",
+        "qualifier": "Founder label; cost-period reconciliation absent"
+      },
+      {
+        "metric": "Reported customer lifetime value",
+        "value": 82,
+        "unit": "money per customer",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "CLTV - $82",
+        "currency": "unspecified_dollar",
+        "qualifier": "Cohort and contribution/revenue basis unspecified"
+      },
+      {
+        "metric": "Reported conversion rate",
+        "value": {
+          "min": 1,
+          "max": 2
+        },
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "CVR - 1-2%",
+        "qualifier": "Conversion event, population and time window not defined"
+      }
+    ],
+    "build": {
+      "summary": "Combined a technically skilled pianist cofounder with a product specification, built an animated website player and supplied a catalog when users did not contribute content. Premium features followed requests. Real-time microphone feedback was future development, not a current capability.",
+      "section_index": 2
+    },
+    "advantages": [
+      "A long-lived song catalog, existing organic audience and early timing supported discovery. Pandemic demand supplied a later boost."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: an owned content catalog and search distribution require continuing production; zero ad spend does not mean zero fully loaded CAC.",
+      "Revenue alone cannot establish safe paid acquisition. Reported LTV lacks a cost basis, while content rights and production costs need separate diligence before replication."
+    ],
+    "evidence_gaps": [
+      "No pricing, paid CAC/ROAS, churn or quantified net profit.",
+      "COGS amount has no explicit period, and YOY growth lacks a named measure; neither is normalized."
+    ],
+    "tools": [
+      {
+        "name": "Upwork",
+        "role": "contracting",
+        "status": "used",
+        "context": "Used to recruit freelancers.",
+        "section_index": 7,
+        "support": "Upwork"
+      },
+      {
+        "name": "Amplitude",
+        "role": "behavior analytics",
+        "status": "mentioned",
+        "context": "Recommended for B2C apps; current usage not explicitly established.",
+        "section_index": 7,
+        "support": "Amplitude"
+      }
+    ],
+    "stack_note": "No player/mobile framework or hosting supplied."
+  },
+  {
+    "slug": "i-built-an-app-to-help-fight-misinformation",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Òtító was a public library of evidence-linked factual claims designed to focus discussion on sources rather than personal identity. The archive says it shut down in 2023.",
+    "customer": "Readers and contributors seeking evidence about contested topics; paying analytics customers were only a future possibility.",
+    "problem": "Founder believed online article/comment formats rewarded identity-based arguments rather than careful assessment of evidence.",
+    "business_model": "User donations supported a free, ad-free product; the founder subsidized development and paid researchers from employment income. Paid analytical features were planned.",
+    "pricing_at_source_date": "No commercial software subscription prices. Donations were voluntary; future paid-feature pricing was absent.",
+    "acquisition": [
+      {
+        "channel": "Search, startup communities and social conversation",
+        "status": "used",
+        "tactic": "SEO, Product Hunt, Beta List, Indie Hackers and relevant social discussions brought visitors/signups; search had better conversion but low volume.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "stopped",
+        "tactic": "Experimented with ads then preferred PR/search because ongoing ad expenditure was unsuitable for early bootstrapping. No measured ROAS given.",
+        "section_index": 4
+      },
+      {
+        "channel": "PR and newsletter",
+        "status": "used",
+        "tactic": "Issued a press release and sent newsletters; trigger-based product notifications were still planned.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly donations/revenue",
+        "value": 25,
+        "unit": "money per month",
+        "period": "September 2021 interview",
+        "section_index": 1,
+        "support": "£25 per month",
+        "currency": "GBP"
+      },
+      {
+        "metric": "Baseline operating cost",
+        "value": 80,
+        "unit": "money per month",
+        "period": "Maintenance mode excluding development",
+        "section_index": 6,
+        "support": "£80 a month to run",
+        "currency": "GBP"
+      },
+      {
+        "metric": "Development-heavy monthly spending",
+        "value": 1000,
+        "unit": "money per month",
+        "period": "Year preceding interview",
+        "section_index": 6,
+        "support": "£1000 a month on the app",
+        "currency": "GBP",
+        "qualifier": "Approximate founder-funded spending, mostly development; not maintenance-only cost"
+      },
+      {
+        "metric": "Donor lifetime value so far",
+        "value": 29,
+        "unit": "money per donor",
+        "period": "Through source date",
+        "section_index": 6,
+        "support": "Average donor lifetime value (so far) = £29",
+        "currency": "GBP",
+        "qualifier": "Early observed donor value; incomplete lifetime and tiny donor population"
+      },
+      {
+        "metric": "Registered users contributing content",
+        "value": 5,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "about 5% of registered contributors/editors (201)",
+        "qualifier": "Small registered group; not paid retention"
+      }
+    ],
+    "build": {
+      "summary": "Iterated Google Slides/InVision prototypes and an Angular.js MVP through prolonged beta testing. Unpaid equity-based developers delayed work; paid development improved accountability. Founder handled product, marketing and research, using paid researchers when community contributions were sparse.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Writing, political/legal study and marketing experience informed a distinctive information interface, with employment income extending runway."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is evidence of a mission-led experiment with weak monetization, not a profitable SaaS model.",
+      "Donation revenue did not cover even baseline operations. Retention and contribution remained unresolved, and later closure limits any ongoing opportunity inference."
+    ],
+    "evidence_gaps": [
+      "No net profit, CAC or paying-software demand.",
+      "Low bounce/return metrics have no independent analytics audit; moderation reliability and source quality are not established."
+    ],
+    "source_status_note": "Archive explicitly records shutdown in 2023.",
+    "tools": [
+      {
+        "name": "Angular.js",
+        "role": "frontend",
+        "status": "used",
+        "context": "MVP implementation.",
+        "section_index": 3,
+        "support": "angular.js"
+      },
+      {
+        "name": "Google Slides",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Early low-fidelity prototype.",
+        "section_index": 3,
+        "support": "Google Slides"
+      },
+      {
+        "name": "Digital Ocean",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Digital Ocean"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Google Workspace"
+      },
+      {
+        "name": "OneUp",
+        "role": "social scheduling",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "OneUp"
+      },
+      {
+        "name": "Google Tag Manager",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Google Tag Manager"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Google Search Console",
+        "role": "SEO",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Google Search Console"
+      },
+      {
+        "name": "Bing Webmaster Tools",
+        "role": "SEO",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Bing Webmaster Tools"
+      },
+      {
+        "name": "LucidChart",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "LucidChart"
+      },
+      {
+        "name": "Exploding Topics",
+        "role": "topic research",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Exploding Topics"
+      },
+      {
+        "name": "InVision",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "InVision"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Mailchimp"
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Trello"
+      },
+      {
+        "name": "FreeAgent",
+        "role": "accounting",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "FreeAgent"
+      },
+      {
+        "name": "HotJar",
+        "role": "user feedback",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "HotJar"
+      },
+      {
+        "name": "Patreon",
+        "role": "donations",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "section_index": 8,
+        "support": "Patreon"
+      }
+    ]
+  }
+]

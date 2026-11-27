@@ -1,0 +1,466 @@
+[
+  {
+    "slug": "we-built-a-no-code-platform-launched-into-public-beta",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Forma was a no-code workflow builder for business administration and finance processes. The archived page now records that it shut down in 2022; the interview describes its earlier free public beta.",
+    "customer": "Small and midsize businesses wanting configurable workflows for leave, claims, approvals, recruitment and onboarding.",
+    "problem": "The founders found existing tools fragmented, rigid and expensive per user, with insufficient automation.",
+    "business_model": "Free beta at the source date, with usage-tier charging planned for 2022. No paid model was established in this interview.",
+    "pricing_at_source_date": "Entirely free public beta; future usage prices were not specified.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt, network and communities",
+        "status": "used",
+        "tactic": "Launched to personal connections and startup/business communities, using targeted prospect research to find testers.",
+        "section_index": 4
+      },
+      {
+        "channel": "Self-service onboarding",
+        "status": "used",
+        "tactic": "Replaced demo-first access with interactive tours, guides, videos and automated onboarding emails after mandatory demos slowed adoption.",
+        "section_index": 7
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid campaign, spend or outcome is reported.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Historical beta signups",
+        "value": 700,
+        "unit": "signups",
+        "period": "After April 2021 public beta, before September 2021 interview",
+        "section_index": 6,
+        "support": "more than 700 over sign-ups",
+        "qualifier": "More than 700 free signups, not paid or retained customers"
+      },
+      {
+        "metric": "Reported self-service onboarding share",
+        "value": 90,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "more than 90% self serve",
+        "qualifier": "Greater than 90%; denominator and measurement method unspecified"
+      }
+    ],
+    "build": {
+      "summary": "Three experienced founders reduced business functions into reusable plugins connected on a workflow canvas. They scoped HR, administration and finance first, using basic wireframes and specifications before a largely single-CTO implementation. The production technology stack is not identified.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Technical cofounders and prior startup experience supported the MVP; an accelerator cohort helped connect the founding team."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: removing mandatory demos improved access to a free tool, but did not demonstrate monetization or business durability.",
+      "The later shutdown is a material outcome. A broad workflow platform requires both reliable components and a specific reason for customers to pay rather than simply sign up."
+    ],
+    "evidence_gaps": [
+      "No actual revenue, price, CAC, LTV, churn, profitable ad result or detailed closure explanation.",
+      "The proposed third-party plugin ecosystem was future ambition, not established marketplace traction."
+    ],
+    "source_status_note": "Opening archive annotation says started 2020, ended 2022, reason: Shut down.",
+    "tools": [
+      {
+        "name": "PhantomBuster",
+        "role": "prospect research",
+        "status": "used",
+        "context": "Automated target-audience shortlisting.",
+        "section_index": 4,
+        "support": "tools like Phantombuster"
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "used",
+        "context": "Live chat and user guides.",
+        "section_index": 8,
+        "support": "Intercom for live chat"
+      },
+      {
+        "name": "Userflow",
+        "role": "onboarding",
+        "status": "used",
+        "context": "Interactive product tours.",
+        "section_index": 8,
+        "support": "Userflow for interactive product tours"
+      },
+      {
+        "name": "Courier",
+        "role": "notifications",
+        "status": "used",
+        "context": "Custom user notifications.",
+        "section_index": 8,
+        "support": "Courier"
+      },
+      {
+        "name": "Asana",
+        "role": "project management",
+        "status": "used",
+        "context": "Task management.",
+        "section_index": 8,
+        "support": "Asana for task management"
+      },
+      {
+        "name": "Microsoft Teams",
+        "role": "communication",
+        "status": "used",
+        "context": "Urgent team chats.",
+        "section_index": 8,
+        "support": "Teams for urgent msg"
+      }
+    ],
+    "stack_note": "Figma is explicitly contrasted with the basic wireframe approach and is not established as used."
+  },
+  {
+    "slug": "mailbird",
+    "business_type": "software_product",
+    "description": "Mailbird is an email client that combines multiple inboxes and app integrations in a simpler desktop workspace. This August 2024 account concerns the Windows product; its Mac version was still awaiting an autumn launch.",
+    "customer": "People and teams handling multiple email accounts, plus less technical personal users who prefer a simplified interface.",
+    "problem": "Existing Windows email options can be cluttered and make switching between accounts and connected tools cumbersome.",
+    "business_model": "Consumer-oriented paid email software with a free version. Limited revenue per customer shapes the allowable acquisition spending.",
+    "pricing_at_source_date": "No actual plan prices or billing terms supplied. Historical seed financing supported the initial development despite the founder’s mostly self-funded description.",
+    "acquisition": [
+      {
+        "channel": "Launch PR and relationships",
+        "status": "used",
+        "tactic": "Press coverage benefited from timely interest in a comparable Mac email client; relationships with publications and partners helped visibility.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO and comparison content",
+        "status": "used",
+        "tactic": "Targeted high-intent searches for alternatives, using technical and programmatic SEO plus genuine reviews.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid search",
+        "status": "used",
+        "tactic": "Continued advertising within a small target CPC; larger competitors drove bids higher and limited viable expansion.",
+        "section_index": 4
+      },
+      {
+        "channel": "Website conversion experiments",
+        "status": "used",
+        "tactic": "Tested copy, design and a welcome banner; the claimed large historical revenue lift lacks baseline and experiment details.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average customer lifetime value",
+        "value": 120,
+        "unit": "money per customer",
+        "period": "At August 2024 source date",
+        "section_index": 5,
+        "support": "average customer lifetime value is about $120",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; method and revenue-versus-profit basis withheld"
+      },
+      {
+        "metric": "Monthly Google visitors",
+        "value": 150000,
+        "unit": "visitors per month",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "more than 150,000 visitors a month",
+        "qualifier": "More than 150k; source associates SEO with substantial installs, not measured paid conversion"
+      },
+      {
+        "metric": "Monthly installs attributed in SEO discussion",
+        "value": 20000,
+        "unit": "installs per month",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "driving over 20,000 installs per month",
+        "qualifier": "More than 20k installs, not paying customers"
+      },
+      {
+        "metric": "Revenue growth multiple",
+        "value": 35,
+        "unit": "multiple",
+        "period": "Since 2015 through source date",
+        "section_index": 5,
+        "support": "revenue has increased 35x",
+        "qualifier": "Absolute revenue and exact comparison dates absent"
+      }
+    ],
+    "build": {
+      "summary": "Technical founders divided core application and interface work, then hired engineers. They initially supported Gmail and IMAP before adding other protocols and providers. Embedding a browser proved difficult. The source’s C# hiring need suggests engineering skills but does not explicitly document the current full application stack.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Engineering experience, a focused Windows market gap, small seed rounds and a timely press narrative supported the early product."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: low consumer LTV can cap paid-search bids even for a mature product, making organic discovery commercially significant.",
+      "Reliance on search and third-party integrations creates maintenance and distribution risk. Planned Mac expansion is not evidence of its later outcome."
+    ],
+    "evidence_gaps": [
+      "No exact revenue, CAC, actual CPC, gross margin, plan prices or retention.",
+      "Marketing percentages describe a rough channel mix, not clearly spend or attributed sales; not treated as customer shares."
+    ],
+    "tools": [
+      {
+        "name": "Skype",
+        "role": "communication",
+        "status": "former",
+        "context": "Early remote team communication.",
+        "section_index": 2,
+        "support": "Skype was our number one"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Team messages.",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "ClickUp",
+        "role": "project management",
+        "status": "used",
+        "context": "Task workflows.",
+        "section_index": 7,
+        "support": "ClickUp"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Files and meetings.",
+        "section_index": 7,
+        "support": "Google Workspace"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Design work and feedback.",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "HiBob",
+        "role": "HR",
+        "status": "used",
+        "context": "Performance, onboarding and leave.",
+        "section_index": 7,
+        "support": "HiBob"
+      },
+      {
+        "name": "Mailbird",
+        "role": "email",
+        "status": "used",
+        "context": "Team uses own client.",
+        "section_index": 7,
+        "support": "use Mailbird"
+      },
+      {
+        "name": "C#",
+        "role": "application engineering",
+        "status": "mentioned",
+        "context": "Named in developer hiring, not an explicit implementation account.",
+        "section_index": 10,
+        "support": "C# Developers"
+      }
+    ]
+  },
+  {
+    "slug": "smartcue",
+    "business_type": "software_product",
+    "description": "SmartCue helps software sales teams create libraries of personalized product demos. The founder wants representatives to show the right product story for each buyer without adding friction to their workflow.",
+    "customer": "B2B software sales and enablement teams, especially those selling to enterprise buyers.",
+    "problem": "Generic demos fail to address the buyer’s specific pain, while added enablement tools can burden sales representatives rather than improve their immediate work.",
+    "business_model": "Early demo-automation software with a mix of paid and free pilots, financed by founder savings and small angel checks. A further pre-seed raise was underway.",
+    "pricing_at_source_date": "No subscription prices, pilot fees or annual contract values disclosed.",
+    "acquisition": [
+      {
+        "channel": "Prepared Product Hunt launch",
+        "status": "used",
+        "tactic": "Built a newsletter audience, involved personal contacts and worked with a hunter before launch; recognition is not evidence of paid conversion.",
+        "section_index": 3
+      },
+      {
+        "channel": "Founder content and personalized outreach",
+        "status": "used",
+        "tactic": "YouTube progress updates and tailored prospect messages supported trust and sales conversations.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer community",
+        "status": "used",
+        "tactic": "Used a newsletter, public roadmap and Slack advisory group to collect feedback and encourage recommendations.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid-ad campaign or profitable acquisition result is established.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Active pilots",
+        "value": 10,
+        "unit": "pilots",
+        "period": "At January 2023 source date",
+        "section_index": 0,
+        "support": "10+ pilots running, both free and paid",
+        "qualifier": "More than 10; paid/free split and contract values unknown"
+      },
+      {
+        "metric": "Sales-leader research interviews",
+        "value": 100,
+        "unit": "interviews",
+        "period": "Before initial product",
+        "section_index": 2,
+        "support": "100+ interviews with sales leaders",
+        "qualifier": "More than 100 reported interviews, not customers"
+      }
+    ],
+    "build": {
+      "summary": "Extensive sales-leader interviews shaped prototype experiments and a focus on personalized demos. The founder had technical education and long enterprise-software experience; the source identifies AWS hosting and operational tools but not application frameworks or detailed development costs.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Direct solutions-consulting experience, a professional network and firsthand sales-training problems helped define the initial workflow."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: demo software must fit how representatives already work; extra process can undermine the intended efficiency benefit.",
+      "Treat pilot feedback and launch awards as early validation signals. Recurring revenue, actual close-rate improvement and paid acquisition economics still need evidence."
+    ],
+    "evidence_gaps": [
+      "No revenue, prices, profit, customer retention, CAC, LTV or measured sales uplift.",
+      "Tools named as future purchases are not part of the established current stack; previous-employer tools are not SmartCue implementation evidence."
+    ],
+    "tools": [
+      {
+        "name": "Substack",
+        "role": "email content",
+        "status": "used",
+        "context": "Customer/community newsletter.",
+        "section_index": 4,
+        "support": "Substack newsletter"
+      },
+      {
+        "name": "Slack",
+        "role": "community",
+        "status": "used",
+        "context": "Customer advisory group.",
+        "section_index": 4,
+        "support": "group on Slack"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Payment processing.",
+        "section_index": 7,
+        "support": "Stripe"
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "used",
+        "context": "Support and knowledge base.",
+        "section_index": 7,
+        "support": "Intercom"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Public site.",
+        "section_index": 7,
+        "support": "Webflow"
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud hosting.",
+        "section_index": 7,
+        "support": "AWS"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Design collaboration.",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "Microsoft Clarity",
+        "role": "analytics",
+        "status": "used",
+        "context": "Behavior analytics.",
+        "section_index": 7,
+        "support": "Microsoft Clarity"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "User-journey insights.",
+        "section_index": 7,
+        "support": "Mixpanel"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Customer relationships.",
+        "section_index": 7,
+        "support": "Hubspot"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Email and productivity.",
+        "section_index": 7,
+        "support": "Google Suite"
+      },
+      {
+        "name": "tl;dv",
+        "role": "meeting recording",
+        "status": "used",
+        "context": "Recording and transcription.",
+        "section_index": 7,
+        "support": "TL;DV"
+      },
+      {
+        "name": "ZoomInfo",
+        "role": "sales intelligence",
+        "status": "planned",
+        "context": "Future desired go-to-market tool, not current usage.",
+        "section_index": 7,
+        "support": "ZoomInfo"
+      },
+      {
+        "name": "Gong",
+        "role": "sales intelligence",
+        "status": "planned",
+        "context": "Future desired go-to-market tool, not current usage.",
+        "section_index": 7,
+        "support": "Gong"
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "sales intelligence",
+        "status": "planned",
+        "context": "Future desired go-to-market tool, not current usage.",
+        "section_index": 7,
+        "support": "LinkedIn Sales Navigator"
+      }
+    ]
+  }
+]

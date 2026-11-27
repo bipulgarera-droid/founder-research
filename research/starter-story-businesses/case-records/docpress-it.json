@@ -1,0 +1,198 @@
+{
+  "id": "story-docpress-it",
+  "source_url": "https://www.starterstory.com/stories/docpress-it",
+  "retrieved_at": "2026-11-16T22:01:43.687740+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "I Built A Tool That Makes It Easy To Export Google Docs To WordPress [1,000+ Users]",
+  "business_name": "DocPress.it",
+  "business_url": "https://docpress.it",
+  "business_domain": "docpress.it",
+  "founder": "Alex Dumitru",
+  "published_at": "2022-12-28T00:00:00+00:00",
+  "modified_at": "2026-11-11T06:03:27+00:00",
+  "displayed_date": "December 28th, 2022",
+  "location": "Bucharest, Romania",
+  "started": "April 2022",
+  "current_profile_revenue_usd_month": 800.0,
+  "current_profile_revenue_raw": "$800",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 1,
+  "category": "productivity",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about DocPress.it.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "Hi guys, I am Alex, the founder of DocPress.it . We help bloggers, and content editors publish content written in Google Docs to WordPress blogs automatically.\n\nWe help our users automate tasks like SEO content analysis, generating article intros with AI, image renaming, and other time-consuming tasks when publishing content.\n\nAt the moment, we have a bit over 1100 users, from small bloggers to content agencies and affiliate marketers. At the moment we are on a freemium model, with a great free plan and we make around 500 MRR and growing.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I’ve created and sold several online businesses, so I have some experience building products.\n\nDocPress was born when working at my products, DropSpace and Designious . I was working with different guest writers for the blogs. But it was a pain to publish the articles I received from the writers in Google Docs to WordPress.\n\nGoogle Docs is a great tool for writing and collaborating in the cloud, especially for this type of content. It gives you all the tools you need to write, it’s available on all platforms and devices. But it does lack a few features when you want to move the content to another platform like WordPress.\n\nWhen approving the articles, I had to manually save images separately. Copy-pasting the content didn’t work properly, as a lot of the text had hidden CSS properties transferred to the WordPress editor, and I had to clean that up.\n\nDepending on the article, it took 30 minutes to make it look like it was on Google Docs, with the headings, images, and all.\n\nIn the end, I did find a process to make things a bit quicker, but it was still a chore.\n\nAfter exiting Designious in March/April, I had some free time, and I started working on Google Docs add-ons and started DocPress in May. I looked at every step of the publishing process that was taking time and tried to think how it could be automated.\n\nI made a list of features and started researching more about how this can be done.\n\nIf I was having this issue, I thought others have it too, and they would pay for it, especially if you are pushing a lot of content daily.\n\nI decided this would be a great Google Docs add-on and started searching for similar tools. In the Workspace marketplace , just a few projects were maintained, and a few seemed abandoned, so I thought this is a good opportunity with low competition.\n\nI had an idea of how the marketplace works as I launched FileDrop previously and got traction on that as well. There are a lot of great add-ons and software that connect with the Google Docs ecosystem.\n\nSo I hired an experienced programmer in Google Apps script to help me build the add-on that I also used on my first add-on.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "While researching the space, I found there are a few competitors, the team created one add-on at WordPress, but it needs another plugin to connect, Jetpack, and bloats the website, and with lots of negative reviews. And another that has an intermediary interface needs a plugin and is pretty expensive.\n\nSo I built my product with that in mind, simplicity.\n\nEverything must work from the Google Docs sidebar, and I don’t want the user to install another plugin on the WordPress site. The user must connect to the website and just click a button to export the content to the WordPress blog.\n\nThe initial version was basic. It did just that, export the content from Google Docs to WordPress as it was, with images, links, paragraphs, and headings. It was just one tab with basic functionality.\n\nIn the following weeks, we’ve added different options for improving SEO, like adding no follow to links, setting image alt text, and more. We also feature an SEO content analysis tool that verifies the text for 8 SEO key points, readability score, and other stats.\n\nWe recently introduced a set of AI writing tools for generating article ideas and writing article intros, you can also create a short press release for a product and a text rewriting tool.\n\nThese tools help users with writer’s block and give them ideas to produce quality content quickly.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "It took about 2-3 weeks to have the first version ready, the website, and all that so we can launch. It’s all bootstrapped, I used my own money to fund the entire project.\n\nLaunch and iterate quickly but research the audience you want to serve.\n\nI launched the add-on in May on the Google Workspace marketplace and got the first users to test and got some good feedback, they helped to notice some errors that were coming up.\n\nThe issue with WordPress is that you have so many plugins, and everyone has their setup. Sometimes, that breaks how WordPress connects to other apps like DocPress.\n\nTo solve this problem, I’ve written articles in our help section and placed help links in the add-on to show users how to connect and what to do if they encounter errors. For example, some security plugins block access to the WP API and external connections, and users can’t connect their websites to Google Docs.\n\nI shared the add-on with friends who had blogs and used it internally to post our blog posts.\n\nIn the next couple of weeks, I’ve reached out to Appsumo , and they agreed it’s a good fit for their audience and prepared what I need to launch there.\n\nWe had to jump through a few hoops to launch, but we did it. Their way of licensing the software was a bit different than what we had, and the redeeming process of the deal had to be automated, so it took a bit more hours of programming to set up everything.\n\nWe launched on AppSumo and slowly started to get some sales and the people that bought helped with some great suggestions and feature requests.\n\nI think platforms like this bring value if you want to test products and get quick feedback, but not so much on the sales side, lifetime deals decrease the product value.\n\nOne thing I think worked great is the reviews we got from AppSumo, which gave me a morale boost knowing that people are paying and also loved the product.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "We are still at the beginning of our journey, the product is still young, and we are trying different marketing strategies.\n\nWe work on SEO and add blog posts weekly to increase organic traffic. I hired a couple of VAs to write content, I am writing content as well.\n\nSEO is a lot of work and you need to be patient with it, that’s why I try to work on different marketing strategies, including direct sales.\n\nOur SEO process is simple, we research the pain points of our users and look for keywords opportunities that we think we can rank for and write a useful article that solves users' problems. And with some articles, we add a few lines about how DocPress would fit into this solution, if possible.\n\nMost of the time the issue is not with creating good content is more a distribution problem. The product that wins a market or gets ahead has better distribution than the others.\n\nI see the same issue with content, the competition for attention is fierce and you need to create processes to reach as many users as possible. You can do that by including in the process paid ads, email newsletters, and sharing on different platforms, from Medium to IndieHackers, and so on. We are still working on our distribution flow and trying to improve it.\n\nStarting with add-ons for marketplaces like the Google Workspace marketplace is a great way to start and test ideas.\n\nThere is a lot of competition in the Google Docs and Blogging space. We are still experimenting with what type of content works best. Like all marketing, it’s a work in progress.\n\nWe’ve also added a page on Product Hunt and got a few votes there. I thought no one would notice.\n\nWe also work on Google Ads, targeting specific searches for our use case and exporting Google Docs to WordPress.\n\nUnfortunately, there aren’t many searches, and we cannot rely on this. As one customer said, “it is something I never knew I needed, but I am so glad I found it. “ So the approach must be a bit different.\n\nA few things we did and thought would work great but didn’t was sponsoring newsletters in the writing/blogging space, maybe we didn’t find the right match yet. But we will test this channel again.\n\nAffiliates is another channel that didn’t quite pick up at all, we might try again in the future.\n\nAlso, Reddit ads were another channel that I tried with little to no success. I had high hopes to convert well with this one but didn’t.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today, and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "DocPress is growing every day. Users install the add-on and use it daily. We are yet to be profitable, and I invest in marketing and development.\n\nFeedback for the product is great, so we are trying to bring the DocPress publishing experience to platforms other than WordPress, like Medium or dev.to . I firmly believe in simplifying how we work and using familiar tools. We don’t need to reinvent the wheel.\n\nIn the Google WorkSpace marketplace, there are companies with multiple add-ons with millions of users each, so there is a big potential for any business to thrive.\n\nI am pushing harder on new features to improve the product even further.\n\nI believe in direct sales, so I want to focus on that in the next couple of months. I am currently building an outreach sales campaign, I am reaching out to different agencies in the content writing space. If that works, it would be a great channel to scale and bring sales in bigger volumes.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "Building SAAS products is hard, I learned that lesson last year from a previous product I launched but just didn’t make it to put it so. This is true, especially when your team is small.\n\nStarting with add-ons for marketplaces like the Google Workspace marketplace is a great way to start and test ideas. These marketplaces already have users and a developed ecosystem hungry for new tools. If you can discover an unserved niche, you can make it big.\n\nIn the Google WorkSpace marketplace, there are companies with multiple add-ons with millions of users each, so there is a big potential for any business to thrive.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "SocialChamp for Social Media Management MailerLite for Email Marketing Laravel Forge for managing our servers Slack for communication with the team Onlinejobs.ph for hiring Virtual assistants Fiverr for hiring programmers",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "Book: Blue Ocean Strategy\n\nThe book discusses a great way to think about products and audiences to create new markets without competition, or less competition as markets intersect a lot of times.\n\nYoutube channel: MicroConf\n\nA lot of great videos about creating SAAS, strategies, pricing, and how to think about products and marketing.\n\nPodcast: The Game - Alex Hormozi\n\nIf you are selling something then this is a great way to learn and steal Hormozi’s ideas about offers, pricing, psychology, and strategy.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "If you want to make money, don’t start a project just for the sake of it. Launch a service or product that solves a problem people are willing to pay for.\n\nThe only validation of a business is if it makes money. The rest is of little importance. Working on side projects is fun but getting paid is even better.\n\nLaunch and iterate quickly but research the audience you want to serve.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Facebook Twitter Youtube Our company website\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 2074,
+  "content_sha256": "6614748b4c91129a64c3e07ee218dbaea816b49241c6a0182612573e68b64ab4",
+  "raw_text_path": "articles/docpress-it.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "Search ads",
+      "classification": "mention_only",
+      "matched_text": "Google Ads",
+      "excerpt": "I thought no one would notice.\n\nWe also work on Google Ads, targeting specific searches for our use case and exporting Google Docs to WordPress.\n\nUnfortunately, there aren’t many searches, and we cannot rely on this.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 1665,
+      "match_end": 1675
+    },
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "SEO",
+      "excerpt": "e are still at the beginning of our journey, the product is still young, and we are trying different marketing strategies.\n\nWe work on SEO and add blog posts weekly to increase organic traffic.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 136,
+      "match_end": 139
+    },
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "blog posts",
+      "excerpt": "For example, some security plugins block access to the WP API and external connections, and users can’t connect their websites to Google Docs.\n\nI shared the add-on with friends who had blogs and used it internally to post our blog posts.\n\nIn the next couple of weeks, I’ve reached out to Appsumo , and they agreed it’s a good fit for their audience and prepared what I need to launch there.\n\nWe had to jump through a few hoops to launch, but we did it.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#describe-the-process-of-launching-the-business",
+      "match_start": 989,
+      "match_end": 999
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "Reddit",
+      "excerpt": "But we will test this channel again.\n\nAffiliates is another channel that didn’t quite pick up at all, we might try again in the future.\n\nAlso, Reddit ads were another channel that I tried with little to no success.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 2272,
+      "match_end": 2278
+    },
+    {
+      "channel": "Affiliates",
+      "classification": "mention_only",
+      "matched_text": "Affiliates",
+      "excerpt": "But we will test this channel again.\n\nAffiliates is another channel that didn’t quite pick up at all, we might try again in the future.\n\nAlso, Reddit ads were another channel that I tried with little to no success.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 2167,
+      "match_end": 2177
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Appsumo",
+      "excerpt": "For example, some security plugins block access to the WP API and external connections, and users can’t connect their websites to Google Docs.\n\nI shared the add-on with friends who had blogs and used it internally to post our blog posts.\n\nIn the next couple of weeks, I’ve reached out to Appsumo , and they agreed it’s a good fit for their audience and prepared what I need to launch there.\n\nWe had to jump through a few hoops to launch, but we did it.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#describe-the-process-of-launching-the-business",
+      "match_start": 1051,
+      "match_end": 1058
+    },
+    {
+      "channel": "Direct sales",
+      "classification": "mention_only",
+      "matched_text": "direct sales",
+      "excerpt": "I hired a couple of VAs to write content, I am writing content as well.\n\nSEO is a lot of work and you need to be patient with it, that’s why I try to work on different marketing strategies, including direct sales.\n\nOur SEO process is simple, we research the pain points of our users and look for keywords opportunities that we think we can rank for and write a useful article that solves users' problems.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 395,
+      "match_end": 407
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "It took about 2-3 weeks to have the first version ready, the website, and all that so we can launch. It’s all bootstrapped, I",
+    "source_url": "https://www.starterstory.com/stories/docpress-it#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/docpress-it#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://docpress.it",
+  "business_link_status": "unverified_source_link"
+}

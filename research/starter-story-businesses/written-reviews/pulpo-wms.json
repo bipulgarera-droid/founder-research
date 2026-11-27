@@ -1,0 +1,301 @@
+{
+  "id": "story-pulpo-wms",
+  "business_name": "PULPO WMS",
+  "business_domain": "pulpowms.com",
+  "source_url": "https://www.starterstory.com/stories/pulpo-wms",
+  "content_sha256": "e37d205f1a4630c109d9c04ab445701693679440031e4441de1b0bc4477391c3",
+  "source_published_at": "2023-05-19T00:00:00+00:00",
+  "source_word_count": 3656,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:12:53.504656+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/pulpo-wms#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1341,
+      "support_sha256": "25546666116ccf887f0464343182920e8bb7acdffbddc5cca22ae40fe78f5b8b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/pulpo-wms",
+    "content_sha256": "e37d205f1a4630c109d9c04ab445701693679440031e4441de1b0bc4477391c3",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Erlang",
+        "role": "programming language",
+        "context": "Core system implementation.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3925,
+            "char_end": 3942,
+            "support_sha256": "189eaf61bbbec8007aaaa5c051b5481ea30c08d7d2c6f0411187c5c4baf39f2a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Elixir",
+        "role": "programming language",
+        "context": "Core system implementation.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3925,
+            "char_end": 3942,
+            "support_sha256": "189eaf61bbbec8007aaaa5c051b5481ea30c08d7d2c6f0411187c5c4baf39f2a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "cloud infrastructure",
+        "context": "Cloud platform.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 4260,
+            "char_end": 4285,
+            "support_sha256": "63538b3f05195b7d8d31bd33827b66538841aba3a8cb3f0b95188949e99823b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React Native",
+        "role": "mobile framework",
+        "context": "Warehouse mobile application.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 4965,
+            "char_end": 4977,
+            "support_sha256": "1cd07be18aed5105b1a78df8344ca494a327e6e5548dfba72b9d72f298b1bee9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM and CMS",
+        "context": "Leads, customer relationships and publishing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 128,
+            "char_end": 135,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "Integrated into marketing workflow.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 339,
+            "char_end": 355,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "integration",
+        "context": "Workflow connections.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 360,
+            "char_end": 366,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "context": "Development task tracking.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 420,
+            "char_end": 424,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "context": "Internal wiki.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pulpo-wms#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 429,
+            "char_end": 439,
+            "support_sha256": "44582e0db5b0835aeb455646b18712a06999a8d89d8141f78b3ae3b3772f3c27"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "PULPO WMS provides cloud warehouse management, inventory visibility, picking workflows and integrations.",
+  "customer": "E-commerce merchants, third-party logistics providers and manufacturers.",
+  "problem": "Paper workflows and fragmented systems create fulfillment errors and labor inefficiency.",
+  "business_model": "Multi-tenant B2B warehouse management SaaS with onboarding, support and system integration requirements.",
+  "pricing_at_source_date": "No subscription price, implementation fee or contract terms disclosed.",
+  "acquisition": [
+    {
+      "channel": "organic search and content",
+      "tactic": "Initial customers found the product while searching for modern warehouse software; continued SEO and integration-specific content.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pulpo-wms#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 6065,
+        "support_sha256": "079b098facbb27dfba175dea32ad79be5b8b8c8971234b371188eae588e76bc3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "conferences and partnerships",
+      "tactic": "Industry events supported relationships with prospective customers and partners.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pulpo-wms#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1797,
+        "support_sha256": "bccca83dc8c81b88122e06ac74b8d1fc20ac73c7dab35bff9d3002f76299c03a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "integrations and onboarding",
+      "tactic": "E-commerce/ERP integrations broadened the customer fit; support, training and feature feedback encouraged continued use.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pulpo-wms#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1797,
+        "support_sha256": "bccca83dc8c81b88122e06ac74b8d1fc20ac73c7dab35bff9d3002f76299c03a"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Prior-year revenue and customer-base growth claim",
+      "value": 500,
+      "unit": "percent",
+      "currency": null,
+      "period": "2022, relative to May 2023 interview",
+      "qualifier": "More than 500%; no starting values, separate series or audited basis",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pulpo-wms#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 853,
+        "char_end": 912,
+        "support_sha256": "fc06fdc438d564e3b0872518871992e7dd6b2a38b46b1c8a37dff05152941e95"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Estimated customer lifetime",
+      "value": 10,
+      "unit": "years",
+      "currency": null,
+      "period": "forecast at interview",
+      "qualifier": "Estimate, not ten years of observed retention; source launched in 2017",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/pulpo-wms#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 499,
+        "char_end": 571,
+        "support_sha256": "b0779da4c118a228c0c082f855de3de806640ac9c0558a8473ed15365ce44846"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founders with warehouse operations and enterprise IT experience researched workflows and built configurable multi-warehouse software. Savings, a grant and angel investment supported the first version. Erlang/Elixir on AWS and React Native mobile delivery support its stated multi-tenant architecture.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/pulpo-wms#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 5313,
+      "support_sha256": "e6e486ababebe645e33b5a2b0bb15036df6f19ce370fec1563123e6fdfa61eac"
+    }
+  },
+  "advantages": [
+    "Direct experience with B2B and consumer fulfillment shaped detailed picking and inventory rules.",
+    "Funding and technical expertise enabled a broader infrastructure investment."
+  ],
+  "replication_notes": [
+    "Operational reliability, staff onboarding and ERP integration are substantial parts of this product.",
+    "Validate implementation time and measurable customer savings instead of adopting claims of fastest ROI as facts.",
+    "Ten-year estimated lifetime is not an observed retention rate or a reliable LTV calculation."
+  ],
+  "evidence_gaps": [
+    "No absolute revenue, funding amounts, CAC, pricing, margin or measured churn.",
+    "Later 300% growth statement lacks a defined period and metric.",
+    "Industry penetration and superiority claims are not independently substantiated in the saved case."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

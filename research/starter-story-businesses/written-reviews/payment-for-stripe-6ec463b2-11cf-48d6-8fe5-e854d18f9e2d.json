@@ -1,0 +1,189 @@
+{
+  "id": "story-payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d",
+  "business_name": "Payment for Stripe",
+  "business_domain": "paymentforstripe.com",
+  "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d",
+  "content_sha256": "7f9fd77baaed898c2595ab3460bd6f5b89fe948fd1880c514d03b6bfab321ed3",
+  "source_published_at": "2024-12-20T00:00:00+00:00",
+  "source_word_count": 166,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:12:45.159513+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Tell us about what you’ve been up to! Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 763,
+      "support_sha256": "339ad70e3ad12bcfd06b2e84e8a5a1cd4bd834e01b87e25997bf23dc08236195"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d",
+    "content_sha256": "7f9fd77baaed898c2595ab3460bd6f5b89fe948fd1880c514d03b6bfab321ed3",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Tap to Pay on iPhone",
+        "role": "payment integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 486,
+            "char_end": 506,
+            "support_sha256": "2c5febc8d9180f6e47c5600e69beb7fd3363d178c80270fafc4cd202a7bd1939"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe S700",
+        "role": "payment terminal",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 621,
+            "char_end": 632,
+            "support_sha256": "beaddebf4d9ecba167ae77ffee446cdcb177002802dcb76e66a2c738698534da"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WisePOS E",
+        "role": "payment terminal",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to! Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 637,
+            "char_end": 646,
+            "support_sha256": "1941a5ffa946801642792965bbe5e6ba8cda5fa12bb923c6534f1d6d2388f3df"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "A short Payment for Stripe update reports increased platform revenue, more connected accounts and expanded mobile payment acceptance.",
+  "customer": "Individuals and small businesses, with some enterprise users.",
+  "problem": "Accept card payments through mobile devices and supported terminals.",
+  "business_model": "Payment app business; pricing and exact fee model absent. Connected accounts and transaction volume are not paid subscriber revenue.",
+  "pricing_at_source_date": "Not stated.",
+  "acquisition": [],
+  "reported_metrics": [
+    {
+      "metric": "Average monthly revenue",
+      "value": 125000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Past year to December 2024 source",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 34,
+        "char_end": 68,
+        "support_sha256": "e11cb029dee4fc31ed362237f6a9bf33f26f5a83d8bc721e345d4a7d0b8886e9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Cumulative processed volume",
+      "value": 717000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Since 2015",
+      "qualifier": "Merchant processing volume, not company revenue",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 92,
+        "char_end": 117,
+        "support_sha256": "f2c5219f7b72034d6ef0790752f11b6f7664faaa05e87f167103b597a1eb71af"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Cumulative transactions",
+      "value": 10000000,
+      "unit": "transactions",
+      "currency": null,
+      "period": "Since 2015",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 118,
+        "char_end": 141,
+        "support_sha256": "8505b9e0c5b4cc6e5e5a05f5e9d5bab9a9b1073400f59fb170c679c8c3f6a410"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Connected accounts",
+      "value": 580000,
+      "unit": "accounts",
+      "currency": null,
+      "period": "At source",
+      "qualifier": "Not established as active or paying accounts",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 164,
+        "char_end": 190,
+        "support_sha256": "5a107c12ffc3f79b114aa4681f4847b0b320eaa9fc0478ba5548c758a96c20d0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Overhauled iOS and Android apps, launched Tap to Pay on iPhone and installable Android support on Stripe S700 and WisePOS E. No language or hosting details.",
+    "section": "Tell us about what you’ve been up to! Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 763,
+      "support_sha256": "339ad70e3ad12bcfd06b2e84e8a5a1cd4bd834e01b87e25997bf23dc08236195"
+    }
+  },
+  "advantages": [
+    "Existing payment-platform integration and accumulated merchant reach."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: revenue reportedly rose without more overhead or headcount, but this thin update cannot establish net margin or acquisition scalability."
+  ],
+  "evidence_gaps": [
+    "No ads, CAC, churn, fee schedule, costs or retained-user count. Body says roughly doubled since 2019 while title says tripled; retain body measurements."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

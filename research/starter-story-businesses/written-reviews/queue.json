@@ -1,0 +1,387 @@
+{
+  "id": "story-queue",
+  "business_name": "Queue",
+  "business_domain": "usequeue.com",
+  "source_url": "https://www.starterstory.com/stories/queue",
+  "content_sha256": "1bf05985abee5a075c973b38647f1ebba80080f15ab7924de6cea28dc752a9d8",
+  "source_published_at": "2024-01-04T00:00:00+00:00",
+  "source_word_count": 3978,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:14:45.424616+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/queue#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1221,
+      "support_sha256": "ad934f6743d9777347aa1b84d28b04160dcde0a42c4cce37a0f18c174c355a97"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/queue",
+    "content_sha256": "1bf05985abee5a075c973b38647f1ebba80080f15ab7924de6cea28dc752a9d8",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "Backend",
+        "status": "used",
+        "context": "Backend",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 41,
+            "char_end": 54,
+            "support_sha256": "87771745c9412ed0b89633894d74694fbee50486e9c1c902d280d2b0088c6572"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "Frontend",
+        "status": "used",
+        "context": "Frontend",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 75,
+            "char_end": 80,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Node.js",
+        "role": "Website review subsystem",
+        "status": "used",
+        "context": "Website review subsystem",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 373,
+            "char_end": 380,
+            "support_sha256": "1fc0c785332e80fb931c7a11323f27abb47a0a7f8bbdf23ffca3cac46497b21c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Billing",
+        "status": "used",
+        "context": "Billing",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 496,
+            "char_end": 502,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Analytics",
+        "status": "used",
+        "context": "Analytics",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 574,
+            "char_end": 582,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Segment",
+        "role": "Analytics",
+        "status": "used",
+        "context": "Analytics",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 584,
+            "char_end": 591,
+            "support_sha256": "29ee089ccecadf9d4eaccb22512a3eece8cb15230412bda3b5d648c92abe154e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Posthog",
+        "role": "Analytics",
+        "status": "used",
+        "context": "Analytics",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 597,
+            "char_end": 604,
+            "support_sha256": "d2917a012ab32c26d966e905358eb5beccda12609308e7a133277d7e95eaf824"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "Email marketing and human support",
+        "status": "used",
+        "context": "Email marketing and human support",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/queue#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 610,
+            "char_end": 618,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pusher.com",
+        "role": "Initial real-time websocket service",
+        "status": "used",
+        "context": "Initial real-time websocket service",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/queue#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 713,
+            "char_end": 723,
+            "support_sha256": "81633336ba96391737487e8b16c335621e5b51ce685b9ae5209a23e99556289f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Konvajs",
+        "role": "Initial drawing overlay",
+        "status": "used",
+        "context": "Initial drawing overlay",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/queue#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 773,
+            "char_end": 780,
+            "support_sha256": "9226931d6e86c4b39bbafe37886e16d979c86ff5f7f586f5ff769decf4934cd2"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "White-label checkout, client portal, feedback and project-management software for productized service businesses, evolved from a video-review tool.",
+  "customer": "Agencies and independent service providers; larger agencies supplied most revenue",
+  "problem": "Managing purchase, requests, files and client feedback across disconnected software.",
+  "business_model": "Subscriptions priced by team and requirements, including larger enterprise-style contracts.",
+  "pricing_at_source_date": "Initial $9 monthly review tool; at interview some solo customers paid $600 yearly and larger teams over $10,000 yearly.",
+  "build": {
+    "summary": "Solo founder built a Rails video-commenting prototype in one to two weeks, initially for esports coaching. User demand shifted toward agencies and broader review formats; subscription checkout replaced less useful one-off invoicing.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/queue#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3122,
+      "support_sha256": "5a16ed496075a05e32e2bbd9f89a3def63df9250ffd3bf35dc6f566ca339e196"
+    }
+  },
+  "advantages": [
+    "Coding experience since childhood and prior startup exit funded personal runway.",
+    "Discord relationships, prior acquirer contacts and Y Combinator provided distribution and financing access."
+  ],
+  "replication_notes": [
+    "The narrow feedback tool found an adjacent market before expanding into a full service-business platform. The original prototype’s $50 release cost is not the cost of reproducing the later product.",
+    "Outbound sales to larger agencies supplied much revenue; attracting many small users alone would not reproduce the same economics.",
+    "Reported profitability was recent, with hiring expected to return the company to losses; ARR does not imply stable profit."
+  ],
+  "evidence_gaps": [
+    "Current ARR and earlier $15,000 MRR refer to different stages.",
+    "No detailed retention, gross margin, CAC, paid channel tests or cash runway.",
+    "Three thousand teams using the product are not explicitly all paid."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Discord communities",
+      "status": "used",
+      "tactic": "Shared the tool in relevant communities, contacted hundreds of prospects and answered workflow questions.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/queue#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 4535,
+        "support_sha256": "ef56ef82467ec142bac32c57f62e48e9ac5945a09982eb18f40ecb7cabe109f9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Direct sales and referrals",
+      "status": "used",
+      "tactic": "Larger agencies and word of mouth supplied most revenue.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/queue#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1976,
+        "support_sha256": "25a55fa3972b60928ec9eefb48ff778e7acce975a91546d1b994779d571ac86d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Later launch brought hundreds of accounts in 24–48 hours; initial launch was Discord.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/queue#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1976,
+        "support_sha256": "25a55fa3972b60928ec9eefb48ff778e7acce975a91546d1b994779d571ac86d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "not_used",
+      "tactic": "No ads at interview; possible future use after Series A.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/queue#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1703,
+        "support_sha256": "84852d40798ac7ce67ea05022a6616564424f921b332e25f702af4dba15db27b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ARR",
+      "value": 1600000,
+      "unit": "money",
+      "period": "Annualized recurring run rate at interview",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/queue#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 850,
+        "char_end": 860,
+        "support_sha256": "7fe5e2a3232a8c01aa0ab6b780e33161505c5f604e5a5a24c3a1582dee84bc8f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-01-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Earlier MRR",
+      "value": 15000,
+      "unit": "money",
+      "period": "Before second Y Combinator application",
+      "currency": "unspecified_dollar",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/queue#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 3028,
+        "char_end": 3043,
+        "support_sha256": "f0a069eeda8d437eda68f7b93898c2dd026c64d7497de03772ffc1c4e2573a35"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-01-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Annual growth",
+      "value": 30,
+      "unit": "percent",
+      "period": "Year over year at interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/queue#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 730,
+        "char_end": 737,
+        "support_sha256": "b007e2c9c56ca1bae06ddb65f0083e763af6ead5bf2b2c8d91dee934a6aa06c0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-01-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 5,
+      "unit": "people",
+      "period": "At interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/queue#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1212,
+        "char_end": 1221,
+        "support_sha256": "3e07f5842f8c0f7a2f647af7660f8e12387736f6be16f2160cc542b996be7a68"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-01-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Solo annual plan example",
+      "value": 600,
+      "unit": "money",
+      "period": "Annual contract example",
+      "currency": "unspecified_dollar",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/queue#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1625,
+        "char_end": 1634,
+        "support_sha256": "77d962fb02ed766069f8b835caa5e783b37b8ec5628d9c0787d1ed1a439cc848"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-01-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

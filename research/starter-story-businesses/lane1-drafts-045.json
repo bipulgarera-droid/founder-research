@@ -1,0 +1,609 @@
+[
+  {
+    "slug": "questgenai",
+    "business_type": "software_product",
+    "description": "Questgen converts input text into quizzes such as multiple-choice, true/false and fill-in-the-blank questions. It was developed gradually alongside the founder’s consulting and course work.",
+    "customer": "Teachers, schools, edtech companies and students preparing for tests.",
+    "problem": "Creating assessment questions takes time; the founder’s early industry conversations identified outsourced quiz creation as a recurring need.",
+    "business_model": "Bootstrapped AI software with recurring revenue, initially launched as pay-per-use credits before later evolution.",
+    "pricing_at_source_date": "No actual current subscription or credit prices supplied.",
+    "acquisition": [
+      {
+        "channel": "SEO and existing technical content",
+        "status": "used",
+        "tactic": "Linked older blog posts and code projects to the application, then improved landing-page SEO.",
+        "section_index": 3
+      },
+      {
+        "channel": "Build-in-public social and launches",
+        "status": "used",
+        "tactic": "Used LinkedIn/Twitter updates, later Product Hunt and podcast appearances; no viral initial launch.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid marketing",
+        "status": "not_used",
+        "tactic": "Explicitly avoided channels requiring upfront spending; search seasonality and algorithm changes caused growth plateaus.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 4000,
+        "unit": "money per month recurring",
+        "period": "August 2024 source date",
+        "section_index": 0,
+        "support": "makes $4k MRR",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Reported profit margin",
+        "value": 70,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "have a 70% profit margin",
+        "qualifier": "Later body figure; opening gives 70–80%; founder compensation/accounting unspecified"
+      },
+      {
+        "metric": "Current maintenance time",
+        "value": 5,
+        "unit": "hours per month",
+        "period": "At source date",
+        "section_index": 0,
+        "support": "less than 5 hrs now-a-days monthly",
+        "qualifier": "Less than five reported hours of support/minor fixes; not development history"
+      }
+    ],
+    "build": {
+      "summary": "Started with a simple Bubble interface calling an API, then added authentication, storage and Stripe credit purchases. Rebuilt with NextJS for advanced capabilities such as streaming. Current backend/auth uses Supabase, with Vercel deployment and OpenAI/Anthropic models.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Years of technical experiments, educational content and domain knowledge created reusable learning and organic links before the SaaS launch."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a simple interface hid years of accumulated experimentation and audience-building. A low current maintenance estimate is not the total effort to replicate.",
+      "Educational quality concerns remained unresolved and better future models were hoped for; reliable question accuracy should not be assumed from revenue."
+    ],
+    "evidence_gaps": [
+      "No CAC, churn, LTV, active subscribers or quantified model costs.",
+      "Course income is a separate product; future model improvements and sustained SEO traffic are uncertain."
+    ],
+    "tools": [
+      {
+        "name": "Bubble.io",
+        "role": "no-code application",
+        "status": "former",
+        "context": "Initial implementation replaced by coded rebuild.",
+        "section_index": 2,
+        "support": "Bubble.io"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Initially credit sales.",
+        "section_index": 2,
+        "support": "Stripe"
+      },
+      {
+        "name": "NextJS",
+        "role": "frontend/backend",
+        "status": "used",
+        "context": "Current implementation or operation.",
+        "section_index": 7,
+        "support": "NextJS"
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Current implementation or operation.",
+        "section_index": 7,
+        "support": "Vercel"
+      },
+      {
+        "name": "Supabase",
+        "role": "backend/auth",
+        "status": "used",
+        "context": "Current implementation or operation.",
+        "section_index": 7,
+        "support": "Supabase"
+      },
+      {
+        "name": "OpenAI",
+        "role": "AI inference",
+        "status": "used",
+        "context": "Current implementation or operation.",
+        "section_index": 7,
+        "support": "OpenAI"
+      },
+      {
+        "name": "Anthropic",
+        "role": "AI inference",
+        "status": "used",
+        "context": "Current implementation or operation.",
+        "section_index": 7,
+        "support": "Anthropic"
+      },
+      {
+        "name": "ChartMogul",
+        "role": "subscription analytics",
+        "status": "used",
+        "context": "Current implementation or operation.",
+        "section_index": 7,
+        "support": "ChartMogul"
+      },
+      {
+        "name": "Claude",
+        "role": "AI coding",
+        "status": "used",
+        "context": "Founder uses for development tasks.",
+        "section_index": 7,
+        "support": "Claude"
+      },
+      {
+        "name": "GPT models",
+        "role": "AI coding",
+        "status": "used",
+        "context": "Founder uses for development tasks.",
+        "section_index": 7,
+        "support": "GPT models"
+      }
+    ]
+  },
+  {
+    "slug": "ramp-global",
+    "business_type": "software_product",
+    "description": "RAMP GLOBAL builds automotive workshop and fleet-management software. RAMP WMS began with billing and repair processes; FUPO extends the portfolio to construction-equipment utilization and maintenance.",
+    "customer": "Repair workshops, fleet operators and construction companies managing heavy vehicles.",
+    "problem": "Paper-based and fragmented operations make expenses, repairs, utilization and maintenance difficult to manage consistently.",
+    "business_model": "Multiple SaaS products with license/subscriber, value-added-service and vehicle-count revenue models.",
+    "pricing_at_source_date": "Described as premium-priced but no actual plan or per-vehicle rates supplied.",
+    "acquisition": [
+      {
+        "channel": "Relationship-led field sales and onboarding",
+        "status": "used",
+        "tactic": "Visited workshops, trained staff and built trust across management levels to overcome resistance to new workflows.",
+        "section_index": 3
+      },
+      {
+        "channel": "Customer support and feedback",
+        "status": "used",
+        "tactic": "Continued site visits and added daily-expense tracking after observing how workshops operated.",
+        "section_index": 6
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No ad campaign, budget or outcome established.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial development expense",
+        "value": {
+          "min": 1500000,
+          "max": 2000000
+        },
+        "unit": "money",
+        "period": "Initial basic product",
+        "section_index": 2,
+        "support": "15-20 lakhs Indian Rupees",
+        "currency": "INR",
+        "qualifier": "Excludes founder efforts; funded by cofounders"
+      },
+      {
+        "metric": "Initial development time",
+        "value": 8,
+        "unit": "months",
+        "period": "Before first basic launch",
+        "section_index": 2,
+        "support": "approximately 8 months"
+      },
+      {
+        "metric": "Pre-pandemic dropout rate",
+        "value": 5,
+        "unit": "percent",
+        "period": "Historical period before COVID-19",
+        "section_index": 4,
+        "support": "dropout rates remained below 5%",
+        "qualifier": "Less than five percent; time interval and customer/revenue basis absent, not current monthly churn"
+      }
+    ],
+    "build": {
+      "summary": "Spent time observing repair shops before building an eight-month initial product. Created an internal SPACE framework with open-source technologies; most of the platform uses LAMP, with Python, NodeJS and mongo for analytics/reporting and Android/Flutter mobile apps.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder funding, iterative field access and complementary entrepreneurs supported a specialized vertical product."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: deployment requires process change and hands-on support, especially for less technical users. A dashboard alone does not reproduce that service effort.",
+      "Reported customer savings are benefits claimed for a client case, not RAMP revenue or verified company profitability. Product and vehicle scopes differ across the portfolio."
+    ],
+    "evidence_gaps": [
+      "No revenue, net profit, CAC, LTV, exact retention period or ad outcomes.",
+      "Current customer count and total funded cost are absent."
+    ],
+    "tools": [
+      {
+        "name": "SPACE",
+        "role": "internal framework",
+        "status": "used",
+        "context": "Own Service Provider And Consumer Enablement framework.",
+        "section_index": 2,
+        "support": "SPACE"
+      },
+      {
+        "name": "LAMP",
+        "role": "web stack",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "section_index": 7,
+        "support": "LAMP"
+      },
+      {
+        "name": "Python",
+        "role": "analytics/reporting",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "section_index": 7,
+        "support": "Python"
+      },
+      {
+        "name": "NodeJS",
+        "role": "analytics/reporting",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "section_index": 7,
+        "support": "NodeJS"
+      },
+      {
+        "name": "mongo",
+        "role": "data/analytics",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "section_index": 7,
+        "support": "mongo"
+      },
+      {
+        "name": "Android",
+        "role": "mobile development",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "section_index": 7,
+        "support": "Android"
+      },
+      {
+        "name": "Flutter",
+        "role": "mobile development",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "section_index": 7,
+        "support": "Flutter"
+      }
+    ]
+  },
+  {
+    "slug": "reflect-80abf444-ccfc-414a-99d1-4eb23d28d181",
+    "business_type": "software_product",
+    "description": "Reflect is a consumer note-taking application built around a polished writing and thinking workflow. The founder wanted a small product company and an application he would personally use every day.",
+    "customer": "Individuals seeking a richer note-taking workflow than a basic notes application.",
+    "problem": "Users want dependable writing, organization and synchronization; mobile editing and offline conflict resolution proved technically challenging.",
+    "business_model": "Monthly and strongly promoted annual subscriptions, financed through founder spending and a crowdfunding round. It had not yet reached the forecast profitability milestone.",
+    "pricing_at_source_date": "No exact rates; annual plans were the default and heavily discounted to improve cash collection and reduce cancellations.",
+    "acquisition": [
+      {
+        "channel": "Founder audience and feature launches",
+        "status": "used",
+        "tactic": "Existing Twitter following and email list generated launch customers; major feature announcements on Product Hunt/Twitter remained productive.",
+        "section_index": 4
+      },
+      {
+        "channel": "Newsletter sponsorships",
+        "status": "used",
+        "tactic": "A few placements worked, most did not, and successful lists saturated quickly. No quantified return or profitability disclosed.",
+        "section_index": 4
+      },
+      {
+        "channel": "Search and word of mouth",
+        "status": "used",
+        "tactic": "Most converting inbound leads came through Google, interpreted by founder as word of mouth.",
+        "section_index": 4
+      },
+      {
+        "channel": "Own content",
+        "status": "used",
+        "tactic": "Began interviews, podcasts and a staffed YouTube effort; these channels were still immature.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 30000,
+        "unit": "money per month recurring",
+        "period": "July 2023 interview",
+        "section_index": 5,
+        "support": "just over $30,000 MRR",
+        "currency": "unspecified_dollar",
+        "qualifier": "Greater than 30k; company still expected future profitability"
+      },
+      {
+        "metric": "Crowdfunding raised",
+        "value": 1000000,
+        "unit": "money",
+        "period": "Before source date",
+        "section_index": 0,
+        "support": "just over a million dollars",
+        "currency": "unspecified_dollar",
+        "qualifier": "More than one million financing, not revenue"
+      },
+      {
+        "metric": "Customers",
+        "value": 2500,
+        "unit": "customers",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "reached 2,500 customers",
+        "qualifier": "Founder count; no retention cohort details"
+      }
+    ],
+    "build": {
+      "summary": "Founder coded for about a year before hiring engineers. Firebase/Firestore and Vercel/Next.js supported the product. Incorrect editor selection caused a rewrite, and late planning for offline merging/sync required a costly migration. Hosting credits temporarily reduced cash infrastructure cost.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Experienced technical founder, prior entrepreneurial resources and an established audience supplied capabilities and launch reach."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: founder’s claims of immediate product-market fit are impressions from audience response, not a retention measurement.",
+      "The source calls burn “50k MRR”; this malformed cost label is not normalized into net burn or expense. Free hosting from credits is temporary, and projected profitability is not actual profit."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, churn percentage, prices or full expense accounting.",
+      "Month-one churn concentration is stated but unquantified; annual billing changes cash timing as well as cancellations."
+    ],
+    "tools": [
+      {
+        "name": "Firestore",
+        "role": "database",
+        "status": "used",
+        "context": "Managed database.",
+        "section_index": 2,
+        "support": "Firestore"
+      },
+      {
+        "name": "Mercury",
+        "role": "banking",
+        "status": "used",
+        "context": "Company operations.",
+        "section_index": 2,
+        "support": "Mercury"
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "GitHub"
+      },
+      {
+        "name": "Google Cloud",
+        "role": "cloud",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Google Cloud"
+      },
+      {
+        "name": "Firebase",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Firebase"
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Vercel"
+      },
+      {
+        "name": "TypeScript",
+        "role": "programming",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "TypeScript"
+      },
+      {
+        "name": "Next.js",
+        "role": "frontend/backend",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Next.js"
+      },
+      {
+        "name": "Visual Studio Code",
+        "role": "development",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Visual Studio Code"
+      },
+      {
+        "name": "Hite",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Hite"
+      },
+      {
+        "name": "WhatsApp",
+        "role": "communication",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "WhatsApp"
+      },
+      {
+        "name": "Texts",
+        "role": "messaging client",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Texts"
+      },
+      {
+        "name": "Discord",
+        "role": "customer community",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Discord"
+      },
+      {
+        "name": "Canny",
+        "role": "public roadmap",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Canny"
+      },
+      {
+        "name": "Bench.co",
+        "role": "accounting",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Bench.co"
+      },
+      {
+        "name": "ChartMogul",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "ChartMogul"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Stripe"
+      },
+      {
+        "name": "Atlas",
+        "role": "incorporation",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Atlas"
+      },
+      {
+        "name": "Google Apps",
+        "role": "email",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "section_index": 6,
+        "support": "Google Apps"
+      }
+    ]
+  },
+  {
+    "slug": "remote-team-business-chat-manage-hundreds-of-tasks-every-day",
+    "business_type": "software_product",
+    "description": "Remote.Team combines team chat, task management, surveys and a website consultant widget into a shared workspace for distributed organizations.",
+    "customer": "Remote IT teams, digital agencies and organizations needing consolidated collaboration tools.",
+    "problem": "Tasks and conversations become fragmented across multiple applications, obscuring responsibilities and status.",
+    "business_model": "Paid team collaboration software. The first payment came from an agency switching after a competitor’s price increase.",
+    "pricing_at_source_date": "A first $89 payment is reported, but it does not establish current plan pricing or billing period. Referral rewards are conditional on program terms.",
+    "acquisition": [
+      {
+        "channel": "SEO, social and outreach",
+        "status": "used",
+        "tactic": "Used problem-focused search content, communities, segmented emails and LinkedIn messages alongside contextual ads.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid acquisition",
+        "status": "used_unprofitable",
+        "tactic": "Founder admits acquisition cost exceeded customer revenue for a prolonged earlier period because CAC/LTV were not tracked; no channel-specific reconciliation.",
+        "section_index": 5
+      },
+      {
+        "channel": "Referral rewards",
+        "status": "used",
+        "tactic": "Offered a conditional reward per referred team and reported a material share of new clients from word of mouth.",
+        "section_index": 4
+      },
+      {
+        "channel": "Free workflow audits",
+        "status": "used",
+        "tactic": "Offered process audits and reported one in six teams remaining as users/customers; paid status and sample size unspecified.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 20000,
+        "unit": "money per month",
+        "period": "May 2025 interview",
+        "section_index": 0,
+        "support": "about $20k monthly",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate revenue; not explicitly MRR or profit"
+      },
+      {
+        "metric": "Referral incentive",
+        "value": 200,
+        "unit": "money per qualifying team",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "award $200 to a referrer",
+        "currency": "unspecified_dollar",
+        "qualifier": "Subject to unspecified qualifying terms, not overall CAC"
+      },
+      {
+        "metric": "Word-of-mouth share of new clients",
+        "value": 30,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "30% of new clients",
+        "qualifier": "Measurement window and attribution method absent"
+      }
+    ],
+    "build": {
+      "summary": "Tested an MVP with familiar teams and refined it during a closed beta. Founder reports four months for the first version, plus wasted time on overly polished design. Positioning shifted toward one-window workflow consolidation rather than an undifferentiated universal tool.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder’s product-management and remote-work experience supplied early testers and insight into team coordination."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: paid referrals, outreach labor and audits all have costs even when grouped with organic channels.",
+      "The admission of historically unfavorable acquisition economics matters more than unquantified claims that current positioning improved conversion. Engagement gamification does not establish paid retention."
+    ],
+    "evidence_gaps": [
+      "No profit, exact CAC, LTV, churn or current ad return.",
+      "Current team count, early customers and first payment use different definitions/timelines; security claims have no technical evidence."
+    ],
+    "tools": [],
+    "stack_note": "No implementation stack named; Slack/Trello are competitor references, not established usage."
+  }
+]

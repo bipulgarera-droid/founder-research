@@ -1,0 +1,258 @@
+{
+  "id": "story-focustask",
+  "business_name": "FocusTask",
+  "business_domain": "focustask.app",
+  "source_url": "https://www.starterstory.com/stories/focustask",
+  "content_sha256": "c51e27cc0863a941af4ebd491b27e4eae3e4c2822c09fe0a3aa5410e370b1df2",
+  "source_published_at": "2022-08-20T00:00:00+00:00",
+  "source_word_count": 1183,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:50:42.501358+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/focustask",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 553,
+      "support_sha256": "788e8ee5b721d08eff082cb24d1491a81d8d3de383cebe227976623b63c1d764"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/focustask",
+    "content_sha256": "c51e27cc0863a941af4ebd491b27e4eae3e4c2822c09fe0a3aa5410e370b1df2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Postmark",
+        "role": "transactional email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/focustask#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 41,
+            "support_sha256": "9793330731c38e255304cbff2ce682adc7a66c54f63e4ef30cc42f5bb10025a5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Customer.io",
+        "role": "email automation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/focustask#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 43,
+            "char_end": 75,
+            "support_sha256": "4259c7079af501eaece38fe3e1870db83ee195828f66e01fb54a2c244a2e4c10"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/focustask#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 100,
+            "char_end": 126,
+            "support_sha256": "a28d0e6459704a198d932983a3b49df4bafe090ca59b8c8ee1df0d2f0e6aa8e4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/focustask#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 133,
+            "char_end": 158,
+            "support_sha256": "929a62069a24e61e36f04e95e8af1caace632245d03e584a7d4acb63768815d1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React Native",
+        "role": "mobile framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/focustask#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 169,
+            "char_end": 198,
+            "support_sha256": "afcc40ace48f774a23291c9cb7592e2ff4e49fc5be79a1ef27769a7bf51bbb9d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/focustask#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 215,
+            "char_end": 233,
+            "support_sha256": "8b5070e7f971e872decca5d33ad57053cd38224936b6aa9fd2acf0af8faebdb4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Founder describes first customer payment appearing in Stripe.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/focustask#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 496,
+            "char_end": 509,
+            "support_sha256": "ef49a47fd412b900239cbd0ead11a7805a3832a78f3cc61a26cc0dab4adcd688"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "FocusTask is Vojtech’s early-stage task app, built as a side project while employed. This August 2022 interview describes roughly ten paying users and cross-promotion from earlier productivity apps rather than a proven scaled business.",
+  "customer": "People wanting a personal to-do system with priority columns and capabilities inspired by professional issue trackers.",
+  "problem": "Founder found existing personal task apps less suitable than the sophisticated tools he used at work.",
+  "business_model": "Paid recurring app access; the founder calls the first payment MRR. Exact subscription duration and price are absent.",
+  "pricing_at_source_date": "No price stated; first customer is described as enough monthly revenue for a coffee, which is not a monetary metric.",
+  "acquisition": [
+    {
+      "channel": "Personal onboarding",
+      "status": "used",
+      "tactic": "Emailed ten waitlist signups offering walkthrough calls; the first call became the first paying customer and further calls added customers.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/focustask#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 939,
+        "support_sha256": "e470eae0b47e6349715a3265baf931882c1e0fd84303593aeda0428bbe88a94a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Cross-promotion",
+      "status": "used",
+      "tactic": "An in-app ad in the founder’s older Tomato 2 app and automated email to FocusList signups directed existing users to FocusTask.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/focustask#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 543,
+        "support_sha256": "9c9f82bf2b64439a2177c6cc2fe92dd0ea9de6fb575f56f23156f4fcba32c15b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter building in public",
+      "status": "used",
+      "tactic": "Shared product screenshots and ongoing development progress.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/focustask#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 543,
+        "support_sha256": "9c9f82bf2b64439a2177c6cc2fe92dd0ea9de6fb575f56f23156f4fcba32c15b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "planned",
+      "tactic": "Launch planned after Android and desktop releases; older app upvotes are not FocusTask launch results.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/focustask#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 469,
+        "support_sha256": "af65ad0546e9d6b65af987b11fbcbed63a6aadf3d50586c5798acae8afb98cd9"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Paying customers",
+      "value": 10,
+      "unit": "customers",
+      "currency": null,
+      "period": "approximately at August 2022 interview before full launch",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/focustask#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 43,
+        "char_end": 68,
+        "support_sha256": "70ef301dbb3129682d0c516c2b95c8adb081a32afa2d5eb55011e65c8736a313"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced fintech engineer built for himself over roughly a year without initial customer interviews, while day-job income reduced pressure. Beta onboarding began spring 2022; repeated requests prompted a mobile app. Managed infrastructure allowed focus on features, though demand uncertainty remained explicit.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/focustask#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 533,
+      "support_sha256": "f4b2b291071a6400d4811c5523be8c805d913d0d6bf04fb778405f856c9f141d"
+    }
+  },
+  "advantages": [
+    "Engineering experience, employment income and pre-existing app audiences supplied low-cost distribution and room to experiment."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: personalized onboarding and cross-promotion can test a niche product cheaply when an audience already exists. One year of solo building and ten subscribers are not yet evidence that the product supports a full-time livelihood."
+  ],
+  "evidence_gaps": [
+    "No exact revenue, price, retention, costs or paid-ad results.",
+    "Prior app Product Hunt success belongs to another product. Android/desktop releases and official launch were still planned at the interview."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

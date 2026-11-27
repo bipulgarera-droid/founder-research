@@ -1,0 +1,212 @@
+{
+  "id": "story-ewebinar",
+  "business_name": "eWebinar",
+  "business_domain": "ewebinar.com",
+  "source_url": "https://www.starterstory.com/stories/ewebinar",
+  "content_sha256": "533ad2a171e93334a098dcb001f0f6143aeec8f5cc6a1cdaeac244bc2914e4c3",
+  "source_published_at": "2022-09-16T00:00:00+00:00",
+  "source_word_count": 2424,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:48:10.410981+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/ewebinar#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 954,
+      "support_sha256": "cf1fc48c180a099e7c3b4075a223aea7e9a67c6b5a9b60e16faaeb5d0661e734"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/ewebinar",
+    "content_sha256": "533ad2a171e93334a098dcb001f0f6143aeec8f5cc6a1cdaeac244bc2914e4c3",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "eWebinar",
+        "role": "Demos/training",
+        "context": "Uses its own product for automated sales and onboarding.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ewebinar#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 203,
+            "char_end": 272,
+            "support_sha256": "78381a7c4f9e4877c320ad74750d89464ee379451843b2cae800b5618a6fa490"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Monday",
+        "role": "Workflow",
+        "context": "Founder operational tool; exact setup unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ewebinar#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 418,
+            "char_end": 424,
+            "support_sha256": "6a00dfc1dc867e8454c2c8856e1512d9bf02a76710e3411c0972aec886c76c61"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Founder/team tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ewebinar#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 429,
+            "char_end": 434,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "eWebinar turns recorded videos into scheduled or on-demand interactive webinars with asynchronous chat.",
+  "customer": "Sales, marketing and customer-success teams, from solo operators to public companies.",
+  "problem": "Repeated live demos, onboarding and training consume staff time and constrain availability.",
+  "business_model": "Paid webinar-automation SaaS, delivered by founders and contractors rather than full-time employees.",
+  "pricing_at_source_date": "Paid plans exist but prices are not stated. Early trial users knew payment would begin after thirty to sixty days.",
+  "acquisition": [
+    {
+      "channel": "Founder network/direct sales",
+      "tactic": "Founder contacted potential users individually and watched initial onboarding to find usability problems.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ewebinar#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1372,
+        "support_sha256": "cda3e3262280b0362aedf5a357f706d57334d20bdf1b3b5c62a8182fb5ac60b0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Word of mouth/referrals",
+      "tactic": "Still the strongest acquisition channel; founder explicitly had not found a controllable scalable alternative.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ewebinar#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1703,
+        "support_sha256": "0b72d9b18aa0a4660624aeb9a94e38e5ebb0a3efe16609621e7af99afa2af855"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Marketing experiments/outreach",
+      "tactic": "Tried digital marketing and mass outreach; no specific paid platform or reliable performance supplied.",
+      "status": "unclear",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ewebinar#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1703,
+        "support_sha256": "0b72d9b18aa0a4660624aeb9a94e38e5ebb0a3efe16609621e7af99afa2af855"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product-led demos",
+      "tactic": "Own automated webinars deliver demonstrations, onboarding and training.",
+      "status": "used",
+      "section": "What platform/tools do you use for your business?",
+      "source_url": "https://www.starterstory.com/stories/ewebinar#what-platform-tools-do-you-use-for-your-business",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 436,
+        "support_sha256": "c46cec9ac394ce7db2100a221e40f27aec3f549e733078d6d8ec61c3a52f5471"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 50000,
+      "unit": "USD/month",
+      "currency": "USD",
+      "period": "September 2022",
+      "qualifier": "Approximate; founder explicitly says company is not yet profitable",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/ewebinar#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 922,
+        "char_end": 953,
+        "support_sha256": "4764a4e85dc40b713a8e8d954776a728c3dae128257f22c0859254c2e8913601"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Prelaunch development",
+      "value": 18,
+      "unit": "months",
+      "currency": null,
+      "period": "Before launch; product live two years at interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/ewebinar#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 728,
+        "char_end": 772,
+        "support_sha256": "22c91985daad8bd01b5c8a969b2a2e2b8cbb2af0b5c2bdf10fb899edf6bee6e4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-16T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder hired a development shop for a paid-ready version rather than a free beta. Focused on robust asynchronous/live-response chat within automated webinars. Contractor model supplied specialist work internationally; no core language or hosting stack is named.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/ewebinar#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2251,
+      "support_sha256": "23ff4f456eb74d339bc8dfa362cbb27b34d907966a5cc4b70358f57a917f5917"
+    }
+  },
+  "advantages": [
+    "Founder personally delivered repetitive webinars for years and had two prior startups.",
+    "Prior company sale and continued acquirer employment provided financial runway; technical cofounder complemented sales experience."
+  ],
+  "replication_notes": [
+    "Eighteen months of building and prior exit resources make this different from a fast low-budget prototype.",
+    "No full-time employees does not mean no labor costs; contractors and founders run the service.",
+    "Revenue and positive user sentiment did not yet produce profit or reliable acquisition scalability."
+  ],
+  "evidence_gaps": [
+    "No CAC, marketing spend, subscription prices, burn, contractor count, churn or retention cohorts.",
+    "Intercom, Zendesk and Zoom appear as comparisons, not confirmed implementation dependencies."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

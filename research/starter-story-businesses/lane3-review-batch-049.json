@@ -1,0 +1,572 @@
+[
+  {
+    "slug": "how-we-grew-our-saas-to-30k-mrr-in-one-year",
+    "business_type": "software_product",
+    "description": "RightMessage connects website behavior, surveys and email systems to personalize offers and calls to action.",
+    "customer": "Online businesses and marketers using websites and email funnels.",
+    "problem": "Marketers wanted personalization benefits but struggled with custom coding and knowing which changes to make.",
+    "business_model": "B2B SaaS spanning small accounts and larger custom customers; initially supported by founders’ other businesses, then outside investment.",
+    "pricing_at_source_date": "Customers ranged from $19/month to $5,000/month at interview, reflecting broad positioning rather than a published standard price list.",
+    "acquisition": [
+      {
+        "channel": "existing audience and presales",
+        "tactic": "Co-founder’s course audience and public marketing discussions supported presales before coding.",
+        "section_index": 1,
+        "status": "used"
+      },
+      {
+        "channel": "high-touch demos",
+        "tactic": "Required individual demos for several months to understand objections and explain value before enabling self-signup.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "educational content and email",
+        "tactic": "Converted manual sales learning into teaching-focused content and email.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "partnerships",
+        "tactic": "Guest podcasts and joint webinars reached audiences of complementary email and website products.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 30000,
+        "unit": "monthly_revenue",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "bringing in $30k/mo",
+        "period": "about one year after January 2018 launch",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Preorders",
+        "value": 10000,
+        "unit": "presales",
+        "currency": "unspecified_dollar",
+        "section_index": 1,
+        "support": "$10k of preorders in the bank",
+        "period": "before first app build",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Funding",
+        "value": 500000,
+        "unit": "funding",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "a little over $500k",
+        "period": "before interview",
+        "qualifier": "More than this amount via SAFE"
+      },
+      {
+        "metric": "Launch receipts",
+        "value": 40000,
+        "unit": "launch_revenue",
+        "currency": "unspecified_dollar",
+        "section_index": 3,
+        "support": "about $40k in that launch (mostly annuals)",
+        "period": "initial launch",
+        "qualifier": "Mostly annual prepayments, not MRR"
+      }
+    ],
+    "build": {
+      "summary": "Started with consulting and a course, then bespoke code before a full app. A crude working version followed preorders in six weeks, with another six months of customer iteration. Used Laravel Spark for common SaaS infrastructure and later hired with investment.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Both founders combined technical and marketing expertise; an established audience supplied early buyers.",
+      "Existing businesses financed initial work and a customer organized investor introductions."
+    ],
+    "replication_notes": [
+      "Presales validate interest, not successful ongoing use; the team still had to simplify concepts and onboarding.",
+      "Manual customer success was the first hire and remained important for retention.",
+      "Investment-funded hiring moved the company from profit to substantial monthly losses; it was only nearing breakeven again."
+    ],
+    "evidence_gaps": [
+      "No churn, CAC, ad returns or current profit margin.",
+      "Launch chronology contains a January 2017 reference despite the stated January 2018 public launch.",
+      "Client conversion anecdotes are not guaranteed results or RightMessage revenue growth."
+    ],
+    "tools": [
+      {
+        "name": "Laravel Spark",
+        "role": "SaaS framework",
+        "context": "Authentication, teams, billing and scaffolding.",
+        "section_index": 2,
+        "support": "Laravel Spark",
+        "status": "used"
+      },
+      {
+        "name": "PHP",
+        "role": "backend language",
+        "context": "Selected in order to use Spark.",
+        "section_index": 2,
+        "support": "PHP",
+        "status": "used"
+      },
+      {
+        "name": "Stripe Atlas",
+        "role": "company formation",
+        "context": "US reincorporation.",
+        "section_index": 2,
+        "support": "Stripe Atlas",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "documentation",
+        "context": "Internal documentation.",
+        "section_index": 7,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Help Scout",
+        "role": "support",
+        "context": "Customer support workflow being tested.",
+        "section_index": 7,
+        "support": "Help Scout",
+        "status": "used"
+      },
+      {
+        "name": "Drip",
+        "role": "email",
+        "context": "Marketing email workflow being tested.",
+        "section_index": 7,
+        "support": "Drip",
+        "status": "used"
+      },
+      {
+        "name": "Pipedrive",
+        "role": "CRM",
+        "context": "Shared person database being tested.",
+        "section_index": 7,
+        "support": "Pipedrive",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "integrations",
+        "context": "Connects the communication tools.",
+        "section_index": 7,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Amazon S3",
+        "role": "hosting",
+        "context": "Hosted bespoke early-customer code.",
+        "section_index": 9,
+        "support": "Amazon S3",
+        "status": "former"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "context": "Reporting for early custom-code version.",
+        "section_index": 9,
+        "support": "Mixpanel",
+        "status": "former"
+      }
+    ]
+  },
+  {
+    "slug": "i-built-launched-an-ipad-app-for-travelers-from-india",
+    "business_type": "software_product",
+    "description": "Routespunkt Notebook is an iPad travel scrapbook and planning application.",
+    "customer": "Individual travelers wanting to organize journeys and travel memories.",
+    "problem": "The founder sought a maps-related product usable before, during and after travel, including during lockdowns.",
+    "business_model": "Freemium mobile app with App Store subscriptions; commercial traction was still minimal at interview.",
+    "pricing_at_source_date": "No subscription prices or revenue disclosed; most users were on the free version.",
+    "acquisition": [
+      {
+        "channel": "Apple Search Ads",
+        "tactic": "Primary tested paid channel for the iPad app; no attributed subscribers, costs or return supplied.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "app directories and PR",
+        "tactic": "Hired listing and publicity services to broaden reach after limited early results.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "app store optimization",
+        "tactic": "Adjusted metadata, creatives, device compatibility and review prompts; actual ranking effects not established.",
+        "section_index": 3,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "User base",
+        "value": 60,
+        "unit": "users",
+        "currency": null,
+        "section_index": 0,
+        "support": "current user base is 60 users",
+        "period": "at September 2021 interview",
+        "qualifier": "Mostly free users; not paying customers"
+      }
+    ],
+    "build": {
+      "summary": "An experienced test-automation professional learned Swift after leaving employment. A roughly year-long earlier excursion app was affected by lockdowns; a navigation concept encountered SDK license restrictions. The resulting notebook MVP launched on April 14, 2021, followed by device compatibility improvements.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Long software-industry experience and willingness to learn mobile development.",
+      "Founder handled product design and code while outsourcing intermittent marketing work."
+    ],
+    "replication_notes": [
+      "This is an early-stage outcome, not evidence that buying ads guarantees app revenue.",
+      "Check SDK permissions and device requirements before building around mapping capabilities.",
+      "Measure useful feedback and paid conversion before expanding outsourced promotion; the case reports no reviews or user feedback yet."
+    ],
+    "evidence_gaps": [
+      "No revenue, profitability, CAC, retention or paid-user count.",
+      "iPhone expansion, social/email marketing and event-based community were future plans.",
+      "Founder claims about app-store ranking and legal requirements are not independently verified here."
+    ],
+    "tools": [
+      {
+        "name": "Swift",
+        "role": "programming language",
+        "context": "Native app development.",
+        "section_index": 1,
+        "support": "Swift",
+        "status": "used"
+      },
+      {
+        "name": "Tomtom Maps SDK",
+        "role": "mapping",
+        "context": "Maps, routing and search.",
+        "section_index": 7,
+        "support": "Tomtom Maps SDK",
+        "status": "used"
+      },
+      {
+        "name": "RevenueCat",
+        "role": "subscriptions",
+        "context": "App Store subscription management.",
+        "section_index": 7,
+        "support": "RevenueCat",
+        "status": "used"
+      },
+      {
+        "name": "Affinity Designer",
+        "role": "design",
+        "context": "Icons and store graphics.",
+        "section_index": 7,
+        "support": "Affinity Designer",
+        "status": "used"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "context": "Marketing site.",
+        "section_index": 7,
+        "support": "Webflow",
+        "status": "used"
+      },
+      {
+        "name": "Elastic Themes",
+        "role": "website templates",
+        "context": "Webflow templates.",
+        "section_index": 7,
+        "support": "Elastic Themes",
+        "status": "used"
+      },
+      {
+        "name": "iubenda",
+        "role": "policy documents",
+        "context": "Policy document generation.",
+        "section_index": 7,
+        "support": "iubenda",
+        "status": "used"
+      },
+      {
+        "name": "ListHour",
+        "role": "directory promotion",
+        "context": "App listings.",
+        "section_index": 7,
+        "support": "ListHour",
+        "status": "used"
+      },
+      {
+        "name": "PromoteHour",
+        "role": "PR",
+        "context": "Press outreach.",
+        "section_index": 7,
+        "support": "PromoteHour",
+        "status": "used"
+      },
+      {
+        "name": "App Radar",
+        "role": "ASO",
+        "context": "App store optimization.",
+        "section_index": 7,
+        "support": "App Radar",
+        "status": "used"
+      },
+      {
+        "name": "ProAppVideo",
+        "role": "marketing video",
+        "context": "Explainer video.",
+        "section_index": 7,
+        "support": "ProAppVideo",
+        "status": "used"
+      },
+      {
+        "name": "Biteable",
+        "role": "marketing video",
+        "context": "On-demand video creation.",
+        "section_index": 7,
+        "support": "Biteable",
+        "status": "used"
+      },
+      {
+        "name": "AgeFotoStock",
+        "role": "stock media",
+        "context": "Licensed photos.",
+        "section_index": 7,
+        "support": "AgeFotoStock",
+        "status": "used"
+      },
+      {
+        "name": "undraw",
+        "role": "illustrations",
+        "context": "Website illustrations.",
+        "section_index": 7,
+        "support": "undraw",
+        "status": "used"
+      },
+      {
+        "name": "StoreKit",
+        "role": "reviews",
+        "context": "In-app review prompts.",
+        "section_index": 3,
+        "support": "StoreKit",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "swift-app",
+    "business_type": "software_product",
+    "description": "Swift App handles bookings, payments, staff availability and reporting for sports facilities.",
+    "customer": "Primarily indoor baseball facility owners, with athletes and parents using online booking.",
+    "problem": "Owners spend hours manually managing cage rentals, lessons and classes over the phone.",
+    "business_model": "Bootstrapped vertical SaaS; expansion into other sports was planned.",
+    "pricing_at_source_date": "No subscription price disclosed. Referral scheme gives both referring facility and new customer one free month.",
+    "acquisition": [
+      {
+        "channel": "cold calls and email",
+        "tactic": "Called facility owners to validate demand and later built a repeatable outbound habit.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Google and Facebook ads",
+        "tactic": "Initial $200 test drove demos; continued keyword and ad experiments formed part of search acquisition.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "referrals and private groups",
+        "tactic": "Adjacent-business partnerships, a free-month referral offer and owner discussions in Facebook groups supplied leads.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "SEO content",
+        "tactic": "Published industry content, later described search across organic and paid as a leading source.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 10000,
+        "unit": "monthly_revenue",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "$10K/month",
+        "period": "at September 2022 interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Reported acquisition cost range",
+        "value": {
+          "min": 0,
+          "max": 200
+        },
+        "unit": "CAC",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "$0-$200 to acquire a customer",
+        "period": "at interview",
+        "qualifier": "Varies by channel; labor and full cost inclusion unknown"
+      },
+      {
+        "metric": "Estimated LTV",
+        "value": 4000,
+        "unit": "LTV_estimate",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "average LTVs is ~$4k",
+        "period": "at interview",
+        "qualifier": "Founder explicitly calls this a rough estimate; retention and margin assumptions absent"
+      },
+      {
+        "metric": "Initial ad spend",
+        "value": 200,
+        "unit": "advertising_spend",
+        "currency": "unspecified_dollar",
+        "section_index": 3,
+        "support": "spent $200 on Facebook & Google ads",
+        "period": "early demo acquisition",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Three experienced tech workers validated with a Figma prototype and calls, then built a demo over several months. Original prospect closed during the pandemic, so they found other facilities. Founders left jobs, moved home to reduce costs and joined a founder community.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Direct sports-facility experience and complementary professional product/engineering skills.",
+      "Close cofounder relationships and reduced personal living costs supported bootstrapping."
+    ],
+    "replication_notes": [
+      "Facility seasonality affects outreach and purchasing timing.",
+      "Low reported cash CAC may exclude founder sales labor; do not assume every paid channel acquires customers at that price.",
+      "Validate the operational scheduling problem with owners before building a broad sports platform."
+    ],
+    "evidence_gaps": [
+      "Profitability and healthy margins asserted without payroll or net-profit detail.",
+      "No churn, customer count, exact pricing or channel-specific paid return.",
+      "Estimated LTV does not prove long-term retention."
+    ],
+    "tools": [
+      {
+        "name": "Figma",
+        "role": "prototyping",
+        "context": "Initial clickable concept.",
+        "section_index": 2,
+        "support": "Figma",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "context": "Application deployment.",
+        "section_index": 7,
+        "support": "Vercel",
+        "status": "used"
+      },
+      {
+        "name": "NextJS",
+        "role": "framework",
+        "context": "Application framework.",
+        "section_index": 7,
+        "support": "NextJS",
+        "status": "used"
+      },
+      {
+        "name": "React",
+        "role": "UI framework",
+        "context": "Application UI.",
+        "section_index": 7,
+        "support": "React",
+        "status": "used"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "context": "Marketing website.",
+        "section_index": 7,
+        "support": "Webflow",
+        "status": "used"
+      },
+      {
+        "name": "Github",
+        "role": "development",
+        "context": "Development workflow.",
+        "section_index": 7,
+        "support": "Github",
+        "status": "used"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "context": "Search research.",
+        "section_index": 7,
+        "support": "Ahrefs",
+        "status": "used"
+      },
+      {
+        "name": "Close.io",
+        "role": "CRM",
+        "context": "Sales tracking.",
+        "section_index": 7,
+        "support": "Close.io",
+        "status": "used"
+      },
+      {
+        "name": "GSuite",
+        "role": "productivity",
+        "context": "Email, meetings and documents.",
+        "section_index": 7,
+        "support": "GSuite",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Internal messaging.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "communication",
+        "context": "Internal video communication.",
+        "section_index": 7,
+        "support": "Loom",
+        "status": "used"
+      },
+      {
+        "name": "Tawk.to",
+        "role": "customer chat",
+        "context": "Customer chatbots.",
+        "section_index": 7,
+        "support": "Tawk.to",
+        "status": "used"
+      },
+      {
+        "name": "Sendgrid",
+        "role": "email",
+        "context": "Mass email communication.",
+        "section_index": 7,
+        "support": "Sendgrid",
+        "status": "used"
+      }
+    ]
+  }
+]

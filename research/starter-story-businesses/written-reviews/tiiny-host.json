@@ -1,0 +1,211 @@
+{
+  "id": "story-tiiny-host",
+  "business_name": "Tiiny.host",
+  "business_domain": "tiiny.host",
+  "source_url": "https://www.starterstory.com/stories/tiiny-host",
+  "content_sha256": "464630f2f6079ae6475c35c101068fe2b28922fca5b340d78fad3c6002e66c64",
+  "source_published_at": "2024-01-05T00:00:00+00:00",
+  "source_word_count": 2452,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:46:56.215725+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/tiiny-host",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 144,
+      "support_sha256": "179e96c7ff32c04946876e659e74721516c0e248ff46f5ea6e9ac6a0d0d962d0"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/tiiny-host",
+    "content_sha256": "464630f2f6079ae6475c35c101068fe2b28922fca5b340d78fad3c6002e66c64",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AWS",
+        "role": "Hosts entire infrastructure.",
+        "status": "used",
+        "context": "Hosts entire infrastructure.",
+        "evidence": {
+          "section": "What have been your biggest challenges in the last year?",
+          "source_url": "https://www.starterstory.com/stories/tiiny-host#what-have-been-your-biggest-challenges-in-the-last-year",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1313,
+            "char_end": 1316,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "YouTube",
+        "role": "Tutorial distribution.",
+        "status": "used",
+        "context": "Tutorial distribution.",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/tiiny-host#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1460,
+            "char_end": 1467,
+            "support_sha256": "fb7accfff8c6f8ea9b03c91ee5576d0d08080e9ba35918d801aaeb6020dbc88c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "JavaScript hiring notice does not establish a complete product stack; AWS hosting explicitly confirmed."
+  },
+  "description": "Drag-and-drop hosting for PDFs, HTML and ZIP files, aimed at nontechnical sharing workflows.",
+  "customer": "Restaurants sharing menus, real-estate teams sharing materials, students and other nontechnical users.",
+  "problem": "Turning a file into a shareable webpage is unnecessarily technical.",
+  "business_model": "Freemium hosting subscriptions.",
+  "pricing_at_source_date": "Free tier; new Lite tier below the previous $18/month entry plan; Lite price not disclosed.",
+  "build": {
+    "summary": "2019 side project evolved based on observed uploads: added direct PDF hosting after users converted PDFs to HTML; changed seven-day trial to ongoing branded free tier.",
+    "section": "Tell us about what you’ve been up to. Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/tiiny-host#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3615,
+      "support_sha256": "8f646b47a208cd70c7d843967a6720249223cc109ed12f8e5d99238c0b566d55"
+    }
+  },
+  "advantages": [
+    "Founder product knowledge and customer workflow data; established SEO capability."
+  ],
+  "replication_notes": [
+    "A small workflow improvement plus purchase-intent search content can matter more than broad features.",
+    "Public hosting brings moderation, blocklist and infrastructure suspension risks even if implementation seems simple."
+  ],
+  "evidence_gaps": [
+    "No CAC, churn or costs disclosed; revenue growth attribution is founder interpretation.",
+    "Traffic, search impressions and paying subscribers are distinct.",
+    "Goals of $100k MRR or $1m ARR are not achieved figures."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Two weekly bottom-of-funnel articles plus keyword research and relevant backlinks.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/tiiny-host#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3615,
+        "support_sha256": "8f646b47a208cd70c7d843967a6720249223cc109ed12f8e5d99238c0b566d55"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "YouTube tutorials",
+      "status": "used",
+      "tactic": "Search-targeted evergreen videos, with some taking a year to gain traction.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/tiiny-host#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3615,
+        "support_sha256": "8f646b47a208cd70c7d843967a6720249223cc109ed12f8e5d99238c0b566d55"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Freemium branding",
+      "status": "used",
+      "tactic": "Uploaded-with banners on shared free sites generated referral clicks.",
+      "section": "What have been your biggest challenges in the last year?",
+      "source_url": "https://www.starterstory.com/stories/tiiny-host#what-have-been-your-biggest-challenges-in-the-last-year",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2506,
+        "support_sha256": "291de2d7001d4522aaaba299c82f2e2f1f1239a8fe184b6cd746e26e394cd4ea"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Pricing offers",
+      "status": "used",
+      "tactic": "Lower Lite tier reportedly doubled conversion and some users quickly upgraded.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/tiiny-host#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3615,
+        "support_sha256": "8f646b47a208cd70c7d843967a6720249223cc109ed12f8e5d99238c0b566d55"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 15000,
+      "unit": "money",
+      "period": "at January 2024 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Just above stated threshold",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/tiiny-host#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 880,
+        "char_end": 898,
+        "support_sha256": "07489b7016888f21f9354d2ededa5f1383e85d442e52ec0e9043cdc165fead75"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly visitors",
+      "value": 100000,
+      "unit": "visitors",
+      "period": "per month at source date",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/tiiny-host#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 841,
+        "char_end": 870,
+        "support_sha256": "1c35bc9f6c63cc08ed4b9e9789c722ea297a8b67721dbc00c0a032f4f7eee213"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-01-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue share from PDF hosting",
+      "value": 40,
+      "unit": "percent",
+      "period": "at source period",
+      "qualifier": "Approximate founder attribution",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/tiiny-host#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2594,
+        "char_end": 2620,
+        "support_sha256": "ffc2bbe78ef1c4d1aeb485156f24847c37b9f949c6898ec69576fcd4e8ede82d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,337 @@
+{
+  "id": "story-i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads",
+  "business_name": "Tinq.ai",
+  "business_domain": "tinq.ai",
+  "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads",
+  "content_sha256": "83b0801f2ed1ac18340c1a4c42af86caf5950ae5475b1836f829378d2737ea26",
+  "source_published_at": "2022-04-04T00:00:00+00:00",
+  "source_word_count": 2010,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:38.810718+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 681,
+      "support_sha256": "5386364beee9390c936d8a11ca007e9dab19861e56b7dd42210ab93d7f72d93e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads",
+    "content_sha256": "83b0801f2ed1ac18340c1a4c42af86caf5950ae5475b1836f829378d2737ea26",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Flask",
+        "role": "API prototype framework.",
+        "status": "used",
+        "context": "API prototype framework.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1710,
+            "char_end": 1715,
+            "support_sha256": "c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Laravel",
+        "role": "API prototype framework.",
+        "status": "used",
+        "context": "API prototype framework.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1739,
+            "char_end": 1746,
+            "support_sha256": "ab5d684a5cac66c6a7c902dda743fb642827b01b8bd4d9514d46834e4c425ff2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon SageMaker",
+        "role": "Model fine-tuning/deployment.",
+        "status": "used",
+        "context": "Model fine-tuning/deployment.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1717,
+            "char_end": 1733,
+            "support_sha256": "0e2d7d9d7df3b2bf69b417d345a9edbf2a5f3fa9b072108e5d9ed9894b27acc8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Crisp",
+        "role": "Website live chat.",
+        "status": "used",
+        "context": "Website live chat.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 120,
+            "char_end": 125,
+            "support_sha256": "36cda857e1b12f136b222a8996272daa9b66515888843958a272bc3bbfa97c56"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "Cancellation survey database.",
+        "status": "used",
+        "context": "Cancellation survey database.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 146,
+            "char_end": 154,
+            "support_sha256": "61a463ae2530e7960c35f1ac06b8bf310d3b587de79ef9da386289ed3782089d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "Hosting.",
+        "status": "used",
+        "context": "Hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 329,
+            "char_end": 341,
+            "support_sha256": "8db02fc979fdbbb60a4345d9937c7af92fb2c7e11a495f6b36d357edcb9ea2e3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Website analytics.",
+        "status": "used",
+        "context": "Website analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 372,
+            "char_end": 388,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hotjar",
+        "role": "User behavior analysis.",
+        "status": "used",
+        "context": "User behavior analysis.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 410,
+            "char_end": 416,
+            "support_sha256": "8196f35b2478f6df5afbf8a45d2c901f4c9e2d7003897a27ba578444ecd25abe"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "NLP APIs and a simple dashboard for rewriting, summarization, classification and entity extraction.",
+  "customer": "Businesses automating customer service and IT text processing.",
+  "problem": "Custom NLP development and competing APIs were expensive or hard to integrate.",
+  "business_model": "Paid API plans with usage tracking.",
+  "pricing_at_source_date": "No plan prices disclosed.",
+  "build": {
+    "summary": "Fine-tuned open-source Google models using cloud credits; prototype used Flask, Amazon SageMaker and Laravel, then evolved with existing-client feedback.",
+    "section": "What's your backstory and how did you come up with the idea?",
+    "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1972,
+      "support_sha256": "aeb0f7c1e1c225a97dcebee30a665bdf7001ca6af510f9c97dc3b5f9db3e1051"
+    }
+  },
+  "advantages": [
+    "Established software-services clients, API skills, cloud credits and about 5,700 Twitter followers."
+  ],
+  "replication_notes": [
+    "Start with a narrow workflow clients will integrate, then use a free utility to attract related intent.",
+    "Budget compute after promotional credits expire; founder did not call the business profitable."
+  ],
+  "evidence_gaps": [
+    "$3.5k revenue opening and $3,400 MRR later have different scope/rounding; do not add them.",
+    "No evidence paid ads work: zero ad spend reported.",
+    "Training cost after credits and retention cohorts undisclosed."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Existing clients and referrals",
+      "status": "used",
+      "tactic": "Services clients validated API, shared it with their communities.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1972,
+        "support_sha256": "aeb0f7c1e1c225a97dcebee30a665bdf7001ca6af510f9c97dc3b5f9db3e1051"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter founder audience",
+      "status": "used",
+      "tactic": "Updates to an existing audience around 5,700 followers.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1026,
+        "support_sha256": "499e4d7053cfd8f040d9a7b84b3ea945914588f3e7ee86a8888309d2de9f831b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Optimized for paraphrasing API search intent after signup plateau.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1026,
+        "support_sha256": "499e4d7053cfd8f040d9a7b84b3ea945914588f3e7ee86a8888309d2de9f831b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free tool",
+      "status": "used",
+      "tactic": "Rewrite.app paraphraser became a source of visitors to the paid API.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1026,
+        "support_sha256": "499e4d7053cfd8f040d9a7b84b3ea945914588f3e7ee86a8888309d2de9f831b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Live chat and customer support",
+      "status": "used",
+      "tactic": "Founder outreach to site visitors and feature feedback; later dedicated support rep.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1586,
+        "support_sha256": "1278e8f458c718ed8a29537e03e4105e956fea46b5357e803a71eb86f9c352bc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "not_used",
+      "tactic": "Reports no advertising expenditure.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1586,
+        "support_sha256": "1278e8f458c718ed8a29537e03e4105e956fea46b5357e803a71eb86f9c352bc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliates and community",
+      "status": "planned",
+      "tactic": "Proposed next growth channels.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1178,
+        "support_sha256": "17e651eb255c6e925a08d64be73ec4785d5a70c3ff7efe0fdded6c95901bd5b7"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 3400,
+      "unit": "money",
+      "period": "monthly at January 2022 source period",
+      "currency": "unspecified_dollar",
+      "qualifier": "Excludes initial customers who validated the idea; not profitable",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 344,
+        "char_end": 354,
+        "support_sha256": "a7176ec70fef3081189753acebec71b56e528768a4b06542af1ac449f6a44aba"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying customers",
+      "value": 34,
+      "unit": "customers",
+      "period": "January 27, 2022",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-grew-my-paraphrasing-api-to-3-5-k-with-0-dollars-spent-in-ads#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 638,
+        "char_end": 657,
+        "support_sha256": "bf2ec309a01385b9436c8852d5320261e33136e1278319d4fa61bd99775530bb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-04-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

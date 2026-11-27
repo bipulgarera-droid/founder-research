@@ -1,0 +1,229 @@
+{
+  "id": "story-launch-cart",
+  "business_name": "Launch Cart, Inc.",
+  "business_domain": "launchcart.com",
+  "source_url": "https://www.starterstory.com/stories/launch-cart",
+  "content_sha256": "052d3c8cee94cf82a7b46ed104cee5c3c1421d8b274744a6111570c11ad32764",
+  "source_published_at": "2022-06-18T00:00:00+00:00",
+  "source_word_count": 1944,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:00:38.367978+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/launch-cart#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 776,
+      "support_sha256": "36365ae9fb27d39e3bc9663a9f9e184040494e518f03e426524babe4bc555b26"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/launch-cart",
+    "content_sha256": "052d3c8cee94cf82a7b46ed104cee5c3c1421d8b274744a6111570c11ad32764",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Jira",
+        "role": "Development/projects",
+        "context": "Task and software work.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/launch-cart#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 48,
+            "char_end": 52,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "Documentation",
+        "context": "Project/development organization.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/launch-cart#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 57,
+            "char_end": 67,
+            "support_sha256": "44582e0db5b0835aeb455646b18712a06999a8d89d8141f78b3ae3b3772f3c27"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Internal and client collaboration.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/launch-cart#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 198,
+            "char_end": 203,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MEETn",
+        "role": "Meetings",
+        "context": "Conferences and onboarding.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/launch-cart#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 569,
+            "char_end": 574,
+            "support_sha256": "d8fdf1b28f88417ad065ea6e73b9aa7b5a411842e6d92aee3de94e072e156f66"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Launch Cart offers ecommerce storefront software with built-in features and a product-sourcing marketplace.",
+  "customer": "Entrepreneurs, small businesses and brands, initially focused on print-on-demand sellers.",
+  "problem": "Merchants face multiple add-on costs and want products to sell without upfront inventory.",
+  "business_model": "Free entry ecommerce platform plus supplier/affiliate marketplace and store-builder certification. Platform monetization details are incomplete.",
+  "pricing_at_source_date": "Launch described as free; current paid plans, transaction fees and certification price absent.",
+  "acquisition": [
+    {
+      "channel": "Integration partners",
+      "tactic": "Early users came from print-on-demand partnerships and integrations.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/launch-cart#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1731,
+        "support_sha256": "9ecd398d6f7c3cfc88e1fe0ee40618d27e9e8d7cd1fc3ae0617d5f2565a93f93"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Webinars/creators",
+      "tactic": "Friends, bloggers and podcasters promoted webinars teaching ecommerce store creation.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/launch-cart#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1731,
+        "support_sha256": "9ecd398d6f7c3cfc88e1fe0ee40618d27e9e8d7cd1fc3ae0617d5f2565a93f93"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid social",
+      "tactic": "Explicitly used Facebook and Instagram ads to drive launch webinars.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/launch-cart#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1731,
+        "support_sha256": "9ecd398d6f7c3cfc88e1fe0ee40618d27e9e8d7cd1fc3ae0617d5f2565a93f93"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Certification ecosystem",
+      "tactic": "Trained people to build stores for other businesses, potentially expanding distribution.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/launch-cart#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1731,
+        "support_sha256": "9ecd398d6f7c3cfc88e1fe0ee40618d27e9e8d7cd1fc3ae0617d5f2565a93f93"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Registered prospective store builders",
+      "value": 35000,
+      "unit": "registrations",
+      "currency": null,
+      "period": "June 2022",
+      "qualifier": "Lower bound; not active stores, paying customers or successful merchants",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/launch-cart#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 387,
+        "char_end": 433,
+        "support_sha256": "f66e96cf9179bc203450dde552a4fff1ccdd214b64981a4874e8b0dadc05c7d5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-06-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Development time",
+      "value": 3,
+      "unit": "years",
+      "currency": null,
+      "period": "Prelaunch build",
+      "qualifier": "Initial estimate was one year; hypothetical faster build with more capital is not achieved",
+      "section": "Take us through the process of designing your MVP",
+      "source_url": "https://www.starterstory.com/stories/launch-cart#take-us-through-the-process-of-designing-your-mvp",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1276,
+        "char_end": 1329,
+        "support_sha256": "1085fed5be86289236cb6f5de2bab114e6d50a83b46ab62e4580d3fdccfcdff7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-06-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced ecommerce operators researched workflows and built platform features directly rather than through add-ons. Product variants, shipping and currency complexity expanded a planned one-year project into three years. Financing described as bootstrapped, without a full cost amount.",
+    "section": "Take us through the process of designing your MVP",
+    "source_url": "https://www.starterstory.com/stories/launch-cart#take-us-through-the-process-of-designing-your-mvp",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1574,
+      "support_sha256": "ab628e541519c743b9b44397b641c9fb9a41b68f7019bf85de1301f78e040d06"
+    }
+  },
+  "advantages": [
+    "Founder software/ecommerce background and relationships from operating celebrity stores.",
+    "Print-on-demand partners and existing contacts provided initial distribution."
+  ],
+  "replication_notes": [
+    "Earlier merchant sales and Shopify expenses belong to prior managed stores, not Launch Cart revenue.",
+    "The introduction’s claim of no marketing conflicts with explicit launch advertising and promotion later in the article.",
+    "No-inventory merchant entry does not imply low cost to build or operate an ecommerce platform."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, paid customers, retention, CAC, commission or development budget.",
+    "Claims of higher conversions and average order value lack measured support."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

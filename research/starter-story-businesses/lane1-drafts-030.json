@@ -1,0 +1,312 @@
+[
+  {
+    "slug": "from-several-failed-startups-to-building-a-960k-year-enterprise-bi-business",
+    "business_type": "software_product",
+    "description": "Helical Insight is an open-source enterprise business-intelligence platform for connecting data, building reports and visualizations, and exporting results. It sits alongside a consulting business in data warehousing, BI and integration.",
+    "customer": "Organizations across sectors needing extensible analytics, often with custom data sources, charts or reporting requirements.",
+    "problem": "Existing BI products imposed cost and flexibility limitations that the founders encountered while implementing systems for service clients.",
+    "business_model": "Free and paid product versions plus consulting, customization, training and implementation work. The interview does not separate software from service revenue.",
+    "pricing_at_source_date": "No actual license price or billing terms disclosed; the claimed discount against competitors lacks a like-for-like comparison.",
+    "acquisition": [
+      {
+        "channel": "Existing service clients",
+        "status": "used",
+        "tactic": "Demonstrated the new platform to BI consulting customers with known pain points.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO and technical content",
+        "status": "used",
+        "tactic": "Engineers wrote practical posts while dedicated staff worked on links and search structure to generate inbound leads.",
+        "section_index": 3
+      },
+      {
+        "channel": "Proofs of concept and high-touch support",
+        "status": "used",
+        "tactic": "Built customer-specific proofs, supplied training and sometimes added features without extra charge to support conversion and continued use.",
+        "section_index": 4
+      },
+      {
+        "channel": "Release publicity",
+        "status": "used",
+        "tactic": "Promoted releases to prospects and existing customers with campaigns and demos.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly business revenue",
+        "value": 80000,
+        "unit": "money per month",
+        "period": "At February 2022 source date",
+        "section_index": 0,
+        "support": "making $80,000/month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Software/services split absent; not established as pure product MRR"
+      },
+      {
+        "metric": "Product customers",
+        "value": 51,
+        "unit": "customers",
+        "period": "At source date",
+        "section_index": 1,
+        "support": "51 clients are using Helical Insight on their production environment",
+        "qualifier": "Opening says 51+; paid-version status of all users not supplied"
+      },
+      {
+        "metric": "Reported profit margin",
+        "value": 35,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "profit margins of between 35%",
+        "qualifier": "Awkward source wording; around 35% implied, with cost basis and software/services scope unclear"
+      }
+    ],
+    "build": {
+      "summary": "BI specialists began with limited database connectivity, reporting and exports, then iterated with customer feedback. Releases require compatibility with older deployments and integration testing. Cloud infrastructure is named, but a Java hiring reference alone does not establish the full product implementation.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Deep domain expertise, existing consulting relationships, a service revenue base and an early angel investment supported product development."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: inexpensive licensing can shift costs into implementation, support and custom work; evaluate the whole delivery model.",
+      "Open-source distribution and technical content helped reach buyers, but enterprise support, backward compatibility and data integration require substantial ongoing engineering."
+    ],
+    "evidence_gaps": [
+      "No license fees, CAC, LTV, churn, paid-ad test or product-only margin.",
+      "Future NLP, machine-learning and workflow capabilities are roadmap items, not confirmed deployed features."
+    ],
+    "tools": [
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud instances.",
+        "section_index": 7,
+        "support": "AWS and E2E"
+      },
+      {
+        "name": "E2E",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud instance provider named as E2E.",
+        "section_index": 7,
+        "support": "AWS and E2E"
+      },
+      {
+        "name": "Vtiger",
+        "role": "CRM",
+        "status": "used",
+        "context": "CRM.",
+        "section_index": 7,
+        "support": "Vtiger for CRM"
+      },
+      {
+        "name": "ERPNext",
+        "role": "operations",
+        "status": "used",
+        "context": "Named without detailed role.",
+        "section_index": 7,
+        "support": "ERPNext"
+      },
+      {
+        "name": "Zoho",
+        "role": "operations",
+        "status": "used",
+        "context": "Accounting, payroll and email.",
+        "section_index": 7,
+        "support": "Zoho for accounting, payroll and email"
+      },
+      {
+        "name": "Java",
+        "role": "development skill",
+        "status": "mentioned",
+        "context": "Developer job opening, not explicit production stack documentation.",
+        "section_index": 10,
+        "support": "Java developer"
+      }
+    ]
+  },
+  {
+    "slug": "heydeacon-com",
+    "business_type": "software_product",
+    "description": "HeyDeacon provides an AI support agent for small software teams. It answers from a company’s documentation, cites the relevant page, and hands unanswered questions to a person while collecting reusable answers.",
+    "customer": "Founders and small SaaS teams still handling customer support themselves.",
+    "problem": "Repeated questions consume founder time, while an automated agent needs a clear handoff when documentation cannot support an answer.",
+    "business_model": "Paid support software originating as an internal tool for two cofounders’ other products. Exact subscription and usage terms are absent.",
+    "pricing_at_source_date": "No plan prices, message limits or model costs supplied.",
+    "acquisition": [
+      {
+        "channel": "Founder-community outreach",
+        "status": "used",
+        "tactic": "Talked directly with founders on Reddit, Hacker News, Indie Hackers, LinkedIn and X.",
+        "section_index": 4
+      },
+      {
+        "channel": "SEO and directories",
+        "status": "used",
+        "tactic": "Comparison pages, platform-specific pages and practical guides brought discovery; the first paying customer reportedly arrived through organic search.",
+        "section_index": 3
+      },
+      {
+        "channel": "Product demonstrations",
+        "status": "used",
+        "tactic": "Videos and images demonstrate grounded answers and human handoff.",
+        "section_index": 4
+      },
+      {
+        "channel": "Product Hunt",
+        "status": "planned",
+        "tactic": "Public launch was still under consideration, not completed.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 500,
+        "unit": "money per month",
+        "period": "At September 2026 source date",
+        "section_index": 0,
+        "support": "brings in around $500 a month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; recurring commitment structure not explicitly stated"
+      }
+    ],
+    "build": {
+      "summary": "The founders wrapped language models with documentation retrieval, source links, unknown-answer handling and escalation. Existing products provided initial users and testing. No named model, hosting provider or database is supplied. A third-person build section claims a six-month refinement period, conflicting with the first-person June start and September publication.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Experienced engineers and internal support demand supplied a concrete workflow and immediate testing environment."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: reliable retrieval, honest uncertainty and escalation matter more than simply adding a chatbot interface.",
+      "Internal utility and one organic customer are promising but do not establish external retention, resolution accuracy or profitable acquisition."
+    ],
+    "evidence_gaps": [
+      "No paid-customer count, prices, margin, CAC, LTV, churn or measured answer quality.",
+      "Build chronology is inconsistent; Lovable, Bolt and v0 are SEO audience targets, not confirmed implementation tools."
+    ],
+    "tools": [],
+    "stack_note": "Language models and retrieval are described generically. No named production stack is established."
+  },
+  {
+    "slug": "hiperion-marketing",
+    "business_type": "services",
+    "description_section": 1,
+    "description": "Hiperion Marketing provided SEO services to B2B SaaS companies through technical optimization, content and backlinks. The archive now records a 2023 shutdown; the interview’s growth claims describe its earlier agency operation.",
+    "customer": "B2B software companies needing an organic-search presence or someone to own and improve an existing one.",
+    "problem": "Clients have websites but lack consistent customer discovery and execution across SEO tasks.",
+    "business_model": "SEO agency services with recurring client revenue, distinct from the separate software-development venture the founder stopped prioritizing.",
+    "pricing_at_source_date": "Current SEO fees are undisclosed. Historical web-design pricing was a $1 setup and $99 monthly management fee, not current SEO pricing; dollar currency unspecified.",
+    "acquisition": [
+      {
+        "channel": "Cold calls, LinkedIn and email",
+        "status": "used",
+        "tactic": "Reached SaaS companies to explore fit and discuss their growth needs.",
+        "section_index": 5
+      },
+      {
+        "channel": "Client relationships and results",
+        "status": "used",
+        "tactic": "Defined desired outcomes and assigned specialists to fulfillment; claimed client results are not quantified in the article.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid acquisition campaign or outcome is established.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Historical monthly recurring revenue milestone being approached",
+        "value": 30000,
+        "unit": "money per month",
+        "period": "December 2022 interview, before 2023 shutdown",
+        "section_index": 1,
+        "support": "closing the gap quickly on the $30,000 MRR mark",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approaching target, not achieved amount; service retainers, not SaaS MRR"
+      }
+    ],
+    "build": {
+      "summary": "The founder moved from broad web-design work toward a specialist SEO service. Technical SEO staff, a project manager and a content lead formed the fulfillment team, freeing the founder to sell. This is a service process supported by software, not an application build.",
+      "section_index": 4
+    },
+    "advantages": [
+      "Sales and marketing experience, a technical delivery team and an explicit client niche supported the focused service offer."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: selling to SaaS companies does not make the agency itself SaaS; delivery capacity and client retention determine its economics.",
+      "The later closure outweighs any assumption that a confident growth forecast guaranteed continued success. The source gives no detailed reason for shutdown."
+    ],
+    "evidence_gaps": [
+      "No actual current revenue figure, net profit, customer retention, CAC or LTV.",
+      "The projected million-dollar annual run rate in 2023 was not established as achieved; no independently measured client SEO outcomes."
+    ],
+    "source_status_note": "Opening archive annotation says started 2017, ended 2023, reason: Shut down.",
+    "tools": [
+      {
+        "name": "Semrush",
+        "role": "SEO",
+        "status": "used",
+        "context": "Search measurement and reporting.",
+        "section_index": 8,
+        "support": "Semrush"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Documents, files and presentations.",
+        "section_index": 8,
+        "support": "Google docs, sheets, slides, drive"
+      },
+      {
+        "name": "Google Voice",
+        "role": "outbound calls",
+        "status": "used",
+        "context": "Prospect calls.",
+        "section_index": 8,
+        "support": "Voice helps us call prospects"
+      },
+      {
+        "name": "ClickUp",
+        "role": "project management",
+        "status": "used",
+        "context": "Fulfillment tracking.",
+        "section_index": 8,
+        "support": "Clickup"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Internal messages.",
+        "section_index": 8,
+        "support": "Slack"
+      },
+      {
+        "name": "Salesmate",
+        "role": "CRM",
+        "status": "used",
+        "context": "Sales deals.",
+        "section_index": 8,
+        "support": "Salesmate"
+      },
+      {
+        "name": "LinkedIn",
+        "role": "outreach",
+        "status": "used",
+        "context": "Audience connections.",
+        "section_index": 8,
+        "support": "LinkedIn"
+      }
+    ]
+  }
+]

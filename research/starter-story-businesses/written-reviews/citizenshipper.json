@@ -1,0 +1,498 @@
+{
+  "id": "story-citizenshipper",
+  "business_name": "CitizenShipper",
+  "business_domain": "citizenshipper.com",
+  "source_url": "https://www.starterstory.com/stories/citizenshipper",
+  "content_sha256": "1562c95782a1c57f9fcfc59d12721706720ef79a24c3a81bb3e028cb7bcd5f08",
+  "source_published_at": "2023-12-20T00:00:00+00:00",
+  "source_word_count": 3409,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:07.702376+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/citizenshipper",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1255,
+      "support_sha256": "0208d52e58bdcf8882c65111eeb6dec61661d9dc5f56a50f1a2466893b73435d"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/citizenshipper",
+    "content_sha256": "1562c95782a1c57f9fcfc59d12721706720ef79a24c3a81bb3e028cb7bcd5f08",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Guru",
+        "role": "Hiring",
+        "context": "Initial freelance developer.",
+        "status": "former",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 135,
+            "char_end": 143,
+            "support_sha256": "efb03f0ace21476e71c444a28adce4d14134e8de9fa1c2a22f864da8812c5369"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zendesk",
+        "role": "Support",
+        "context": "Customer support.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 44,
+            "char_end": 51,
+            "support_sha256": "12e5f2025ea19bfe8f8eb2f2219e69af38260f1951f516a35e7390cd81e3f1d9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Team chat.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 72,
+            "char_end": 77,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "Communication",
+        "context": "Meetings.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 82,
+            "char_end": 86,
+            "support_sha256": "509c517ede79fef060a5f3a109fd1f45951eef2c7970b25c20992011e36a4070"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "Project management",
+        "context": "Engineering planning.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 112,
+            "char_end": 116,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Analytics",
+        "context": "Data dashboards.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 141,
+            "char_end": 149,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Power BI",
+        "role": "Analytics",
+        "context": "Data analysis.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 155,
+            "char_end": 163,
+            "support_sha256": "09e606e1049e9291dbf6d786b7b8324937559d612cab504cf54775f6c1739a2b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Checkr",
+        "role": "Safety",
+        "context": "Background checks.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 206,
+            "char_end": 212,
+            "support_sha256": "e38327dc301f544d7be40cd3f4410ae363f33521039dfa03281f9677cf64ab65"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email",
+        "context": "Email delivery.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 236,
+            "char_end": 244,
+            "support_sha256": "f66af83f099932ff969bb20e1586f2d1860ed8b697b0fbb4447e12cc0dbb5f7e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Twilio",
+        "role": "SMS",
+        "context": "SMS messaging.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 261,
+            "char_end": 267,
+            "support_sha256": "d722b1244c0090edac1ed58f5d8cd4807484a1924ce17e944a5ca895f6995981"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "Automation",
+        "context": "Team subscription; specific workflow unstated.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 384,
+            "char_end": 390,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "Operations",
+        "context": "Team subscription; specific workflow unstated.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 392,
+            "char_end": 400,
+            "support_sha256": "61a463ae2530e7960c35f1ac06b8bf310d3b587de79ef9da386289ed3782089d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Retention Engine",
+        "role": "Retention",
+        "context": "Tool named without measured outcome.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 402,
+            "char_end": 418,
+            "support_sha256": "f8a9f886cf4fb2515c6f7c4c85620ae81e99a452feece80c8b590cd4f4d702e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Team tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 420,
+            "char_end": 425,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Loom",
+        "role": "Video",
+        "context": "Team tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 431,
+            "char_end": 435,
+            "support_sha256": "33d0fa882c35523c6b87229e26a9de74dc6447a71a34219c6945182d09654ceb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Upwork",
+        "role": "Hiring",
+        "context": "Recruitment.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/citizenshipper#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 460,
+            "char_end": 466,
+            "support_sha256": "a4f19bc574254b85fad7db2154a6d891a1b675ad1cf1809437f4df6388b32306"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "marketplace",
+  "description": "CitizenShipper connects pet owners with screened transport professionals for long-distance pet shipping.",
+  "customer": "Pet owners, including people obtaining animals from another state, and independent transport drivers.",
+  "problem": "Owners need trusted transport and drivers need enough suitable shipping demand to earn income.",
+  "business_model": "Two-sided marketplace: historical driver subscriptions evolved into a hybrid with demand-side transaction fees. It is not ordinary single-sided SaaS.",
+  "pricing_at_source_date": "Early 2009 driver subscription was $25 per quarter. Present fee schedule is not disclosed.",
+  "acquisition": [
+    {
+      "channel": "Classifieds",
+      "tactic": "Craigslist recruited several hundred drivers while access was free.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3574,
+        "support_sha256": "52bea0247045020b96f08b192c583b1f8bd719e18bb65c1e4e4a32548ffa640c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PR",
+      "tactic": "Paid a PR freelancer; coverage unexpectedly introduced an angel investor.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3574,
+        "support_sha256": "52bea0247045020b96f08b192c583b1f8bd719e18bb65c1e4e4a32548ffa640c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid marketing",
+      "tactic": "Early funding supported PPC; later paid marketing remained in the mix without disclosed spend or CAC.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2315,
+        "support_sha256": "0d70f47321ee79d3796026028291b6a96a267a705e62ab0b44bf1761912121a9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO/affiliates/email/SMS",
+      "tactic": "Multiple growth channels, ongoing testing and partnerships are reported without channel-level results.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2315,
+        "support_sha256": "0d70f47321ee79d3796026028291b6a96a267a705e62ab0b44bf1761912121a9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Unspecified channel",
+      "tactic": "Invested for three to four years in an unnamed channel with terrible reported ROI; no platform identified.",
+      "status": "used_unprofitable",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 1102,
+        "support_sha256": "85318916083497b8b8c9f830654f07e5cac6bcf900323dda25836e242364b686"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Partnerships",
+      "tactic": "Marketplace-founder community conversations led to partnerships.",
+      "status": "used",
+      "section": "What have been the most influential books, podcasts, or other resources?",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "evidence_location": {
+        "section_index": 8,
+        "char_start": 0,
+        "char_end": 666,
+        "support_sha256": "92f8c089d506909beae0e1eda7294984fa449ea3d13a18167e37c2599470118d"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual marketplace net revenue milestone",
+      "value": 1000000,
+      "unit": "dollars/year",
+      "currency": "unspecified_dollar",
+      "period": "2019",
+      "qualifier": "Marketplace net revenue, not net profit or total shipment value",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2410,
+        "char_end": 2467,
+        "support_sha256": "97649c9f68ed9c8b8cc5c4cf417bd3132e75995552461bcf45b883a76592fedf"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Driver earnings",
+      "value": 5000000,
+      "unit": "dollars/year",
+      "currency": "unspecified_dollar",
+      "period": "2019",
+      "qualifier": "Approximate supplier earnings, not CitizenShipper revenue",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2473,
+        "char_end": 2505,
+        "support_sha256": "83c10f0d3edcfaa9735562b70f6d7d78f1a11a17842fa0d0f09f68004d0ca5b9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early angel investment",
+      "value": 60000,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "Early company period",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1988,
+        "char_end": 2032,
+        "support_sha256": "19d4c4ece648e53ea1ea8e4286df579a8bbb5f97d9dc1edd520b0ace3d065ddc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Full-time team",
+      "value": 30,
+      "unit": "people",
+      "currency": null,
+      "period": "December 2023",
+      "qualifier": "Approximate",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/citizenshipper#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 442,
+        "char_end": 483,
+        "support_sha256": "31a91d825482298ec0731af180fb7e49252cb8df6746dc66a6fecaa68a90a443"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Nontechnical founder financed an outsourced 2008 MVP on a credit card, hired via Guru and tested a real shipment with a friend. Angel money funded development, legal work and PPC. A premature monetization switch caused severe weakness in 2015; hybrid fees and a 2016 pet niche helped recovery.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/citizenshipper#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3574,
+      "support_sha256": "52bea0247045020b96f08b192c583b1f8bd719e18bb65c1e4e4a32548ffa640c"
+    }
+  },
+  "advantages": [
+    "Years of marketplace operations, safety features, support and data analysis created accumulated capabilities.",
+    "Niche focus coordinated product and marketing; lockdown pet demand produced unusual tailwinds."
+  ],
+  "replication_notes": [
+    "Took roughly a decade to reach the stated annual revenue milestone and nearly closed; founder temporarily worked elsewhere when salary was unaffordable.",
+    "Both driver liquidity and owner trust must work. Animal transport adds operational and safety requirements beyond website code."
+  ],
+  "evidence_gaps": [
+    "No current revenue, take rate, profit margin, CAC/LTV or retention cohorts.",
+    "The failed channel is unnamed; cannot label any particular ad platform unsuccessful. Market-leadership and safety claims are not independently verified."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

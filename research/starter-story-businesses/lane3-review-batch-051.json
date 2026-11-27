@@ -1,0 +1,477 @@
+[
+  {
+    "slug": "seedscout",
+    "description_section": 1,
+    "business_type": "software_product",
+    "description": "Seedscout was a paid introduction network for startup founders, investors and jobseekers. The publisher now records a 2025 shutdown.",
+    "customer": "Startup professionals seeking introductions beyond their existing networks.",
+    "problem": "Access to investors and useful professional relationships depends heavily on established networks.",
+    "business_model": "Paid introduction-network access after experiments with investor data subscriptions, manual introductions and equity compensation.",
+    "pricing_at_source_date": "Current plan prices absent. Earlier investors paid $1,000 monthly for data access and mostly left quickly; that was a previous model.",
+    "acquisition": [
+      {
+        "channel": "outbound email and LinkedIn",
+        "tactic": "Targeted founders/investors with data tools, email campaigns and LinkedIn automation.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "organic social and referrals",
+        "tactic": "Founder’s podcast, public journey, social presence and recommendations brought awareness.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "paid experiments",
+        "tactic": "Adjusted experiments to monthly cash availability and acknowledges overinvesting in unnamed expensive channels before proving them.",
+        "section_index": 7,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 8826,
+        "unit": "MRR",
+        "currency": "unspecified_dollar",
+        "section_index": 6,
+        "support": "MRR as of July 1st is $8,826",
+        "period": "July 1, 2023",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Paying users",
+        "value": 65,
+        "unit": "paying_users",
+        "currency": null,
+        "section_index": 1,
+        "support": "65 paying users",
+        "period": "at 2023 interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Monthly churn",
+        "value": {
+          "min": 10,
+          "max": 30
+        },
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "churn hovers between 10-30% every month",
+        "period": "monthly at interview",
+        "qualifier": "Founder-reported range; denominator and revenue/logo basis unspecified"
+      },
+      {
+        "metric": "Reported customer LTV",
+        "value": 364.21,
+        "unit": "LTV",
+        "currency": "unspecified_dollar",
+        "section_index": 6,
+        "support": "Customer LTV is $364.21",
+        "period": "at interview",
+        "qualifier": "Method and gross-margin adjustment undisclosed"
+      },
+      {
+        "metric": "Angel funding",
+        "value": 435000,
+        "unit": "funding",
+        "currency": "unspecified_dollar",
+        "section_index": 4,
+        "support": "brought in $435,000 in angel investment",
+        "period": "2020–2023",
+        "qualifier": "Raised in small increments, not one cash balance"
+      }
+    ],
+    "build": {
+      "summary": "Began from a large founder-interview podcast and an Airtable directory. Tested investor subscriptions, equity-for-introductions and manual cash services before launching a self-service product in November 2022. Early no-code operations used forms, automation and a database interface.",
+      "section_index": 3
+    },
+    "advantages": [
+      "A substantial podcast network and public startup history supplied relationships and investor interest.",
+      "Manual introductions exposed the workflow before self-service development."
+    ],
+    "replication_notes": [
+      "High churn and unknown CAC limited the interpretation of marginal profitability.",
+      "Equity compensation produced illiquid assets that could not fund payroll.",
+      "Treat all 2023 metrics as historical: the saved publisher notice reports shutdown in 2025."
+    ],
+    "evidence_gaps": [
+      "No known CAC or channel-specific return; founder explicitly did not know CAC.",
+      "Reason beyond the publisher’s shutdown label is not explained.",
+      "Earlier $16,000 MRR involved a different, manual model; prior PubLoft revenue is separate."
+    ],
+    "tools": [
+      {
+        "name": "Crunchbase",
+        "role": "prospecting",
+        "context": "Prospect data.",
+        "section_index": 5,
+        "support": "Crunchbase",
+        "status": "used"
+      },
+      {
+        "name": "Neverbounce",
+        "role": "email verification",
+        "context": "Email cleaning.",
+        "section_index": 5,
+        "support": "Neverbounce",
+        "status": "used"
+      },
+      {
+        "name": "Mailshake",
+        "role": "outreach",
+        "context": "Outbound email.",
+        "section_index": 5,
+        "support": "Mailshake",
+        "status": "used"
+      },
+      {
+        "name": "Dripify",
+        "role": "LinkedIn automation",
+        "context": "Investor network outreach.",
+        "section_index": 5,
+        "support": "Dripify",
+        "status": "used"
+      },
+      {
+        "name": "Airtable",
+        "role": "database",
+        "context": "Early user database.",
+        "section_index": 8,
+        "support": "Airtable",
+        "status": "used"
+      },
+      {
+        "name": "Typeform",
+        "role": "forms",
+        "context": "Collects user data.",
+        "section_index": 8,
+        "support": "Typeform",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "automation",
+        "context": "Moves data between tools.",
+        "section_index": 8,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Stacker",
+        "role": "interface",
+        "context": "Database-backed product UI.",
+        "section_index": 8,
+        "support": "Stacker",
+        "status": "used"
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM",
+        "context": "CRM and engagement emails.",
+        "section_index": 8,
+        "support": "Hubspot",
+        "status": "used"
+      },
+      {
+        "name": "Superhuman",
+        "role": "email",
+        "context": "Founder email client.",
+        "section_index": 8,
+        "support": "Superhuman",
+        "status": "used"
+      },
+      {
+        "name": "Zoom",
+        "role": "calls",
+        "context": "Calls and podcasts.",
+        "section_index": 8,
+        "support": "Zoom",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "demos",
+        "context": "Recorded demonstrations.",
+        "section_index": 8,
+        "support": "Loom",
+        "status": "used"
+      },
+      {
+        "name": "Descript",
+        "role": "audio editing",
+        "context": "Podcast editing.",
+        "section_index": 8,
+        "support": "Descript",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "on-launching-an-app-subscription-service-for-macos-and-ios",
+    "business_type": "marketplace",
+    "description": "Setapp bundles third-party macOS and iOS applications into a single subscription and recommends tools for user tasks.",
+    "customer": "Individual Mac/iOS users and teams; application developers provide the catalog and receive a revenue share.",
+    "problem": "Users juggle many app purchases while developers need effective distribution and recurring earnings.",
+    "business_model": "Subscription app bundle with usage-based revenue sharing to developers. Built within the established MacPaw software company.",
+    "pricing_at_source_date": "A fixed monthly suite subscription is described, but the price and developer payout formula are not disclosed.",
+    "acquisition": [
+      {
+        "channel": "existing brand and vendor relationships",
+        "tactic": "MacPaw’s established reputation helped recruit initial applications and launch the bundle.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "creator partnership",
+        "tactic": "Marketing worked with a popular YouTube creator for acquisition; terms and outcomes are not supplied.",
+        "section_index": 8,
+        "status": "used"
+      },
+      {
+        "channel": "localization",
+        "tactic": "Expanded languages and country coverage to reach a broader global audience.",
+        "section_index": 3,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Applications in catalog",
+        "value": 220,
+        "unit": "applications",
+        "currency": null,
+        "section_index": 0,
+        "support": "220+ tools",
+        "period": "at September 2021 interview",
+        "qualifier": "More than 220; not customer count"
+      },
+      {
+        "metric": "Launch catalog",
+        "value": 40,
+        "unit": "applications",
+        "currency": null,
+        "section_index": 0,
+        "support": "grown from 40 apps",
+        "period": "2017 launch",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Started working on Setapp in May 2016 and describes a public launch about half a year later, with 2017 elsewhere given as the launch year. Existing MacPaw products supplied resources and reputation. Quarterly user interviews informed recommendations and workflow changes.",
+      "section_index": 2
+    },
+    "advantages": [
+      "MacPaw had operated since 2008 and already sold successful Mac applications.",
+      "An established brand helped solve the two-sided problem of attracting both vendors and subscribers."
+    ],
+    "replication_notes": [
+      "This model requires a compelling licensed catalog and a sustainable payout agreement, not just a subscription interface.",
+      "Thirty million users and ten-plus products refer to MacPaw’s portfolio, not Setapp paid subscribers.",
+      "The story’s failed rival illustrates the difficulty of achieving enough vendor participation."
+    ],
+    "evidence_gaps": [
+      "No Setapp revenue, paid subscriber count, profit, CAC or retention.",
+      "The claim of millions of users is not defined as paying or active.",
+      "Creator costs and attribution are unknown; advertising-free apps describe the customer experience, not an absence of paid acquisition."
+    ],
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Team messaging.",
+        "section_index": 5,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Zoom",
+        "role": "calls",
+        "context": "Team calls.",
+        "section_index": 5,
+        "support": "Zoom",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "task management",
+        "context": "Task tracking.",
+        "section_index": 5,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "1Password",
+        "role": "password management",
+        "context": "Password management.",
+        "section_index": 5,
+        "support": "1Password",
+        "status": "used"
+      },
+      {
+        "name": "CleanShot",
+        "role": "productivity",
+        "context": "Team uses this catalog app.",
+        "section_index": 5,
+        "support": "CleanShot",
+        "status": "used"
+      },
+      {
+        "name": "Bartender",
+        "role": "productivity",
+        "context": "Team uses this catalog app.",
+        "section_index": 5,
+        "support": "Bartender",
+        "status": "used"
+      },
+      {
+        "name": "Meeter",
+        "role": "productivity",
+        "context": "Team uses this catalog app.",
+        "section_index": 5,
+        "support": "Meeter",
+        "status": "used"
+      },
+      {
+        "name": "PixelSnap",
+        "role": "productivity",
+        "context": "Team uses this catalog app.",
+        "section_index": 5,
+        "support": "PixelSnap",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "sharetribe-create-an-online-marketplace",
+    "business_type": "software_product",
+    "description": "Sharetribe sells software for founders to launch and extend their own two-sided marketplaces.",
+    "customer": "Nontechnical marketplace founders and, through its developer platform, teams needing custom marketplace functionality.",
+    "problem": "Creating a marketplace from scratch requires development skills and budget that early founders often lack.",
+    "business_model": "B2B SaaS for marketplace creation, with a developer platform for advanced customization.",
+    "pricing_at_source_date": "No subscription rates supplied. First customer received discounted custom development in exchange for the founders retaining reusable IP.",
+    "acquisition": [
+      {
+        "channel": "inbound search",
+        "tactic": "Early ranking for marketplace-creation searches drove landing-page inquiries when competition was limited.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "manual demos",
+        "tactic": "Interviewed prospects, checked fit, configured sites and invoiced manually before automating self-service.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "educational content",
+        "tactic": "Marketplace Academy and a self-published book attracted founders and helped existing customers run their businesses.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Customer marketplaces",
+        "value": 1000,
+        "unit": "marketplaces",
+        "currency": null,
+        "section_index": 0,
+        "support": "more than 1000 marketplaces",
+        "period": "at January 2023 interview",
+        "qualifier": "More than 1,000; not the marketplaces’ end users"
+      },
+      {
+        "metric": "First pre-seed funding",
+        "value": 120000,
+        "unit": "funding",
+        "currency": "EUR",
+        "section_index": 2,
+        "support": "pre-seed round of 120 000 euros",
+        "period": "after first paying customer in 2013",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Crowdfunding",
+        "value": 1000000,
+        "unit": "funding",
+        "currency": "unspecified_dollar",
+        "section_index": 6,
+        "support": "raised more than $1M through crowdfunding",
+        "period": "2018 ownership transition",
+        "qualifier": "More than one million; much used to buy out early investors"
+      },
+      {
+        "metric": "Team",
+        "value": 24,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "company of 24 people",
+        "period": "at interview",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Founders’ original marketplace did not take off, but others wanted its code. A paying customization project began in late 2012 and launched in May 2013. Started a lead-capture page in August 2013, gradually automated manual setups and launched self-service publicly in November 2014.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Prior marketplace-building experience and an early paying design partner shaped reusable functionality.",
+      "Funding enabled engineering capacity and content education developed over years."
+    ],
+    "replication_notes": [
+      "Customer business failure is an important churn exposure; education complements technical features.",
+      "The advertised one-day customer launch is not the time it took to build Sharetribe.",
+      "Marketplace transaction volumes and venture funding mentioned in the story belong to customers, not Sharetribe revenue."
+    ],
+    "evidence_gaps": [
+      "Profitability asserted without revenue, margin, CAC or churn figures in the body.",
+      "Current plan prices and paid acquisition evidence absent.",
+      "Steward ownership and investor buyback are company-structure context, not recurring operating income."
+    ],
+    "tools": [
+      {
+        "name": "Stripe Connect",
+        "role": "marketplace payments",
+        "context": "Buyer/seller payments in customer marketplaces.",
+        "section_index": 7,
+        "support": "Stripe Connect",
+        "status": "used"
+      },
+      {
+        "name": "Google Maps",
+        "role": "geolocation",
+        "context": "Geolocation integration.",
+        "section_index": 7,
+        "support": "Google Maps",
+        "status": "used"
+      },
+      {
+        "name": "Mapbox",
+        "role": "geolocation",
+        "context": "Geolocation integration.",
+        "section_index": 7,
+        "support": "Mapbox",
+        "status": "used"
+      },
+      {
+        "name": "Sendgrid",
+        "role": "email",
+        "context": "Notification delivery.",
+        "section_index": 7,
+        "support": "Sendgrid",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "integrations",
+        "context": "Connects customer marketplaces to other services.",
+        "section_index": 7,
+        "support": "Zapier",
+        "status": "used"
+      }
+    ]
+  }
+]

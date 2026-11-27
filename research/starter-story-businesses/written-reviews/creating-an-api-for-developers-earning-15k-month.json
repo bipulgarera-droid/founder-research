@@ -1,0 +1,269 @@
+{
+  "id": "story-creating-an-api-for-developers-earning-15k-month",
+  "business_name": "Geocode.xyz",
+  "business_domain": "geocode.xyz",
+  "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month",
+  "content_sha256": "f5042c344cb3c004b651290e13e8a90ca620c65f4ec56a73c4361d11cd9a5c5f",
+  "source_published_at": "2018-12-13T00:00:00+00:00",
+  "source_word_count": 1923,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T15:59:59.223753+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 359,
+      "support_sha256": "561e729454bb1e3084e083e30bb8fffe8097bde25a1d91b0c6db08a4c4b674a8"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month",
+    "content_sha256": "f5042c344cb3c004b651290e13e8a90ca620c65f4ec56a73c4361d11cd9a5c5f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AWS",
+        "role": "Cloud hosting and marketplace",
+        "context": "Initial free cloud instance and hourly software sales.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1815,
+            "char_end": 1818,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OpenStreetMap",
+        "role": "Geographic data",
+        "context": "Open geodata used in global API development.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1302,
+            "char_end": 1315,
+            "support_sha256": "19edb4cbaafb641ac35eae33e687862c78345389c22ca884c8180417fcfc6f85"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PayPal",
+        "role": "Payments",
+        "context": "Founder-built payment integration.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 69,
+            "char_end": 75,
+            "support_sha256": "bd6d19f0e6a2e1045ae39b37271ebd7d3ba727770783690bc36126221441ff6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Founder-built payment integration.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 76,
+            "char_end": 82,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Geocode.xyz converts addresses and geographical references in text into location data through a global API.",
+  "customer": "Developers, researchers and enterprise applications needing geocoding or geoparsing.",
+  "problem": "Messy, incomplete or ambiguous location text needs accurate coordinates and normalization.",
+  "business_model": "Paid API access and hourly software rental through AWS Marketplace, with a throttled free API.",
+  "pricing_at_source_date": "Flat unlimited API plan and usage-based options; hourly marketplace software varies by server CPUs. Historical prices are recorded below.",
+  "acquisition": [
+    {
+      "channel": "Existing product cross-link",
+      "tactic": "Founder linked from geocoder.ca and suspects that helped initial discovery; first nonpaying user received use-case improvements.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2106,
+        "support_sha256": "8c659c4736f740c112804eb1e2ec8ddff5c995b917498df72c787328f6b40d9b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Cloud marketplace",
+      "tactic": "AWS Marketplace sold software early and standardized enterprise contracts reduced negotiation friction.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1745,
+        "support_sha256": "b878c1d597eaa508a5066c1beee92a3d1c4bc77e736873dfa36a2c9f01a3a12f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Conferences and interviews",
+      "tactic": "Founder gave conference presentations and interviews; he could not explain the timing of rapid growth.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1745,
+        "support_sha256": "b878c1d597eaa508a5066c1beee92a3d1c4bc77e736873dfa36a2c9f01a3a12f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals and reviews",
+      "tactic": "Positive links and reviews were suggested as possible drivers, not measured attribution.",
+      "status": "unclear",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2106,
+        "support_sha256": "8c659c4736f740c112804eb1e2ec8ddff5c995b917498df72c787328f6b40d9b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 15000,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At 2018 interview",
+      "qualifier": "More than; revenue, not profit",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 205,
+        "char_end": 236,
+        "support_sha256": "40ea2b31663dd7b2cdb6ad6994b7f225d196856d02ed0f8cdd480ae3ab16c39c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2018-12-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Unlimited API plan",
+      "value": 200,
+      "unit": "EUR/month",
+      "currency": "EUR",
+      "period": "At interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2857,
+        "char_end": 2883,
+        "support_sha256": "ab5a12b37912a8ca4cac16d1ad581e7926e4e55f96886f5d6fac591290118960"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2018-12-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Marketplace hourly software price",
+      "value": {
+        "min": 0.1,
+        "max": 6
+      },
+      "unit": "dollars/hour",
+      "currency": "unspecified_dollar",
+      "period": "At interview; CPU-dependent software rental",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2178,
+        "char_end": 2206,
+        "support_sha256": "16a7e1b16f4022d95aad8b11afaf3ad25aaddea03095657c30401c09b7037e60"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2018-12-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Running-cost share",
+      "value": 10,
+      "unit": "percent of revenue",
+      "currency": null,
+      "period": "At interview",
+      "qualifier": "Below; founder cost definition unspecified, not a verified net margin",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 36,
+        "char_end": 86,
+        "support_sha256": "b9e2997532a0801a612f375bdac9beb328ee692eb821e892299bce9186ac3c0b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2018-12-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A global rewrite combined NLP, computational geometry, in-memory data and open geodata. Prior regional work and continuous edge-case testing preceded the new product; accuracy and speed remained a tradeoff.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/creating-an-api-for-developers-earning-15k-month#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2917,
+      "support_sha256": "076c9a35f96cf234f3cf3895fec5b70a741ad1e9ea086482633494298ae8e94f"
+    }
+  },
+  "advantages": [
+    "Graduate-level computer-science and mathematics background, extensive algorithm work and an established regional API.",
+    "Open geographic datasets and existing marketplace distribution reduced initial cash needs."
+  ],
+  "replication_notes": [
+    "Low cash startup cost excludes years of technical experience and continuing data-quality work.",
+    "Evaluate open-data licensing, infrastructure requirements and enterprise reliability before copying the apparent API economics."
+  ],
+  "evidence_gaps": [
+    "No CAC, paid-ad experiment, retention cohorts or audited costs.",
+    "Founder explicitly could not identify the cause of the growth inflection."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

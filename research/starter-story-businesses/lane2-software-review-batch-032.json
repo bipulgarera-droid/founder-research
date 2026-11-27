@@ -1,0 +1,310 @@
+[
+  {
+    "slug": "hovercode",
+    "business_type": "software_product",
+    "description": "Hovercode is Ramy’s branded dynamic QR-code generator, initially differentiated by round code designs. The November 2022 account reports substantial free usage but very small recurring revenue, illustrating the gap between search demand and paid buyer intent.",
+    "customer": "Small businesses in hospitality, ecommerce and other sectors; paid adoption requires more advanced QR-code needs than basic occasional usage.",
+    "problem": "Brands want attractive editable/trackable QR codes, but most common use cases can be served free.",
+    "business_model": "Freemium software with paid advanced capabilities; recurring revenue explicitly reported.",
+    "pricing_at_source_date": "Exact paid prices absent. Basic users can stay within free limits indefinitely, making paid-audience discovery difficult.",
+    "acquisition": [
+      {
+        "channel": "SEO and content",
+        "status": "used",
+        "tactic": "Published feature landing pages during development, submitted to directories for indexing, and later hired a content agency; organic search became the main traffic source.",
+        "section_index": 3
+      },
+      {
+        "channel": "Google Ads",
+        "status": "stopped",
+        "tactic": "Stopped after a few hundred dollars because effectiveness was unclear; a future retry was planned.",
+        "section_index": 4
+      },
+      {
+        "channel": "Product Hunt",
+        "status": "used",
+        "tactic": "Brought a traffic boost but no paying customers in the stated launch.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer support",
+        "status": "used",
+        "tactic": "Responsive help resulted in a few upgrades.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 150,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "approximately at November 2022 interview",
+        "section_index": 5,
+        "support": "~$150 MRR"
+      },
+      {
+        "metric": "Unique daily visits",
+        "value": 5000,
+        "unit": "visits per day",
+        "currency": null,
+        "period": "approximately at interview, source wording retained",
+        "section_index": 5,
+        "support": "about 5k unique visits per day"
+      }
+    ],
+    "build": {
+      "summary": "Experienced developer running Page Flows experimented with QR generation in Python, solving round-code output over a few days. Familiar Django and Digital Ocean supported a basic site and product in about a month. After shelving it, organic signs of usage months later prompted renewed investment.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Python and Django"
+      },
+      {
+        "name": "Django",
+        "role": "backend framework",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Python and Django"
+      },
+      {
+        "name": "Digital Ocean",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "hosted it with Digital Ocean"
+      },
+      {
+        "name": "Rollbar",
+        "role": "monitoring",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Rollbar for error monitoring"
+      },
+      {
+        "name": "Dead Man’s Snitch",
+        "role": "monitoring",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Dead Man’s Snitch"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "keyword research",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Ahrefs for keyword research"
+      },
+      {
+        "name": "Keywords Everywhere",
+        "role": "keyword research",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Keywords Everywhere"
+      },
+      {
+        "name": "Email Octopus",
+        "role": "newsletter",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Email Octopus"
+      },
+      {
+        "name": "Postmark",
+        "role": "transactional email",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Postmark for sending transactional emails"
+      }
+    ],
+    "advantages": [
+      "Prior product-business experience, established personal-site traffic and a familiar engineering stack enabled inexpensive side-project testing."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: verify a segment with paid requirements before interpreting high visitor volume as business traction. Advanced features and integrations may improve conversion, but their success was still an expectation."
+    ],
+    "evidence_gaps": [
+      "No profit, CAC, subscriber count, conversion or ad performance; $3k MRR was a future target.",
+      "The reported five-thousand daily visits is not reconciled with low MRR; traffic is not paid demand."
+    ]
+  },
+  {
+    "slug": "bannerbear-breakdown",
+    "business_type": "software_product",
+    "description": "Bannerbear automates marketing images through an API and integrations. This publisher-written breakdown centers on Jon Yongfook’s pivot from narrow image-generation tools to a more flexible automation product, rather than providing a detailed financial interview.",
+    "customer": "Marketing teams and businesses generating social visuals or ecommerce banners repeatedly, including no-code workflow users.",
+    "problem": "Repeatedly designing similar marketing assets consumes manual time.",
+    "business_model": "Tiered software/API plans for automated visual generation and workflow integration.",
+    "pricing_at_source_date": "Automate $49, Scale $149 and Enterprise $299; billing interval is not stated in this source, so these are not assumed monthly prices.",
+    "acquisition": [
+      {
+        "channel": "Integration ecosystem",
+        "status": "used",
+        "tactic": "Zapier integration unexpectedly attracted no-code community tutorials and word of mouth.",
+        "section_index": 5
+      },
+      {
+        "channel": "Founder content and communities",
+        "status": "used",
+        "tactic": "Twitter posts, community participation, blogs and newsletters supported discovery. Public weekly development/marketing logs documented progress.",
+        "section_index": 6
+      },
+      {
+        "channel": "Customer referrals",
+        "status": "used",
+        "tactic": "Quality output encouraged recommendations, according to the breakdown; no quantified referral results.",
+        "section_index": 6
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "An experienced Ruby on Rails developer first built Previewmojo for templated open-graph images; initial Product Hunt interest did not produce sufficient demand. A Shopify version also struggled because customers needed to add code. March 2020 API repositioning widened use cases, though some initial users churned.",
+      "section_index": 4
+    },
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "backend framework",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "strong foundation in Ruby on Rails"
+      },
+      {
+        "name": "Zapier",
+        "role": "integration",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Zapier integration launch"
+      }
+    ],
+    "advantages": [
+      "Two decades of design/programming experience and prior digital product leadership informed both implementation and the repeated marketing-task problem."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: examine the user’s workflow and integration friction before broadening a tool. An API can unlock higher-value automation, but it also changes the buyer and may lose early users."
+    ],
+    "evidence_gaps": [
+      "$50k MRR in three years appears in the headline without a corresponding dated financial statement in body sections.",
+      "No costs, current revenue, margins, paid-ad results, conversion or churn cohort; stated pricing period absent.",
+      "Summary claims about growth do not establish which channel produced each customer."
+    ]
+  },
+  {
+    "slug": "chatbase-breakdown",
+    "business_type": "software_product",
+    "description": "Chatbase creates data-informed chatbots for websites and applications. This publisher breakdown describes a PDF-chat MVP, social demo distribution and a tiered subscription model, but does not substantiate the headline ARR in its body.",
+    "customer": "Website/app owners and developers needing customer support, lead generation and brand-specific chatbot knowledge.",
+    "problem": "Businesses want ongoing support availability and lead handling using their own information.",
+    "business_model": "Freemium subscription chatbot software; users train/configure bots on supplied content.",
+    "pricing_at_source_date": "Free; Hobby $9/month; Standard $99/month; Unlimited $399/month as presented in the May 2024 article. Most signups reportedly use the cheapest tier then upgrade or churn, while the highest tier supplies most revenue.",
+    "acquisition": [
+      {
+        "channel": "Twitter demos",
+        "status": "used",
+        "tactic": "Short video demonstrations made the capability easy to understand; AI influencers subsequently shared the product.",
+        "section_index": 6
+      },
+      {
+        "channel": "Launch platforms and communities",
+        "status": "used",
+        "tactic": "Product Hunt, subreddits, Indie Hackers and AI directories provided distribution.",
+        "section_index": 6
+      },
+      {
+        "channel": "SEO and PPC",
+        "status": "unclear",
+        "tactic": "The breakdown says the founder emphasized SEO and PPC to sustain traffic, but offers no campaign execution or results.",
+        "section_index": 6
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Software engineer Yasser Elsaid experimented with OpenAI while at university and built an initial PDF-chat MVP in about two months, without traditional market research. The source names a React/Next.js interface, Supabase backend services, Stripe payments and OpenAI/Langchain/Pinecone for AI retrieval. Product Hunt launch is dated April 20, 2023.",
+      "section_index": 4
+    },
+    "tools": [
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "React and Next.js"
+      },
+      {
+        "name": "Next.js",
+        "role": "web framework",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "React and Next.js"
+      },
+      {
+        "name": "Supabase",
+        "role": "backend services",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Supabase for backend services"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Stripe for payments"
+      },
+      {
+        "name": "OpenAI API",
+        "role": "AI",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "OpenAI’s API"
+      },
+      {
+        "name": "Langchain",
+        "role": "AI orchestration",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Langchain for AI model chaining"
+      },
+      {
+        "name": "Pinecone",
+        "role": "semantic search",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Pinecone for semantic search"
+      }
+    ],
+    "advantages": [
+      "Engineering background, prior product experimentation and major-tech internships preceded the build; early generative-AI interest supported demonstrations."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a simple demonstration can explain a new capability, but cheap trial tiers should be evaluated by upgrading cohorts and retained usage rather than signups alone."
+    ],
+    "evidence_gaps": [
+      "Headline $3m ARR in twelve months lacks a dated body claim; no revenue metric extracted.",
+      "No AI costs, gross margin, CAC, quantified churn or paid-ad ROI; early tier movement is qualitative."
+    ]
+  }
+]

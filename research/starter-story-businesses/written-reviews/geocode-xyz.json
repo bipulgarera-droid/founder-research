@@ -1,0 +1,168 @@
+{
+  "id": "story-geocode-xyz",
+  "business_name": "Geocode.xyz",
+  "business_domain": "geocode.xyz",
+  "source_url": "https://www.starterstory.com/stories/geocode-xyz",
+  "content_sha256": "c78ed2ea114e45db6d5a6613e6b785f066eceeefe589e1f1a44d4847e8e688c2",
+  "source_published_at": "2022-04-10T00:00:00+00:00",
+  "source_word_count": 942,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T15:59:59.227089+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/geocode-xyz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1286,
+      "support_sha256": "835006e4bb8dbae1fae77b280a1fb7023386e9b1de47341d858a179837f46bd1"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/geocode-xyz",
+    "content_sha256": "c78ed2ea114e45db6d5a6613e6b785f066eceeefe589e1f1a44d4847e8e688c2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AWS Marketplace",
+        "role": "Distribution",
+        "context": "Indirect software sales channel.",
+        "status": "used",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/geocode-xyz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 624,
+            "char_end": 627,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GCP Marketplace",
+        "role": "Distribution",
+        "context": "Indirect software sales channel.",
+        "status": "used",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/geocode-xyz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 632,
+            "char_end": 648,
+            "support_sha256": "6d3405c30a0d68c06c49b7d6f5de567b3b3ad4c4b9adaa2f95812002127b0dc2"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Geocode.xyz and related Poidata.xyz sell geographic APIs, data and software under the founder’s Geolytica entity.",
+  "customer": "Researchers making geodata dashboards through large enterprises.",
+  "problem": "Finding and validating geographic ground-truth data for downstream applications.",
+  "business_model": "Direct API, data-product and software sales plus AWS and GCP Marketplace distribution.",
+  "pricing_at_source_date": "No prices or billing units disclosed.",
+  "acquisition": [
+    {
+      "channel": "Cloud marketplaces",
+      "tactic": "Products sold indirectly through AWS and GCP marketplaces as well as directly.",
+      "status": "used",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/geocode-xyz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1286,
+        "support_sha256": "835006e4bb8dbae1fae77b280a1fb7023386e9b1de47341d858a179837f46bd1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Deliberate marketing and SEO",
+      "tactic": "Founder reports no effort directed at traffic or sales; no specific ad experiment or acquisition attribution is provided.",
+      "status": "not_used",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/geocode-xyz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 816,
+        "support_sha256": "f9c0b79eaba04997cd224125a5de7c963c1713c46dbcd90f5f7d1ea901a18098"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Portfolio business growth",
+      "value": 2,
+      "unit": "multiple",
+      "currency": null,
+      "period": "2021",
+      "qualifier": "Portfolio-level statement including new Poidata.xyz; measure mixes business growth and profit context, not standalone Geocode revenue",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/geocode-xyz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 116,
+        "support_sha256": "26d70236342d5bbc13012f275234081ae07994521785ecff6d302cedb8b023a7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Incorporated entity members",
+      "value": 1,
+      "unit": "person",
+      "currency": null,
+      "period": "At interview",
+      "qualifier": "Entity membership, not a verified total contractor workforce",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/geocode-xyz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 416,
+        "char_end": 438,
+        "support_sha256": "8b1b429ba195281fb620e04d1e4ea4c1232e53900436958d480d52e39f1816ca"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-10T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder developed AI processes for finding and validating geographical data and continued refining methods that he believed were working. Specific models, languages and infrastructure design are not disclosed.",
+    "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+    "source_url": "https://www.starterstory.com/stories/geocode-xyz#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 507,
+      "support_sha256": "5079e46b2fc966b3a0508b8d91857370f2e87d052024a0cacb65cafcbc349118"
+    }
+  },
+  "advantages": [
+    "Long experience in NLP and computational geometry and multiple existing products.",
+    "Existing enterprise relationships and cloud distribution broaden potential buyers."
+  ],
+  "replication_notes": [
+    "Treat this as a portfolio update rather than a clean single-product revenue comparison.",
+    "Results reflect accumulated research and existing distribution; a new entrant has no equivalent proof of demand.",
+    "Several large contracts were prospective, not signed revenue outcomes reported here."
+  ],
+  "evidence_gaps": [
+    "No monetary totals, plan pricing, CAC, retention or cost breakdown.",
+    "Founder’s claim of no marketing effort does not explain how each customer discovered the products.",
+    "New AI processes are described generally; no implementation recipe or measured accuracy is supplied."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

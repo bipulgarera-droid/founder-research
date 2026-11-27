@@ -1,0 +1,231 @@
+{
+  "id": "story-on-creating-a-digital-architecture-software",
+  "business_name": "Archipeg",
+  "business_domain": "archipeg.com",
+  "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software",
+  "content_sha256": "da0185541431ab86d2db09b8351285fd2735634c2aac133321c2dd2e9414df58",
+  "source_published_at": "2022-02-18T00:00:00+00:00",
+  "source_word_count": 1859,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:35:17.843298+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1745,
+      "support_sha256": "7d5b579a3327397472517f30d3c1d8d1688d6c9e2788a5c0cc43b3e42d6a64e8"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software",
+    "content_sha256": "da0185541431ab86d2db09b8351285fd2735634c2aac133321c2dd2e9414df58",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Visual Studio",
+        "role": "Development",
+        "context": "Development environment.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 85,
+            "char_end": 98,
+            "support_sha256": "026bf2b64617f7c3f5945dcecf5ff629ad7dbbe7a5878662f34b61e17870a467"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": ".NET Core",
+        "role": "Backend",
+        "context": "Application framework.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 100,
+            "char_end": 109,
+            "support_sha256": "ae7ad1f5d823824f53561a85e45163eaad0f551906ebd42314b1bac31fa5d517"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "C#",
+        "role": "Programming",
+        "context": "Application language.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 111,
+            "char_end": 113,
+            "support_sha256": "040228846ead4a4195145fe089343cb0894d00a9380176a41a8f6c5ee70b4824"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "angular",
+        "role": "Frontend",
+        "context": "Application interface framework.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 136,
+            "char_end": 143,
+            "support_sha256": "a39f899adb17e2b43435d9759f925d89b0226cfbe1b5b231336ef716e6f99d23"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Infrastructure",
+        "context": "Third-party infrastructure.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 158,
+            "char_end": 161,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MailChimp",
+        "role": "Email",
+        "context": "Customer marketing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 163,
+            "char_end": 172,
+            "support_sha256": "ef67a5017c2375ba6b4fe5d211226bb2396d29c38cf1d49b71061366aea4b923"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Subscription payments.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 194,
+            "char_end": 200,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SmartSupp",
+        "role": "Support",
+        "context": "Live support.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 219,
+            "char_end": 228,
+            "support_sha256": "7aa532599a9a889c3a60280c08cbbf81abf1ce8de4835df635137172b3ddc327"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Archipeg centralizes digital architecture knowledge and helps teams diagram and share software/system designs.",
+  "customer": "Technical architects and organizations seeking broader access to systems knowledge.",
+  "problem": "Architecture knowledge is fragmented across organizational silos and difficult to maintain or share.",
+  "business_model": "Cloud subscription SaaS.",
+  "pricing_at_source_date": "Founder positions it below competitors with a focused feature set; actual prices absent.",
+  "acquisition": [
+    {
+      "channel": "Early website and email",
+      "tactic": "Started with public messaging and newsletter signups to test interest before extensive product work.",
+      "status": "used",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2532,
+        "support_sha256": "1beacfc9a84765560be443a1cd6b5e34b912f2e39652fccd943e8acb0647dfc6"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social presence and professional feedback",
+      "tactic": "Gathered feedback and visibility through professional prospects and social channels.",
+      "status": "used",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1140,
+        "support_sha256": "fd62c67b6c364c5b32ee26cdca992d24ca982df59ae2e650d9fdff2c28fcce84"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "Custom-built the application around a shared architecture repository and common modeling approaches. Iterated on user feedback while adjusting costs to revenue.",
+    "section": "What platform/tools do you use for your business?",
+    "source_url": "https://www.starterstory.com/stories/on-creating-a-digital-architecture-software#what-platform-tools-do-you-use-for-your-business",
+    "evidence_location": {
+      "section_index": 5,
+      "char_start": 0,
+      "char_end": 286,
+      "support_sha256": "6bd946c8bd90afd8ebca6cb1aea46f21defc4974a9b4c00c3be8ddad95be2413"
+    }
+  },
+  "advantages": [
+    "Founder extensive software and enterprise-architecture experience across countries and organization sizes.",
+    "Direct understanding of the problem and access to relevant professional feedback."
+  ],
+  "replication_notes": [
+    "Positive feedback and newsletter interest are weaker than demonstrated paid adoption.",
+    "A narrow feature set and lower price were deliberate positioning choices, not established unit-economics proof.",
+    "Domain expertise and integrations/workflow fit matter more than copying the diagram interface."
+  ],
+  "evidence_gaps": [
+    "No revenue, customer counts, prices, CAC, churn, build cost or margins.",
+    "Founder says paying and evaluating users exist but does not quantify their mix.",
+    "No paid-ad experiment reported."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

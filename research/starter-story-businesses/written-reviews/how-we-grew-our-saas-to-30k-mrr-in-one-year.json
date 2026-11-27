@@ -1,0 +1,370 @@
+{
+  "id": "story-how-we-grew-our-saas-to-30k-mrr-in-one-year",
+  "business_name": "RightMessage",
+  "business_domain": "rightmessage.com",
+  "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year",
+  "content_sha256": "771ea502a77a8d4838334e1fca2308834ddd3d7b84651442cb3fe3dd6320d625",
+  "source_published_at": "2019-04-09T00:00:00+00:00",
+  "source_word_count": 3680,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:15:21.916586+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1024,
+      "support_sha256": "4fe0f33959795d35b3a4d6427f5957efef632b20dbf4b12f8de4159c7570c0d3"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year",
+    "content_sha256": "771ea502a77a8d4838334e1fca2308834ddd3d7b84651442cb3fe3dd6320d625",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Laravel Spark",
+        "role": "SaaS framework",
+        "context": "Authentication, teams, billing and scaffolding.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3407,
+            "char_end": 3420,
+            "support_sha256": "ae023bfb35716b4d7c4b221aa16558c4f6f33368a2825c142e5f4dd380155fca"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHP",
+        "role": "backend language",
+        "context": "Selected in order to use Spark.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3458,
+            "char_end": 3461,
+            "support_sha256": "0a6a15345ad0c7e36ed9dc3ec9c8ce843af4bc765d1019eb6d563e0836b962f3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe Atlas",
+        "role": "company formation",
+        "context": "US reincorporation.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 4372,
+            "char_end": 4384,
+            "support_sha256": "f823d9115b544d16b828cfada8d0eab406b62bcfe5e447d4e8689ddb56a84eb3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "documentation",
+        "context": "Internal documentation.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 247,
+            "char_end": 253,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Help Scout",
+        "role": "support",
+        "context": "Customer support workflow being tested.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 712,
+            "char_end": 722,
+            "support_sha256": "3434d1f753be9396561a809e8582348bf6e36a7fbfc78dae20404f2c98d28be0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Drip",
+        "role": "email",
+        "context": "Marketing email workflow being tested.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 745,
+            "char_end": 749,
+            "support_sha256": "4b841ee399ae9ddd270d184f925054bc95610c149c8e9ca646109fb4c3e92ca9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pipedrive",
+        "role": "CRM",
+        "context": "Shared person database being tested.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 788,
+            "char_end": 797,
+            "support_sha256": "0c5e9bb40fa16b92c81955144a9d70b8f31badece20ffef8fbc5d6614221e485"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "integrations",
+        "context": "Connects the communication tools.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 836,
+            "char_end": 842,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon S3",
+        "role": "hosting",
+        "context": "Hosted bespoke early-customer code.",
+        "status": "former",
+        "evidence": {
+          "section": "Advice for other entrepreneurs who want to get started or are just starting out?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 303,
+            "char_end": 312,
+            "support_sha256": "a4f63529d272ecf5bba3d81a58b532085e4b93dab1f81bbc7cbd6519460a4a9d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "context": "Reporting for early custom-code version.",
+        "status": "former",
+        "evidence": {
+          "section": "Advice for other entrepreneurs who want to get started or are just starting out?",
+          "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 393,
+            "char_end": 401,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "RightMessage connects website behavior, surveys and email systems to personalize offers and calls to action.",
+  "customer": "Online businesses and marketers using websites and email funnels.",
+  "problem": "Marketers wanted personalization benefits but struggled with custom coding and knowing which changes to make.",
+  "business_model": "B2B SaaS spanning small accounts and larger custom customers; initially supported by founders’ other businesses, then outside investment.",
+  "pricing_at_source_date": "Customers ranged from $19/month to $5,000/month at interview, reflecting broad positioning rather than a published standard price list.",
+  "acquisition": [
+    {
+      "channel": "existing audience and presales",
+      "tactic": "Co-founder’s course audience and public marketing discussions supported presales before coding.",
+      "status": "used",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 3536,
+        "support_sha256": "a4a69434b40ffcf2cc949819275779a5b1d6fb1038d9c9c5d579e5419ef635f6"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "high-touch demos",
+      "tactic": "Required individual demos for several months to understand objections and explain value before enabling self-signup.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2710,
+        "support_sha256": "29beaf383229c2826dd0f42539312afba587e420aa09839968694a10a3807425"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "educational content and email",
+      "tactic": "Converted manual sales learning into teaching-focused content and email.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2710,
+        "support_sha256": "29beaf383229c2826dd0f42539312afba587e420aa09839968694a10a3807425"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "partnerships",
+      "tactic": "Guest podcasts and joint webinars reached audiences of complementary email and website products.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2710,
+        "support_sha256": "29beaf383229c2826dd0f42539312afba587e420aa09839968694a10a3807425"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 30000,
+      "unit": "monthly_revenue",
+      "currency": "unspecified_dollar",
+      "period": "about one year after January 2018 launch",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1004,
+        "char_end": 1023,
+        "support_sha256": "2d826cc496fa6bf0963935fe29f6139d5ca81eea08d6abb139ad3be2ae2d56b6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Preorders",
+      "value": 10000,
+      "unit": "presales",
+      "currency": "unspecified_dollar",
+      "period": "before first app build",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 2856,
+        "char_end": 2885,
+        "support_sha256": "af79b28e8c93f64ddf052bb77d5bda2759d307ea2b9abccce629ee7375630e87"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Funding",
+      "value": 500000,
+      "unit": "funding",
+      "currency": "unspecified_dollar",
+      "period": "before interview",
+      "qualifier": "More than this amount via SAFE",
+      "section": "Take us through the process of building the product.",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#take-us-through-the-process-of-building-the-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 3234,
+        "char_end": 3253,
+        "support_sha256": "fae635bd39f037887f59c7654aa9e1c4e5fd1750b843b6b2099377c8b61a6a03"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Launch receipts",
+      "value": 40000,
+      "unit": "launch_revenue",
+      "currency": "unspecified_dollar",
+      "period": "initial launch",
+      "qualifier": "Mostly annual prepayments, not MRR",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 931,
+        "char_end": 973,
+        "support_sha256": "a8c2eab413759377c9824fad54a2d00c626c50910e1f9fc631f8e78695e18b3f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Started with consulting and a course, then bespoke code before a full app. A crude working version followed preorders in six weeks, with another six months of customer iteration. Used Laravel Spark for common SaaS infrastructure and later hired with investment.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-we-grew-our-saas-to-30k-mrr-in-one-year#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 4621,
+      "support_sha256": "48ab4059ad48c8d68e7e46378a1ee6afc2e742086455764feaabb325a1c07b48"
+    }
+  },
+  "advantages": [
+    "Both founders combined technical and marketing expertise; an established audience supplied early buyers.",
+    "Existing businesses financed initial work and a customer organized investor introductions."
+  ],
+  "replication_notes": [
+    "Presales validate interest, not successful ongoing use; the team still had to simplify concepts and onboarding.",
+    "Manual customer success was the first hire and remained important for retention.",
+    "Investment-funded hiring moved the company from profit to substantial monthly losses; it was only nearing breakeven again."
+  ],
+  "evidence_gaps": [
+    "No churn, CAC, ad returns or current profit margin.",
+    "Launch chronology contains a January 2017 reference despite the stated January 2018 public launch.",
+    "Client conversion anecdotes are not guaranteed results or RightMessage revenue growth."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

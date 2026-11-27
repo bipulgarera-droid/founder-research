@@ -1,0 +1,316 @@
+{
+  "id": "story-generating-passive-income-with-a-diamond-search-engine",
+  "business_name": "The Diamond App",
+  "business_domain": "thediamondapp.com",
+  "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine",
+  "content_sha256": "bd7234fd40e1a30fcd15f6c25494d17debc2825f0b2375f98362fe20c825bc28",
+  "source_published_at": "2019-01-23T00:00:00+00:00",
+  "source_word_count": 2232,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:02:31.682600+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1015,
+      "support_sha256": "2a60f888f8a3269135566052919249f6b96507134074bc63b4461e8b14c9b56c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine",
+    "content_sha256": "bd7234fd40e1a30fcd15f6c25494d17debc2825f0b2375f98362fe20c825bc28",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Python",
+        "role": "Application programming language.",
+        "status": "used",
+        "context": "Application programming language.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 11,
+            "char_start": 44,
+            "char_end": 50,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Django",
+        "role": "Web framework.",
+        "status": "used",
+        "context": "Web framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 11,
+            "char_start": 59,
+            "char_end": 65,
+            "support_sha256": "4445d918dfcf1af804b749eeee4835dccfd27c06b6828533be827473ff63439f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Business email.",
+        "status": "used",
+        "context": "Business email.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 11,
+            "char_start": 405,
+            "char_end": 412,
+            "support_sha256": "d17eaac85707d11f66d0561b3e1322450233123ca65614e7cd52e0c3b7dc62ce"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "99designs",
+        "role": "Logo design service.",
+        "status": "used",
+        "context": "Logo design service.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 11,
+            "char_start": 550,
+            "char_end": 559,
+            "support_sha256": "05916fec81b76ed031082b9fc0f444657d3902b8d967ffd15dc4f48a2d8a1a1d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google PageSpeed Insights",
+        "role": "Website optimization.",
+        "status": "used",
+        "context": "Website optimization.",
+        "evidence": {
+          "section": "SEO: Search Engine Optimization",
+          "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#seo-search-engine-optimization",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1263,
+            "char_end": 1281,
+            "support_sha256": "12cfaf1ce65354008845931070def12c4558800ab03803e33817d6a21104b491"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Diamond comparison and price-history search engine earning jeweler affiliate commissions.",
+  "customer": "Engagement-ring shoppers comparing diamond quality and prices.",
+  "problem": "Opaque price differences and changing inventory across jewelry retailers.",
+  "business_model": "Affiliate commissions; not subscription SaaS.",
+  "pricing_at_source_date": "Free shopper tool; average five percent referral commission.",
+  "build": {
+    "summary": "Python/Django application ingests daily inventory, stores price history and alerts users; full automation took a year of evenings/weekends. Moved from shared hosting to dedicated server.",
+    "section": "Take us through the process of designing and building the website.",
+    "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#take-us-through-the-process-of-designing-and-building-the-website",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1443,
+      "support_sha256": "b3ec30c32a40e5243c72e0a53c5c6de58018e7b8b54045ee580f0cb53fb19502"
+    }
+  },
+  "advantages": [
+    "Software engineering background, personal buying research and first established jeweler partnership."
+  ],
+  "replication_notes": [
+    "Use relevant purchase-intent searches and data freshness as product value.",
+    "Treat one-time buyers and affiliate payouts differently from recurring SaaS economics."
+  ],
+  "evidence_gaps": [
+    "No independent audit of passive-operation claim or full labor costs.",
+    "Historical operating cost and revenue are not current performance.",
+    "Paid ads increased sales but cost more than commissions; not evidence ads will scale profitably."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Narrow diamond-search and price-tracker queries attracted buying intent; adapted paid-keyword learnings.",
+      "section": "SEO: Search Engine Optimization",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#seo-search-engine-optimization",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 1470,
+        "support_sha256": "386d4aea3bfd1a54d54b78f39220acc0abf5e322415b990fe90ef2ee75b8347d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "used_unprofitable",
+      "tactic": "After three to four months combined ads cost exceeded commissions.",
+      "section": "Paid Traffic",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#paid-traffic",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 493,
+        "support_sha256": "eab7f98cea8aef4dc7c5011f43b666c937cb4c3a460d0a7223b2e2d56b5fbf3d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook ads",
+      "status": "used_unprofitable",
+      "tactic": "Increased traffic and sales but combined spend exceeded commissions; hard to target pre-engagement buyers.",
+      "section": "Paid Traffic",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#paid-traffic",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 493,
+        "support_sha256": "eab7f98cea8aef4dc7c5011f43b666c937cb4c3a460d0a7223b2e2d56b5fbf3d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Organic social",
+      "status": "used",
+      "tactic": "Attracted jewelry-picture engagement with little purchasing intent.",
+      "section": "Social Media",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#social-media",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 457,
+        "support_sha256": "4f50752e0d1b7605cb7c3f39211e2967f38e7905772d13633f429061666d7a7e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email marketing",
+      "status": "not_used",
+      "tactic": "Avoided sustained email marketing because purchases are generally one-off.",
+      "section": "Facebook Ads",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#facebook-ads",
+      "evidence_location": {
+        "section_index": 8,
+        "char_start": 0,
+        "char_end": 736,
+        "support_sha256": "1183b2c522f44443d7a62c69bc3cb5cc6b76f8e1b0cf02bec8651493ce575764"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average monthly revenue",
+      "value": 500,
+      "unit": "money",
+      "period": "at interview date",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 960,
+        "char_end": 985,
+        "support_sha256": "b8c3ef48fbff471b62fe52d3fe6315d02249bb08fd7e8d3a2765563061a80391"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-01-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly operating cost",
+      "value": 83.7,
+      "unit": "money",
+      "period": "at interview date",
+      "currency": "unspecified_dollar",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 606,
+        "char_end": 622,
+        "support_sha256": "83909838a69807d13d96e64c140cf51ce1bf3dddb01d51f1beab3766084eba77"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-01-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Affiliate sales per month",
+      "value": {
+        "min": 1,
+        "max": 3
+      },
+      "unit": "sales",
+      "period": "at interview date",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 639,
+        "char_end": 670,
+        "support_sha256": "9f8dca36cb7cbe922f585f6a47ceeb22fd3fc167eff782439125c1b19180c93a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-01-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "New users per month",
+      "value": 500,
+      "unit": "users",
+      "period": "at interview date",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 767,
+        "char_end": 780,
+        "support_sha256": "0653f5cd0c863731a290f1ba5f32f7c7ad04fdfff5a23ba7b8a254048939dab4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-01-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average affiliate commission",
+      "value": 5,
+      "unit": "percent",
+      "period": "at interview date",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/generating-passive-income-with-a-diamond-search-engine#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1880,
+        "char_end": 1895,
+        "support_sha256": "6c90e0b300b2f1f69007805857aa46cc807f3b0c0ffaaca7ac75506a411d4fbc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-01-23T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

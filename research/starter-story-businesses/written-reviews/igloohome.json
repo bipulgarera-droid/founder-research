@@ -1,0 +1,261 @@
+{
+  "id": "story-igloohome",
+  "business_name": "Igloohome",
+  "business_domain": "igloohome.co",
+  "source_url": "https://www.starterstory.com/stories/igloohome",
+  "content_sha256": "370de234b59665325064233f5b114ab5e7907857e6769347e6ffd48b543b9ffb",
+  "source_published_at": "2018-10-19T00:00:00+00:00",
+  "source_word_count": 2118,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:58:26.537154+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what are you working on?",
+    "source_url": "https://www.starterstory.com/stories/igloohome#hello-who-are-you-and-what-are-you-working-on",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1370,
+      "support_sha256": "e55cf07ba0fa3d981a1c1bd867b7a612b8d85366232bed8ec412b32ccc95a489"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/igloohome",
+    "content_sha256": "370de234b59665325064233f5b114ab5e7907857e6769347e6ffd48b543b9ffb",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Used with advertising decisions.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/igloohome#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1211,
+            "char_end": 1231,
+            "support_sha256": "b55566416686ff1dca0d0360faf44cdff64939786917f98c898593bed536dc5d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Shopify",
+        "role": "commerce",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/igloohome#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 7,
+            "support_sha256": "5e875bc90a3601477b5edf4d7640cbf77483971b3735facb115b3125add68c49"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/igloohome#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 8,
+            "char_end": 17,
+            "support_sha256": "9ddaab184c1403cce202b648f1acabfc37d6f9919aa9ec36734b1415802b4803"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Affiliate.ly",
+        "role": "affiliate operations",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/igloohome#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 18,
+            "char_end": 30,
+            "support_sha256": "1aea3e6fbf40bb57fc14cf3a5107c9369a64e1eb277e485f07014baa0d74ff2d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Upwork",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "Named in business-tool list; detailed workflow not provided.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/igloohome#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 31,
+            "char_end": 37,
+            "support_sha256": "a4f19bc574254b85fad7db2154a6d891a1b675ad1cf1809437f4df6388b32306"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "No firmware, app framework, database or hosting stack named."
+  },
+  "business_type": "commerce",
+  "description": "Igloohome sells smart locks and lockboxes managed through a mobile app. Property owners issue time-limited PIN codes or Bluetooth keys, including integrations with short-stay booking workflows.",
+  "customer": "Vacation-rental hosts and other property owners who need remote guest access without physical key exchanges.",
+  "problem": "Late arrivals and guest turnover make manual key handoffs inconvenient, while unreliable internet can undermine connected locks.",
+  "business_model": "Hardware sales supported by software, distribution partners and hospitality integrations. No recurring software charge is established in this 2018 interview.",
+  "pricing_at_source_date": "No device prices, distributor margins or software fees supplied.",
+  "acquisition": [
+    {
+      "channel": "Hospitality partnerships",
+      "status": "used",
+      "tactic": "Airbnb and other booking-related relationships introduced hosts and supported integrations.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/igloohome#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3244,
+        "support_sha256": "840cdfb368ff65b2fda386366afb9cc955b9fcf59553e1ae3d920e1de898bd60"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Distributors and reseller marketplaces",
+      "status": "used",
+      "tactic": "Regional distributors handled reach and marketing; a US reseller managed Amazon.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/igloohome#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3244,
+        "support_sha256": "840cdfb368ff65b2fda386366afb9cc955b9fcf59553e1ae3d920e1de898bd60"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook advertising",
+      "status": "used",
+      "tactic": "Regular campaigns supported global awareness, with analytics used to refine efforts. No spend or sales return supplied.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/igloohome#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3244,
+        "support_sha256": "840cdfb368ff65b2fda386366afb9cc955b9fcf59553e1ae3d920e1de898bd60"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reviews and service recovery",
+      "status": "used",
+      "tactic": "Monitored feedback across commerce sites and forums and worked to resolve problems, sometimes resulting in revised reviews.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/igloohome#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3244,
+        "support_sha256": "840cdfb368ff65b2fda386366afb9cc955b9fcf59553e1ae3d920e1de898bd60"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Early funding round",
+      "value": 1000000,
+      "unit": "money",
+      "period": "About six months after starting",
+      "currency": "USD",
+      "qualifier": "Financing, not sales",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/igloohome#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 58,
+        "char_end": 72,
+        "support_sha256": "050ba530e63e6c35cf864adafc7a8882ce5c0c158e37df7ea39233e5546e523f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2018-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Devices sold",
+      "value": 30000,
+      "unit": "devices",
+      "period": "Cumulative through October 2018",
+      "qualifier": "Greater than 30k cumulative units, not subscribers",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/igloohome#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 8,
+        "char_end": 32,
+        "support_sha256": "3e576934634c9185511624de2c79d1fd6bce712ef3e090ed9955be4eb72d3225"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2018-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Global distributors",
+      "value": 40,
+      "unit": "distributors",
+      "period": "At source date",
+      "qualifier": "Greater than 40; distinct from countries delivered to",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/igloohome#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 135,
+        "char_end": 164,
+        "support_sha256": "857c2e9c4591ba66166ca23ece9beba7190bd09322eb110282e2d630d98001c4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2018-10-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founders manually assembled and sometimes 3D-printed prototypes with beta hosts, then moved to Chinese manufacturers. An earlier Wi-Fi-dependent design prompted offline access research. Manufacturing lead times and insufficient parts caused delayed deliveries during commercial launch.",
+    "section": "Describe the process of designing, prototyping, and manufacturing the product.",
+    "source_url": "https://www.starterstory.com/stories/igloohome#describe-the-process-of-designing-prototyping-and-manufacturing-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 812,
+      "support_sha256": "9789729aa831e790310537855ee9a820ffafb1ab528a6854d9d5ae765862527b"
+    }
+  },
+  "advantages": [
+    "The founders were rental hosts, giving direct insight into guest-access problems; major hospitality partnerships and distribution relationships supported adoption."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this is a hardware, security and supply-chain business with software, so it requires more than reproducing an app.",
+    "Offline operation addresses connectivity dependence but the article’s broad security claims are not an independent security assessment. Advertising awareness is not demonstrated profitable acquisition."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, manufacturing cost, retail price, CAC, LTV or ad ROI.",
+    "All scale figures are historical to 2018; recurring revenue and current product status are not established."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

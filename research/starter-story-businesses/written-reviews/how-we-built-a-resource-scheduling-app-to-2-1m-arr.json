@@ -1,0 +1,415 @@
+{
+  "id": "story-how-we-built-a-resource-scheduling-app-to-2-1m-arr",
+  "business_name": "Resource Guru",
+  "business_domain": "resourceguruapp.com",
+  "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr",
+  "content_sha256": "479d19262bdbbfd25604641e5efc360dc289245501e16079ab5e443a7e2f938d",
+  "source_published_at": "2019-08-14T00:00:00+00:00",
+  "source_word_count": 2176,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:14:26.577124+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 566,
+      "support_sha256": "380132c7651a2de9270d4a3b578705ed399edf8fc34aaefb5651a4fb94679da3"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr",
+    "content_sha256": "479d19262bdbbfd25604641e5efc360dc289245501e16079ab5e443a7e2f938d",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Clubhouse",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 9,
+            "support_sha256": "69a43acf83694e4b30d582d3ed2c18b6f41f7c8638dcda311f042384625951bd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Recurly",
+        "role": "billing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 164,
+            "char_end": 171,
+            "support_sha256": "7dd05e7ce44b53244e0d3dff2bb8f09e6bef26949d0e1110139ed987b166c58e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Chartmogul",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 349,
+            "char_end": 359,
+            "support_sha256": "c505af19ae2c6625b0774e47ca6b8f33ec0c52db0bd6e704e9cd9ed5f9c61957"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 461,
+            "char_end": 466,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Gsuite",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 556,
+            "char_end": 569,
+            "support_sha256": "e98643f5bd8c1a733c057b78c5452e3ae789aec225c7afc8a733ab460a74571c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Workable",
+        "role": "hiring",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 677,
+            "char_end": 685,
+            "support_sha256": "92d3da386db87472d2ba1d72c18a27787c1b4897a2bf20519d2516bf392ba650"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Front",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 748,
+            "char_end": 753,
+            "support_sha256": "a61759020289882109fa92ad765e1200b6a9069b98190891d2747c65474669e2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Axure",
+        "role": "prototyping",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 838,
+            "char_end": 843,
+            "support_sha256": "98b4325b1e43486eca61bb5e314b485747d5a41c371a13a23f5318b90bec12ba"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Capdesk",
+        "role": "equity management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 986,
+            "char_end": 993,
+            "support_sha256": "f957625b9c318ee24094973cefde33063fa45733ab79457efcb95792fabed13b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Xero",
+        "role": "accounting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1156,
+            "char_end": 1160,
+            "support_sha256": "0d27788ae76d059e23de663ce86e18e5b3cdc6c126c4391fb6b891db6a5df1f8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "customer messaging",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1189,
+            "char_end": 1197,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Resource Guru is Andrew Rogoff and Percy’s team-scheduling software. The 2019 interview reports a profitable twelve-person company with $2.1m annual run rate, after a funded outsourced build and years of development.",
+  "customer": "Agencies and other organizations allocating employees across projects.",
+  "problem": "Spreadsheet scheduling obscures capacity and risks overloading or underusing staff.",
+  "business_model": "Subscription team calendar with free trial and guided onboarding.",
+  "pricing_at_source_date": "No plan prices; average account revenue reported at $112/month.",
+  "acquisition": [
+    {
+      "channel": "Email launch",
+      "status": "used",
+      "tactic": "A teaser site collected addresses with an iPad giveaway; the May 2012 announcement produced a first paying customer within days.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1498,
+        "support_sha256": "4547233b72f1909f9307d37b99ded9d57370c0c146934eddc7c6fbf0c19e5ff0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and organic referrals",
+      "status": "used",
+      "tactic": "Founder used prior SEO experience, keyword research and link building. Search remained important but increasing competition made maintenance difficult.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2181,
+        "support_sha256": "a37f56dfd9cbc520a39d8e3fef738347be3561e45edc672a8e65408793b9c77b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Software-site paid placements",
+      "status": "used",
+      "tactic": "Founder identifies software websites as the primary successful paid channels; no spend or attribution breakdown.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2181,
+        "support_sha256": "a37f56dfd9cbc520a39d8e3fef738347be3561e45edc672a8e65408793b9c77b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google AdWords",
+      "status": "used_unprofitable",
+      "tactic": "Founder struggled with ROI and described wasted spend.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2181,
+        "support_sha256": "a37f56dfd9cbc520a39d8e3fef738347be3561e45edc672a8e65408793b9c77b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid referral scheme",
+      "status": "stopped",
+      "tactic": "Referral SaaSquatch cost significant time and money with hardly any results, and was abandoned; ordinary word of mouth still helped.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2181,
+        "support_sha256": "a37f56dfd9cbc520a39d8e3fef738347be3561e45edc672a8e65408793b9c77b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual revenue run rate",
+      "value": 2100000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "at August 2019 interview; source calls ARR annual run rate",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 208,
+        "char_end": 238,
+        "support_sha256": "5fc9182f849132982307c8528329c84466782b0720a7a4c221c4a78bd08ef00a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "ARPA",
+      "value": 112,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "per account per month",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 278,
+        "char_end": 285,
+        "support_sha256": "d62dc0a732432d382702fedb47bd3e23db8dd59d33384f5dc8a2ccf3162652db"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported LTV",
+      "value": 3333,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "at interview; calculation method absent",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 287,
+        "char_end": 317,
+        "support_sha256": "ac071d636a059229dd15d1ff88ee0f4757b46bf60a924655dbde89b02f3e291f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial funding",
+      "value": 165000,
+      "unit": "money",
+      "currency": "GBP",
+      "period": "friends and family for first release",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 510,
+        "char_end": 542,
+        "support_sha256": "673b5ae6ef9eab9a9be8fd6a29fc6772470387ed9fc5a2a0ffc89f41ecab3d2e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-08-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 12,
+      "unit": "people",
+      "currency": null,
+      "period": "at interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 34,
+        "char_end": 48,
+        "support_sha256": "b8090a2bcb9d5bb5330a137aa5a9007ab811f77d17c3ef76765c4db6127df08f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-08-14T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Non-programmer founders validated an Axure prototype with industry contacts, raised friends/family money and outsourced development to Platform45. Freelancing supported one founder; the other worked unpaid and accumulated debt. Product launched May 2012; ongoing engineering speed remained a growth constraint.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/how-we-built-a-resource-scheduling-app-to-2-1m-arr#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1498,
+      "support_sha256": "4547233b72f1909f9307d37b99ded9d57370c0c146934eddc7c6fbf0c19e5ff0"
+    }
+  },
+  "advantages": [
+    "Agency workflow experience, validation contacts, earlier SEO success and access to friends/family capital supported launch."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: interview a specific scheduling buyer and test workflow fit before financing a broad calendar. Track acquisition payback independently; this case directly cautions against assuming Google Ads or referral incentives will work for every B2B tool."
+  ],
+  "evidence_gaps": [
+    "No profit amount, CAC, churn rate or exact LTV methodology. Large named customers do not reveal contract sizes. Historical funding and unpaid labor are material startup inputs."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

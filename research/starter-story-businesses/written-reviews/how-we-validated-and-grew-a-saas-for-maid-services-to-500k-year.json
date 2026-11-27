@@ -1,0 +1,336 @@
+{
+  "id": "story-how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+  "business_name": "ZenMaid",
+  "business_domain": "get.zenmaid.com",
+  "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+  "content_sha256": "615f07591b5c14a95444482561f02de705c9f05c62465cc8137e5a10ac748f93",
+  "source_published_at": "2019-06-11T00:00:00+00:00",
+  "source_word_count": 3140,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T14:47:09.140966+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 516,
+      "support_sha256": "376862fffe497d3e41aa5e6c42c81b3ed9c7d5d7c4a045755397b11b395600cf"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year",
+    "content_sha256": "615f07591b5c14a95444482561f02de705c9f05c62465cc8137e5a10ac748f93",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 128,
+            "char_end": 159,
+            "support_sha256": "7533ec72cd7ff59e17a4da9569bedd23534cc598af3622887a1ee0dd3270cef0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ruby",
+        "role": "language",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 188,
+            "char_end": 207,
+            "support_sha256": "8b3498cdeea156a95e72989b9d19560a49f280e1b624dce1123847965ae47095"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LaunchRock",
+        "role": "landing page",
+        "status": "former",
+        "context": "Initial prelaunch page before WordPress.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 644,
+            "char_end": 683,
+            "support_sha256": "9c4be76060451c0a5852054cec175f33ef510755a0f2a98cdcf068fa997128e4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 693,
+            "char_end": 724,
+            "support_sha256": "4fbab8e0123f0f325cb0b2be6bf82b277a74753500b5dd60627c9f0dc0a8cc16"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 821,
+            "char_end": 838,
+            "support_sha256": "b13fe495c5465d2f65b53e3cfcc8038d3cf3ddab4e8a003f38bcc3e1a9286f9c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 76,
+            "char_end": 96,
+            "support_sha256": "681e2a507e3876c1190bc69efc7c9dd6eee3f82d58fc167a67aeca4337287c49"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "email automation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 275,
+            "char_end": 322,
+            "support_sha256": "d0660a4120197da540882d24a7d86933d6bb98445d89441563bfbc9a0f748717"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "support/customer dashboard",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 499,
+            "char_end": 530,
+            "support_sha256": "bca15ff8c1721b31a59cddd10bbb96212ba352c76b6d97040f55e1c71a9c6284"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Scheduling and operations software specialized for residential cleaning companies, coordinating cleaners, customers, recurring visits and appointment communications.",
+  "customer": "Owners and office teams at growing maid services.",
+  "problem": "General scheduling systems did not handle the recurring-service workflow and communications with enough simplicity.",
+  "business_model": "Vertical SaaS; a few early lifetime sales transitioned to monthly subscriptions that expand with customer size.",
+  "pricing_at_source_date": "Monthly plans started at $49 in June 2019. First customer paid $1,000 for lifetime access over four months; this was an early exception.",
+  "acquisition": [
+    {
+      "channel": "Direct sales",
+      "status": "used",
+      "tactic": "Founder phoned cleaning operators during development and recontacted them at launch; the first sale came before any substantial audience.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1035,
+        "support_sha256": "772c4090f9b95508bb88b37771bdc11cde9c476702f6f4cd7f04f891d63b9fe9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid search/social/listings",
+      "status": "used",
+      "tactic": "Google, Capterra, LinkedIn and Facebook supplied leads; early AdWords spending was small. Later Facebook retargeting nurtured leads with educational content, but campaign profitability was not disclosed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 4315,
+        "support_sha256": "1f54d558be6050661b23f2700c2e8d50d156e88b3790969739ea4d6fe47375c1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Lead magnet / email / community",
+      "status": "used",
+      "tactic": "A gated cleaning-keyword spreadsheet led into roughly two years of educational email. The Facebook group evolved from a failed paid membership into a free community, generating feedback, consultant relationships and speaking opportunities.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 4315,
+        "support_sha256": "1f54d558be6050661b23f2700c2e8d50d156e88b3790969739ea4d6fe47375c1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Press release",
+      "status": "used",
+      "tactic": "Paid launch press release reportedly produced little impact.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1035,
+        "support_sha256": "772c4090f9b95508bb88b37771bdc11cde9c476702f6f4cd7f04f891d63b9fe9"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual business revenue",
+      "value": 500000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Annual at June 2019 source; not explicitly ARR",
+      "qualifier": "More than; founder report",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 328,
+        "char_end": 367,
+        "support_sha256": "baea7ddffc8808dfaba82a124952bfe6f7bd1001db83e1b82c869cce2db1bd00"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-06-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early monthly Google AdWords spend",
+      "value": {
+        "min": 100,
+        "max": 200
+      },
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Monthly after initial product launch",
+      "section": "Take us through the process of building the product.",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#take-us-through-the-process-of-building-the-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1307,
+        "char_end": 1346,
+        "support_sha256": "eb300583980b5b42315851cb5d278eb290dd8d25517e0c516c82612993076e36"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-06-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Approximate monthly customer loss",
+      "value": 5,
+      "unit": "percent",
+      "currency": null,
+      "period": "Monthly at source; cohort and customer/revenue denominator not fully defined",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1163,
+        "char_end": 1190,
+        "support_sha256": "e9bc7234160600b4ea82de600aef8721eb08462721091b244b846e8daf2edcda"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-06-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue lost after poorly tested update",
+      "value": 30,
+      "unit": "percent",
+      "currency": null,
+      "period": "About two years before interview",
+      "qualifier": "Almost; operational failure, not normal churn",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 210,
+        "char_end": 240,
+        "support_sha256": "ca5c85521ec43163c8aa975a73474dfaeb3d3fe392aa5da68263505d924053a7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-06-11T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Technical cofounder learned Ruby and used Rails after reviewing libraries. Prototype took almost six months around a PhD and founder employment; both kept full-time commitments for over two years. Narrow recurring appointments and automated communications preceded broader features.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-we-validated-and-grew-a-saas-for-maid-services-to-500k-year#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1405,
+      "support_sha256": "4e77fec0894c42aa9d8d94f504f8f43ec6ce3df377e13802b97dbea746aa229a"
+    }
+  },
+  "advantages": [
+    "Founder had operated a maid service and sold software by phone; cofounder could build without agency fees.",
+    "Industry-owner employees and years of consultant relationships supported credible service and distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: combine a narrow operational workflow with repeated customer conversations and useful industry education.",
+    "Budget sales/content labor and support, not just software hosting; the low stated cash startup cost excludes founders’ work."
+  ],
+  "evidence_gaps": [
+    "Negative net churn and immediate ad-cost recovery through a $97/$197 information product were goals, not achieved economics.",
+    "CAC, LTV, actual margin and a controlled link between repricing and retention are absent; later million-dollar revenue was a forecast."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

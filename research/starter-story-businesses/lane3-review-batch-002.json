@@ -1,0 +1,399 @@
+[
+  {
+    "slug": "how-i-taught-myself-how-to-code-and-built-my-own-business",
+    "description": "ByteStand builds Shopify and BigCommerce apps for Amazon inventory import, fulfillment and store credit.",
+    "customer": "Amazon merchants adding independent storefronts; Shopify and BigCommerce sellers.",
+    "problem": "Repeated manual catalogue entry and fulfillment coordination made multichannel selling difficult.",
+    "business_model": "Subscription ecommerce apps, some setup fees and custom plans.",
+    "pricing_at_source_date": "Product-count tiers with trials and setup charges on larger tiers; FreshCredit is a separate product. Lowest and largest standard monthly tiers are recorded below, not current prices.",
+    "acquisition": [
+      {
+        "channel": "Community and launch email",
+        "tactic": "Used seller forums, Facebook groups, a landing page and beta testers before emailing interested merchants.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Paid search and paid social",
+        "tactic": "Google AdWords and Facebook brought traffic but little follow-through; founder reports ads never worked for this business, without CAC or profit calculations.",
+        "section_index": 5,
+        "status": "used_unprofitable"
+      },
+      {
+        "channel": "Content and SEO",
+        "tactic": "Useful ecommerce articles brought search traffic; founder used mostly informative content.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "Email and marketplace discovery",
+        "tactic": "MailChimp newsletters and install/uninstall follow-ups supplemented repeated Shopify app-store features.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Portfolio monthly recurring revenue",
+        "value": 17000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 6,
+        "support": "monthly recurring revenue has just crested over $17,000",
+        "period": "At interview",
+        "qualifier": "Just over; combined apps, not profit"
+      },
+      {
+        "metric": "Portfolio customers",
+        "value": 2100,
+        "unit": "customers",
+        "currency": null,
+        "section_index": 6,
+        "support": "over 2,100 customers",
+        "period": "At interview",
+        "qualifier": "More than; paying versus total active definition unspecified"
+      },
+      {
+        "metric": "App funding cost",
+        "value": 60000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "cost to fund my apps would have been $60,000+",
+        "period": "Startup funding across apps",
+        "qualifier": "More than; retrospective founder estimate"
+      },
+      {
+        "metric": "First-day uninstall rate",
+        "value": 35,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 7,
+        "support": "35% first day uninstall rate on two of our three apps",
+        "period": "At interview; two apps",
+        "qualifier": "Approximate; not recurring paid-customer churn"
+      },
+      {
+        "metric": "Smallest standard subscription",
+        "value": 10,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 4,
+        "support": "1 week free then $10/month",
+        "period": "At interview; up to 100 products",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Largest listed standard subscription",
+        "value": 50,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 4,
+        "support": "5k products or less - $200 once and $50/monthly",
+        "period": "At interview; up to 5,000 products; setup additional",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "After unsuccessful outsourced development, the founder taught himself Ruby, built a rough prototype and hired Ruby, database and operations specialists through Upwork. Simplifying onboarding helped one app; integrations still required support.",
+      "section_index": 2
+    },
+    "advantages": [
+      "First-hand merchant problem knowledge and initial access to seller communities.",
+      "Early marketplace timing and user-requested features supported expansion; these advantages are historical."
+    ],
+    "replication_notes": [
+      "Validate a narrow integration problem and budget for platform changes, onboarding and specialist engineering.",
+      "Helpful support supplied feature ideas; copying this product does not recreate its marketplace placement."
+    ],
+    "evidence_gaps": [
+      "No ad spend, CAC, LTV or contribution margin; failure is qualitative.",
+      "Source contains an unsupported hosting-company acquisition aside; it is not adopted here."
+    ],
+    "tools": [
+      {
+        "name": "Ruby",
+        "role": "Programming language",
+        "context": "Founder learned Ruby and built the initial application.",
+        "section_index": 2,
+        "support": "teach myself Ruby",
+        "status": "used"
+      },
+      {
+        "name": "Upwork",
+        "role": "Contractor hiring",
+        "context": "Used for initial attempts and specialist hires.",
+        "section_index": 2,
+        "support": "Upwork",
+        "status": "used"
+      },
+      {
+        "name": "Shopify",
+        "role": "App platform",
+        "context": "Portfolio integrates with Shopify stores.",
+        "section_index": 0,
+        "support": "Shopify apps",
+        "status": "used"
+      },
+      {
+        "name": "BigCommerce",
+        "role": "App platform",
+        "context": "Adapted apps for a second ecommerce platform.",
+        "section_index": 6,
+        "support": "BigCommerce apps",
+        "status": "used"
+      },
+      {
+        "name": "Help Scout",
+        "role": "Support",
+        "context": "Email and chat help desk.",
+        "section_index": 8,
+        "support": "Help Scout",
+        "status": "used"
+      },
+      {
+        "name": "Asana",
+        "role": "Project management",
+        "context": "Tracks bugs, issues and features.",
+        "section_index": 8,
+        "support": "Asana",
+        "status": "used"
+      },
+      {
+        "name": "Digital Ocean",
+        "role": "Hosting",
+        "context": "Reported hosting provider; acquisition aside not repeated.",
+        "section_index": 8,
+        "support": "Digital Ocean",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Remote-team communication.",
+        "section_index": 8,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Source control",
+        "context": "Code repository.",
+        "section_index": 8,
+        "support": "GitHub",
+        "status": "used"
+      },
+      {
+        "name": "Cloud9",
+        "role": "Development environment",
+        "context": "Founder coding environment.",
+        "section_index": 8,
+        "support": "Cloud9",
+        "status": "used"
+      },
+      {
+        "name": "MailChimp",
+        "role": "Email marketing",
+        "context": "Newsletter platform.",
+        "section_index": 8,
+        "support": "MailChimp",
+        "status": "used"
+      },
+      {
+        "name": "StackOverflow",
+        "role": "Developer learning",
+        "context": "Learning and troubleshooting resource.",
+        "section_index": 8,
+        "support": "StackOverflow",
+        "status": "used"
+      }
+    ],
+    "business_type": "software_product"
+  },
+  {
+    "slug": "how-we-ve-grow-our-subscription-business-by-50-in-the-last-year",
+    "description_section": 1,
+    "description": "ByteStand sells inventory, fulfillment and store-credit apps for Shopify and BigCommerce, alongside custom development.",
+    "customer": "Ecommerce merchants working with Amazon and independent storefronts.",
+    "problem": "Merchants need catalogue imports, fulfillment updates and usable store credit.",
+    "business_model": "Recurring app subscriptions plus custom projects.",
+    "pricing_at_source_date": "FreshCredit charged by total store customer accounts. A free basic tier with paid advanced features was planned, not yet a demonstrated outcome.",
+    "acquisition": [
+      {
+        "channel": "App-store discovery and support",
+        "tactic": "Founder credits Shopify placement and responsive service; categorized customer requests guided improvements.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Content and PR",
+        "tactic": "Continued distinctive ecommerce articles and appeared on the Fastlane podcast.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Paid search and paid social",
+        "tactic": "Facebook, Instagram and Google tests produced little or no effect in the founder’s account; spend and attribution are absent.",
+        "section_index": 2,
+        "status": "used_unprofitable"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 25000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 1,
+        "support": "monthly revenue grow from $17,000 a month to just over $25,000",
+        "period": "At 2020 update",
+        "qualifier": "Just over; custom and subscription mix not reconciled"
+      },
+      {
+        "metric": "Subscription-business growth",
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 2,
+        "support": "In just one year we’ve grown our subscription business almost 50%",
+        "period": "Prior year",
+        "qualifier": "Almost; reported subscription growth, not profit"
+      }
+    ],
+    "build": {
+      "summary": "A founder who learned Ruby expanded an ecommerce app portfolio. Customer feedback was tagged, counted and used to prioritize improvements; proposed FreshCredit features added email, a customizable interface and reporting.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Prior Amazon-selling experience gave direct understanding of merchant workflows.",
+      "Existing app distribution and support conversations generated development leads and feature feedback."
+    ],
+    "replication_notes": [
+      "Custom work funded expansion here, but its delivery burden is not measured in this update.",
+      "Evaluate onboarding, support staffing and marketplace competition before assuming subscription revenue is passive.",
+      "The proposed freemium change responded to stagnant FreshCredit usage; its later conversion and revenue effects are unknown here."
+    ],
+    "evidence_gaps": [
+      "No CAC, churn, profitability or subscription-versus-services revenue split.",
+      "App-store placement is a founder explanation rather than isolated causal evidence.",
+      "Support-hiring difficulties and repeated turnover complicate a low-touch replication plan."
+    ],
+    "tools": [
+      {
+        "name": "Shopify",
+        "role": "App distribution",
+        "context": "Sells apps through the ecosystem.",
+        "section_index": 1,
+        "support": "Shopify",
+        "status": "used"
+      },
+      {
+        "name": "BigCommerce",
+        "role": "App platform",
+        "context": "Supports a second ecommerce ecosystem.",
+        "section_index": 1,
+        "support": "BigCommerce",
+        "status": "used"
+      },
+      {
+        "name": "Ruby",
+        "role": "Programming",
+        "context": "Founder identifies as a Ruby developer.",
+        "section_index": 1,
+        "support": "Ruby developer",
+        "status": "used"
+      }
+    ],
+    "business_type": "software_product"
+  },
+  {
+    "slug": "bytestand-update-how-we-grew-25-over-last-year",
+    "description_section": 1,
+    "description": "ByteStand maintains Shopify apps connecting merchant catalogues and fulfillment with Amazon, with a new inventory-sync app awaiting approval.",
+    "customer": "Shopify merchants using Amazon inventory and fulfillment.",
+    "problem": "Keeping catalogue, shipping, stock and prices synchronized across ecommerce platforms.",
+    "business_model": "Recurring app subscriptions; founder intended to stop custom side projects.",
+    "pricing_at_source_date": "No current plan prices disclosed; source describes a recurring-fee model.",
+    "acquisition": [
+      {
+        "channel": "Content and SEO",
+        "tactic": "An earlier body of useful ecommerce blog posts continued to bring search visibility; rankings are founder-reported.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Founder reports no measurable customer growth from external ads, without spend, campaign detail or a formal attribution definition.",
+        "section_index": 2,
+        "status": "used_unprofitable"
+      },
+      {
+        "channel": "Customer service and feedback",
+        "tactic": "Help desk supplied feedback, pricing insight and enhancement requests; no quantified retention improvement.",
+        "section_index": 2,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual business growth",
+        "value": 25,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 1,
+        "support": "Last year we grew just over 25%",
+        "period": "Previous year",
+        "qualifier": "Just over; growth measure described broadly, not profit"
+      },
+      {
+        "metric": "Full-time team",
+        "value": 3,
+        "unit": "people",
+        "currency": null,
+        "section_index": 1,
+        "support": "me and two other full-timers",
+        "period": "At interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Projected annual revenue",
+        "value": 350000,
+        "unit": "dollars/year",
+        "currency": "unspecified_dollar",
+        "section_index": 1,
+        "support": "expected revenue in 2021 to be north of $350k",
+        "period": "2021 forecast",
+        "qualifier": "Forecast above this figure; not realized revenue"
+      }
+    ],
+    "build": {
+      "summary": "Apps evolved from the founder’s own Amazon-selling problem and subsequent coding education. SnapSync was awaiting Shopify approval; support-derived requests drove work on the existing fulfillment and store-credit apps.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Established content library and customer base; founder understanding of seller operations.",
+      "Founder described pandemic ecommerce growth as favorable timing, not an advantage every entrant can reproduce."
+    ],
+    "replication_notes": [
+      "Support quality required repeated hiring attempts and a higher-cost employee.",
+      "A large custom project became an ongoing maintenance and scope burden; founder planned to reject future side projects.",
+      "Platform approval and marketplace demand remained external dependencies."
+    ],
+    "evidence_gaps": [
+      "No realized full-year revenue, CAC, margins or cohort retention.",
+      "Previous content investment and pandemic demand confound attribution of growth to current tactics.",
+      "No complete stack, release cost or maintenance budget in this update."
+    ],
+    "tools": [
+      {
+        "name": "Shopify",
+        "role": "App platform",
+        "context": "Distribution and integrations; new app awaiting approval.",
+        "section_index": 2,
+        "support": "Shopify App Store",
+        "status": "used"
+      }
+    ],
+    "business_type": "software_product"
+  }
+]

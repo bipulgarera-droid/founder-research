@@ -1,0 +1,317 @@
+{
+  "id": "story-videofast",
+  "business_name": "VideoFast",
+  "business_domain": "videofast.gg",
+  "source_url": "https://www.starterstory.com/stories/videofast",
+  "content_sha256": "7391d0ed7cf301a48ee40adcf1259284316eddcdd4e92b7ced81a153a63222f4",
+  "source_published_at": "2024-11-23T00:00:00+00:00",
+  "source_word_count": 1958,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:16:16.545211+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/videofast#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 515,
+      "support_sha256": "30a32ccccf21a13f8f2d1339ca022a20e292e498fbbd4c409c5b00f1f56a205e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/videofast",
+    "content_sha256": "7391d0ed7cf301a48ee40adcf1259284316eddcdd4e92b7ced81a153a63222f4",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "NextJS",
+        "role": "Shared application framework",
+        "status": "used",
+        "context": "Shared application framework",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1707,
+            "char_end": 1713,
+            "support_sha256": "b92faeeb49115b9ba77041adb763afb5f333aa5e83e1e49002a0aa698c34283a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "Shared frontend library",
+        "status": "used",
+        "context": "Shared frontend library",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1716,
+            "char_end": 1721,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Typescript",
+        "role": "Shared programming language",
+        "status": "used",
+        "context": "Shared programming language",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1724,
+            "char_end": 1734,
+            "support_sha256": "856d947ef18605c802a311f2233fb44e7462c8076ad862bdc49da5414ce1382e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Supabase",
+        "role": "Shared database",
+        "status": "used",
+        "context": "Shared database",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1743,
+            "char_end": 1751,
+            "support_sha256": "fe7ceb7816ed0e35c7a7378211f1c99e95aaa12536e8bc50be9ae22aaaf95845"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "tailwindCSS",
+        "role": "Shared styling",
+        "status": "used",
+        "context": "Shared styling",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1772,
+            "char_end": 1783,
+            "support_sha256": "bcbb53ba7ff4f7299815ec89c29fc049adfa870f2cdcd5123161041857ebecea"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ShadcnUI",
+        "role": "Shared UI components",
+        "status": "used",
+        "context": "Shared UI components",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1786,
+            "char_end": 1794,
+            "support_sha256": "807781a722c956e7065e0609bab9e759e0c3835b4b7ddf031ad07db9dcff73bd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "Shared deployment",
+        "status": "used",
+        "context": "Shared deployment",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1869,
+            "char_end": 1875,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cursor AI",
+        "role": "Used for separate Text Behind Image prototype",
+        "status": "used",
+        "context": "Used for separate Text Behind Image prototype",
+        "scope": "other_product",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1435,
+            "char_end": 1444,
+            "support_sha256": "c68b827c674fa5a443c7ddae379d266a76e48294fbccc8ab082cf02845acf67d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Browser video editor built by a student founder, alongside a separate free text-behind-image design tool.",
+  "customer": "Creators wanting simpler editing and design tools",
+  "problem": "Complex desktop tools take time to learn for routine visual tasks.",
+  "business_model": "VideoFast freemium subscriptions; Text Behind Image free.",
+  "pricing_at_source_date": "Paid feature unlocks described; plan amounts not transcribed.",
+  "build": {
+    "summary": "VideoFast took six months alongside school. A separate Text Behind Image prototype took three hours using Cursor. Both share NextJS, React, TypeScript, Supabase and Vercel; do not apply the three-hour story to VideoFast.",
+    "section": "Give us a step-by-step process for how you built the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2281,
+      "support_sha256": "4eb0e874fb92c6429359fb0b54ba2cc9f79f120f03aa7908f5382004080ae031"
+    }
+  },
+  "advantages": [
+    "Prior coding projects and hackathon experience.",
+    "Built a founder audience over the development period; family support meant revenue did not need to cover living costs."
+  ],
+  "replication_notes": [
+    "Compare commercial traction separately from free-tool reach. October VideoFast MRR was $180 while the introduction rounds the portfolio to $200 monthly.",
+    "Launch content and the founder’s personal story helped distribution, but large impression counts did not imply large revenues.",
+    "The reported $40 monthly cost covers named services, not development labor or living expenses."
+  ],
+  "evidence_gaps": [
+    "No retention, paid-user count, plan breakdown, net profit or ad-return evidence.",
+    "Combined user counts differ from later per-product figures; windows are approximate.",
+    "Cursor usage explicitly concerns the separate free tool."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "X build in public",
+      "status": "used",
+      "tactic": "Shared progress and demos during development, using founder story and repeated launches.",
+      "section": "How did you “launch” the business?",
+      "source_url": "https://www.starterstory.com/stories/videofast#how-did-you-launch-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1537,
+        "support_sha256": "4523685cf7b8344b6d1b1c75e207d2d350e0fec3303a7e3d44bf628ec1171eb9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reddit",
+      "status": "used",
+      "tactic": "Launch posts in r/sideproject generated exposure without a large prior Reddit following.",
+      "section": "How did you “launch” the business?",
+      "source_url": "https://www.starterstory.com/stories/videofast#how-did-you-launch-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1537,
+        "support_sha256": "4523685cf7b8344b6d1b1c75e207d2d350e0fec3303a7e3d44bf628ec1171eb9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "VideoFast reportedly ranked second and brought over 600 users on launch day.",
+      "section": "How did you “launch” the business?",
+      "source_url": "https://www.starterstory.com/stories/videofast#how-did-you-launch-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1537,
+        "support_sha256": "4523685cf7b8344b6d1b1c75e207d2d350e0fec3303a7e3d44bf628ec1171eb9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Creator publicity",
+      "status": "used",
+      "tactic": "External creators and interviews promoted the founder’s tools; some examples concern the free companion app.",
+      "section": "How have you grown your business?",
+      "source_url": "https://www.starterstory.com/stories/videofast#how-have-you-grown-your-business",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1352,
+        "support_sha256": "9b2b7479ea5e819d9a54bf1c39fa059b4bbd155c7b9216d22fa95cd659440d73"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "VideoFast MRR",
+      "value": 180,
+      "unit": "money",
+      "period": "October 2024",
+      "currency": "unspecified_dollar",
+      "section": "Give us a breakdown of your revenue & financials.",
+      "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-breakdown-of-your-revenue-amp-financials",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 217,
+        "char_end": 230,
+        "support_sha256": "cd8752175a98478e40216ee33bea4d2be24bbccf1c2442dec0c542f0bb741a35"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-11-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly hosting/database cost",
+      "value": 40,
+      "unit": "money",
+      "period": "Monthly at interview across projects",
+      "currency": "unspecified_dollar",
+      "section": "Give us a breakdown of your revenue & financials.",
+      "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-breakdown-of-your-revenue-amp-financials",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 274,
+        "char_end": 297,
+        "support_sha256": "ad610f98477461a69a1baf7a8ff91648b38f9b04eaa1562afb91b5da8973e76d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-11-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "VideoFast monthly users",
+      "value": 1600,
+      "unit": "users",
+      "period": "Monthly at interview",
+      "section": "Give us a breakdown of your revenue & financials.",
+      "source_url": "https://www.starterstory.com/stories/videofast#give-us-a-breakdown-of-your-revenue-amp-financials",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 11,
+        "char_end": 43,
+        "support_sha256": "a695568395ef2c61e2f38c712617b496fc63e62b0b9ab8471fc9363edbb562c7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-11-23T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

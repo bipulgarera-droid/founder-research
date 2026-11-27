@@ -1,0 +1,212 @@
+{
+  "id": "story-lancer",
+  "business_name": "Lancer",
+  "business_domain": "lancer.app",
+  "source_url": "https://www.starterstory.com/stories/lancer",
+  "content_sha256": "87da50485b30ef42216eeaab128cf9a00dc0b6dd558c8aa5dc5f077cc4d12dae",
+  "source_published_at": "2026-01-10T00:00:00+00:00",
+  "source_word_count": 1304,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:01:05.079963+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/lancer#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 659,
+      "support_sha256": "102a7c180fd0555f66c4695c16b6cba1d7c14ea6c4d74a115e5294a2c2e02015"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/lancer",
+    "content_sha256": "87da50485b30ef42216eeaab128cf9a00dc0b6dd558c8aa5dc5f077cc4d12dae",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Upwork",
+        "role": "product-dependent platform",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/lancer#who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 130,
+            "char_end": 147,
+            "support_sha256": "5903b40c7185750a35e6544b66017bad87b9ed507852315994f1f87e0b2b98dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WhatsApp",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What were the biggest lessons learned from building Lancer?",
+          "source_url": "https://www.starterstory.com/stories/lancer#what-were-the-biggest-lessons-learned-from-building-lancer",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 991,
+            "char_end": 1014,
+            "support_sha256": "1be36a53eb6d4d3c0d000486f9e145c3c675760caffc19fba7a88dcd2cf2d344"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Lancer is Ivan Nedelkovski’s AI tool for discovering, qualifying and bidding on Upwork jobs. Its reported early MRR came mainly from expert affiliates and founder distribution, while prior agency contract revenue is a separate business result.",
+  "customer": "Agencies and freelancers seeking to respond quickly to relevant Upwork opportunities without constant manual monitoring.",
+  "problem": "Manually reviewing listings and tailoring proposals consumes time and leaves gaps outside working hours.",
+  "business_model": "Recurring software subscription around $300/month, supported through direct customer contact and affiliates.",
+  "pricing_at_source_date": "Approximately $300/month stated. Affiliate commissions, usage limits and proposal-related platform costs are absent.",
+  "acquisition": [
+    {
+      "channel": "Founder network and LinkedIn",
+      "status": "used",
+      "tactic": "Requested beta testers through a LinkedIn post and personal agency network, achieving paid subscriptions before formal launch.",
+      "section": "How did you launch Lancer and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/lancer#how-did-you-launch-lancer-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 967,
+        "support_sha256": "2737f1054d06e7c1ec57fd0926e98e7184a1e32f8900f6a3d27844d4d0b05e45"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Expert affiliates",
+      "status": "used",
+      "tactic": "Demos persuaded two Upwork consultants to recommend Lancer instead of manual bidders or a competitor; they supplied most early growth.",
+      "section": "What was the growth strategy for Lancer and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/lancer#what-was-the-growth-strategy-for-lancer-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1512,
+        "support_sha256": "5768a1f31db1216efd203af208b290601025e2b2e53b541301744ac6533fa90c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Using product in outreach",
+      "status": "used",
+      "tactic": "Applied through a specialized profile to jobs seeking manual bidders, demonstrating the tool itself to potential buyers.",
+      "section": "What was the growth strategy for Lancer and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/lancer#what-was-the-growth-strategy-for-lancer-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1512,
+        "support_sha256": "5768a1f31db1216efd203af208b290601025e2b2e53b541301744ac6533fa90c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid acquisition",
+      "status": "not_used",
+      "tactic": "Founder says no paid acquisition spend; this does not exclude affiliate payouts or prior agency platform spending.",
+      "section": "What was the growth strategy for Lancer and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/lancer#what-was-the-growth-strategy-for-lancer-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1512,
+        "support_sha256": "5768a1f31db1216efd203af208b290601025e2b2e53b541301744ac6533fa90c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly recurring revenue",
+      "value": 10000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "approximately in months before January 2026 interview",
+      "section": "What was the growth strategy for Lancer and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/lancer#what-was-the-growth-strategy-for-lancer-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 223,
+        "char_end": 238,
+        "support_sha256": "6b357f95671df72036cc4bed997b921aeaaf581f1d3b2fc2644b592468c8c918"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-01-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Prelaunch MRR",
+      "value": 800,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "before June 2025 launch",
+      "section": "How did you launch Lancer and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/lancer#how-did-you-launch-lancer-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 374,
+        "char_end": 389,
+        "support_sha256": "98cd8e3b478f096eed7038b09901e9d20b942d271c57f9daeb9838269dfb8b1f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-01-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Subscription price",
+      "value": 300,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "per month at early launch/interview",
+      "section": "How did you launch Lancer and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/lancer#how-did-you-launch-lancer-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 953,
+        "char_end": 966,
+        "support_sha256": "d3ced9a19f2b406b05552b7414b25015fab52c7e3fd6be7703644298d8e2571f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-01-10T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder had operated MVP Masters for five years and manually tested Upwork lead acquisition there. Built a prototype for himself, then network testers; first version took about five months and still had reliability problems when users began paying. No concrete programming stack is disclosed.",
+    "section": "How did you build the initial version of Lancer?",
+    "source_url": "https://www.starterstory.com/stories/lancer#how-did-you-build-the-initial-version-of-lancer",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 649,
+      "support_sha256": "691735c11bfc4b80f98d5126c0a67d2ae1318e247d1988d02b8b0b1cdfa35411"
+    }
+  },
+  "advantages": [
+    "Agency operations experience, firsthand buyer economics, founder network and two influential partners provided validation and distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: narrow automation tied to a valuable customer workflow can justify premium pricing, but evaluate platform dependencies, reliability and retention before extrapolating early MRR. A few productive affiliates also create channel concentration."
+  ],
+  "evidence_gaps": [
+    "No churn, margin, CAC, affiliate terms or operating costs; profitability is asserted without accounting detail.",
+    "The $240k contract result belongs to MVP Masters, not Lancer revenue.",
+    "Reported $100k–$150k acquisition offers were not accepted sales; platform-policy compatibility is not established by the article."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,342 @@
+[
+  {
+    "slug": "advinow-medical",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "AdviNow Medical describes an AI/AR workflow for collecting patient information and automating clinic documentation for clinician review.",
+    "customer": "Clinics and healthcare organizations seeking workflow automation.",
+    "problem": "Administrative tasks consume provider time and complicate access to care.",
+    "business_model": "Healthcare software deployments; commercial contract terms and recurring model unspecified.",
+    "pricing_at_source_date": "No prices disclosed.",
+    "acquisition": [
+      {
+        "channel": "Professional connections and evaluations",
+        "tactic": "Founder says persistence and connections helped obtain platform evaluations when pandemic staffing constraints delayed buyers.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Enterprise trials",
+        "tactic": "Large healthcare-company trials were ongoing; future deployments should not be treated as completed sales.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Clinic locations under deployment contracts",
+        "value": 1000,
+        "unit": "locations",
+        "currency": null,
+        "section_index": 2,
+        "support": "signed contracts to deploy to over 1000 clinic locations",
+        "period": "At April 2022 update",
+        "qualifier": "More than; contracted scope, not verified live installations or paying clinic count"
+      }
+    ],
+    "build": {
+      "summary": "Describes symptom collection, AR-guided measurements, EMR charting and proposed diagnostic/treatment summaries for physician review. No named model, production architecture or measured development cost is supplied.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder technology leadership and product-development experience.",
+      "Healthcare contacts and integration work supported access to institutional evaluations."
+    ],
+    "replication_notes": [
+      "Institutional evaluation and clinical workflow integration differ markedly from a simple self-serve consumer app.",
+      "Claims about clinical accuracy, doubled provider capacity and outcomes are promotional assertions here, not independently validated evidence.",
+      "Large contract coverage alone does not establish recognized revenue or deployment success."
+    ],
+    "evidence_gaps": [
+      "No revenue, pricing, implementation cost, sales-cycle length, CAC or retention.",
+      "No clinical validation study, error rate or independently assessed patient outcome supplied.",
+      "Hiring skills do not prove the exact deployed stack."
+    ],
+    "tools": [],
+    "stack_note": "Python, React/JavaScript and graph databases occur in hiring requirements, so no production-stack use is asserted."
+  },
+  {
+    "slug": "ai-search",
+    "business_type": "software_product",
+    "description": "AI Search is a searchable AI-tool directory built by an SEO-agency owner as a side project.",
+    "customer": "People discovering AI tools and founders seeking exposure for their products.",
+    "problem": "Rapid tool proliferation makes discovery and comparison difficult.",
+    "business_model": "Early directory monetization; exact paid offer or subscription structure not explained.",
+    "pricing_at_source_date": "No prices disclosed.",
+    "acquisition": [
+      {
+        "channel": "SEO",
+        "tactic": "Used keyword research, technical optimization and AI-assisted manually edited articles to attract search traffic.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Communities and social",
+        "tactic": "Soft launch through friends grew into organic sharing; hired an intern to develop social channels and a Facebook group.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Founder outreach and paid ads",
+        "tactic": "Cold email to tool founders and ads were future possibilities, not demonstrated campaigns.",
+        "section_index": 5,
+        "status": "planned"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Cumulative revenue",
+        "value": 318,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "I’ve made $318 so far",
+        "period": "Launch through June 2023 interview",
+        "qualifier": "Early cumulative receipts, not MRR"
+      },
+      {
+        "metric": "Daily users",
+        "value": 1000,
+        "unit": "users/day",
+        "currency": null,
+        "section_index": 0,
+        "support": "well over 1000 users per day",
+        "period": "At interview",
+        "qualifier": "More than; visitors rather than paid customers"
+      },
+      {
+        "metric": "Initial cash spending",
+        "value": 1000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 3,
+        "support": "total cost was around $1000 to buy the domain and pay for GPT3.5/4",
+        "period": "Build and launch period",
+        "qualifier": "Approximate; excludes founder labor"
+      }
+    ],
+    "build": {
+      "summary": "Used NextJS with MongoDB and Python data collection, then manually cleaned and verified directory entries. ChatGPT and StackOverflow helped a novice developer resolve errors; free hosting/database plans reduced cash costs.",
+      "section_index": 2
+    },
+    "advantages": [
+      "SEO and growth-marketing expertise, agency income and existing professional network."
+    ],
+    "replication_notes": [
+      "Traffic growth greatly exceeded monetization; it did not yet support the founder.",
+      "Ongoing tool discovery and database maintenance consumed time.",
+      "Gamification was added for engagement, with no retention result reported."
+    ],
+    "evidence_gaps": [
+      "No paid-customer count, conversion rate, recurring revenue, CAC or margin.",
+      "AI-assisted SEO claims are founder opinions, not durable ranking guarantees."
+    ],
+    "tools": [
+      {
+        "name": "NextJS",
+        "role": "Web framework",
+        "context": "Directory website.",
+        "section_index": 2,
+        "support": "NextJS",
+        "status": "used"
+      },
+      {
+        "name": "Python",
+        "role": "Data collection",
+        "context": "Tool collection and processing.",
+        "section_index": 2,
+        "support": "Python",
+        "status": "used"
+      },
+      {
+        "name": "MongoDB",
+        "role": "Database",
+        "context": "Directory entries.",
+        "section_index": 2,
+        "support": "MongoDB",
+        "status": "used"
+      },
+      {
+        "name": "Vercel",
+        "role": "Hosting",
+        "context": "Free hosting plan.",
+        "section_index": 3,
+        "support": "Vercel",
+        "status": "used"
+      },
+      {
+        "name": "ChatGPT",
+        "role": "Coding and content",
+        "context": "Debugging help and article drafts with human editing.",
+        "section_index": 2,
+        "support": "ChatGPT",
+        "status": "used"
+      },
+      {
+        "name": "StackOverflow",
+        "role": "Development support",
+        "context": "Troubleshooting resource.",
+        "section_index": 2,
+        "support": "StackOverflow",
+        "status": "used"
+      },
+      {
+        "name": "SEMrush",
+        "role": "SEO research",
+        "context": "Keyword research.",
+        "section_index": 4,
+        "support": "SEMrush",
+        "status": "used"
+      },
+      {
+        "name": "Quillbot",
+        "role": "Writing",
+        "context": "Content assistance.",
+        "section_index": 4,
+        "support": "Quillbot",
+        "status": "used"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Analytics",
+        "context": "Visitor behavior.",
+        "section_index": 7,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Google Search Console",
+        "role": "SEO",
+        "context": "Search performance.",
+        "section_index": 7,
+        "support": "Google Search Console",
+        "status": "used"
+      },
+      {
+        "name": "Canva",
+        "role": "Design",
+        "context": "Image/video creation.",
+        "section_index": 7,
+        "support": "Canva",
+        "status": "used"
+      },
+      {
+        "name": "Clickup",
+        "role": "Projects",
+        "context": "Tasks and content planning.",
+        "section_index": 7,
+        "support": "Clickup",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "aithor-online-essay-and-paper-writing-and-paraphrasing-tool",
+    "business_type": "software_product",
+    "description": "Aithor offers AI writing assistance for students and was expanding toward broader professional content workflows.",
+    "customer": "Working adult students and researchers, with planned expansion to marketers and managers.",
+    "problem": "Users want help with research, structure, references and routine writing tasks.",
+    "business_model": "Paid AI writing product; exact billing cadence and plans not supplied.",
+    "pricing_at_source_date": "No prices disclosed; founder discusses first-order revenue covering acquisition spending.",
+    "acquisition": [
+      {
+        "channel": "Google performance marketing",
+        "tactic": "Generated early sales but initial traffic spending substantially exceeded revenue.",
+        "section_index": 2,
+        "status": "used_unprofitable"
+      },
+      {
+        "channel": "Influencers and paid creative",
+        "tactic": "An in-house team sourced TikTok, Instagram and YouTube creator content, then reused strong videos in ads and refreshed fatigued creative.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Additional channels",
+        "tactic": "Later added SEO, education, affiliates and email; no channel-level contribution provided.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Cumulative revenue",
+        "value": 6000000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "Since our launch in May, we've made $6M in revenue",
+        "period": "Since May launch; year not stated in opening",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Current monthly revenue",
+        "value": 1000000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "around $1M per month",
+        "period": "At August 2024 interview",
+        "qualifier": "Approximate low-season revenue, not profit"
+      },
+      {
+        "metric": "Initial marketing spend",
+        "value": 70000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "spending $70K over four months and generating only $15K in revenue",
+        "period": "Early four-month period",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Revenue during initial marketing period",
+        "value": 15000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "spending $70K over four months and generating only $15K in revenue",
+        "period": "Same early four-month period",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "CAC to first-sale average ratio",
+        "value": 1,
+        "unit": "ratio",
+        "currency": null,
+        "section_index": 3,
+        "support": "Within 6 months, we achieved a 1:1 ratio",
+        "period": "Within six months",
+        "qualifier": "Founder says first sale covered marketing cost; excludes unreported fulfillment, refunds and overhead"
+      }
+    ],
+    "build": {
+      "summary": "Two developers built a minimal first version, refined it using customer feedback and added ChatGPT-linked writing tools. VC initially covered salaries; focus shifted heavily to acquisition and conversion.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder software/CTO experience, second developer and VC support.",
+      "In-house creative production enabled repeated influencer-content testing."
+    ],
+    "replication_notes": [
+      "Large initial losses and reinvestment preceded claimed profitability; this is not a no-budget launch pattern.",
+      "Founder prioritized conversion over retention and refunded dissatisfied buyers; cohort economics remain unknown.",
+      "Launch timing and global audience shifts limit direct replication."
+    ],
+    "evidence_gaps": [
+      "No absolute CAC, prices, churn, refund rate or gross margin.",
+      "Reported profitability after New Year 2023-2024 is not independently audited.",
+      "Chronology of May launch needs confirmation before annualizing results."
+    ],
+    "tools": [
+      {
+        "name": "ChatGPT",
+        "role": "Product integration",
+        "context": "Included in early writing-assistant feature work; model/API version unspecified.",
+        "section_index": 2,
+        "support": "ChatGPT integration",
+        "status": "used"
+      }
+    ]
+  }
+]

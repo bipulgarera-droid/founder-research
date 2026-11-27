@@ -1,0 +1,282 @@
+{
+  "id": "story-i-quit-my-9-5-job-and-built-a-profitable-saas-tool",
+  "business_name": "Instatus",
+  "business_domain": "instatus.com",
+  "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool",
+  "content_sha256": "96be2616785153234874c276d092387040da38710211e1bf48f4c8599fe3b01e",
+  "source_published_at": "2021-08-28T00:00:00+00:00",
+  "source_word_count": 1823,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:10:14.884449+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 567,
+      "support_sha256": "4d72e4b9690500521fc6f39a01fb9a28b14f56282c71d3e107da9a50366247d9"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool",
+    "content_sha256": "96be2616785153234874c276d092387040da38710211e1bf48f4c8599fe3b01e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Stripe Atlas",
+        "role": "incorporation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the MVP.",
+          "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#take-us-through-the-process-of-building-the-mvp",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 317,
+            "char_end": 329,
+            "support_sha256": "f823d9115b544d16b828cfada8d0eab406b62bcfe5e447d4e8689ddb56a84eb3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "frontend hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 6,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "backend hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 28,
+            "char_end": 31,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "customer support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 79,
+            "char_end": 84,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google workspace",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 106,
+            "char_end": 122,
+            "support_sha256": "ca778d0db41c835fd4d004aa4840a9d65374046d76b026a04b901af6c56c1e12"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apple Notes",
+        "role": "notes",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 133,
+            "char_end": 144,
+            "support_sha256": "4493051573e9abb3b6abe6e2a24319ff0f23dab31775cca4eec48b123ef74ec7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Instatus provides public status pages for communicating service incidents and reducing customer-support pressure during outages.",
+  "customer": "Medium and larger companies that already value status communication; initial startup positioning attracted few buyers.",
+  "problem": "Customers need timely outage information, while internal teams need a clear communication surface.",
+  "business_model": "SaaS with a flat paid plan alongside many unpaid status pages.",
+  "pricing_at_source_date": "Flat $20 monthly plan in August 2021, positioned below larger competitor tiers despite exceeding some entry plans.",
+  "acquisition": [
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Targeted competitor brands, defended its own brand and built language-specific landing pages. Founder tested small budgets and says CPA stayed below LTV; actual values and contribution costs absent.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2482,
+        "support_sha256": "d6f4b953acb44120c6f14f5ec3c3e27cdd876ab09627551191b16b34a7987af7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt / Twitter",
+      "status": "used",
+      "tactic": "Relaunched with revised brand, pricing, launch video and a retweet giveaway after an unsuccessful first version.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1243,
+        "support_sha256": "a3c7aa41e068234bddee86b770d6f76050a5a7332f1d7b5b3b3b974e98d10070"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content marketing",
+      "status": "used",
+      "tactic": "One open-source status-page article generated traffic; wider content investment and adjacent-keyword site were future plans.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 1162,
+        "support_sha256": "bd3f22f3d72585d179f566cccaa064287887c0ef4f31e4dfdd266a0cf567e1d8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Public support",
+      "status": "used",
+      "tactic": "Used a public Slack community for rapid feedback and visible support, while improving the product frequently.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2482,
+        "support_sha256": "d6f4b953acb44120c6f14f5ec3c3e27cdd876ab09627551191b16b34a7987af7"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 2000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "At August 2021 source",
+      "qualifier": "Approximate",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 29,
+        "char_end": 42,
+        "support_sha256": "c1218ee98fdb3e935a4af52ab4ac20a46d2fac1616b2f5970f90e6f2e2d52ee3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-08-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying customers",
+      "value": 111,
+      "unit": "customers",
+      "currency": null,
+      "period": "At source",
+      "qualifier": "Approximate",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 87,
+        "char_end": 110,
+        "support_sha256": "f9dbae00f852e699852cc0bdc1956ab4d7a0182c4b4b9c24fd2ab3182785ad59"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-08-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly MRR growth",
+      "value": {
+        "min": 200,
+        "max": 300
+      },
+      "unit": "money increase per month",
+      "currency": "unspecified_dollar",
+      "period": "At source",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 483,
+        "char_end": 509,
+        "support_sha256": "aa7154c042effce90b239a1b9ad853eed1182d4a284168e99f3c850f11f8790d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-08-28T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Computer-engineering graduate spent about three months on the original MVP, then repositioned after few buyers and first-customer churn. Incorporated through Stripe Atlas after traction. Used Vercel frontend hosting and AWS backend with credits. Private pages and monitoring remained roadmap items.",
+    "section": "Take us through the process of building the MVP.",
+    "source_url": "https://www.starterstory.com/stories/i-quit-my-9-5-job-and-built-a-profitable-saas-tool#take-us-through-the-process-of-building-the-mvp",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 449,
+      "support_sha256": "6e8f86930f9e34ec31e6518dbf2bae455692e65c29b3d5752ce60df37e07498f"
+    }
+  },
+  "advantages": [
+    "Professional coding skills and lower personal income-replacement threshold supported experimentation; existing competitor demand reduced market uncertainty without guaranteeing execution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: competitor-keyword ads can test purchase intent, but validate retention and full contribution economics before scaling. Repositioning toward customers with costly outages mattered more than merely offering the cheapest plan."
+  ],
+  "evidence_gaps": [
+    "Profitable is asserted without margin or founder compensation. No numeric LTV, CPA, ad budget, churn or payback. AWS credits temporarily lower costs.",
+    "Founder’s claim of zero idea risk and guaranteed launch featuring should not be adopted as fact."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

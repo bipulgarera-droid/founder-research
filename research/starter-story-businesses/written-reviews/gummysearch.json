@@ -1,0 +1,297 @@
+{
+  "id": "story-gummysearch",
+  "business_name": "GummySearch",
+  "business_domain": "gummysearch.com",
+  "source_url": "https://www.starterstory.com/stories/gummysearch",
+  "content_sha256": "075a8d660d7e19bd56fdeb197d70d5cae58b8a6ea0273d6bd1f057912c252075",
+  "source_published_at": "2022-08-10T00:00:00+00:00",
+  "source_word_count": 2285,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:53:57.978061+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/gummysearch#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 835,
+      "support_sha256": "4308a54454c1353fb64dbd0426c352796a6e6b27385ed34ee63b530e842fcd0e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/gummysearch",
+    "content_sha256": "075a8d660d7e19bd56fdeb197d70d5cae58b8a6ea0273d6bd1f057912c252075",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Plausible",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website/product analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/gummysearch#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 13,
+            "char_end": 22,
+            "support_sha256": "1b0e4aaac31cd462551aa988184f467090084d1e43a4f30314fcc20c21c8b5e8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LogSnag",
+        "role": "event tracking",
+        "status": "used",
+        "context": "Events.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/gummysearch#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 38,
+            "char_end": 45,
+            "support_sha256": "f5634ce421d750964b157c621484069253967dbf0328027b58719165ad4b87f5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "New Relic",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Application monitoring.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/gummysearch#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 66,
+            "char_end": 74,
+            "support_sha256": "9a09620ec832e651b9f161e0686aff3df73c10dd966210545e7cd087b322ee65"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailgun",
+        "role": "email",
+        "status": "used",
+        "context": "Email delivery.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/gummysearch#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 103,
+            "char_end": 110,
+            "support_sha256": "51d507cc2523cf570c3d75ff869a2f39d8366f9c1d9567f398cac44d527db048"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Render",
+        "role": "hosting",
+        "status": "used",
+        "context": "Application hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/gummysearch#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 123,
+            "char_end": 129,
+            "support_sha256": "6d89eb7d0938564938636b4a5ee73c09e55c2e6e5aaa9e3016781bf54805e8d3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "billing",
+        "status": "used",
+        "context": "Payments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/gummysearch#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 143,
+            "char_end": 149,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tailwind UI",
+        "role": "frontend design",
+        "status": "used",
+        "context": "Purchased starter interface components.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/gummysearch#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 216,
+            "char_end": 226,
+            "support_sha256": "d298e9e9bc1cc8e4fa2942b622e35d30903f362c9837c49778bd68c482a4fabf"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "GummySearch analyzes Reddit conversations to help founders research audiences, validate ideas, find content topics and discover relevant customer discussions. It grew from an internal social-listening tool used to promote the separate Hive Index directory.",
+  "customer": "Initially early-stage founders researching and promoting products; later aiming at teams, agencies and venture studios.",
+  "problem": "Useful customer conversations are scattered across communities and difficult to find with standard search or manual monitoring.",
+  "business_model": "Monthly subscriptions plus lifetime deals introduced after a customer explained their research use was episodic. First-year revenue is largely influenced by one-time sales.",
+  "pricing_at_source_date": "No exact subscription or lifetime price supplied. A free trial is mentioned; no inference-cost or data-access pricing is disclosed.",
+  "acquisition": [
+    {
+      "channel": "Community conversations and public building",
+      "status": "used",
+      "tactic": "Twitter and Reddit discussions supplied the first customers; relevant responses and progress updates continued discovery.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/gummysearch#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2074,
+        "support_sha256": "53939b462810d34d647e01fdd8667e4b55e16304bc11a9d3686265ab7ec4bf56"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Educational content",
+      "status": "used",
+      "tactic": "Use-case tutorials and guides help customers apply the tool while attracting prospects.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/gummysearch#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2705,
+        "support_sha256": "68a83eaa64cb18aee27e28f4a579e70262302fe0dd8230152e234cfc398b747d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Lifetime-offer word of mouth",
+      "status": "used",
+      "tactic": "An offer suited to occasional research needs spread rapidly, increasing both one-time sales and reported MRR.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/gummysearch#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2074,
+        "support_sha256": "53939b462810d34d647e01fdd8667e4b55e16304bc11a9d3686265ab7ec4bf56"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliates",
+      "status": "used",
+      "tactic": "Selected enthusiastic customers earned referral commissions; one generated material sales in the first month.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/gummysearch#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2705,
+        "support_sha256": "68a83eaa64cb18aee27e28f4a579e70262302fe0dd8230152e234cfc398b747d"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "First-year revenue",
+      "value": 60000,
+      "unit": "money",
+      "period": "First operating year through August 2022 interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Total revenue, not ARR or recurring run rate",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/gummysearch#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 649,
+        "char_end": 682,
+        "support_sha256": "b59b8f3e521bdd07d269f6ad9de32a5ab4744ee899fa75b34091bb4234703f27"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Lifetime-deal sales",
+      "value": 50000,
+      "unit": "money",
+      "period": "Two-month promotion",
+      "currency": "unspecified_dollar",
+      "qualifier": "One-time receipts with ongoing product obligations, not MRR",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/gummysearch#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1266,
+        "char_end": 1295,
+        "support_sha256": "7133d11b08a54e31e05d3ee7ef1c5e40a4f3eb4fb5d397a70849fc55f3f67f32"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Sales attributed to one affiliate",
+      "value": 3000,
+      "unit": "money",
+      "period": "First month of affiliate program",
+      "currency": "unspecified_dollar",
+      "qualifier": "Attributed sales, not net profit or commission paid",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/gummysearch#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 2345,
+        "char_end": 2375,
+        "support_sha256": "01ce7b9c24bb799116439a75fdaac0618788a011c4ee856cce5fb02b9c95e7d5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-10T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Rough internal search scripts became a product after validation interviews. Beta feedback led to login, saved data and alerts; a churn conversation revealed a broader research use case. The founder uses Render hosting and third-party monitoring, email and billing, with some custom activation and analytics tooling.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/gummysearch#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 2074,
+      "support_sha256": "53939b462810d34d647e01fdd8667e4b55e16304bc11a9d3686265ab7ec4bf56"
+    }
+  },
+  "advantages": [
+    "Engineering experience, savings from prior employment and active community participation supported solo development and an initial distribution path."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: episodic research can fit one-time purchases better than monthly subscriptions, but lifetime receipts require funding future service costs.",
+    "The tool depends on third-party community data and access. Historical product success does not establish current platform access or a profitable paid-ad strategy."
+  ],
+  "evidence_gaps": [
+    "No price, recurring revenue amount, margin, CAC, LTV, churn or paid-ad outcome.",
+    "Hive Index traffic and revenue belong to another product; source says profitable but gives no cost basis."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

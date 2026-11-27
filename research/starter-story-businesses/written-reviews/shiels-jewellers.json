@@ -1,0 +1,189 @@
+{
+  "id": "story-shiels-jewellers",
+  "business_name": "Shiels Jewellers",
+  "business_domain": "shiels.com.au",
+  "source_url": "https://www.starterstory.com/stories/shiels-jewellers",
+  "content_sha256": "4a6b231829a6c1c7de1e28d6158888f515aaddc360565f24dcf7af8411ce12a0",
+  "source_published_at": "2022-06-28T00:00:00+00:00",
+  "source_word_count": 2415,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:11:25.790698+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/shiels-jewellers",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1353,
+      "support_sha256": "1d218532740054acfc4c1623a55cfda8a67eea0899dc19346caac0bd83278506"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/shiels-jewellers",
+    "content_sha256": "4a6b231829a6c1c7de1e28d6158888f515aaddc360565f24dcf7af8411ce12a0",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Magento",
+        "role": "Current ecommerce platform.",
+        "status": "used",
+        "context": "Current ecommerce platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/shiels-jewellers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 72,
+            "char_end": 79,
+            "support_sha256": "6d31f98f7522254d14e0e8d4344e464ff4d33372c831dc55d24ff51925dcaf1c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Shopify",
+        "role": "Planned ecommerce migration.",
+        "status": "planned",
+        "context": "Planned ecommerce migration.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/shiels-jewellers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 122,
+            "char_end": 129,
+            "support_sha256": "5e875bc90a3601477b5edf4d7640cbf77483971b3735facb115b3125add68c49"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Klaviyo",
+        "role": "Email marketing; source misspells name.",
+        "status": "used",
+        "context": "Email marketing; source misspells name.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/shiels-jewellers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 635,
+            "char_end": 642,
+            "support_sha256": "d0d6e0d715408079209ab6c4155b23a2d721dbf6cc10119d0de18d246e24a5f7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Preezie",
+        "role": "Guided shopping and lead capture.",
+        "status": "used",
+        "context": "Guided shopping and lead capture.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/shiels-jewellers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 671,
+            "char_end": 678,
+            "support_sha256": "b20a1e395fa87d2afe4fcf35fdf43b23984e77e4d744926a887807f5083918d9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Jewelry retail chain and online store.",
+  "customer": "Jewelry and engagement-ring shoppers in Australia and beyond.",
+  "problem": "Finding varied jewelry at competitive prices.",
+  "business_model": "Physical retail and ecommerce sales.",
+  "pricing_at_source_date": "Product-dependent; specific prices absent.",
+  "build": {
+    "summary": "Acquired existing family retailer in1977, expanded shopping-center stores, later ecommerce. Magento current; Shopify migration planned.",
+    "section": "What platform/tools do you use for your business?",
+    "source_url": "https://www.starterstory.com/stories/shiels-jewellers#what-platform-tools-do-you-use-for-your-business",
+    "evidence_location": {
+      "section_index": 7,
+      "char_start": 0,
+      "char_end": 904,
+      "support_sha256": "7562f0ad277ab082369963ed117d11b5e3b8a9082f30c79292d95efaa476fdf9"
+    }
+  },
+  "advantages": [
+    "Established brand and stores, decades of sourcing/marketing experience and family management."
+  ],
+  "replication_notes": [
+    "Use customer research to coordinate store and digital buying journeys.",
+    "This is inventory/retail economics, not a SaaS replication model."
+  ],
+  "evidence_gaps": [
+    "Only revenue number is historical1977turnover; no current numeric revenue, margin or ad return.",
+    "Fifty-percent online-sales share is a five-year goal.",
+    "Paid-ad targeting process does not establish profitability."
+  ],
+  "business_type": "commerce",
+  "acquisition": [
+    {
+      "channel": "Facebook ads",
+      "status": "used",
+      "tactic": "Built audience personas and tested multiple creative formats.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/shiels-jewellers#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2502,
+        "support_sha256": "1b9584f86ea2fa38afd7954a70b4bb3eba827064a2288371a0dc005e80d8ee20"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Physical retail locations",
+      "status": "used",
+      "tactic": "Expanded alongside suburban shopping-center growth.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/shiels-jewellers#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1844,
+        "support_sha256": "62afd5643425bf140ef9b962339482140e2e2ece6ca667a5431b9d276bb530a6"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and ecommerce",
+      "status": "used",
+      "tactic": "Invested in ecommerce content and specialty sites.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/shiels-jewellers#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1061,
+        "support_sha256": "828c32a1e62da716cbc6553d56566fe9b1f5d417ab6f0c2a97a82764c56d06d8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email marketing",
+      "status": "used",
+      "tactic": "Uses email campaigns.",
+      "section": "What platform/tools do you use for your business?",
+      "source_url": "https://www.starterstory.com/stories/shiels-jewellers#what-platform-tools-do-you-use-for-your-business",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 904,
+        "support_sha256": "7562f0ad277ab082369963ed117d11b5e3b8a9082f30c79292d95efaa476fdf9"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

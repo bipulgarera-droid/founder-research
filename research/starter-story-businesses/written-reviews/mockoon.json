@@ -1,0 +1,211 @@
+{
+  "id": "story-mockoon",
+  "business_name": "Mockoon",
+  "business_domain": "mockoon.com",
+  "source_url": "https://www.starterstory.com/stories/mockoon",
+  "content_sha256": "2efaa6fcb965fd9ba89b65f8f148892c8a9dfa34f891bc57281c4886154539eb",
+  "source_published_at": "2023-04-17T00:00:00+00:00",
+  "source_word_count": 1666,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:07:46.978695+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/mockoon#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 716,
+      "support_sha256": "839ad529110e832de94d2715ed10b7ec6c2f79036f03f039c7ee53db73c45b2c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/mockoon",
+    "content_sha256": "2efaa6fcb965fd9ba89b65f8f148892c8a9dfa34f891bc57281c4886154539eb",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Keyword Planner",
+        "role": "marketing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/mockoon#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2320,
+            "char_end": 2342,
+            "support_sha256": "0120a4d80adf8c6374c6883f5f200fdbdda0e3cd2b42dd419690a4f86f1173b7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "development feedback",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+          "source_url": "https://www.starterstory.com/stories/mockoon#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 229,
+            "char_end": 252,
+            "support_sha256": "d5c135ab7cd43b21f8f4a7aaf74bb395ce88dcefade2d197a41fcdaf9986d318"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "customer research",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+          "source_url": "https://www.starterstory.com/stories/mockoon#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 616,
+            "char_end": 634,
+            "support_sha256": "8857d2a8886861d70d60727da59ecdf702a9d7865b035c1784790f3c87ee12fd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Docker",
+        "role": "deployment",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/mockoon#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 260,
+            "char_end": 272,
+            "support_sha256": "36b502be01e7ea948698168c3c22cd2e31418eb9ba3366baead9409647bf8420"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Mockoon is Guillaume’s open-source API-mocking toolkit. This 2023 update describes growing adoption but explicitly says the project remains pre-revenue, supported by freelance work.",
+  "customer": "Developers who need simulated APIs before a service exists or is accessible.",
+  "problem": "Waiting for backend access slows application development and testing.",
+  "business_model": "Free open-source desktop, command-line and deployment tools; optional cloud services were planned as future monetization.",
+  "pricing_at_source_date": "No paid price or revenue established; cloud synchronization and AI mock generation were still planned.",
+  "acquisition": [
+    {
+      "channel": "Tutorial SEO",
+      "status": "used",
+      "tactic": "Founder shifted to spending approximately half his time on content. Keyword research identified API-mocking queries and framework tutorials; some pages took nine months to attract traffic.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/mockoon#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3595,
+        "support_sha256": "7ceda8d3ddc6f6d51fe34b0b064dac671aa241f8f426d5d2a7e28f6f16d9d3c3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community recommendations",
+      "status": "used",
+      "tactic": "Users created tutorials and recommended the product. Product requests from GitHub and Discord guided development.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/mockoon#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3595,
+        "support_sha256": "7ceda8d3ddc6f6d51fe34b0b064dac671aa241f8f426d5d2a7e28f6f16d9d3c3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social networks",
+      "status": "used",
+      "tactic": "LinkedIn performed better for this audience; Twitter and Reddit generally gave weak returns on time compared with durable search content.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/mockoon#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3595,
+        "support_sha256": "7ceda8d3ddc6f6d51fe34b0b064dac671aa241f8f426d5d2a7e28f6f16d9d3c3"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative downloads",
+      "value": 300000,
+      "unit": "downloads",
+      "currency": null,
+      "period": "more than, over five years by update",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/mockoon#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 649,
+        "char_end": 673,
+        "support_sha256": "4d66319994792c5ebb0f92251c044bac611abf7cf6c365b333fa09182b1deb99"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-04-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly active user growth",
+      "value": 3,
+      "unit": "multiple",
+      "currency": null,
+      "period": "since prior interview two years earlier; absolute base absent",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/mockoon#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 339,
+        "char_end": 372,
+        "support_sha256": "c462ea326a6371c2ef9ddba72acb6b74ee6e5dcb3e8741967a596ed14f98a64a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-04-17T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced full-stack developer built for more than five years, initially alongside employment. After burnout in late 2020 he left his job but continued freelancing; two years of focused work had not yet produced revenue. Feature choices balance user pain against product coherence.",
+    "section": "What have been your biggest challenges in the last year?",
+    "source_url": "https://www.starterstory.com/stories/mockoon#what-have-been-your-biggest-challenges-in-the-last-year",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 708,
+      "support_sha256": "9eb3ecc7570e382ad0936d8045d9785ec181ff0e3073057fa46efed16d58d702"
+    }
+  },
+  "advantages": [
+    "Technical ability, an established open-source community and years of accumulated adoption support a prospective cloud offering."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: developer adoption can validate usefulness without validating willingness to pay. Test a paid hosted workflow before treating download growth as a sustainable business; budget for a long content and maintenance period."
+  ],
+  "evidence_gaps": [
+    "No revenue, paid conversion, hosting cost, customer acquisition cost or cloud launch outcome. Downloads are cumulative and not unique paying customers. Later profile revenue must not be attached to this pre-revenue update."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

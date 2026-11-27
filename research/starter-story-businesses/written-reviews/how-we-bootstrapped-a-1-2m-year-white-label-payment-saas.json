@@ -1,0 +1,521 @@
+{
+  "id": "story-how-we-bootstrapped-a-1-2m-year-white-label-payment-saas",
+  "business_name": "Akurateco",
+  "business_domain": "akurateco.com",
+  "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas",
+  "content_sha256": "019aa8a3c138f6482392cd69133ce47fe7f37622923a8632b61e23d8724a97b7",
+  "source_published_at": "2022-01-19T00:00:00+00:00",
+  "source_word_count": 2335,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:05:22.676075+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1051,
+      "support_sha256": "3a2e55c0caf4b276c8da6ecc12deab7147a40d0532b77f7ecfbbaf2d8d8c5edd"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas",
+    "content_sha256": "019aa8a3c138f6482392cd69133ce47fe7f37622923a8632b61e23d8724a97b7",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Docker",
+        "role": "containers",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 2330,
+            "char_end": 2336,
+            "support_sha256": "e6169e958b37ce8662817b0f3e0bf450a174742fafc527800e67f430738b4b63"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Kubernetes",
+        "role": "orchestration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 2338,
+            "char_end": 2348,
+            "support_sha256": "a37d07fe30048d3ae9db9a02c8c16da029bb44a586c5adaea2a1ce7be2c9d904"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ELK",
+        "role": "observability",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 2354,
+            "char_end": 2357,
+            "support_sha256": "666eead26cbacbb44935bace993d8ffba52c4e6231b7c71f5924d342c45f3371"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Symfony",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 409,
+            "char_end": 416,
+            "support_sha256": "45eff1960e31c7dec75830614cf50de9bad832e964f8074a92567fcb9aecdd05"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vue.js",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 418,
+            "char_end": 424,
+            "support_sha256": "274b0f34ea9f3cc6ad2bd4c670b58ab9045a793b9731928554aa00a3c907348e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "TypeScript",
+        "role": "development language",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 426,
+            "char_end": 436,
+            "support_sha256": "ed0504f70a48ffe9ed17e7ddee02a72a9c8af602aee1f7ce11853975ce911733"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "git",
+        "role": "version control",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 442,
+            "char_end": 445,
+            "support_sha256": "9a881b9b9f23849475296a8cd768ea1965bc3152df7118e60c145975af6aa58a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "phpmd",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 550,
+            "char_end": 555,
+            "support_sha256": "8c7dfb76eb1885c1b67ee8864c064c5cca91255afa42b9fa92d94d9b2788d751"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "phpcpd",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 557,
+            "char_end": 563,
+            "support_sha256": "005fde32467d6896111579ca25acce95177d5f8f7d21b3f80b5705f46212d650"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "phpcs",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 565,
+            "char_end": 570,
+            "support_sha256": "b4edcdf354412c7df3635e52188db3aa32599f1baa3e273f8397866ab078fd38"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "phpstan",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 572,
+            "char_end": 579,
+            "support_sha256": "2356433ed11ab5402875594552d7eebe9a68d8b9f3d42fccdb3447ddae8dc8b2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "eslint",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 581,
+            "char_end": 587,
+            "support_sha256": "b4f8e38cc5466435b22dd0c8f2708b4b38f8e0eca25768033b9c4a33fa67bbf1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Behat",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 629,
+            "char_end": 634,
+            "support_sha256": "d4c5f7ece9e11da258792a1ef314e08c20e3d4788a83298356fe40996bebc4da"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Selenium",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 639,
+            "char_end": 647,
+            "support_sha256": "e28a70b2356a8e991440ce970130ae0e0320978d93ebcf5c445cd048b8f1304a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 56,
+            "char_end": 60,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira Support Desk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 130,
+            "char_end": 147,
+            "support_sha256": "18c404ea42364dbd84e6aaa8573836c575a457426f40dab170390fbdf3f90ef5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bitrix24",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 192,
+            "char_end": 200,
+            "support_sha256": "752b9b2a6847aefaa547421206ea51f0431a4eb3bf257f928c13c168276fbb18"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 329,
+            "char_end": 334,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Akurateco supplies white-label payment gateways and orchestration software to payment businesses and online merchants. It replaces building and maintaining a processing platform internally.",
+  "customer": "Payment service providers and merchants with complex payment routing or acceptance requirements.",
+  "problem": "Payment infrastructure is costly to build, integrate, secure and adapt across markets.",
+  "business_model": "Recurring platform fees plus customer-specific development and configuration. Payment transaction volume is not business revenue.",
+  "pricing_at_source_date": "Average recurring revenue per client approximately €5,000 monthly; this is observed account revenue, not a published entry plan.",
+  "acquisition": [
+    {
+      "channel": "Paid advertising",
+      "status": "used",
+      "tactic": "Reported forty percent of new leads, but qualified-lead cost and conversion figures are not assigned exclusively to paid channels.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1982,
+        "support_sha256": "56e286d00d684393f83bf33172ce2a7760f543f506b232df40f7fe889523e084"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Mailing lists / LinkedIn",
+      "status": "used",
+      "tactic": "Reported lead contributions of twenty and fifteen percent respectively; no closed-won attribution.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1982,
+        "support_sha256": "56e286d00d684393f83bf33172ce2a7760f543f506b232df40f7fe889523e084"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder network",
+      "status": "used",
+      "tactic": "Trusted existing contacts became early adopters and tolerated initial-platform risk; network later supplied fifteen percent of leads.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1982,
+        "support_sha256": "56e286d00d684393f83bf33172ce2a7760f543f506b232df40f7fe889523e084"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Educational PR / organic search",
+      "status": "used",
+      "tactic": "Explained white-label versus internal development economics. Website migration hurt search traffic, prompting restoration work.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1982,
+        "support_sha256": "56e286d00d684393f83bf33172ce2a7760f543f506b232df40f7fe889523e084"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average monthly recurring revenue per client",
+      "value": 5000,
+      "unit": "money per client",
+      "currency": "EUR",
+      "period": "At January 2022 source",
+      "qualifier": "Approximate",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 851,
+        "char_end": 912,
+        "support_sha256": "8622f79655d4f806a9f262d70b68cd6e0e59a55b04411be2822ce87174e7c6e0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Recurring clients",
+      "value": 20,
+      "unit": "clients",
+      "currency": null,
+      "period": "Monthly at source",
+      "qualifier": "More than 20",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 826,
+        "char_end": 849,
+        "support_sha256": "bd8b72be42fea18a4e42a9d8ad0f906bca9950818d09f1727f49871d71ce2c28"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Qualified lead cost",
+      "value": 120,
+      "unit": "money per qualified lead",
+      "currency": "unspecified_dollar",
+      "period": "At source; channel unspecified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 664,
+        "char_end": 703,
+        "support_sha256": "83af9a91ffe0bf39d85dd24f0c641e62494cf711551ad4626f9e8c487867d899"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Sales cycle",
+      "value": 80,
+      "unit": "days",
+      "currency": null,
+      "period": "Average at source",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 638,
+        "char_end": 662,
+        "support_sha256": "e8811db9a713775846c3d655972bc3f2200dd413da35f1efe330a854ba988dcf"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Prospect to qualified lead conversion",
+      "value": 8,
+      "unit": "percent",
+      "currency": null,
+      "period": "At source; not buyer conversion",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 717,
+        "char_end": 761,
+        "support_sha256": "bc4454f60905ecc56dac9ef492ab3bbf791b961476a712da1284578d3748bc41"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Team developed infrastructure from 2018 to 2020 with product, architecture, DevOps and security roles. Used containerized microservices and ongoing security audits. More than fifty employees, mostly technical, supported operation; founders financed development.",
+    "section": "How are you doing today and what does the future look like?",
+    "source_url": "https://www.starterstory.com/stories/how-we-bootstrapped-a-1-2m-year-white-label-payment-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+    "evidence_location": {
+      "section_index": 5,
+      "char_start": 0,
+      "char_end": 2358,
+      "support_sha256": "57904e98a1d069215522e59825e6cdc0ca641cbe02e6f3d49b1ce1f6299849c7"
+    }
+  },
+  "advantages": [
+    "Founders had fifteen-plus years of payment-processing experience and trusted customers; specialized regulatory and banking knowledge supported consultative selling."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this is a specialist infrastructure venture, not a lightweight app clone. Budget security, compliance, long sales cycles and ongoing customization before comparing recurring revenue."
+  ],
+  "evidence_gaps": [
+    "Break-even by Q2 2022 was a goal, not achieved profitability. No churn, margin, customer CAC, complete pricing or total build spend.",
+    "The $1.2M title must not be reconstructed by mixing euro account revenue with dollar denomination. Listed lead shares do not sum to one hundred percent."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

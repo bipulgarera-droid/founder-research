@@ -1,0 +1,164 @@
+{
+  "id": "story-eduflow",
+  "source_url": "https://www.starterstory.com/stories/eduflow",
+  "retrieved_at": "2026-11-16T22:04:42.815300+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "How We Built & Scaled Our Learning Platform SaaS To More Than 1,000 Customers",
+  "business_name": "Eduflow",
+  "business_url": "https://eduflow.com",
+  "business_domain": "eduflow.com",
+  "founder": "David Kofoed Wind and Simon Lind",
+  "published_at": "2022-10-21T00:00:00+00:00",
+  "modified_at": "2025-04-17T16:49:59+00:00",
+  "displayed_date": null,
+  "location": "Copenhagen, Denmark",
+  "started": "May 2015",
+  "current_profile_revenue_usd_month": null,
+  "current_profile_revenue_raw": null,
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 11,
+  "category": "education",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Eduflow.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "My name is David, and I am the co-founder and CEO of Eduflow . Eduflow is a platform for building and running any kind of online learning experience. Our customers use Eduflow to facilitate things like onboarding, sales training, leadership training, and other forms of courses.\n\nWe originally went down the venture route, raised money, and joined Y Combinator. Today, we are a profitable team of 12, with a calm and growing business.",
+      "source_url": "https://www.starterstory.com/stories/eduflow"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I was always interested in computers, and I learned programming at a young age. I always thought I would become a game developer, so I started university studying computer science. Later, I realized that I liked mathematics more, and I ended up in a Ph.D. program researching machine learning. During this Ph.D., I got a chance to teach my course on data science.\n\nThe course got a lot more popular than I anticipated - I had 150 students instead of the 30 I had expected - and that meant that I had to spend around 40 hours per week grading papers. Nobody would benefit from that, so I decided to build a system for my students to grade each other. I called this tool Peergrade and started work on it as a side project. My supervisor heard about it, and he convinced me to sell a license to our department. I got $2,000 for a license to two courses (my own and my supervisor's), and now I had to deliver something by the start of the semester.\n\nI called up my old high school classmate Malthe and convinced him to join me in building this. Alongside, he was hired as my teaching assistant, so we taught the course together while building the first version of Peergrade. Each week we would push updates, and we would get instant feedback from all of our students (who were very harsh critics).\n\nThe more time you are in the market, the more time you are exposed to potentially lucky opportunities.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "anchor": "take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "text": "When we built the first version of Peergrade, we were lucky to be our first customer. This meant that we could more or less just ask ourselves which features were important, and then go and build them. For most of the company’s history, this guided the product roadmap.\n\nThe other influence on the product was our interactions with students. On the first day of my course, I remember telling the students that we were going to do a peer review. Many of them immediately raised their hands and said “No way, we don’t want that”. When I asked them why they mentioned that they didn’t trust their peers to be qualified reviewers. On the spot, I came up with a feature idea where I would allow them to flag feedback they didn’t agree with, and then I would redo that feedback. They found that to be a fair compromise, and we went back and built that feature into Peergrade.\n\nFor the first 6 months of the business, we were just two co-founders with backgrounds in math and physics, so while the product worked, it was not very nice to look at. We went ahead and found our last co-founder who was a digital designer, and he got to work redesigning every interface.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "After launching Peergrade with the first couple of courses, we started going to other universities to get more users. For years, the main growth strategy was simply cold emailing professors, going to their offices, pitching Peergrade, and then (very) slowly moving that toward a bigger license. After a while, we launched a freemium version and started to see some traction in the school sector too.\n\nAround 2017, when we were in Y Combinator we started to see some early traction from corporate customers. We got Google as one of our first corporate customers, and this started pushing us towards exploring that market a bit more. We raised a seed round after YC of $1.5M and got the team to about 12 people - mostly technical. Then we started pushing, to see if we could get Peergrade to grow faster, but there were a lot of challenges.\n\nThe biggest challenge with growing Peergrade was that the market demand for peer review software was just not very big. So while we won most bids we were involved in, there were just not enough of them to satisfy our appetite. Additionally, the customers we had kept asking for more features, but it was hard to add more on top of Peergrade without complicating the product.\n\nIn early 2019, we decided to start over, and build a brand-new product. The original idea was to rebuild Peergrade in a more modular way, but over time this morphed into a completely new product - now Eduflow. We wanted to get a new tech stack, but more importantly, we wanted to build a product that solved other problems than just peer review. At this point, we had a team of 10, money in the bank, and happy customers, so we decided to risk it all to build a product we were more passionate about, and with more potential.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "By far the biggest channel for new users on Eduflow is word of mouth. Around 50% of the instructors signing up for Eduflow today come from recommendations or invitations. While this is extremely powerful, it is also very hard to scale, control and measure. Currently, we don’t offer any real affiliate deals, but that is something we are considering to accelerate this even further.\n\nFor more planned marketing activities, we advertise on some software aggregators like the eLearning industry and Capterra. This drives traffic with high buying intent, and generally, the LTV of our customers makes it a feasible traffic channel.\n\nWe also write content on our blog focused on SEO. This comes in a variety of forms, including course templates, top-of-funnel posts about pedagogical strategies, and different listicles. Google drives around 10k people to our blog monthly for free.\n\nThe final part of our marketing stack is our courses on Eduflow Academy . Here we teach people about instructional design, course building, and pedagogy. The courses are free and run in Eduflow, so the participants can get a good idea about how nice Eduflow is while taking the courses.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "Today Eduflow is a “profitable” team of 11 full-time people. Our business is a great example of a proper software business, so in theory, the whole company could probably be run by just our CTO (he can do the taxes, and he can restart the server). This also means that our margins are super high, and that profit is essentially a choice - where we currently choose to invest everything into growth.\n\nWhile the company is 7 years old, the Eduflow product only just turned 3. And where Peergrade was in a very new market, Eduflow is competing in a market that is blood red with hundreds of competitors. This can be a challenge because the minimum expectations from customers are high, but it allows us to out-product the others without having to drum up demand from nothing.\n\nThe team is very product-focused, with 8 people working on design and engineering, and 3 people (including me) doing marketing, sales, finances, customer service, etc. This setup requires everyone to wear multiple hats and to find ways to automate and optimize everything.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "One of the things I learned throughout this business is to pick a market/product where your team and skills can give you an advantage. We are a great product team, but only a mediocre sales organization. So for us, it is better to be in a market where there is existing demand, and then just build a better offering. Instead of trying to change yourself and your team, it is sometimes easier to just pick the right market for your competencies.\n\nMultiple times throughout the business, we have hired a sales team too early. We kept convincing ourselves that we should scale the sales operation to grow faster - but the size of the sales org was not the actual bottleneck. Today, we are in a position where we have more demos than we can take, and that is the first time where I feel like growing the sales team makes sense. It can just be intoxicating to start scaling and hiring when you get some VC funding.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "We use over 50 products to run Eduflow, and probably closer to 100. We rely on a lot of standard tools like Notion , Slack , Hubspot , Trello and Intercom .\n\nIn the less well-known category, I like Tella which is a Loom competitor that works fully in the browser. For email sending, we recently switched from Mailchimp to Mailjet , which has been a lot nicer to work with.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "One of the most important books for me has been the book Rework by David Heinemeier Hansson and Jason Fried . The book is simple, to the point, and just resonated a lot with me when I first read it. It outlines a no-bullshit way to run a company, which matches exactly how we try to run our business.\n\nI listen to a lot of podcasts, but the frequent ones right now are “Out of Beta”, “My First Million”, “Indie Bites” and “All In”. These podcasts approach the business building from different angles, and especially the first three are podcasts that give concrete examples and ideas that I can use myself.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "One of the things I have learned through running this business is that things can take a long time. The most important thing is not dying, and to keep growing (even if slowly). If you do that, then you will eventually get through. The more time you are in the market, the more time you are exposed to potentially lucky opportunities. For us, one of the big ones was landing Google as a customer. We never hunted for that deal - it simply came inbound one day.\n\nI also think many people tend to outsource sales too early. Selling is (for most people) quite uncomfortable, and when it doesn’t work, there is a tendency to think that a better salesperson would solve the problem. Generally, that is not the case. While sales is a skill you can learn, founders have a lot of unfair advantages. As the founder, people respect you a lot. You know everything about the product, and you have the final authority to make a custom offer in the middle of a sales discussion.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "We generally only try to hire when it hurts, and right now things are not hurting too much. The only position we are considering for right now is an account executive based in the US. We get 60+ inbound demo bookings per month, and most of these are from people based in the US. Since most of the team lives in Europe, it would be nice to have someone in the US time zones to take these demos.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Linkedin\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/eduflow#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1957,
+  "content_sha256": "33b53eab8647fba8a32cb33f44c1e9050d074d41fa16c59545ec94be8d3fad24",
+  "raw_text_path": "articles/eduflow.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "SEO",
+      "excerpt": "This drives traffic with high buying intent, and generally, the LTV of our customers makes it a feasible traffic channel.\n\nWe also write content on our blog focused on SEO.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/eduflow#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 675,
+      "match_end": 678
+    },
+    {
+      "channel": "Word of mouth",
+      "classification": "mention_only",
+      "matched_text": "word of mouth",
+      "excerpt": "y far the biggest channel for new users on Eduflow is word of mouth.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/eduflow#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 55,
+      "match_end": 68
+    },
+    {
+      "channel": "Affiliates",
+      "classification": "mention_only",
+      "matched_text": "affiliate",
+      "excerpt": "Currently, we don’t offer any real affiliate deals, but that is something we are considering to accelerate this even further.\n\nFor more planned marketing activities, we advertise on some software aggregators like the eLearning industry and Capterra.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/eduflow#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 292,
+      "match_end": 301
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "After launching Peergrade with the first couple of courses, we started going to other universities to get more users. For years, the main growth",
+    "source_url": "https://www.starterstory.com/stories/eduflow#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/eduflow#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/eduflow#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://eduflow.com",
+  "business_link_status": "unverified_source_link"
+}

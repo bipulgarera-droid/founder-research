@@ -1,0 +1,233 @@
+{
+  "research_date": "2026-11-26",
+  "scope": "First bounded comparison of three candidate workflows; not an exhaustive market search or a claim to identify the best business across the full corpus.",
+  "research_spend_inr": 0,
+  "total_business_experiment_cap_inr": 50000,
+  "cap_includes_advertising": true,
+  "keyword_evidence_file": "keyword-evidence.json",
+  "conclusion": "None of these three has enough combined evidence of reachable demand and a distinct reason to buy to recommend committing the business budget yet. Competition alone is not a rejection; the missing factor is an evidenced advantage for a defined buyer.",
+  "verification_scope": {
+    "completed": [
+      "Current primary product documentation and public product pages.",
+      "Independent public user problem reports, with older and promotional reports distinguished.",
+      "Ten WordStream keyword seed searches; 86 visible result rows.",
+      "Google Trends relative-interest series for guitar amp settings in the US over one selected year."
+    ],
+    "not_completed": [
+      "Paid conversions, outreach or buyer interviews.",
+      "Hands-on checkout or installed-plugin tests.",
+      "Audio quality tests on guitar hardware.",
+      "Independent validation of WordStream volume estimates.",
+      "A worldwide or YouTube/App Store search-volume study."
+    ]
+  },
+  "candidates": [
+    {
+      "id": "squarespace_conditional_variants",
+      "name": "Rules for complex Squarespace product variants",
+      "plain_english": "Help a print seller manage which material, mounting and size combinations can actually be sold, and prevent customers choosing impossible combinations.",
+      "corpus_connection": "Barn2's proven model is finding specific platform limitations, building a focused plugin and reaching customers with help content. It does not establish demand for this particular Squarespace feature.",
+      "user_problem": {
+        "status": "Reported, with older exact-match evidence",
+        "example": "January 2025 photographer described 11 material/finish choices × 3 mounting choices × 7 sizes: 231 possible combinations, 83 requiring removal. Actual forbidden mappings were not published, so the original catalog was not recreated.",
+        "recency": "No fresh independent 2026 report of this exact print-matrix task found in the bounded search."
+      },
+      "native_behavior": "Official documentation supports up to 250 variants. On 7.1, two-option products hide unavailable combinations; three or more options can still allow unavailable selections before Add to Cart is disabled. Merchant configuration and shopper selection are different problems.",
+      "gap_status": "A native limitation exists. An unmet paid-product gap is unproven.",
+      "competition": "Squarespell advertises availability-dependent swatches and hiding sold-out values. Whether it handles nonexistent three-option combinations was not demonstrated. OptionKit's conditions concern its own fields. SquareHero already covers broad bulk editing; rule-based generation/deletion was not advertised.",
+      "demand": {
+        "representative_query": "squarespace product variants",
+        "us_monthly_estimate": 10,
+        "plugin_query_us_monthly_estimate": 10,
+        "exact_conditional_seed": "No Results, not zero-volume proof"
+      },
+      "route_to_customers": "Exact-problem tutorials and Squarespace designers/agencies are plausible routes borrowed from the corpus; no acquisition or conversion experiment was run.",
+      "decision": "Park pending proof of a repeatedly requested task current tools cannot adequately handle. Do not build a generic variants plugin based on the present evidence.",
+      "sources": [
+        {
+          "url": "https://forum.squarespace.com/topic/326522-conditionaldependent-varients/",
+          "claim": "January 4, 2025 print-catalog complaint.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://forum.squarespace.com/topic/329182-conditional-logic-for-product-variants/",
+          "claim": "February 2025 belt hue/subcolour complaint; older corroboration, not new 2026 demand.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://support.squarespace.com/hc/en-us/articles/206540687-Add-product-variants",
+          "claim": "Current native variant limits, deletion and unavailable-selection behavior.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://support.squarespace.com/hc/en-us/articles/115000378108-Importing-products-from-a-csv",
+          "claim": "CSV workflow; deleting variants by omitting CSV rows was not established.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://squarespell.com/premium-plugins/p/squarespace-product-options-plugin/",
+          "claim": "Existing swatch/availability plugin; exact missing-SKU edge case not hands-on verified.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://getjuicekit.com/optionkit/",
+          "claim": "Existing custom-field conditional logic; last accessible inspection November 25.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://www.squarehero.store/plugins/advanced-product-manager",
+          "claim": "Existing bulk management alternative.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://developers.squarespace.com/commerce-apis/products",
+          "claim": "API feasibility context; not an implementation or time estimate.",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "device_specific_guitar_presets",
+      "name": "Guitar tones matched to a player's hardware",
+      "plain_english": "Give players settings or importable presets that produce a desired song or artist tone on the amp or effects unit they own.",
+      "user_problem": {
+        "status": "Recent reports found",
+        "examples": [
+          "September 2026 purchaser reported paying $11 for ToneAdapt and receiving controls/settings inconsistent with the hardware. Crossposts count as one user, and the report was not independently reproduced.",
+          "August 2026 NUX bass player wanted a warmer clean headphone tone.",
+          "June 2026 Katana beginner struggled with emo/punk tone; a free forum answer reportedly helped."
+        ]
+      },
+      "gap_status": "Generic presets and AI tone recommendations are already served. A small accuracy or specialist-audio opportunity is possible, but this research did not establish scalable paid-app demand.",
+      "competition": "NXRIG advertises 141+ free presets for 80+ artists with device imports and pickup guidance. BOSS has official community and creator patches. Paid specialist packs and custom services also exist.",
+      "demand": {
+        "nux_mighty_plug_pro_presets_us_monthly": 10,
+        "boss_katana_presets_us_monthly": 90,
+        "guitar_amp_settings_us_monthly": 590,
+        "interpretation": "The larger query is informational. It must not be counted as purchase intent for a subscription."
+      },
+      "recency": "Google Trends loaded for November 2025–October 2026. Latest 13-week relative-interest mean 45.54 versus 56.15 in the preceding 13 weeks. No clear recent surge; no year-over-year seasonal comparison was done.",
+      "willingness_to_pay": "Public custom-preset service reviews show completed paid orders and repeat purchases; that supports an expert service, not this proposed recurring app.",
+      "route_to_customers": "Device/song-specific demonstration videos, free sample presets and guitarist communities. This is a demonstrated route used by existing sellers, not evidence of sales for a new entrant.",
+      "decision": "Downgrade the generic app. A narrow tested preset pack would require real hardware and audio expertise and would be a different, smaller experiment.",
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/GuitarTone/comments/1wiboy3/is_toneadapt_worth_it_no_it_is_not/",
+          "claim": "Anonymous paying-user report; reported September 2026, not independently reproduced.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://www.reddit.com/r/Bass/comments/1vwzdtp/help_with_mighty_plug_pro_or_alternatives/",
+          "claim": "August 2026 bass-tone complaint; no payment proof.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://www.reddit.com/r/BossKatana/comments/1uflqqj/all_around_2000s_emopunk_tone/",
+          "claim": "June 2026 beginner problem and free community help.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://nxrig.com/preset/",
+          "claim": "Free device-specific presets, pickup guidance, QR and file imports.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://articles.boss.info/the-definitive-guide-to-boss-tone-exchange/",
+          "claim": "Official community alternative.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://lp1.boss.info/marty-music-boss-katana",
+          "claim": "Official creator patches and videos.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://www.choptones.com/products/toolbox-vol1-for-mp-3",
+          "claim": "Paid NUX guitar and bass pack; promotional pricing not relied on.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://jucaneryguitar.com/",
+          "claim": "Existing paid patches and packs.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://www.fiverr.com/joscampos/create-and-design-guitar-patches-as-you-request",
+          "claim": "Completed custom-service orders, not a subscription validation.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://trends.google.com/trends/explore?date=2025-11-01%202026-10-31&geo=US&q=guitar%20amp%20settings",
+          "claim": "Observed relative trend series, saved in the accompanying keyword file.",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "personalized_order_artwork_approval",
+      "name": "Artwork approval before personalized goods enter production",
+      "plain_english": "A seller sends the exact design to the customer, collects approval or revisions, and keeps the agreed version attached to the order before engraving or printing.",
+      "corpus_connection": "Filestage's January 2023 founder story reported 600+ customers and 50,000 users. It supports historical category demand, not a current unserved niche.",
+      "user_problem": {
+        "status": "Current pain reported",
+        "example": "A 2026 printing discussion described disputes over what customers approved and expensive broad production software. Anonymous reports are not proof of legal enforceability or of willingness to switch."
+      },
+      "gap_status": "The basic inexpensive, focused approval workflow is already covered.",
+      "competition": "ProofStage offers a free 15-order plan and a $14/month 75-order plan, approval/revision links, reminders and activity records. October 2026 merchant reviews describe use, but do not reveal their paid tier. Nodstamp advertises Etsy/direct-order links, exact-version approval, spelling checks and reminders with free and $19/month tiers; it is early access, not independently tested availability.",
+      "demand": {
+        "artwork_approval_software_us_monthly": 30,
+        "artwork_proofing_software_us_monthly": 20,
+        "online_proofing_software_us_monthly": 90,
+        "artwork_approval_bid_low_usd": 17.32,
+        "artwork_approval_bid_high_usd": 38.23,
+        "interpretation": "Commercial query exists, but demand is small for the exact term. Broad proofing terms contain unrelated intent. Bid estimates are not CPC/CAC and make search advertising an unvalidated route for the budget."
+      },
+      "route_to_customers": "Shopify marketplace discovery and targeted print-shop communities. No direct outreach or ad test was sent.",
+      "decision": "Reject the generic gap claim. Reconsider only with a specific costly workflow existing low-price tools fail to handle, or a distinct evidenced acquisition advantage.",
+      "sources": [
+        {
+          "url": "https://www.starterstory.com/stories/filestage-d7e896b6-e907-4968-9665-ae662f498792",
+          "claim": "Historical January 2023 category example, not recency proof.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://www.reddit.com/r/Printing/comments/1s7jwaa/how_do_you_get_a_legally_solid_artwork_approval/",
+          "claim": "Current reported approval problem; do not infer legal guarantees.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://apps.shopify.com/proofstage",
+          "claim": "Current features, free and paid pricing, and October 2026 merchant reviews.",
+          "checked": "2026-11-26"
+        },
+        {
+          "url": "https://nodstamp.com/",
+          "claim": "Direct-order/Etsy link workflow advertised in early access; no native Etsy integration claimed.",
+          "checked": "2026-11-26"
+        }
+      ]
+    }
+  ],
+  "filters_used": [
+    "Specific buyer and concrete task.",
+    "Independent recent problem reports; crossposts and self-promotion distinguished.",
+    "Current native features and closest competitors.",
+    "Monthly query estimates with country, source and unknown averaging window disclosed.",
+    "Intent: learning, free solution, purchase or switching.",
+    "Trend direction where measurable; recency of a story alone is insufficient.",
+    "Evidence of payment versus stated interest.",
+    "Reachable acquisition channels within a ₹50,000 total experiment.",
+    "Product advantage beyond a generic AI-generated answer.",
+    "Build, integration, support and domain-validation burden."
+  ],
+  "budget_decision": "No development or advertising spend recommended for these three at this stage. The ₹50,000 cap remains unused.",
+  "next_recommended_action": {
+    "owner": "assistant",
+    "action": "Use the now-working free keyword tool to screen ten additional precise tasks drawn from the recent software case studies, then deeply audit only the strongest two for customer complaints and an evidenced reason to switch.",
+    "reason": "Broaden the opportunity set instead of forcing a winner from three candidates whose demand or differentiation weakened."
+  },
+  "prior_artifacts": [
+    "../decision-research-20261125/acquisition-gap-audit.json",
+    "../decision-research-20261125/problem-demand-screen.json"
+  ]
+}

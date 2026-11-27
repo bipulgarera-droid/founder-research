@@ -1,0 +1,286 @@
+{
+  "id": "story-reviewflowz",
+  "business_name": "reviewflowz",
+  "business_domain": "reviewflowz.com",
+  "source_url": "https://www.starterstory.com/stories/reviewflowz",
+  "content_sha256": "80d97de7fe0f8daa5574fa7e805846e2a08ca5495c0eb16e32de05d1ce1694a1",
+  "source_published_at": "2022-12-18T00:00:00+00:00",
+  "source_word_count": 4004,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:17:22.296415+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/reviewflowz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1369,
+      "support_sha256": "525242566030c9059dc1dfc94cc20342bf597485df8219ac9a8ff7d25eb8b8fd"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/reviewflowz",
+    "content_sha256": "80d97de7fe0f8daa5574fa7e805846e2a08ca5495c0eb16e32de05d1ce1694a1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "Integration",
+        "context": "Delivers review alerts.",
+        "status": "used",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 167,
+            "char_end": 172,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AdWords",
+        "role": "Advertising",
+        "context": "Failed paid acquisition experiment.",
+        "status": "used",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3379,
+            "char_end": 3386,
+            "support_sha256": "cbe3a27cf06b05c0e1f64ac070bfa235adfc1ce0d7b07c65ebf191fee5d2b210"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Crisp",
+        "role": "Support",
+        "context": "Mobile support and debugging communication.",
+        "status": "used",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 7240,
+            "char_end": 7245,
+            "support_sha256": "36cda857e1b12f136b222a8996272daa9b66515888843958a272bc3bbfa97c56"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "FullStory",
+        "role": "Behavior analytics",
+        "context": "Session replay informed fixes and improvements.",
+        "status": "used",
+        "evidence": {
+          "section": "Advice for other entrepreneurs who might be struggling to grow their business?",
+          "source_url": "https://www.starterstory.com/stories/reviewflowz#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 2029,
+            "char_end": 2038,
+            "support_sha256": "e13a9b2484269d9780ad5d0571377a21077360a9b035ef611b9165f3843a8b0b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Reviewflowz monitors reviews and sends them to Slack. After stalled acquisition and a cofounder departure, the remaining founder pursued a smaller cash-positive operation.",
+  "customer": "SaaS founders and marketers managing review presence across platforms.",
+  "problem": "Teams need timely review visibility and a workable review-management process.",
+  "business_model": "Free plan plus Lite and Premium subscriptions; founder-led conversion of engaged users.",
+  "pricing_at_source_date": "Premium and newer Lite prices recorded below; free users could remain indefinitely and trials required contact.",
+  "acquisition": [
+    {
+      "channel": "Niche SEO",
+      "tactic": "Specific review-platform-to-Slack pages began producing demand after a long ranking delay; comparison pages followed.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 8923,
+        "support_sha256": "c58527986bd3b2f84a7bac257245c31d8f10c5da363e9bb44702c9841762b18e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reddit and Product Hunt",
+      "tactic": "Reddit feedback and traffic outperformed the repeat Product Hunt launch and exposed weak positioning and pricing.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 8923,
+        "support_sha256": "c58527986bd3b2f84a7bac257245c31d8f10c5da363e9bb44702c9841762b18e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google AdWords",
+      "tactic": "Spent money without a single paid user; acquisition did not become viable through optimization alone.",
+      "status": "used_unprofitable",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 8923,
+        "support_sha256": "c58527986bd3b2f84a7bac257245c31d8f10c5da363e9bb44702c9841762b18e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Direct conversion and support",
+      "tactic": "Reopened conversations with active free/trial users, requested payment and delivered responsive support.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 8923,
+        "support_sha256": "c58527986bd3b2f84a7bac257245c31d8f10c5da363e9bb44702c9841762b18e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly recurring revenue",
+      "value": 700,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At November/December 2022 account",
+      "qualifier": "Just above; later passage rounds to around 700",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1252,
+        "char_end": 1269,
+        "support_sha256": "244a2e7ecd8dc12a2a8276f10c345602795a09a61e213b6c3d2fbcae2c5b0d94"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Active users",
+      "value": 200,
+      "unit": "users",
+      "currency": null,
+      "period": "November 2022",
+      "qualifier": "Includes free users; activity means monitoring reviews",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1149,
+        "char_end": 1195,
+        "support_sha256": "31fdde63b91510047ce9ceed9de3f482bc3660fbe74da6b71ad06cf97183e753"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Unsuccessful AdWords spend",
+      "value": 3000,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "Summer 2022 campaign",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 3404,
+        "char_end": 3452,
+        "support_sha256": "1931d2b66f63c76598711a2f0bef6b0c7aa8a6e84cf8a1712562a0032d20d3dd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Premium price",
+      "value": 50,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 6077,
+        "char_end": 6097,
+        "support_sha256": "3bc110a2332fb6c54ff61caff56b370c688048643e68c711dfd1c08f608a9e8e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Lite price",
+      "value": 20,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "Introduced October 2022",
+      "qualifier": "Monthly subscription context; not total revenue",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 7507,
+        "char_end": 7527,
+        "support_sha256": "d6d3bb6cb43bfd2f39cce6aa088112fc9e098eaa85e9d03022136b524fbe32d4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Improved review-platform coverage, reporting, search and activation after inspecting user behavior. Cut operating spend below MRR after the cofounder left.",
+    "section": "Tell us about what you’ve been up to. Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/reviewflowz#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 8923,
+      "support_sha256": "c58527986bd3b2f84a7bac257245c31d8f10c5da363e9bb44702c9841762b18e"
+    }
+  },
+  "advantages": [
+    "Prior SaaS growth experience and another business providing financial support.",
+    "An engaged intern and customer conversations improved learning."
+  ],
+  "replication_notes": [
+    "Observed zero Slack-user churn covered an early small group and excluded failed trials; not durable retention proof.",
+    "Free feedback helped development but even favored users sometimes never paid.",
+    "Founder health, time and acquisition consistency constrained progress."
+  ],
+  "evidence_gaps": [
+    "No audited costs, salary-inclusive profit or long-term retention cohort.",
+    "Positive NRR claimed without a definition or percentage."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

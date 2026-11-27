@@ -1,0 +1,187 @@
+{
+  "id": "story-titlecapture",
+  "source_url": "https://www.starterstory.com/stories/titlecapture",
+  "retrieved_at": "2026-11-16T21:46:43.552917+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "Our Journey Building A $4M ARR Product In The Real Estate Space",
+  "business_name": "TitleCapture",
+  "business_url": "https://titlecapture.com",
+  "business_domain": "titlecapture.com",
+  "founder": "Alex Samant and Kethe Cicconi",
+  "published_at": "2023-11-20T00:00:00+00:00",
+  "modified_at": "2026-11-11T03:41:04+00:00",
+  "displayed_date": "November 20th, 2023",
+  "location": "Miami, FL, USA",
+  "started": "October 2013",
+  "current_profile_revenue_usd_month": 333333.0,
+  "current_profile_revenue_raw": "$333,333",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 35,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about TitleCapture.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Who are you and what business did you start?",
+      "anchor": "who-are-you-and-what-business-did-you-start",
+      "text": "Hey everyone, my name is Alex Samant, co-founder of TitleCapture , and we help title companies in the United States streamline their quoting process so that they can drive more agent loyalty.\n\nFor anyone who doesn’t know what title companies are, let me just tell you that they are one of the most important service providers in the real estate space, as they handle the actual settlement or closing of a real estate transaction - including signing documents, handling the payment, filing with the government, etc.\n\nAnd quoting - or providing agents with estimates - is the first step in the closing process, as consumers (aka buyers/sellers/borrowers) need to know exactly how much the settlement process is going to cost them, as well as how much money they will net after selling their home, or how much they will have to pay upfront and during their loan term if they’re buying a home.\n\nA title company must focus on keeping real estate agents and lenders loyal, as they are the ones bringing the business to a title company - ie buyers, sellers, and borrowers. And providing them with an incredible experience is paramount.\n\nTitleCapture’s branded title company app enhances that experience by allowing agents to generate their quotes and estimates, wherever and whenever they need, without depending on a title company rep. So, everything from Title Quotes, Seller Net Sheets, Buyer Estimates, and other quote types, are now at agents’ fingertips helping them win more listings and close more deals.\n\nWe’ve managed to help more than 1,500 title companies improve their quoting and keep their realtors and lenders loyal, which is close to 10% of the entire title company market - and we’re just getting started!",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I’ve been a marketer and designer my whole life and focused primarily on the web, and that’s how I met my co-founder Kethe. I was working for a design agency, and he had a company that needed help - and that’s how we kicked it off. We maintained that relationship even after I formally quit the agency, and soon we started working together, building software and web applications for other people.\n\nAfter a couple of years of doing that, we decided it was time to build our own SaaS company. That was in 2013 - and the opportunity came along when one of our clients, who was a large title company in Florida (possibly the largest) told us they needed an app to streamline their quoting process. It was evident to us that if these people needed such a product, chances are that other title companies needed the same thing, so we did our homework and decided this was it. This would be what our SaaS company did.\n\nSo instead of building this product for one client exclusively, we offered them to just pay a monthly subscription for being able to use it, while we owned the product and potentially sign up other title companies.\n\nThey agreed and we started working. One funny (not so funny at the time) story is that we were supposed to be 3 co-founders. We were supposed to have a technical co-founder aka a senior programmer, while I was focused on product and marketing and, my current co-founder Kethe on sales and business development.\n\nOne month before the product launch (we pre-booked an expensive booth at the largest industry tradeshow) our technical co-founder was nowhere to be seen, and I found myself in a tough spot of having to code this thing on my own, with very little experience in doing so. So, I sucked it up, spent 16 hours/day learning and building, and luckily for us, the first version of the product was indeed ready for the tradeshow … And the rest is history.\n\nFast forward to today, we’re a growing $4m ARR SaaS company, in a very tough, niche industry, ready to expand our product and grow 3-5x in the next few years.",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "We had no experience with title companies and their process, so we learned a lot from those first clients, in the couple of months leading up to building the product. I had to learn everything about closing costs, title insurance rates, recording fees, and transfer taxes - what were the rates, formulas, and all that not-so-fun stuff.\n\nWhile I was doing that, we were looking at other quote calculators already existing in the market and we realized they were all very boring and outdated, and most of them were simple website embeds that looked the same.\n\nWe wanted to add a spin to all of these calculators. So we decided we’ll create a web app that is branded with each title company’s logo, something that feels “their own”, something they will gladly promote to their agents. A white-label solution.\n\nI learned Angular 1.x (which was very new at the time), plus I already had knowledge of HTML and PHP (for which I spent 2 days writing a very simple framework to speed up coding) .... Mind you I already had \"some\" experience with coding, but I turned to for advice and guidance to many friends who were experienced programmers.\n\nThe other aspect we wanted to focus on was the customization. We wanted to allow their app to quote the same way their staff would, taking into account any number of custom inputs the transaction and property would require.\n\nLast but not least, we wanted it to be responsive, so people could use it on the go and since it was a web app, it would also be compatible with any device type, as long as they had an internet connection.\n\nSo version 1.0 had those core traits and it only focused on two calculators, the ones that were the most useful - the Title Quote and a (now defunct by law) Pre-HUD1 form.",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "So with version 1.0 - once we had validation from our initial customer - who loved it by the way - we went for a more “official” launch when we signed up as an exhibitor for the annual ALTA (American Land Title Association) tradeshow/conference, which in 2013 coincidentally took place close by (we’re in Miami) - at the Breakers Hotel in West Palm Beach.\n\nIt generated a lot of buzz at the tradeshow and everyone loved it.\n\nOne person in particular, who was a national sales manager for a large title insurance underwriter loved it so much he wanted to put it in front of all their title agencies. (aka title companies). One thing to understand is that title companies act as brokers of title insurance for these large underwriters.\n\nThis was a God-sent partnership opportunity, that would create a lot of visibility for us. In fact, for the first year, we grew our customers from 1 to more than 150 on the back of this partnership alone.\n\nI remember sending these emails on behalf of the underwriter’s reps and we would get 80% open rates and 50% click rates. We got so many demos we had to scale our sales pretty fast. I think our employee #1 was our first sales rep/account executive because we needed to give demos left and right.\n\nNEVER EVER focus on the technology first. You don’t want to be “that” company or “that” solution constantly in search of a problem. Always start with a niche audience and their needs.",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "Obviously, partnerships with title insurance underwriters have been and continue to be an excellent client acquisition channel.\n\nBesides that, we got good at PPC / Paid Media circa 2015 with really high-converting ads, and there were some key things that allowed that to happen.\n\nFor one, Facebook still allowed us to target people by employer name. We were also targeting people who “liked” ALTA’s Facebook page. Additionally, we were able to target by specific job titles of people working inside title companies.\n\nSince then, however, Facebook eliminated many of the B2B options, and we migrated more towards Google AdWords and LinkedIn Ads.\n\nThe other thing that worked for us was that our product was a trivial one that required no migration or complicated decisions to be made. When a title company owner or decision maker saw our product and how easy to use and modern it looked (not to mention branded) they knew they had to have “their app”. This helped us close more than 70% of the demos we gave.\n\nIn terms of client retention, our churn is at around 0.7% MoM on average, so low, because once a title company has “their app” and they start giving access to it to their agents, it’s very hard to pull it back, especially since the monthly subscription amount is low (around $300). One new deal that comes in pays for the entire year, so it’s a positive ROI proposition.\n\nAlso, our unique system, the way it’s designed for accuracy and compliance creates a “moat” that protects us from our competitors to this day. We’ve had some clients move to a competitor only to realize they just can’t accommodate the various fee schedules and intricacies that can.",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "Fast forward to today, we are at $300K+ MRR (close to $4m ARR) and we’re growing at a steady pace, with a very solid client base who is loyal and very supportive.\n\nBecause it’s bootstrapped - we’ve never taken any funding so we get to make our own decisions - we’ve always focused on sustainability and making financially sound decisions, so it’s no surprise that we’re able to maintain around 30% profitability - with as little waste as possible when it comes to expenses.\n\nIn terms of growth potential, we’ve already started to diversify and build more products and value. One of these projects, we call it TC Premium, is a paid subscription for the real estate agents that use our platform already, that helps them capture more leads.\n\nWe’re currently targeting a 2.5x revenue increase in the next 3 years, and we’re pretty confident we’ll be able to get there.",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "One lesson I learned is that it’s not great to hang on to too many hats as a founder. You have to focus on buying back your time and hiring early on, as soon as your product has traction and you’re pretty much validated - eg the scaling phase starts.\n\nWhen you start out and you work on the product and pretty much everything else in the business, you don’t think too much about hiring, but as you start scaling the business hiring becomes one of the most important skills, and if you don’t master it early on, you’re up for a bumpy ride.\n\nThe other thing we learned was that partnerships matter a lot. Especially in the beginning. They provide not only a zero-CAC client acquisition channel but also the validation you need to be able to close clients. Trust is a big factor in their decision, and if you come recommended, you’re golden.\n\nOne thing I’d recommend founders / CEOs to look into is EOS or any similar management frameworks. The ability to make data-driven decisions, to have clarity and focus on what matters most in the present moment, to have well-documented processes and playbooks, as well as to have the right people in the right seats is absolute key, and without any of these frameworks, you risk spending years in the dark (like we did).",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "Hubspot - we use it for pretty much the entire relationship, from getting the lead in, closing them, onboarding, as well as upsells, etc.\n\nClickUp - everything operations need a really good project management system, and for us and our complexity, this seems to be the best middle-of-the-road solution.\n\nFinance-wise we use Zoho to manage our subscriptions, books, invoices, etc - as we deal with a considerable amount of checks-in-the-mail and non-credit card subscriptions.\n\nOther notable mentions include AWS for our infrastructure, we use Upwork quite a lot whenever we need freelancers or one-off jobs, G-Suite for the communication and file storage fundamentals, etc.",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I would recommend a few books that I believe all founders should read:\n\nCrossing The Chasm - Geoffrey Moore\n\nBlue Ocean Strategy - W. Chan Kim and Renée Mauborgne\n\nThe Score Takes Care of Itself - Bill Walsh\n\nThe Mom Test - Rob Fitzpatrick\n\nCompeting Against Luck - Clayton M Christensen\n\nRe-Work - 39signals\n\nThe Four Steps to the Epiphany - Steve Blank\n\nThe Meditations of Marcus Aurelius",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "Write this down and carry it with you:\n\n1) Find an important need - make sure it’s something your audience either spends a lot of time or money with or is critical to their desired results.\n\n2) Create a magical product and experience - if you’re going to stand out and get people to adopt you, especially in the early phases, you’ll have to create a product that “wows” people. It needs to be so simple, so effective, and so relevant to people’s use cases, that their reaction is just “Shut up and take my money”.\n\nYou will have to dig deep into the technological toolbox and see what new technologies might be great at solving the problem/need in a way that saves time & money for your clients - orders of magnitude more than the existing alternatives.\n\n3) Let everyone know about it - having a distribution channel advantage is at least as important as having a magical product. This may include the ability to partner, having a large following or access to one, being good at marketing and selling, and having the ability to generate a lot of brand awareness fast is paramount.\n\nNEVER EVER focus on the technology first. You don’t want to be “that” company or “that” solution constantly in search of a problem. Always start with a niche audience and their needs.",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "Nothing in particular at the moment, but if you’re interested in working for TitleCapture, make sure to check the Careers page .",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Facebook LinkedIn Kethe Cicconi Alex Samant",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 2442,
+  "content_sha256": "2e83721037adfeec80b2c2d95f39e80bc455c6c066fe7c49be9688132af8d0a2",
+  "raw_text_path": "articles/titlecapture.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "Fast forward to today, we’re a growing $4m ARR SaaS company, in a very tough, niche industry, ready to expand our product and grow 3-5x in the next few years.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "Fast forward to today, we are at $300K+ MRR (close to $4m ARR) and we’re growing at a steady pace, with a very solid client base who is loyal and very supportive.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Search ads",
+      "classification": "mention_only",
+      "matched_text": "PPC",
+      "excerpt": "bviously, partnerships with title insurance underwriters have been and continue to be an excellent client acquisition channel.\n\nBesides that, we got good at PPC / Paid Media circa 2015 with really high-converting ads, and there were some key things that allowed that to happen.\n\nFor one, Facebook still allowed us to target people by employer name.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 158,
+      "match_end": 161
+    },
+    {
+      "channel": "Paid social",
+      "classification": "mention_only",
+      "matched_text": "LinkedIn Ads",
+      "excerpt": "Additionally, we were able to target by specific job titles of people working inside title companies.\n\nSince then, however, Facebook eliminated many of the B2B options, and we migrated more towards Google AdWords and LinkedIn Ads.\n\nThe other thing that worked for us was that our product was a trivial one that required no migration or complicated decisions to be made.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 631,
+      "match_end": 643
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Facebook",
+      "excerpt": "bviously, partnerships with title insurance underwriters have been and continue to be an excellent client acquisition channel.\n\nBesides that, we got good at PPC / Paid Media circa 2015 with really high-converting ads, and there were some key things that allowed that to happen.\n\nFor one, Facebook still allowed us to target people by employer name.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 289,
+      "match_end": 297
+    },
+    {
+      "channel": "Partnerships",
+      "classification": "mention_only",
+      "matched_text": "partnership",
+      "excerpt": "One thing to understand is that title companies act as brokers of title insurance for these large underwriters.\n\nThis was a God-sent partnership opportunity, that would create a lot of visibility for us.",
+      "section": "Describe the process of launching the business",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#describe-the-process-of-launching-the-business",
+      "match_start": 755,
+      "match_end": 766
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "So with version 1.0 - once we had validation from our initial customer - who loved it by the way - we went for",
+    "source_url": "https://www.starterstory.com/stories/titlecapture#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/titlecapture#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "business_url_raw": "https://titlecapture.com",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

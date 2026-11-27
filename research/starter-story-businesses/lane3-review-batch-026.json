@@ -1,0 +1,574 @@
+[
+  {
+    "slug": "crustdata",
+    "business_type": "software_product",
+    "description": "Crustdata indexes public-web activity to identify and track private companies using growth and traction signals.",
+    "customer": "Private institutional investors and go-to-market teams at growth-stage startups.",
+    "problem": "Prospects and investments are difficult to identify using fragmented, stale company information.",
+    "business_model": "Annual enterprise subscriptions to a web app and APIs, with some customized plans.",
+    "pricing_at_source_date": "Yearly plans plus custom arrangements; actual prices not disclosed.",
+    "acquisition": [
+      {
+        "channel": "Cold email",
+        "tactic": "More than a thousand emails to Indian public-market investors produced no customers. Switching to private investors found the first customer in under a hundred emails; later pitches were continually refined.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Content/social",
+        "tactic": "Initial data stories generated some attention but no users; founder attributes lost time to avoiding direct customer conversations.",
+        "section_index": 6,
+        "status": "used"
+      },
+      {
+        "channel": "Customer support",
+        "tactic": "Founders personally resolve issues, but simultaneous requests strain the two-person team.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Cumulative revenue",
+        "value": 20000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "total revenue since launch has been more than $20,000",
+        "period": "Since March 2022 launch to interview",
+        "qualifier": "Lower bound; not MRR"
+      },
+      {
+        "metric": "Monthly sales",
+        "value": 5000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "In November 2022, we did more than $5,000 in sales.",
+        "period": "November 2022",
+        "qualifier": "Lower bound; annual/custom contract sales not established MRR"
+      },
+      {
+        "metric": "Paying enterprise customers",
+        "value": 11,
+        "unit": "customers",
+        "currency": null,
+        "section_index": 5,
+        "support": "11 paying enterprise customers",
+        "period": "February 2023",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Reported gross margin",
+        "value": 97,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "97% (after accounting for SaaS subscriptions). AWS credits have helped here.",
+        "period": "Previous year",
+        "qualifier": "Founder calculation accounts for SaaS subscriptions and subsidized cloud costs; not net profit or normalized margin"
+      },
+      {
+        "metric": "Recent pitch conversion",
+        "value": 3,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 4,
+        "support": "We were able to convert 3% of our target audience.",
+        "period": "One recent cold-email pitch",
+        "qualifier": "Selected campaign; denominator, sample and definition not given"
+      }
+    ],
+    "build": {
+      "summary": "Founder brought alternative-data engineering experience and built nights/weekends; cofounder supplied React frontend skills. Used Python, React and Postgres, with roughly three further months on essential features. Salary and AWS credits funded a long pre-customer period.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Direct experience building comparable data infrastructure and complementary technical founders.",
+      "Cloud credits and outside income reduced immediate cash pressure."
+    ],
+    "replication_notes": [
+      "Targeting and direct discovery changed the outcome more clearly than copying competitor features.",
+      "Data collection, entity coverage and maintenance are continuing work; early subsidy-supported gross margin is not proof of mature economics.",
+      "The revenue goal was a target, not achieved performance."
+    ],
+    "evidence_gaps": [
+      "No plan prices, net margin, CAC, churn, data accuracy measures or ongoing unsubsidized cloud cost.",
+      "Paid ads are not reported. Advisory email tools are not necessarily tools actually used."
+    ],
+    "tools": [
+      {
+        "name": "Python",
+        "role": "Backend",
+        "context": "Application backend.",
+        "section_index": 2,
+        "support": "backend was written in Python",
+        "status": "used"
+      },
+      {
+        "name": "React",
+        "role": "Frontend",
+        "context": "Application frontend.",
+        "section_index": 2,
+        "support": "React framework for frontend",
+        "status": "used"
+      },
+      {
+        "name": "Postgres",
+        "role": "Database",
+        "context": "Application database.",
+        "section_index": 2,
+        "support": "Postgres for our database",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Remote developer coordination.",
+        "section_index": 2,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Issues and source workflow.",
+        "section_index": 2,
+        "support": "GitHub issues",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "Cloud",
+        "context": "Cloud credits reduced server cost.",
+        "section_index": 3,
+        "support": "AWS credits",
+        "status": "used"
+      },
+      {
+        "name": "DocuSign",
+        "role": "Documents",
+        "context": "Named paid SaaS subscription.",
+        "section_index": 3,
+        "support": "DocuSign",
+        "status": "used"
+      },
+      {
+        "name": "Apollo",
+        "role": "Sales",
+        "context": "Lead research and email sequences.",
+        "section_index": 7,
+        "support": "Apollo.io",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "data-daddy-inc",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Data Daddy developed a mobile personal-data wallet and authentication network for user-controlled sharing. A later publisher annotation reports it shut down in 2024.",
+    "customer": "Mobile users sharing identity and other personal information, with future business data buyers envisioned.",
+    "problem": "Sharing documents and personal information is cumbersome and users lack visibility or control over downstream use.",
+    "business_model": "Early-supporter lifetime-access purchases during alpha; future data monetization network was aspirational.",
+    "pricing_at_source_date": "One-time discounted lifetime access, but amount not disclosed; no established recurring subscription.",
+    "acquisition": [
+      {
+        "channel": "Direct engagement",
+        "tactic": "Founder personally spoke with prospective users and recruited feedback and volunteers.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "Paid social",
+        "tactic": "Experimented on Twitter and LinkedIn, reporting cheap clicks but no purchase attribution or profitability.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "Partnerships",
+        "tactic": "Privacy-group outreach and a reported Proton partnership supported awareness; commercial terms unknown.",
+        "section_index": 6,
+        "status": "used"
+      },
+      {
+        "channel": "Affiliates",
+        "tactic": "Program described as coming soon; no demonstrated affiliate results.",
+        "section_index": 11,
+        "status": "planned"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Early supporter monthly receipts",
+        "value": 5000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 1,
+        "support": "generated $5K / mo through an early supporter program",
+        "period": "September 2023 alpha period",
+        "qualifier": "One-time lifetime purchases, not MRR"
+      },
+      {
+        "metric": "Reported advertising CPC",
+        "value": {
+          "min": 20,
+          "max": 30
+        },
+        "unit": "cents/click",
+        "currency": null,
+        "section_index": 5,
+        "support": "CPC of around 20-30 cents",
+        "period": "Early Twitter/LinkedIn tests",
+        "qualifier": "Currency and attribution window unstated; clicks not customers"
+      },
+      {
+        "metric": "Basic prototype build",
+        "value": 2,
+        "unit": "weeks",
+        "currency": null,
+        "section_index": 3,
+        "support": "basic prototype up and running within the first two weeks",
+        "period": "After CTO joined",
+        "qualifier": "Basic prototype only; authentication work continued for months"
+      }
+    ],
+    "build": {
+      "summary": "Self-funded founder recruited CTO via Wellfound and another full-stack developer. Protocol used a custom OpenID implementation; mobile app used the CTO’s extensible Scala DSL. A provisional patent was filed, but grant or defensibility is not established.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Founder experience in cybersecurity and financial systems; CTO supplied a preexisting development framework.",
+      "Early supporters and privacy contacts provided feedback and awareness."
+    ],
+    "replication_notes": [
+      "Archive explicitly says the business later closed; early receipts did not establish lasting viability.",
+      "Security, privacy, regulatory exemptions and user data income are founder claims or plans, not verified technical/legal outcomes.",
+      "A two-week prototype is not the total product development timeline."
+    ],
+    "evidence_gaps": [
+      "No profit, paid-conversion rate, retention, complete development cost or reason beyond the publisher’s generic shutdown label.",
+      "Presale described as both generating receipts and upcoming; precise timing unresolved."
+    ],
+    "tools": [
+      {
+        "name": "Wellfound",
+        "role": "Hiring",
+        "context": "CTO recruitment.",
+        "section_index": 3,
+        "support": "Well found",
+        "status": "used"
+      },
+      {
+        "name": "OpenID",
+        "role": "Authentication",
+        "context": "Custom implementation used by the protocol.",
+        "section_index": 3,
+        "support": "custom implementation of OpenID",
+        "status": "used"
+      },
+      {
+        "name": "Scala",
+        "role": "Mobile development",
+        "context": "CTO-created domain-specific framework.",
+        "section_index": 3,
+        "support": "DSL (Domain Specific Language) in Scala",
+        "status": "used"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "Email",
+        "context": "Outbound marketing and email capture.",
+        "section_index": 8,
+        "support": "Mailchimp",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Code and project tracking.",
+        "section_index": 8,
+        "support": "Github",
+        "status": "used"
+      },
+      {
+        "name": "OpenVC",
+        "role": "Fundraising",
+        "context": "Investor outreach and resources.",
+        "section_index": 8,
+        "support": "OpenVC.app",
+        "status": "used"
+      },
+      {
+        "name": "Vercel",
+        "role": "Website",
+        "context": "Hosting and analytics.",
+        "section_index": 8,
+        "support": "Vercel",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "i-created-a-12m-year-online-logo-maker-with-29-million-users",
+    "business_type": "software_product",
+    "description": "DesignEvo is a template-driven browser logo editor with mobile and desktop distribution.",
+    "customer": "Business and website owners, bloggers, freelancers and other non-designers.",
+    "problem": "Professional graphics tools are complex while basic logo generators lack editing control and resources.",
+    "business_model": "Freemium software with paid logo-project upgrades, direct distribution and reseller/affiliate channels; part of PearlMountain’s broader product portfolio.",
+    "pricing_at_source_date": "Historical AppSumo Black Friday offer: $29.99 for DesignEvo Plus covering two logo projects; regular pricing and billing terms unstated.",
+    "acquisition": [
+      {
+        "channel": "Free product/word of mouth",
+        "tactic": "Initially entirely free, then converted to freemium after a year.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Outreach/PR",
+        "tactic": "Broad outreach underperformed expectations; shifting to influencers and publishing sites reportedly brought more users and customers.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Ads named among acquisition tactics but no campaign economics given.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Email/promotions",
+        "tactic": "Newsletters, discounts and giveaways encourage continued engagement.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "AppSumo",
+        "tactic": "Recent promotion; author explicitly says its results were weaker than sister product FlexClip at that point.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Distribution/affiliates",
+        "tactic": "Website distribution, resellers, affiliates and app stores used.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly reported revenue",
+        "value": 50000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "bringing us about $50K dollars each month",
+        "period": "December 2021",
+        "qualifier": "Approximate body claim; conflicts with larger revenue figure in headline, not assumed recurring"
+      },
+      {
+        "metric": "Worldwide users",
+        "value": 29000000,
+        "unit": "users",
+        "currency": null,
+        "section_index": 5,
+        "support": "29M+ worldwide users",
+        "period": "At source date",
+        "qualifier": "Lower bound, broad cumulative usage definition"
+      },
+      {
+        "metric": "Registered users",
+        "value": 2800000,
+        "unit": "registered users",
+        "currency": null,
+        "section_index": 5,
+        "support": "2.8M+ registered users",
+        "period": "At source date",
+        "qualifier": "Lower bound; not paying customers"
+      },
+      {
+        "metric": "Early employee funding",
+        "value": 50000,
+        "unit": "RMB",
+        "currency": "CNY",
+        "section_index": 1,
+        "support": "50,000 RMB I saved before to employ my first employee",
+        "period": "A year after founder began",
+        "qualifier": "Savings used for initial hire, not stated full startup cost"
+      }
+    ],
+    "build": {
+      "summary": "Experienced graphics/software founder assembled a design/development team, browser editor, template library and icon resources. Initial free usage and feedback informed improvements; no full build duration or current programming stack is disclosed.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Longstanding graphics-software experience and resources shared across several products.",
+      "Large template library, multilingual reach and existing distribution relationships."
+    ],
+    "replication_notes": [
+      "Headline scale should not replace the article’s smaller monthly revenue claim.",
+      "Visitors/users, registrations and paid customers are distinct; large free reach does not imply equivalent subscriptions.",
+      "AppSumo outcomes for FlexClip must not be attributed to DesignEvo."
+    ],
+    "evidence_gaps": [
+      "No margin, CAC, paid conversion, retention or price mix.",
+      "Revenue headline/body inconsistency and portfolio attribution remain unresolved."
+    ],
+    "tools": [
+      {
+        "name": "Google Analytics",
+        "role": "Analytics",
+        "context": "Website behavior analysis.",
+        "section_index": 7,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Zoho Email",
+        "role": "Email",
+        "context": "Email service.",
+        "section_index": 7,
+        "support": "Zoho Email",
+        "status": "used"
+      },
+      {
+        "name": "Trustpilot",
+        "role": "Reviews",
+        "context": "Review collection/tool.",
+        "section_index": 7,
+        "support": "Trustpilot",
+        "status": "used"
+      },
+      {
+        "name": "FlexClip",
+        "role": "Content creation",
+        "context": "Sister product used for website video content.",
+        "section_index": 7,
+        "support": "FlexClip video content tool",
+        "status": "used"
+      },
+      {
+        "name": "Photoshop",
+        "role": "Product research",
+        "context": "Founder used while assessing difficult design workflows; not an asserted implementation dependency.",
+        "section_index": 2,
+        "support": "PhotoShop",
+        "status": "mentioned"
+      },
+      {
+        "name": "Affinity Photo",
+        "role": "Product research",
+        "context": "Compared professional photo-editing experience.",
+        "section_index": 2,
+        "support": "Affinity Photo",
+        "status": "mentioned"
+      }
+    ]
+  },
+  {
+    "slug": "devrize",
+    "business_type": "services",
+    "description": "Devrize provides contingent recruitment, mainly placing software engineers at venture-backed startups.",
+    "customer": "Hiring leaders at startups needing technical talent.",
+    "problem": "Companies need qualified candidates and targeted sourcing without committing to an upfront recruiting fee.",
+    "business_model": "Service placement fees payable when a referred candidate is hired; substantial referral rewards help source candidates.",
+    "pricing_at_source_date": "Client fee percentage and typical placement value undisclosed. Offers $8,000 candidate-referral bonuses when hiring succeeds.",
+    "acquisition": [
+      {
+        "channel": "Network/referrals",
+        "tactic": "Initial placement came from a high-school friend’s referral; later large bonuses incentivized engineer referrals.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Targeted outbound",
+        "tactic": "Uses funding and hiring news, job boards, LinkedIn and email to contact relevant company decision-makers.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "SEO/social",
+        "tactic": "Little focus on SEO or social-media marketing, rather than evidence of tested failure.",
+        "section_index": 4,
+        "status": "unclear"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "First-year gross revenue",
+        "value": 302100,
+        "unit": "dollars/year",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "Year 1: $302,100.",
+        "period": "First operating year; calendar year unstated",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Second-year gross revenue",
+        "value": 233200,
+        "unit": "dollars/year",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "Year 2: $233,200",
+        "period": "Second operating year; calendar year unstated",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Referral placement share",
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 4,
+        "support": "50% of our placements were from referrals",
+        "period": "After referral program introduction",
+        "qualifier": "Placement share, not retention or client acquisition share"
+      },
+      {
+        "metric": "Successful referral reward",
+        "value": 8000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 4,
+        "support": "$8k if someone they referred gets hired",
+        "period": "Program at source date",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Founder began alongside an investment job, using a basic site, contracts and direct sourcing before going full-time after six months. Built referral links and a database. A later recruiting-automation product attempt with contractors was described as unsuccessful; no shipped SaaS established.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing network, family introduction to recruiting and outside salary eased launch.",
+      "Niche focus and generous referral incentives helped access qualified candidates."
+    ],
+    "replication_notes": [
+      "Revenue fell in year two and most business came from two clients; hiring cycles and concentration materially affect sustainability.",
+      "Payments depend on hires completing, and referral bonuses reduce fee economics.",
+      "The claim of immediate profitability ignores unspecified labor, tooling and guarantees; do not generalize it."
+    ],
+    "evidence_gaps": [
+      "No net margin, CAC, placement fee rate, guarantee losses or client retention.",
+      "The statement about retaining 70% of fees is grammatically unclear; not treated as net margin."
+    ],
+    "tools": [
+      {
+        "name": "LinkedIn Recruiter",
+        "role": "Sourcing",
+        "context": "Named core candidate sourcing tool.",
+        "section_index": 7,
+        "support": "LinkedIn recruiter",
+        "status": "used"
+      },
+      {
+        "name": "Interseller",
+        "role": "Outreach",
+        "context": "Email collection and automated outreach.",
+        "section_index": 7,
+        "support": "Interseller",
+        "status": "used"
+      }
+    ]
+  }
+]

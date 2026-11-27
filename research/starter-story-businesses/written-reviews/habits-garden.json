@@ -1,0 +1,405 @@
+{
+  "id": "story-habits-garden",
+  "business_name": "Habits Garden",
+  "business_domain": "habitsgarden.com",
+  "source_url": "https://www.starterstory.com/stories/habits-garden",
+  "content_sha256": "e86480a50026b071f1cd36ce51a8e5506d66e7b2818f3a5c6dcafc017b746173",
+  "source_published_at": "2023-05-26T00:00:00+00:00",
+  "source_word_count": 1519,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:52:48.591417+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/habits-garden",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 709,
+      "support_sha256": "4b1a8816cec281967b7ee3405ef7e1e8d7f38aa84c543e87d26073c4c65e6a59"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/habits-garden",
+    "content_sha256": "e86480a50026b071f1cd36ce51a8e5506d66e7b2818f3a5c6dcafc017b746173",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "Frontend",
+        "context": "Named application frontend.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 74,
+            "char_end": 80,
+            "support_sha256": "b92faeeb49115b9ba77041adb763afb5f333aa5e83e1e49002a0aa698c34283a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "Hosting",
+        "context": "Frontend hosting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 23,
+            "char_end": 29,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Heroku",
+        "role": "Hosting",
+        "context": "Backend hosting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 53,
+            "char_end": 59,
+            "support_sha256": "daa4f9df1d6110db4a3241843b0e03773e623cb6c9f470b1d334a6ebe404e47b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MongoDB Atlas",
+        "role": "Database",
+        "context": "Managed database.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 78,
+            "char_end": 91,
+            "support_sha256": "6eef90a5c42ce23bc63c286c976832f9b3b1375139d9d6205aada8e02252ef3a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "Styling",
+        "context": "UI styling.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 102,
+            "char_end": 113,
+            "support_sha256": "dd474236f82c960290f73366a3adc6b8918513ad9d1fe836b402c959d05e433b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DaisyUI",
+        "role": "Styling",
+        "context": "UI components.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 115,
+            "char_end": 122,
+            "support_sha256": "0f7054a440c3f8cbe9a213080b74150552a8c9e5adb745107b2377b76825807b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailgun",
+        "role": "Email",
+        "context": "Transactional email.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 132,
+            "char_end": 139,
+            "support_sha256": "521022eba17e14b768c0eb73222ef24486a403e911cc989ee286f8a0028c8274"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Payment processing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 162,
+            "char_end": 168,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Capacitor",
+        "role": "Mobile runtime",
+        "context": "HTML to native mobile apps.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 189,
+            "char_end": 200,
+            "support_sha256": "9868d8a84f13b7d55726cdc890926e97a02b9f3ea1614d5adf9c7fb80b7a7ed8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Cloud",
+        "context": "Images/CDN and other services.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 261,
+            "char_end": 264,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Plausible",
+        "role": "Analytics",
+        "context": "Analytics.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/habits-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 314,
+            "char_end": 323,
+            "support_sha256": "1b0e4aaac31cd462551aa988184f467090084d1e43a4f30314fcc20c21c8b5e8"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Habits Garden is a gamified habit tracker built around visual consistency grids. The founder also runs other apps, whose sales are separate.",
+  "customer": "Individuals wanting motivation and visibility for everyday habit consistency.",
+  "problem": "Users want an engaging way to record habits, but willingness to stick with a discretionary habit app is weak.",
+  "business_model": "Paid web and mobile app after removing a free plan; pricing and subscription/one-time mix unstated.",
+  "pricing_at_source_date": "Free plan removed September 2022; no exact paid price given.",
+  "acquisition": [
+    {
+      "channel": "Build in public",
+      "tactic": "Shared screenshots and early access on Twitter to gather feedback before launch.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/habits-garden#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1252,
+        "support_sha256": "218411e006aebf408c830b1950d347cc2a8701d0f4facf5e979038e90db52336"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Launch platforms",
+      "tactic": "Hacker News, Product Hunt and Reddit brought attention, criticism and links; one Hacker News spike brought substantial traffic.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/habits-garden#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1252,
+        "support_sha256": "218411e006aebf408c830b1950d347cc2a8701d0f4facf5e979038e90db52336"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Word of mouth/app stores",
+      "tactic": "Referrals, blogs/newsletters and app-store optimization continued after launch.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/habits-garden#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 903,
+        "support_sha256": "d862ea845ce3aa2300358f8bb2c0b876efb751c936b4cd6075ea995b5deee090"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Influencer partnerships",
+      "tactic": "Considered productivity-influencer partnerships if active work resumed; not implemented evidence.",
+      "status": "planned",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/habits-garden#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 636,
+        "support_sha256": "7063fb53f8223bdea1f9d7400b1042c0e1c10ba92beb0ecad7a9daced51106d9"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 600,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "May 2023",
+      "qualifier": "Approximate; habit app only, not founder portfolio",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/habits-garden",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 476,
+        "char_end": 514,
+        "support_sha256": "89605835aa8f343e26f786e8b7e96a6f27dfce171bf41976dc0df9228f1dccb9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-26T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Registered users",
+      "value": 8500,
+      "unit": "users",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Approximate; not active or paying customers",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/habits-garden",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 408,
+        "char_end": 436,
+        "support_sha256": "2d83395ce796bff06f7f848bfa249b24c1706b90ed76dc7e77db5167e6c7ed18"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-26T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average customer LTV",
+      "value": 40,
+      "unit": "dollars/customer",
+      "currency": "unspecified_dollar",
+      "period": "At source date",
+      "qualifier": "Approximate; revenue/profit basis and measurement cohort unspecified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/habits-garden#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 122,
+        "char_end": 156,
+        "support_sha256": "e0474f2780e524ba9f98bab673357f720e61c0da7f474c6b3ac70eb438fb6f23"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-26T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "App-store revenue share",
+      "value": 30,
+      "unit": "percent",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/habits-garden",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 516,
+        "char_end": 565,
+        "support_sha256": "cc7296d3399849acdb4f3b12911dd9fc4c64f5f3d5b006e911bab34e14a61e19"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-26T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial functional build",
+      "value": 1,
+      "unit": "month",
+      "currency": null,
+      "period": "Initial 2022 build",
+      "qualifier": "Approximate; public launch followed months of iteration",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/habits-garden#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 580,
+        "char_end": 633,
+        "support_sha256": "a22ed4c0443a5699e12ca290f83296a5528f62b0f93b271ad39576ea66f70c49"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-26T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Self-taught founder built a narrow consistency-grid app using Next.js and web tools, then converted it to mobile with Capacitor. Iterated conversion and pricing before October launch. At interview the project was on hold, with ongoing app-store and referral traffic.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/habits-garden#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1252,
+      "support_sha256": "218411e006aebf408c830b1950d347cc2a8701d0f4facf5e979038e90db52336"
+    }
+  },
+  "advantages": [
+    "Coding experience, a growing maker audience and reusable technology across several experiments.",
+    "Low operating overhead and direct early-user feedback."
+  ],
+  "replication_notes": [
+    "Founder explicitly found retention difficult despite traffic and reported profitability.",
+    "Other apps’ revenue and earlier startup funding must not be attributed to this tracker.",
+    "The founder’s no-testing preference is a reported practice, not a recommendation or quality guarantee."
+  ],
+  "evidence_gaps": [
+    "No defined churn, profit amount, CAC, paid customer count or pricing mix.",
+    "The archive includes later-looking portfolio links; this review uses the dated habit-app claims and excludes unrelated product outcomes."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

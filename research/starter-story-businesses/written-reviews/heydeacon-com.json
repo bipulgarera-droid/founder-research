@@ -1,0 +1,139 @@
+{
+  "id": "story-heydeacon-com",
+  "business_name": "HeyDeacon",
+  "business_domain": "heydeacon.com",
+  "source_url": "https://www.starterstory.com/stories/heydeacon-com",
+  "content_sha256": "9d868fd6af2ae8c9d9211da372e7d1bde61e39264f8ecf9737a12ba0f8006218",
+  "source_published_at": "2026-09-23T00:00:00+00:00",
+  "source_word_count": 948,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:55:05.307216+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/heydeacon-com#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 599,
+      "support_sha256": "9dd023205359b2adc8396222a3a327ef3a2cd5bc9632d57823f57266ae3ae2bc"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/heydeacon-com",
+    "content_sha256": "9d868fd6af2ae8c9d9211da372e7d1bde61e39264f8ecf9737a12ba0f8006218",
+    "review_status": "stack_passages_reviewed",
+    "tools": [],
+    "note": "Language models and retrieval are described generically. No named production stack is established."
+  },
+  "business_type": "software_product",
+  "description": "HeyDeacon provides an AI support agent for small software teams. It answers from a company’s documentation, cites the relevant page, and hands unanswered questions to a person while collecting reusable answers.",
+  "customer": "Founders and small SaaS teams still handling customer support themselves.",
+  "problem": "Repeated questions consume founder time, while an automated agent needs a clear handoff when documentation cannot support an answer.",
+  "business_model": "Paid support software originating as an internal tool for two cofounders’ other products. Exact subscription and usage terms are absent.",
+  "pricing_at_source_date": "No plan prices, message limits or model costs supplied.",
+  "acquisition": [
+    {
+      "channel": "Founder-community outreach",
+      "status": "used",
+      "tactic": "Talked directly with founders on Reddit, Hacker News, Indie Hackers, LinkedIn and X.",
+      "section": "What was the growth strategy for HeyDeacon and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/heydeacon-com#what-was-the-growth-strategy-for-heydeacon-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1321,
+        "support_sha256": "74731276e7317f86835070dda8702dc26f508a5572652a343e7408813b769508"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and directories",
+      "status": "used",
+      "tactic": "Comparison pages, platform-specific pages and practical guides brought discovery; the first paying customer reportedly arrived through organic search.",
+      "section": "How did you launch HeyDeacon and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/heydeacon-com#how-did-you-launch-heydeacon-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 623,
+        "support_sha256": "ba7f9378d6d6aca97dd6c74efd55be1d17aceff6b055f939b62b845ce3662f5d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product demonstrations",
+      "status": "used",
+      "tactic": "Videos and images demonstrate grounded answers and human handoff.",
+      "section": "What was the growth strategy for HeyDeacon and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/heydeacon-com#what-was-the-growth-strategy-for-heydeacon-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1321,
+        "support_sha256": "74731276e7317f86835070dda8702dc26f508a5572652a343e7408813b769508"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "planned",
+      "tactic": "Public launch was still under consideration, not completed.",
+      "section": "How did you launch HeyDeacon and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/heydeacon-com#how-did-you-launch-heydeacon-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 623,
+        "support_sha256": "ba7f9378d6d6aca97dd6c74efd55be1d17aceff6b055f939b62b845ce3662f5d"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 500,
+      "unit": "money per month",
+      "period": "At September 2026 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; recurring commitment structure not explicitly stated",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/heydeacon-com#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 569,
+        "char_end": 598,
+        "support_sha256": "97447f162b0fe861a48d591bf7c61b16fef9245dd1a3df55145920f390f6e386"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-09-23T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founders wrapped language models with documentation retrieval, source links, unknown-answer handling and escalation. Existing products provided initial users and testing. No named model, hosting provider or database is supplied. A third-person build section claims a six-month refinement period, conflicting with the first-person June start and September publication.",
+    "section": "How do you come up with the idea for HeyDeacon?",
+    "source_url": "https://www.starterstory.com/stories/heydeacon-com#how-do-you-come-up-with-the-idea-for-heydeacon",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 900,
+      "support_sha256": "14e972fa9bf5696e2f6faf4df75d7ad4ac7a887cd30dd9d4df218cb95ae02f3d"
+    }
+  },
+  "advantages": [
+    "Experienced engineers and internal support demand supplied a concrete workflow and immediate testing environment."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: reliable retrieval, honest uncertainty and escalation matter more than simply adding a chatbot interface.",
+    "Internal utility and one organic customer are promising but do not establish external retention, resolution accuracy or profitable acquisition."
+  ],
+  "evidence_gaps": [
+    "No paid-customer count, prices, margin, CAC, LTV, churn or measured answer quality.",
+    "Build chronology is inconsistent; Lovable, Bolt and v0 are SEO audience targets, not confirmed implementation tools."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

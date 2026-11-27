@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "review_method": "Assistant read the complete saved source sections; no paid model or provider calls. Historical founder claims are not independently verified.",
+  "records": [
+    {
+      "id": "story-bankstatementconverter",
+      "business_name": "Bank Statement Converter",
+      "business_domain": "bankstatementconverter.com",
+      "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+      "source_published_at": "2023-11-23T00:00:00+00:00",
+      "description": "Converts PDF bank statements into transaction data for accountants and small businesses. The recurring use case is ongoing statement processing; one-off users may cancel after their task.",
+      "business_model": "Subscription software with usage tiers and custom high-volume plans",
+      "customer": "Accountants, small business owners and a high-volume fintech customer",
+      "pricing_at_source_date": "Reported $30/month for 400 pages and $99/month for 4,000 pages, with custom volume pricing.",
+      "acquisition": [
+        {
+          "channel": "Search ads",
+          "status": "used_unprofitable",
+          "tactic": "Reported spending about $1,000/month on Google Search Ads for the first six months, then stopped in September 2021 because revenue was below ad spend.",
+          "excerpt": "Sadly I brought in a lot less money than I spent on ads",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Cold outreach",
+          "status": "used_unprofitable",
+          "tactic": "Founder recalls one subscription from more than 1,000 cold emails and says this experiment was not profitable.",
+          "excerpt": "only one person bought a subscription",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Content marketing",
+          "status": "unclear",
+          "tactic": "A technical blog post reached Hacker News but did not generate extra paid users. The founder considered backlinks useful while explicitly saying he could not establish the revenue effect.",
+          "excerpt": "zero extra paid users",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Word of mouth",
+          "status": "unclear",
+          "tactic": "The founder believed usage was spreading through word of mouth, without measured attribution.",
+          "excerpt": null,
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/bankstatementconverter#describe-the-process-of-launching-the-business"
+        }
+      ],
+      "growth_observation": "The founder links stronger conversion to supporting more bank formats and describes a high-value fintech customer acquired after tailored bank-format work.",
+      "evidence_gaps": [
+        "The interview describes historical results, not a current paid-acquisition experiment.",
+        "Ad cohort lifetime revenue and contribution margins are not supplied.",
+        "The profile's $40,000 monthly figure has no explicit measurement date and differs from the interview's $12,500 MRR.",
+        "Reported zero acquisition cost excludes unpriced founder time and does not establish a complete economic CAC."
+      ],
+      "replication_notes": "Analyst interpretation: test conversion accuracy and recurring accountant workflows before assuming that search ads will be profitable. The interview describes meaningful customer-support and bank-format work.",
+      "review_status": "assistant_read_source_sections",
+      "quote_word_budget": 25,
+      "display_instruction": "Use these reviewed excerpts instead of the generic acquisition excerpt, not in addition to it."
+    },
+    {
+      "id": "story-invintory-com",
+      "business_name": "InVintory",
+      "business_domain": "invintory.com",
+      "source_url": "https://www.starterstory.com/stories/invintory-com",
+      "source_published_at": "2026-10-20T00:00:00+00:00",
+      "description": "Wine-collection software that tracks bottles and their cellar locations, with a wine database and an AI sommelier.",
+      "business_model": "Freemium app with paid subscription",
+      "customer": "Wine collectors",
+      "pricing_at_source_date": "The article discusses a $149.99 annual price test.",
+      "acquisition": [
+        {
+          "channel": "Paid social",
+          "status": "used",
+          "tactic": "Meta accounts for 80% of reported $81K monthly ad spend; the team tests creatives internally.",
+          "excerpt": "Our main growth channel is Meta.",
+          "section": "What was the growth strategy for InVintory and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/invintory-com#what-was-the-growth-strategy-for-invintory-and-how-did-you-scale"
+        },
+        {
+          "channel": "Search ads",
+          "status": "used",
+          "tactic": "Reported allocation: 17% Apple Search Ads and 3% Google.",
+          "excerpt": null,
+          "section": "What was the growth strategy for InVintory and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/invintory-com#what-was-the-growth-strategy-for-invintory-and-how-did-you-scale"
+        },
+        {
+          "channel": "Organic social",
+          "status": "used",
+          "tactic": "Founder reports organic AI-sommelier demonstrations improving paid conversion.",
+          "excerpt": null,
+          "section": "What was the growth strategy for InVintory and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/invintory-com#what-was-the-growth-strategy-for-invintory-and-how-did-you-scale"
+        }
+      ],
+      "growth_observation": "Reported blended CAC is about $80 versus predicted two-year subscriber value of $225–270. Raising spend previously pushed CAC to $148–187.",
+      "evidence_gaps": [
+        "Predicted value is not realized gross profit.",
+        "Comparable cohort margin, payback and retention data are incomplete.",
+        "No independent validation of the reported economics."
+      ],
+      "replication_notes": "Analyst interpretation: test creative fatigue, checkout conversion and marginal CAC; larger ad budgets did not reliably produce proportionate growth.",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of the generic acquisition excerpt."
+    },
+    {
+      "id": "story-wavefieldresearch-com",
+      "business_name": "Wavefield Research",
+      "business_domain": "wavefieldresearch.com",
+      "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com",
+      "source_published_at": "2026-11-12T00:00:00+00:00",
+      "description": "AI-assisted survey creation, fieldwork controls and statistical reporting for research teams, consultants and campaigns.",
+      "business_model": "Per-project software, not a recurring subscription",
+      "customer": "Small research teams, consultants and political campaigns",
+      "pricing_at_source_date": "Reported project pricing: $99–299; respondent costs and invoice composition are not fully explained.",
+      "acquisition": [
+        {
+          "channel": "Search ads",
+          "status": "used_unprofitable",
+          "tactic": "Ten weeks of Google Ads reportedly produced no attributable signup or paying customer; the campaign was stopped.",
+          "excerpt": "could not trace a single signup to them",
+          "section": "How did you launch Wavefield Research and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-launch-wavefield-research-and-get-initial-traction"
+        },
+        {
+          "channel": "AI referrals",
+          "status": "used",
+          "tactic": "The first paying client reported finding the product through Claude. This is one attribution example.",
+          "excerpt": null,
+          "section": "How did you launch Wavefield Research and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#how-did-you-launch-wavefield-research-and-get-initial-traction"
+        },
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Founder publishes question-led pages and free calculators; revenue attribution is not demonstrated.",
+          "excerpt": null,
+          "section": "What was the growth strategy for Wavefield Research and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/wavefieldresearch-com#what-was-the-growth-strategy-for-wavefield-research-and-how-did-you-scale"
+        }
+      ],
+      "growth_observation": "About $5K reported revenue in the first three months came almost entirely from one client’s two-wave study.",
+      "evidence_gaps": [
+        "Customer concentration is high.",
+        "Stable recurring revenue is not established.",
+        "Ad spend and contribution margins are not disclosed."
+      ],
+      "replication_notes": "Analyst interpretation: validate a repeatable customer pipeline before treating one AI referral as a dependable acquisition channel.",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of the generic acquisition excerpt."
+    },
+    {
+      "id": "story-nexvolt-us",
+      "business_name": "NexVolt",
+      "business_domain": "nexvolt.us",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "source_published_at": "2026-11-15T00:00:00+00:00",
+      "description": "Quoting, online signatures and card invoicing for low-voltage contractors, using each contractor’s own rates for cameras, doors, wiring and labor.",
+      "business_model": "Vertical business software; billing terms not stated",
+      "customer": "Low-voltage contracting teams of 1–20 people",
+      "pricing_at_source_date": "A 14-day trial is described; paid prices are not provided.",
+      "acquisition": [
+        {
+          "channel": "Personal network",
+          "status": "used",
+          "tactic": "A contractor contact became the first user and later the first paying customer.",
+          "excerpt": "The first account went to someone I knew",
+          "section": "How did you launch NexVolt and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/nexvolt-us#how-did-you-launch-nexvolt-and-get-initial-traction"
+        },
+        {
+          "channel": "Content marketing",
+          "status": "used",
+          "tactic": "Weekly job-pricing demonstrations and short clips target contractors.",
+          "excerpt": null,
+          "section": "What was the growth strategy for NexVolt and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/nexvolt-us#what-was-the-growth-strategy-for-nexvolt-and-how-did-you-scale"
+        },
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Founder publishes trade-specific pricing and estimating guides.",
+          "excerpt": null,
+          "section": "What was the growth strategy for NexVolt and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/nexvolt-us#what-was-the-growth-strategy-for-nexvolt-and-how-did-you-scale"
+        },
+        {
+          "channel": "Cold outreach",
+          "status": "used",
+          "tactic": "Founder reports a small number of individually written contractor emails.",
+          "excerpt": null,
+          "section": "What was the growth strategy for NexVolt and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/nexvolt-us#what-was-the-growth-strategy-for-nexvolt-and-how-did-you-scale"
+        }
+      ],
+      "growth_observation": "Reported $1K monthly revenue; first paying customer arrived roughly three months after launch.",
+      "evidence_gaps": [
+        "Channel conversion rates and acquisition costs are absent.",
+        "Paid-ad performance is unreported.",
+        "Build time and technical stack are unspecified."
+      ],
+      "replication_notes": "Analyst interpretation: identify one narrow trade workflow and test it with practitioners before generalizing the software or buying traffic.",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of the generic acquisition excerpt."
+    },
+    {
+      "id": "story-chatslide-ai",
+      "business_name": "ChatSlide.ai",
+      "business_domain": "chatslide.ai",
+      "source_url": "https://www.starterstory.com/stories/chatslide-ai",
+      "description": "Turns source documents and links into presentation decks and narrated avatar videos, targeting recurring professional presentation workflows.",
+      "business_model": "Freemium software with paid plans",
+      "customer": "Educators, consultants, healthcare professionals and teams",
+      "pricing_at_source_date": "Paid prices are not supplied.",
+      "acquisition": [
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Publishes pages for specific professional tasks, showing decks produced from real source material.",
+          "section": "What was the growth strategy for ChatSlide.ai and how did you scale?",
+          "excerpt": "SEO and AI search have been the biggest channel.",
+          "source_url": "https://www.starterstory.com/stories/chatslide-ai#what-was-the-growth-strategy-for-chatslide-ai-and-how-did-you-scale"
+        },
+        {
+          "channel": "AI referrals",
+          "status": "used",
+          "tactic": "Founder reports daily signups from AI search citations, without channel-level conversion figures.",
+          "section": "What was the growth strategy for ChatSlide.ai and how did you scale?",
+          "excerpt": null,
+          "source_url": "https://www.starterstory.com/stories/chatslide-ai#what-was-the-growth-strategy-for-chatslide-ai-and-how-did-you-scale"
+        },
+        {
+          "channel": "Product Hunt",
+          "status": "used",
+          "tactic": "Founder reports an April 2024 launch bringing initial signups and paying teams.",
+          "section": "How did you launch ChatSlide.ai and get initial traction?",
+          "excerpt": null,
+          "source_url": "https://www.starterstory.com/stories/chatslide-ai#how-did-you-launch-chatslide-ai-and-get-initial-traction"
+        }
+      ],
+      "growth_observation": "Reported $7K monthly revenue and more than 300K signups; signup totals are not paying-customer counts.",
+      "evidence_gaps": [
+        "Paid-ad economics are unreported.",
+        "Retention, generation costs and contribution margin are absent.",
+        "Channel attribution is descriptive rather than cohort-level."
+      ],
+      "replication_notes": "Analyst interpretation: test export reliability in one customer workflow, including their actual templates, before broadening the feature list.",
+      "review_status": "assistant_read_complete_main_article",
+      "source_published_at": "2026-11-04T00:00:00+00:00",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of generic source excerpts."
+    },
+    {
+      "id": "story-kolbo-aihttps",
+      "business_name": "Kolbo.AI",
+      "business_domain": null,
+      "source_url": "https://www.starterstory.com/stories/kolbo-aihttps",
+      "description": "A shared creative workspace for AI image, video, audio and chat generation, aimed at creators, small studios and marketing teams.",
+      "business_model": "Paid AI creative platform; detailed billing terms unspecified",
+      "customer": "Creators, small studios and marketing teams",
+      "pricing_at_source_date": "Paid prices are not supplied.",
+      "acquisition": [
+        {
+          "channel": "Paid ads",
+          "status": "not_used",
+          "tactic": "Founder explicitly reports organic growth without paid advertising.",
+          "section": "What was the growth strategy for Kolbo.AI and how did you scale?",
+          "excerpt": "Everything has been organic. No ads, no sales team.",
+          "source_url": "https://www.starterstory.com/stories/kolbo-aihttps#what-was-the-growth-strategy-for-kolbo-ai-and-how-did-you-scale"
+        },
+        {
+          "channel": "Content marketing",
+          "status": "used",
+          "tactic": "Publishes creative results, then tutorials exposing the complete production project.",
+          "section": "What was the growth strategy for Kolbo.AI and how did you scale?",
+          "excerpt": "the views made almost no money",
+          "source_url": "https://www.starterstory.com/stories/kolbo-aihttps#what-was-the-growth-strategy-for-kolbo-ai-and-how-did-you-scale"
+        },
+        {
+          "channel": "Affiliates",
+          "status": "used",
+          "tactic": "Customers earn a revenue share from audiences they introduce.",
+          "section": "What was the growth strategy for Kolbo.AI and how did you scale?",
+          "excerpt": null,
+          "source_url": "https://www.starterstory.com/stories/kolbo-aihttps#what-was-the-growth-strategy-for-kolbo-ai-and-how-did-you-scale"
+        }
+      ],
+      "growth_observation": "Reported $60K/month after about ten months. A tutorial coincided with a reported international-signup increase; viral views alone initially produced little revenue.",
+      "evidence_gaps": [
+        "Generation costs, affiliate payouts and profit are not disclosed.",
+        "Tutorial signups are not all demonstrated paying customers.",
+        "Paid-acquisition viability has not been established."
+      ],
+      "replication_notes": "Analyst interpretation: demonstrate a useful finished result and teach its workflow; measure paid conversion and generation margin separately.",
+      "review_status": "assistant_read_complete_main_article",
+      "source_published_at": "2026-10-15T00:00:00+00:00",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of generic source excerpts."
+    },
+    {
+      "id": "story-konvoinstall-com",
+      "business_name": "Konvo: DM's Only",
+      "business_domain": "konvoinstall.com",
+      "source_url": "https://www.starterstory.com/stories/konvoinstall-com",
+      "description": "A messaging-focused app intended to retain Instagram conversations while reducing exposure to scrolling feeds.",
+      "business_model": "Paid mobile app with trials; exact billing terms unverified",
+      "customer": "Instagram users seeking less scrolling",
+      "pricing_at_source_date": "A yearly trial is mentioned; the paid price is absent.",
+      "acquisition": [
+        {
+          "channel": "Organic social",
+          "status": "used",
+          "tactic": "Founder reports a LinkedIn launch and later Instagram/TikTok content, drawing on a year of content-creation experience.",
+          "section": "What was the growth strategy for Konvo: DM's Only and how did you scale?",
+          "excerpt": null,
+          "source_url": "https://www.starterstory.com/stories/konvoinstall-com#what-was-the-growth-strategy-for-konvo-dm-s-only-and-how-did-you-scale"
+        },
+        {
+          "channel": "DM automation",
+          "status": "used",
+          "tactic": "An Instagram reel directed commenters to request an automatically sent app link.",
+          "section": "What was the growth strategy for Konvo: DM's Only and how did you scale?",
+          "excerpt": "when people comment the word \"app\"",
+          "source_url": "https://www.starterstory.com/stories/konvoinstall-com#what-was-the-growth-strategy-for-konvo-dm-s-only-and-how-did-you-scale"
+        }
+      ],
+      "growth_observation": "Founder reports a first $10K month after a viral reel; repeated monthly revenue is not established.",
+      "evidence_gaps": [
+        "Paid-ad performance is absent.",
+        "Trial starts do not establish immediate paid purchases.",
+        "The build section speculates about frameworks; the stack is not confirmed.",
+        "Dependence on Instagram access is not examined."
+      ],
+      "replication_notes": "Analyst interpretation: test durable platform access and trial-to-paid retention; a founder-specific viral story is not a repeatable acquisition forecast.",
+      "review_status": "assistant_read_complete_main_article",
+      "source_published_at": "2026-09-30T00:00:00+00:00",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of generic source excerpts."
+    },
+    {
+      "id": "story-letterloop",
+      "business_name": "Letterloop",
+      "business_domain": "letterloop.co",
+      "source_url": "https://www.starterstory.com/stories/letterloop",
+      "description": "Private group newsletters that collect answers to shared questions and email updates to friends, families or coworkers.",
+      "business_model": "Paid software subscription",
+      "customer": "Groups seeking recurring personal connection, including distributed teams",
+      "pricing_at_source_date": "Subscription price not stated in the collected article.",
+      "acquisition": [
+        {
+          "channel": "Product-led referrals",
+          "status": "used",
+          "tactic": "Group members and repeat administrators create newsletters for additional social circles.",
+          "excerpt": "Letterloop also has intrinsic viral mechanics.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/letterloop#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Paid advertising",
+          "status": "not_used",
+          "tactic": "Founder explicitly reports no paid marketing at the interview date.",
+          "excerpt": "We don’t currently do any paid marketing spending.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/letterloop#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Organic social and Product Hunt",
+          "status": "used",
+          "tactic": "Personal social accounts and Product Hunt each brought hundreds of reported signups, without paid-conversion attribution.",
+          "excerpt": null,
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/letterloop#describe-the-process-of-launching-the-business"
+        }
+      ],
+      "growth_observation": "Founder reports low-single-digit monthly subscriber churn, 80% gross margin and 60% profit margin; revenue is not disclosed here.",
+      "evidence_gaps": [
+        "No ad-test economics or channel-level paid conversion.",
+        "Reported margins are unaudited; founder compensation treatment is unspecified.",
+        "The $500 incorporation fee plus software services excludes the three founders’ own development effort."
+      ],
+      "replication_notes": "Analyst interpretation: validate sustained group participation and paid conversion before building automation. The reported growth mechanism depends on group use and repeat organizers.",
+      "source_published_at": "2022-09-18T00:00:00+00:00",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of all generic source quotations."
+    },
+    {
+      "id": "story-pdfliner",
+      "business_name": "PDFLiner",
+      "business_domain": "pdfliner.com",
+      "source_url": "https://www.starterstory.com/stories/pdfliner",
+      "description": "Browser software for filling, signing, storing and sharing PDF documents, including a searchable catalog of tax and professional forms.",
+      "business_model": "Subscription software with a five-day trial",
+      "customer": "US and Canadian taxpayers and document-heavy professions",
+      "pricing_at_source_date": "Reports ARPU of $11.42 without an explicit measurement period; plan prices are not provided.",
+      "acquisition": [
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Targets specific forms and features; builds links through outreach, articles, reviews and directories.",
+          "excerpt": null,
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/pdfliner#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Paid social and search ads",
+          "status": "used",
+          "tactic": "Uses Facebook, Instagram and Google ads; reports $100 acquisition cost through paid channels.",
+          "excerpt": "CAC through paid channels = $100",
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/pdfliner#how-are-you-doing-today-and-what-does-the-future-look-like"
+        },
+        {
+          "channel": "Email marketing",
+          "status": "used",
+          "tactic": "Uses onboarding and promotional emails; reports an 80,000-subscriber list.",
+          "excerpt": null,
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/pdfliner#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Affiliates",
+          "status": "used",
+          "tactic": "Describes a new affiliate-program test; results are not supplied.",
+          "excerpt": null,
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/pdfliner#since-launch-what-has-worked-to-attract-and-retain-customers"
+        }
+      ],
+      "growth_observation": "The dated interview reports over $40K MRR, while several annual targets and user counts elsewhere in the article are inconsistent or describe forecasts.",
+      "evidence_gaps": [
+        "No paid-cohort retention, gross margin or payback period.",
+        "ARPU period and acquisition-cost attribution window are unspecified.",
+        "Signups and email subscribers are not paying-customer counts."
+      ],
+      "replication_notes": "Analyst interpretation: a narrow document workflow and relevant form-search demand are clearer starting tests than a broad PDF clone; the cited ad cost alone cannot establish profitability.",
+      "source_published_at": "2022-11-28T00:00:00+00:00",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of all generic source quotations."
+    },
+    {
+      "id": "story-we-built-a-40k-month-ai-face-recognition-software-from-india",
+      "business_name": "Truein",
+      "business_domain": "truein.com",
+      "source_url": "https://www.starterstory.com/stories/we-built-a-40k-month-ai-face-recognition-software-from-india",
+      "description": "Face-recognition attendance software for contractual and distributed workforces, including mobile sites and offline attendance capture.",
+      "business_model": "Enterprise software priced per user",
+      "customer": "Organizations managing contractual and remotely deployed staff",
+      "pricing_at_source_date": "Per-user pricing is stated; exact price is not supplied.",
+      "acquisition": [
+        {
+          "channel": "Founder network and cold calling",
+          "status": "used",
+          "tactic": "Founder used existing contacts and cold calls to win early customers matching the intended customer profile.",
+          "excerpt": null,
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-40k-month-ai-face-recognition-software-from-india#describe-the-process-of-launching-the-business"
+        },
+        {
+          "channel": "Search ads",
+          "status": "used",
+          "tactic": "Broad attendance-system keywords generated inquiries, followed by qualification calls and demonstrations.",
+          "excerpt": "Google Ads worked quite well for us and generated good inquiries.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-40k-month-ai-face-recognition-software-from-india#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Email nurturing",
+          "status": "used",
+          "tactic": "Educational drip emails nurture ad and LinkedIn leads.",
+          "excerpt": null,
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-40k-month-ai-face-recognition-software-from-india#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Reseller partnerships",
+          "status": "unclear",
+          "tactic": "An explored reseller route did not take off; the founder describes a product-education and objection-handling gap.",
+          "excerpt": null,
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/we-built-a-40k-month-ai-face-recognition-software-from-india#since-launch-what-has-worked-to-attract-and-retain-customers"
+        }
+      ],
+      "growth_observation": "The 2021 interview reports $40K MRR, a 20-person team and roughly $2 revenue per $1 ad spend; the revenue period is unspecified.",
+      "evidence_gaps": [
+        "Revenue-to-ad-spend is not profit or customer lifetime contribution.",
+        "Sales labor, implementation cost, gross margin and ad-cohort retention are not supplied.",
+        "Biometric-data handling requirements are not assessed in the case."
+      ],
+      "replication_notes": "Analyst interpretation: investigate operational workflow and sales/support requirements alongside acquisition. The case describes customer-site iteration and qualification, beyond merely buying ads.",
+      "source_published_at": "2021-11-20T00:00:00+00:00",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Use reviewed excerpts instead of all generic source quotations."
+    },
+    {
+      "id": "story-we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+      "business_name": "Morningscore",
+      "business_domain": "morningscore.io",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+      "description": "Subscription SEO software that turns website improvement tasks into game-like missions.",
+      "business_model": "Subscription SaaS",
+      "customer": "Businesses improving their search visibility",
+      "pricing_at_source_date": "Exact subscription prices are not stated in this source.",
+      "source_published_at": "2021-12-24T00:00:00+00:00",
+      "related_reviewed_sources": [
+        "https://www.starterstory.com/stories/morningscore",
+        "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a"
+      ],
+      "acquisition": [
+        {
+          "channel": "Outreach and sponsored newsletters",
+          "status": "used",
+          "tactic": "A free beta recruited 4,000 users and converted 30 initial customers; founder highlights network outreach and a small sponsored newsletter.",
+          "excerpt": "In other words, more or less a CAC of $1300.",
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics#since-launch-what-has-worked-to-attract-and-retain-customers"
+        },
+        {
+          "channel": "Paid advertising",
+          "status": "used",
+          "tactic": "Early marketing included under $1,000 monthly ad spend; the stated beta acquisition-cost calculation also includes labor, not only ads.",
+          "excerpt": null,
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics#since-launch-what-has-worked-to-attract-and-retain-customers"
+        }
+      ],
+      "growth_observation": "The 2021 source reports $40K MRR and later aggregate CAC around $500 versus stated $2,000 LTV; cash-flow-positive targets were missed.",
+      "evidence_gaps": [
+        "No channel-specific profitable ad cohort is established.",
+        "LTV method and gross-margin treatment are unspecified.",
+        "No VC funding does not mean self-funded: the account includes angel/founder capital and a roughly $500K public-fund loan."
+      ],
+      "replication_notes": "Analyst interpretation: distinguish free beta signup cost from paying-customer CAC and include labor and capital requirements. Read the later updates before using this historical acquisition snapshot.",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Preserve this source date; use reviewed excerpts instead of generic quotations. Do not merge historical channel statuses into a current claim."
+    },
+    {
+      "id": "story-morningscore",
+      "business_name": "Morningscore",
+      "business_domain": "morningscore.io",
+      "source_url": "https://www.starterstory.com/stories/morningscore",
+      "description": "Subscription SEO software that turns website improvement tasks into game-like missions.",
+      "business_model": "Subscription SaaS",
+      "customer": "Businesses improving their search visibility",
+      "pricing_at_source_date": "Exact subscription prices are not stated in this source.",
+      "source_published_at": "2023-02-15T00:00:00+00:00",
+      "related_reviewed_sources": [
+        "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+        "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a"
+      ],
+      "acquisition": [
+        {
+          "channel": "Paid social and search ads",
+          "status": "stopped",
+          "tactic": "In the 2022 period, Facebook/Google spending increased with little added customer output. Founder stopped the ad program after CAC approached LTV.",
+          "excerpt": "We solved this challenge by simply stopping everything",
+          "section": "We realized that ads were never our passion or best strategy.",
+          "source_url": "https://www.starterstory.com/stories/morningscore#we-realized-that-ads-were-never-our-passion-or-best-strategy"
+        },
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Returned focus to organic search after cutting the ad program and reducing the team.",
+          "excerpt": null,
+          "section": "We realized that ads were never our passion or best strategy.",
+          "source_url": "https://www.starterstory.com/stories/morningscore#we-realized-that-ads-were-never-our-passion-or-best-strategy"
+        }
+      ],
+      "growth_observation": "Reports 34% ARR growth to $575K for 2022, below the roughly 100% target, and team reduction from 13 to 9.",
+      "evidence_gaps": [
+        "Reported $10K monthly ad budget required nearly another $10K for setup, optimization and content.",
+        "Cash-flow-positive status was a future goal at this source date, not an achieved outcome.",
+        "These historical failed scaling economics do not establish current ad performance."
+      ],
+      "replication_notes": "Analyst interpretation: include ad production and management costs, and measure marginal acquisition as spending rises. Revenue growth can coexist with failed ads and external cash needs.",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Preserve this source date; use reviewed excerpts instead of generic quotations. Do not merge historical channel statuses into a current claim."
+    },
+    {
+      "id": "story-morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a",
+      "business_name": "Morningscore",
+      "business_domain": "morningscore.io",
+      "source_url": "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a",
+      "description": "Subscription SEO software that turns website improvement tasks into game-like missions.",
+      "business_model": "Subscription SaaS",
+      "customer": "Businesses improving their search visibility",
+      "pricing_at_source_date": "Exact subscription prices are not stated in this source.",
+      "source_published_at": "2024-02-07T00:00:00+00:00",
+      "related_reviewed_sources": [
+        "https://www.starterstory.com/stories/we-created-a-420k-year-seo-tool-with-fun-game-mechanics",
+        "https://www.starterstory.com/stories/morningscore"
+      ],
+      "acquisition": [
+        {
+          "channel": "SEO",
+          "status": "used",
+          "tactic": "Updated aging pages and built partnership links. Reported SEO share of new customers fell from about 40% to 25%, recovering to roughly 30% by year end.",
+          "excerpt": "Our CAC (customer acquisition cost) halved.",
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing"
+        },
+        {
+          "channel": "Partnerships",
+          "status": "used",
+          "tactic": "Launched a Fiverr-linked service using an existing executive relationship; reported ten orders at the early update, not established scaled revenue.",
+          "excerpt": null,
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing"
+        },
+        {
+          "channel": "Paid social",
+          "status": "stopped",
+          "tactic": "The update describes moving away from the previous Facebook ad push toward organic activity; it does not establish that every possible paid channel was unused.",
+          "excerpt": null,
+          "section": "What have been your biggest challenges in the last year?",
+          "source_url": "https://www.starterstory.com/stories/morningscore-8f71c8db-15c7-41da-8cf2-2126b446dd8a#what-have-been-your-biggest-challenges-in-the-last-year"
+        }
+      ],
+      "growth_observation": "For 2023, reports $720K ARR, roughly 950 subscribers, cash-positive year end, LTV:CAC 5.3 and 5.6-month CAC payback with a sub-$2K monthly marketing budget.",
+      "evidence_gaps": [
+        "CAC/payback accounting and margin treatment are not independently verified.",
+        "Lower marketing budget does not quantify all internal labor costs.",
+        "The partnership relied on an existing relationship and had only early order evidence."
+      ],
+      "replication_notes": "Analyst interpretation: maintain existing search assets and separate acquisition efficiency from headline growth. This later update materially changes the interpretation of the 2021 snapshot.",
+      "review_status": "assistant_read_complete_main_article",
+      "quote_word_budget": 25,
+      "display_instruction": "Preserve this source date; use reviewed excerpts instead of generic quotations. Do not merge historical channel statuses into a current claim."
+    },
+    {
+      "id": "story-rankings-io-cf249914-2a79-4c7f-b881-6dca0b8f41a9",
+      "business_name": "Rankings.io",
+      "business_domain": "rankings.io",
+      "source_url": "https://www.starterstory.com/stories/rankings-io-cf249914-2a79-4c7f-b881-6dca0b8f41a9",
+      "source_published_at": "2025-06-29T00:00:00+00:00",
+      "description": "SEO agency; this short source reports only a growth update.",
+      "business_model": null,
+      "customer": null,
+      "pricing_at_source_date": null,
+      "acquisition": [],
+      "growth_observation": "Founder forecasts 35–40 million revenue by the end of 2025. This is a forecast, not an achieved annual result.",
+      "evidence_gaps": [
+        "The short body does not supply a customer problem, acquisition tactics, margins or a measured forecast outcome.",
+        "A complete source update is not a complete founder interview or business assessment."
+      ],
+      "replication_notes": "Analyst interpretation: use the original interview and other dated sources to investigate acquisition; this brief update alone is insufficient.",
+      "review_status": "assistant_read_complete_brief_update",
+      "quote_word_budget": 25,
+      "display_instruction": "Label as a brief update. Preserve forecast and period qualifiers; use this paraphrase instead of generic source quotations."
+    },
+    {
+      "id": "story-cartfox-io",
+      "business_name": "CartFox.io",
+      "business_domain": "cartfox.io",
+      "source_url": "https://www.starterstory.com/stories/cartfox-io",
+      "source_published_at": "2025-06-29T00:00:00+00:00",
+      "description": "SMS software business; this short update discusses expected profit and planned AI calls.",
+      "business_model": null,
+      "customer": null,
+      "pricing_at_source_date": null,
+      "acquisition": [],
+      "growth_observation": "Founder expects €100,000 profit 'this year' and predicts that adding AI calls will multiply profitability. Neither is a confirmed outcome; the body does not state the calendar year.",
+      "evidence_gaps": [
+        "The title's dollar phrasing differs from the body's euro forecast. The short text gives no ad economics, retention or cost assumptions.",
+        "A complete source update is not a complete founder interview or business assessment."
+      ],
+      "replication_notes": "Analyst interpretation: use the original interview and other dated sources to investigate acquisition; this brief update alone is insufficient.",
+      "review_status": "assistant_read_complete_brief_update",
+      "quote_word_budget": 25,
+      "display_instruction": "Label as a brief update. Preserve forecast and period qualifiers; use this paraphrase instead of generic source quotations."
+    },
+    {
+      "id": "story-conversion-perk-b3ddeff5-5a38-4bc1-9bb7-10262d168de2",
+      "business_name": "Conversion Perk",
+      "business_domain": "conversionperk.com",
+      "source_url": "https://www.starterstory.com/stories/conversion-perk-b3ddeff5-5a38-4bc1-9bb7-10262d168de2",
+      "source_published_at": "2024-10-19T00:00:00+00:00",
+      "description": "Digital agency reporting team growth and software-vendor partnership credentials.",
+      "business_model": null,
+      "customer": null,
+      "pricing_at_source_date": null,
+      "acquisition": [],
+      "growth_observation": "The founder reports continued growth and new SEMrush/Klaviyo partner status; the body provides no new revenue measurement.",
+      "evidence_gaps": [
+        "Partner credentials are not proof of customers acquired through partnerships. The $55K title and $70K profile belong to different unspecified measurement contexts.",
+        "A complete source update is not a complete founder interview or business assessment."
+      ],
+      "replication_notes": "Analyst interpretation: use the original interview and other dated sources to investigate acquisition; this brief update alone is insufficient.",
+      "review_status": "assistant_read_complete_brief_update",
+      "quote_word_budget": 25,
+      "display_instruction": "Label as a brief update. Preserve forecast and period qualifiers; use this paraphrase instead of generic source quotations."
+    },
+    {
+      "id": "story-joker-mag-8235e7ee-870c-4b9f-9628-b10178e58d74",
+      "business_name": "Joker Mag",
+      "business_domain": "jokermag.com",
+      "source_url": "https://www.starterstory.com/stories/joker-mag-8235e7ee-870c-4b9f-9628-b10178e58d74",
+      "source_published_at": "2025-03-22T00:00:00+00:00",
+      "description": "Sports publication and newsletter focused on underdog stories.",
+      "business_model": null,
+      "customer": null,
+      "pricing_at_source_date": null,
+      "acquisition": [],
+      "growth_observation": "Founder reports over 55,000 monthly pageviews, over 21,000 newsletter subscribers and a forthcoming book.",
+      "evidence_gaps": [
+        "Traffic and newsletter signups do not establish paid subscribers or revenue. No acquisition method or book sales outcome is supplied.",
+        "A complete source update is not a complete founder interview or business assessment."
+      ],
+      "replication_notes": "Analyst interpretation: use the original interview and other dated sources to investigate acquisition; this brief update alone is insufficient.",
+      "review_status": "assistant_read_complete_brief_update",
+      "quote_word_budget": 25,
+      "display_instruction": "Label as a brief update. Preserve forecast and period qualifiers; use this paraphrase instead of generic source quotations."
+    },
+    {
+      "id": "story-restworld-ea52979b-6130-45ee-8e2e-588236d38bac",
+      "business_name": "Restworld",
+      "business_domain": "restworld.it",
+      "source_url": "https://www.starterstory.com/stories/restworld-ea52979b-6130-45ee-8e2e-588236d38bac",
+      "source_published_at": "2024-09-08T00:00:00+00:00",
+      "description": "Restaurant software business serving Italy's hospitality sector; this source is only a brief growth update.",
+      "business_model": null,
+      "customer": null,
+      "pricing_at_source_date": null,
+      "acquisition": [],
+      "growth_observation": "Founder reports revenue tripling since the previous update, a community above 150,000 people and work with more than 800 rolling customers.",
+      "evidence_gaps": [
+        "The short body does not define the revenue comparison period or rolling-customer metric, and provides no acquisition economics.",
+        "A complete source update is not a complete founder interview or business assessment."
+      ],
+      "replication_notes": "Analyst interpretation: use the original interview and other dated sources to investigate acquisition; this brief update alone is insufficient.",
+      "review_status": "assistant_read_complete_brief_update",
+      "quote_word_budget": 25,
+      "display_instruction": "Label as a brief update. Preserve forecast and period qualifiers; use this paraphrase instead of generic source quotations."
+    }
+  ]
+}

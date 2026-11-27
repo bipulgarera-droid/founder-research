@@ -1,0 +1,217 @@
+{
+  "id": "story-growing-a-bible-app-side-project-to-a-million-users-and-selling-it",
+  "business_name": "Salem Software",
+  "business_domain": "trevormckendrick.com",
+  "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it",
+  "content_sha256": "ca163d679fcd64c87bf53b696b46aaf0384b0d80153f0fb4f6e9171063fb4793",
+  "source_published_at": "2019-02-01T00:00:00+00:00",
+  "source_word_count": 1790,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:38:31.804558+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 582,
+      "support_sha256": "aa1e746f6eea08a25fbc4b0c11d680a4802ac5815bb087f43ec5c2fdc2305e50"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it",
+    "content_sha256": "ca163d679fcd64c87bf53b696b46aaf0384b0d80153f0fb4f6e9171063fb4793",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "MailChimp",
+        "role": "Newsletter",
+        "status": "used",
+        "context": "Newsletter",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 9,
+            "support_sha256": "ef67a5017c2375ba6b4fe5d211226bb2396d29c38cf1d49b71061366aea4b923"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AppFigures",
+        "role": "Download and revenue tracking",
+        "status": "used",
+        "context": "Download and revenue tracking",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 30,
+            "char_end": 40,
+            "support_sha256": "63e21d1f334840f4c881a09499acd1a09de66c3d4542376b6e3bd3636b779451"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Elance",
+        "role": "Contractor sourcing and management",
+        "status": "used",
+        "context": "Contractor sourcing and management",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 76,
+            "char_end": 82,
+            "support_sha256": "39611188daf5a3b4a208972f465b50b126f06d61efd6a8957ca5fee6ebc6c2c4"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Spanish-language Bible iPhone app, built and later sold in 2015 according to this retrospective.",
+  "customer": "Spanish-speaking users, primarily in the United States",
+  "problem": "Poorly localized and low-quality Bible apps despite visible store demand.",
+  "business_model": "Initially paid download, later free app with paid audiobooks and licensed content purchases.",
+  "pricing_at_source_date": "Initial download price $0.99; later in-app content prices not given.",
+  "build": {
+    "summary": "Hired an Elance developer for a minimal version, then removed unfinished features and debugged it himself when the contractor stopped. Rebuilt with another developer and commissioned Spanish audio in Peru.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2259,
+      "support_sha256": "6e23e7255a69c35ba4728264f2f65d77d561889120a60661c88426f9191f6aa3"
+    }
+  },
+  "advantages": [
+    "Spanish fluency and familiarity with Apple’s ecosystem.",
+    "Used top-grossing rankings and poor competitor reviews to identify a specific localization opportunity."
+  ],
+  "replication_notes": [
+    "The opportunity depended on 2012 store conditions and full Spanish localization, including support. The small prototype cost is historical and excludes later audio, licensing and rebuilding.",
+    "The audio purchase enabled free distribution; licensed books used revenue-sharing partnerships.",
+    "App sale is reported, but price and current performance are not disclosed."
+  ],
+  "evidence_gaps": [
+    "Launch year conflicts: opening says 2012 while launch section says 2018; sale reported in 2015, so the latter date is inconsistent.",
+    "No sale price, monthly profit, CAC, retention or lifetime value.",
+    "iOS language/framework absent; Android attempt failed."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "App Store discovery",
+      "status": "used",
+      "tactic": "Launched into a validated Spanish-language niche and chose Sunday for expected demand.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 711,
+        "support_sha256": "48095500b0246fd7c78a95f82f3e57a8461f0076eebb0978550efa61766e5544"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free app and content upsells",
+      "status": "used",
+      "tactic": "Rebuild and paid audio allowed switching to free download, reportedly increasing adoption.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1317,
+        "support_sha256": "2bd38a2ee661bc4ff61987b57266cbc71a9d5540854cc496ceb55db4ad9de47f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email re-engagement",
+      "status": "used",
+      "tactic": "Collected opt-ins at app launch and emailed discounts and content offers.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1317,
+        "support_sha256": "2bd38a2ee661bc4ff61987b57266cbc71a9d5540854cc496ceb55db4ad9de47f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Initial build cost",
+      "value": 500,
+      "unit": "money",
+      "period": "First version around 2012",
+      "currency": "unspecified_dollar",
+      "section": "Take us through the process of building the product.",
+      "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#take-us-through-the-process-of-building-the-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1113,
+        "char_end": 1127,
+        "support_sha256": "e888d4976344b4bb17b83169e886d8f80ffe1fbf9fda94a0089c60581bfefefc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-02-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "First-month revenue",
+      "value": 1500,
+      "unit": "money",
+      "period": "First month; exact launch year internally inconsistent",
+      "currency": "unspecified_dollar",
+      "qualifier": "Upper bound; source says just under, not exact.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 608,
+        "char_end": 625,
+        "support_sha256": "9b584a3f6290f725706d6e7287b3d94e18dbfe66fb9e83d9d447f509a7fe163b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-02-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Cumulative users",
+      "value": 1000000,
+      "unit": "users",
+      "period": "By 2015 sale",
+      "qualifier": "Lower bound; not monthly active or paid subscribers.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/growing-a-bible-app-side-project-to-a-million-users-and-selling-it#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 300,
+        "char_end": 320,
+        "support_sha256": "84a7b26019dce007abccbe78109ff0adc2cd0011c9b44f0503dce14d7a060dcb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-02-01T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

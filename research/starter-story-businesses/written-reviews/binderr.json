@@ -1,0 +1,371 @@
+{
+  "id": "story-binderr",
+  "business_name": "Binderr",
+  "business_domain": "binderr.com",
+  "source_url": "https://www.starterstory.com/stories/binderr",
+  "content_sha256": "0f10955bca5250417db29b10db4877a7638666da419d3599820bf7256d9c7d11",
+  "source_published_at": "2024-06-22T00:00:00+00:00",
+  "source_word_count": 2341,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:37:55.775074+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/binderr#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 249,
+      "support_sha256": "5bf50921506e9b58aeb0c4f14fc71b75a8a1ce6939a386e667b603e980235a0a"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/binderr",
+    "content_sha256": "0f10955bca5250417db29b10db4877a7638666da419d3599820bf7256d9c7d11",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "G-Suite",
+        "role": "Operations",
+        "context": "Business suite.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 162,
+            "char_end": 169,
+            "support_sha256": "be087dd761c6644d21bc608a5cec52f378ccf2416964f8c0ab440db5f410b513"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Analytics",
+        "context": "Marketing metrics.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 213,
+            "char_end": 229,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Internal channels.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 249,
+            "char_end": 254,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Chorus AI",
+        "role": "Meeting analysis",
+        "context": "Recorded meetings and coaching analytics.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 457,
+            "char_end": 466,
+            "support_sha256": "d4611bbec2e2e98e1fd9edad89eeb21dddd0016d5b813c0110c736ad7b9705f7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM",
+        "context": "Sales and marketing tracking.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1166,
+            "char_end": 1173,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Planning",
+        "context": "Organization and tasks.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1292,
+            "char_end": 1298,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ClickUp",
+        "role": "Projects",
+        "context": "Technical-team tasks.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1400,
+            "char_end": 1407,
+            "support_sha256": "95ce1ec7edce8dc7e69211f2bb0daa35a326683c4cb3ce6cc01c930f1d50be5c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Product design.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1429,
+            "char_end": 1434,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Canva",
+        "role": "Design",
+        "context": "Design work.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/binderr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1439,
+            "char_end": 1444,
+            "support_sha256": "2f73335c712c9214b73a4ac18ffa87fd17f0dc53d2f3b84b98cc44abd5dcd00e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Binderr provides client-onboarding software for accounting, legal and financial-services firms after earlier accounting-product pivots.",
+  "customer": "Professional firms needing compliant client onboarding.",
+  "problem": "Client information gathering and AML-related processes are inefficient; replacing core accounting software proved too disruptive.",
+  "business_model": "B2B onboarding software with tailored implementation and annual customer contracts.",
+  "pricing_at_source_date": "Average annual customer value reported; no standard seat or tier prices.",
+  "acquisition": [
+    {
+      "channel": "Networks and LinkedIn",
+      "tactic": "Personal contacts, LinkedIn, referrals and reviews generated leads; Instagram/Facebook did not yet.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/binderr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3070,
+        "support_sha256": "e63f779a3e8a4fa82fdef497349069a80a2db2360ea1fa77dc0c2c6c73a54c1c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "High-intent SEO",
+      "tactic": "Targeted narrow bottom-of-funnel queries rather than high-volume content.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/binderr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3070,
+        "support_sha256": "e63f779a3e8a4fa82fdef497349069a80a2db2360ea1fa77dc0c2c6c73a54c1c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Meme advertising",
+      "tactic": "A small campaign brought website visits, without disclosed sales or spend.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/binderr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3070,
+        "support_sha256": "e63f779a3e8a4fa82fdef497349069a80a2db2360ea1fa77dc0c2c6c73a54c1c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Regional partnership",
+      "tactic": "Partner relationship supported planned UAE/MENA launch and publicity.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/binderr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1312,
+        "support_sha256": "0c4e5a7695dec07ac0ea035d8a93367538a4fbb8db7db1cc226466d60a056721"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Investment across product journey",
+      "value": 4000000,
+      "unit": "EUR",
+      "currency": "EUR",
+      "period": "Four-year journey including pivots",
+      "qualifier": "Approximate; mainly self-funded from prior exit, not revenue",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/binderr#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1498,
+        "char_end": 1522,
+        "support_sha256": "65f10fb2d43fbe2bdb46b1438be0f9bdcffb787d72cb32b928a41e4603a81dd0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-06-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Current-platform build time",
+      "value": 15,
+      "unit": "months",
+      "currency": null,
+      "period": "Onboarding product after pivot",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/binderr#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 112,
+        "char_end": 132,
+        "support_sha256": "78158c3acfa90eb1fe218b04b8e1e02ce7d5caa3fbe4f71a1fb0c20de8861f0e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-06-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Signed customer firms",
+      "value": 10,
+      "unit": "firms",
+      "currency": null,
+      "period": "At June 2024 account",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/binderr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 901,
+        "char_end": 938,
+        "support_sha256": "983ebb0f54bfb2fe933c8b5db664150ae249fba6b35acc2acbcc04ce3ff6b41d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-06-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average annual customer value",
+      "value": 20000,
+      "unit": "EUR/customer/year",
+      "currency": "EUR",
+      "period": "At interview",
+      "qualifier": "Approximate; not total ARR",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/binderr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 964,
+        "char_end": 1009,
+        "support_sha256": "444ea3afca5ffa7c056710d3fe3cd400fbe45abc287d7a520aef812fe890e51d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-06-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 20,
+      "unit": "people",
+      "currency": null,
+      "period": "At interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/binderr#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 415,
+        "char_end": 448,
+        "support_sha256": "fb6e573ee2f668789ea5623ede09ed741c961e94b5448e5bae573cdc7f57141e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-06-22T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Moved from self-employed accounting to firm accounting, then client onboarding after discovering switching barriers. Worked with professional firms but overbuilt several features instead of concentrating on a few strong workflows.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/binderr#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 434,
+      "support_sha256": "fd26d11eac6a525f0a25a2b11eb6771e1a23793fff0955188defb9297ccf46b8"
+    }
+  },
+  "advantages": [
+    "Prior business exit funded a substantial team and runway.",
+    "Professional-firm feedback and regional connections helped shape distribution."
+  ],
+  "replication_notes": [
+    "This was capital-intensive development with failed prior offers, not an immediate lean SaaS win.",
+    "Signed contracts differ from active deployment; projected active customers and ARR remain forecasts.",
+    "Compliance localization and customer-specific expectations require continuing work."
+  ],
+  "evidence_gaps": [
+    "No current total revenue, CAC, retention, profitability or ad spend.",
+    "Expected end-May activation is written prospectively despite June publication; not treated as realized."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

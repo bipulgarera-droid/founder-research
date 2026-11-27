@@ -1,0 +1,171 @@
+{
+  "id": "story-permit-io",
+  "source_url": "https://www.starterstory.com/stories/permit-io",
+  "retrieved_at": "2026-11-16T22:11:31.314709+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "How I Developed A $100K/Year Permissions Management SaaS",
+  "business_name": "Permit.io",
+  "business_url": "https://permit.io",
+  "business_domain": "permit.io",
+  "founder": "Or Weis and Asaf Cohen",
+  "published_at": "2022-08-05T00:00:00+00:00",
+  "modified_at": "2026-10-29T15:59:16+00:00",
+  "displayed_date": "August 5th, 2022",
+  "location": "Israel",
+  "started": "January 2020",
+  "current_profile_revenue_usd_month": null,
+  "current_profile_revenue_raw": null,
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 14,
+  "category": "other",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Permit.io.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "My name is Or and I’m the CEO and co-founder of Permit.io , co-maintainer, and author of the OSS project OPAL.ac . A serial entrepreneur who is passionate about developer tools, previously founding Rookout.com, a leading production debugging solution; and managing “Upwards”, the largest founders’ PLG community.\n\nBefore becoming a founder, I worked as a lead engineer in multiple cybersecurity and big data companies, the intelligence corps, as a consultant for the Ministry of Defense, and as VP R&D at Netline CT cyber division.\n\nPrompting better and safer engineering I have been recognized as a Snyk Ambassador, and as a JFrog Superfrog\n\nPermit.io is a Fullstack permissions service, we enable developers to bake in permissions and access control into their products within minutes, and scale and update policies on the fly. So they can focus on actually building their core product.\n\nWe are catering to developers at dozens of companies of various sizes, already looking at a few $100K in ARR.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I’m a developer at heart, I started writing code at the age of five.\n\nLeave cold-calling behind - put your product upfront.\n\nFor most of my career I worked on cybersec solutions, with my career truly kicking off with my service in the intelligence corps. In the IDF- in a unit called 8200 (equivalent to the NSA or GCHQ).\n\nThere I learned the importance of deeply understanding software and how to evolve it- with code you deliver to production under pressure, having a direct impact on if people live or die.\n\nI always knew I wanted to be an entrepreneur, and powering that with deep technology always sounds to me like the right thing to do - this often brought me to innovate around cybersecurity, cloud technologies, and one of my favorites - developer tools.\n\nWorking on my previous venture (Rookout) I ended up rebuilding access-control five times, for a product that wasn’t even three years old. It drove me crazy - so together with my co-founder Asaf, we decided to solve this once and for all.\n\nIt was easy to see the (huge) size of the opportunity here; aside from the clear pain we felt ourselves; it was easy to see that permissions are the 3rd part of the IAM waterfall; each of its previous tiers creating several multi-billion dollar companies.\n\nWe started by exploring and investigating the space; Asaf brought in his experience working at Meta/Facebook (where they invested a team of ~30 people for half a decade to cover their authorization needs). On top of our own experience, we interviewed multiple dozens of developers and security managers in companies big and small (e.g. Cisco, Booking.com, Armis, Monday, JP Morgan, ChanZuckerberg, as well as smaller startups).\n\nInteracting with CISOs we quickly learned that while they deeply care about the problem, they are not the ones making the de facto decisions here, but rather developers are the ones setting the tone.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "anchor": "take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "text": "We started by adopting the existing open-source solutions in the space; primary among them OPA (open-policy-agent). We quickly realized we needed to add a lot more on top to bring OPA to the speed and scale needed by the application layer. For this purpose we created our own open-source project OPAL ( Open Policy Administration Layer ) which enables using OPA in scale, distributed, and while being event-driven.\n\nOn top of OPAL+OPA, we created Permit’s SaaS offering . We worked with a select group of design partners representing companies of various sizes to get the core aspects of the product as right as possible early on. And most importantly we set our goals to launch the product as a self-service SaaS as soon as possible. And did so shortly after closing our seed round.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "As a business initially we started with bootstrapping, both Asaf and I believed in investing time to deeply understand the space to make sure we speed forward in the right direction.\n\nIn this bootstrapping “garage mode” (or more correctly “living-room” mode, since we don’t own a garage) we focused almost exclusively on building an MVP, design partnerships, and market research.\n\nThanks to the momentum we gained in bootstrapping (initial SaaS usage [a dozen users], growing Slack community [about 150 members], OSS project being used by market leaders like Tesla) we were able to raise a $6m seed round rather quickly (few weeks) - and brought in amazing investors to support us, most notably NFX, Rainfall, and a long list of devtools and security leaders.\n\nThe community we created for developers, initially for OPAL, and later on for additional supporting OSS projects, and the SaaS offering as well- grew organically to a few hundreds very quickly- with people mostly learning about the offerings in other communities and via word of mouth. Conversations with customers reaching out to us through the community helped us improve the maturity of the product and our top-of-funnel go-to-market.\n\nWe were happy to see the promise of PLG fulfill itself, as huge and small companies alike reached out to us.\n\nFrom raising seed, we quickly grew the team (from two to 17), with an HQ in Tel-Aviv, but with all employees working in a hybrid fashion, and with team members all over the globe.\n\nProduct-led growth works and is almost always a must when marketing to developers.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "We are a PLG, bottom-up, dev-focused company; and are zealous about this from day 1. We have no sales people, and in everything we do we strive to authentically connect with our customers. We believe in putting real value for people out there and making it as approachable and easy to use as possible.\n\nUnlike some of our competitors, we focus on what developers actually need and want, and not just what tech sounds cool. At the end of the day, you either solve a problem for your customer and solve it right; or you’re missing the point.\n\nThis approach has proved itself several times over, with constant organic growth of our community, constant adoption of our OSS, and of course growth of adoption of our SaaS offering.\n\nAs a by-product of that, we also spend very little on ads, or any over marketing / sales efforts that are not organic / authentic at their core.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "Now that our core team is all in place and we have achieved significant growth with both our OSS offering and our SaaS offering, we are looking to expand our reach into the market by reaching and onboarding as many developers as possible onto our platform.\n\nWith our initial customers, we learned that a single developer can migrate their company’s product (Supporting more than tens of thousands of users) to be powered by Permit.io in production within a few weeks.\n\nThanks to our PLG motion these interactions are mostly low-touch, and even zero-touch on our part; which has the benefit of having the minuscule cost of sale / COGs, and very wide margins for the business as a whole. You gotta love PLG.\n\nIntimately understand who you’re taking money from.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "I’m happy to share from the accumulated experience here from starting two dev tools companies (Rookout.com, Permit.io).\n\nProduct-led growth works and is almost always a must when marketing to developers.\n\nLeave cold-calling behind - put your product upfront, remove as much friction as possible, and focus on creating great and well-aligned experiences for your customers with said product.\n\nIf you’re a founder looking to learn more about PLG, you can join Upwards (the world's largest founder PLG community).\n\nThere’s a huge difference between product-market-fit and go-to-market-fit; if the two seem similar to you as an entrepreneur or if your answer to the two is too similar you are probably missing a key part of the real story you need to figure out and tell.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "Linear.app for ticket management.\n\nLogrocket and Pendo for analytics.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "Probably my favorite book, and also the one that most influenced my thinking is The Selfish Gene by Richard Dawkins , it teaches critical thinking with evolution, recursion, and emergent phenomena. These are built-in mechanics of our world that control and affect so many aspects of our lives from biology, economics,politics, to startups.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "Don’t get lost in the rollercoaster, you’re running a marathon, not playing Mario Kart. Most software business models are going to be adapted into PLG, and usage based pricing in the next few years; take that into account when planning your own. Start small, and grow fast. It’s all about exponential growth; not the initial leaps you take. Intimately understand who you’re taking money from. Listen to investors, but never take their advice as is. If they knew how to build the business they would be building it, not investing in it. It’s your company, your child; no one will ever understand it as well as you do, and no one will ever feel its pains as deeply as you do. Keep that in mind. Celebrate. The big things, the small things, and even nothing. The road is tough and the tough get going, but it's easier with happy people on the journey.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "We are always looking to hire amazing engineers across the globe for both dev and dev-advocacy roles. Check out our careers page .",
+      "source_url": "https://www.starterstory.com/stories/permit-io#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Permit.io Opal.ac Permit’s documentation Slack Zoom Twitter Github LinkedIn\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/permit-io#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1671,
+  "content_sha256": "715276088db1025a4de2846cc07eabb5f33cf1ea4c8456b45e4ab91a188b6643",
+  "raw_text_path": "articles/permit-io.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "We are catering to developers at dozens of companies of various sizes, already looking at a few $100K in ARR.",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/permit-io#hello-who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "community",
+      "excerpt": "s a business initially we started with bootstrapping, both Asaf and I believed in investing time to deeply understand the space to make sure we speed forward in the right direction.\n\nIn this bootstrapping “garage mode” (or more correctly “living-room” mode, since we don’t own a garage) we focused almost exclusively on building an MVP, design partnerships, and market research.\n\nThanks to the momentum we gained in bootstrapping (initial SaaS usage [a dozen users], growing Slack community [about 150 members], OSS project being used by market leaders like Tesla) we were able to raise a $6m seed round rather quickly (few weeks) - and brought in amazing investors to support us, most notably NFX, Rainfall, and a long list of devtools and security leaders.\n\nThe community we created for developers, initially for OPAL, and later on for additional supporting OSS projects, and the SaaS offering as well- grew organically to a few hundreds very quickly- with people mostly learning about the offerings in other communities and via word of mouth.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+      "match_start": 482,
+      "match_end": 491
+    },
+    {
+      "channel": "Word of mouth",
+      "classification": "mention_only",
+      "matched_text": "word of mouth",
+      "excerpt": "s a business initially we started with bootstrapping, both Asaf and I believed in investing time to deeply understand the space to make sure we speed forward in the right direction.\n\nIn this bootstrapping “garage mode” (or more correctly “living-room” mode, since we don’t own a garage) we focused almost exclusively on building an MVP, design partnerships, and market research.\n\nThanks to the momentum we gained in bootstrapping (initial SaaS usage [a dozen users], growing Slack community [about 150 members], OSS project being used by market leaders like Tesla) we were able to raise a $6m seed round rather quickly (few weeks) - and brought in amazing investors to support us, most notably NFX, Rainfall, and a long list of devtools and security leaders.\n\nThe community we created for developers, initially for OPAL, and later on for additional supporting OSS projects, and the SaaS offering as well- grew organically to a few hundreds very quickly- with people mostly learning about the offerings in other communities and via word of mouth.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+      "match_start": 1032,
+      "match_end": 1045
+    },
+    {
+      "channel": "Partnerships",
+      "classification": "mention_only",
+      "matched_text": "partnerships",
+      "excerpt": "s a business initially we started with bootstrapping, both Asaf and I believed in investing time to deeply understand the space to make sure we speed forward in the right direction.\n\nIn this bootstrapping “garage mode” (or more correctly “living-room” mode, since we don’t own a garage) we focused almost exclusively on building an MVP, design partnerships, and market research.\n\nThanks to the momentum we gained in bootstrapping (initial SaaS usage [a dozen users], growing Slack community [about 150 members], OSS project being used by market leaders like Tesla) we were able to raise a $6m seed round rather quickly (few weeks) - and brought in amazing investors to support us, most notably NFX, Rainfall, and a long list of devtools and security leaders.\n\nThe community we created for developers, initially for OPAL, and later on for additional supporting OSS projects, and the SaaS offering as well- grew organically to a few hundreds very quickly- with people mostly learning about the offerings in other communities and via word of mouth.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+      "match_start": 345,
+      "match_end": 357
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "As a business initially we started with bootstrapping, both Asaf and I believed in investing time to deeply understand the space to make sure",
+    "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/permit-io#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/permit-io#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://permit.io",
+  "business_link_status": "unverified_source_link"
+}

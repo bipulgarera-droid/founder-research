@@ -1,0 +1,500 @@
+{
+  "id": "story-reflect-80abf444-ccfc-414a-99d1-4eb23d28d181",
+  "business_name": "Reflect",
+  "business_domain": "reflect.app",
+  "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181",
+  "content_sha256": "48c483bdd0eb8a8abb0daf2a787f4044992dffaae1b8c43fda53c20e355a1d88",
+  "source_published_at": "2023-07-29T00:00:00+00:00",
+  "source_word_count": 2314,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:15:57.222271+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 741,
+      "support_sha256": "ef91461cf62d977eca4b9c6d5222159750a8d9722e6cba5001e4d1d66202ae65"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181",
+    "content_sha256": "48c483bdd0eb8a8abb0daf2a787f4044992dffaae1b8c43fda53c20e355a1d88",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Firestore",
+        "role": "database",
+        "status": "used",
+        "context": "Managed database.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 634,
+            "char_end": 643,
+            "support_sha256": "074a14c7fc69187abf355ac7ac31e80c6d4fe098c5e6bda7637a17c17ea0ee94"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mercury",
+        "role": "banking",
+        "status": "used",
+        "context": "Company operations.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1979,
+            "char_end": 1986,
+            "support_sha256": "6a7367ef7970d165bf9a60a16ef4365b2b7670f5064a35438e2ea0049dbdb1dd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 73,
+            "char_end": 79,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Cloud",
+        "role": "cloud",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 81,
+            "char_end": 93,
+            "support_sha256": "69bd2211a05e151338291eb88add1fcdd30966b4d92a1de7f3fb651f3e5078db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 95,
+            "char_end": 103,
+            "support_sha256": "4f3a3e91015ed845f6eb5550bc3334001c9501620b1d75299234903fe95f527e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 105,
+            "char_end": 111,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "TypeScript",
+        "role": "programming",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 113,
+            "char_end": 123,
+            "support_sha256": "ed0504f70a48ffe9ed17e7ddee02a72a9c8af602aee1f7ce11853975ce911733"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Next.js",
+        "role": "frontend/backend",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 125,
+            "char_end": 132,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Visual Studio Code",
+        "role": "development",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 138,
+            "char_end": 156,
+            "support_sha256": "bf90b52b774f4802a79b02962da055d6ad04531fe125a6eaf0b17d4aca237220"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hite",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 172,
+            "char_end": 176,
+            "support_sha256": "bca9e611b1ec5d6cf4fec0b2a7671c693ac25ef3f1a5b93b9ba39f50cc90342a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WhatsApp",
+        "role": "communication",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 246,
+            "char_end": 254,
+            "support_sha256": "6a40edf1fc87a29f243a7eefdbed57d19bfe16ab2e039d7ae1a44c097297e2f3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Texts",
+        "role": "messaging client",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 376,
+            "char_end": 381,
+            "support_sha256": "48e0ef1e260d7b6d7eb115391cbb79309bf27e95b91464527e735f00ee892e4f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "customer community",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 391,
+            "char_end": 398,
+            "support_sha256": "053bc65874ad6098e58c41c57b378a2f36b0220e5e0b46722245e6c2f796818c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Canny",
+        "role": "public roadmap",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 447,
+            "char_end": 452,
+            "support_sha256": "f4df1610b479e776496fdfc131f05a3d524015539b853d496d808e2d4be31b09"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bench.co",
+        "role": "accounting",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 485,
+            "char_end": 493,
+            "support_sha256": "b3ddc94828b78241cf9a44d6673cbcaae1fa4fe54decf438596a1c52e9984608"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ChartMogul",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 521,
+            "char_end": 531,
+            "support_sha256": "5bcf2adf90b34f8c0970f02cb76c3e6f53b1be437ca98c2b6f6c4bd377ba7b57"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 554,
+            "char_end": 560,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Atlas",
+        "role": "incorporation",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 586,
+            "char_end": 591,
+            "support_sha256": "9dee1c0ed39ef4e2686f974b5d574531fa5091be91e7ea72875e763278293ad4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Apps",
+        "role": "email",
+        "status": "used",
+        "context": "Explicitly used; source spelling retained where unclear.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 618,
+            "char_end": 629,
+            "support_sha256": "8e3f2fedc1c900d3145ee885c3e70359f91d6686fce7401255c13e09d30b95b7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Reflect is a consumer note-taking application built around a polished writing and thinking workflow. The founder wanted a small product company and an application he would personally use every day.",
+  "customer": "Individuals seeking a richer note-taking workflow than a basic notes application.",
+  "problem": "Users want dependable writing, organization and synchronization; mobile editing and offline conflict resolution proved technically challenging.",
+  "business_model": "Monthly and strongly promoted annual subscriptions, financed through founder spending and a crowdfunding round. It had not yet reached the forecast profitability milestone.",
+  "pricing_at_source_date": "No exact rates; annual plans were the default and heavily discounted to improve cash collection and reduce cancellations.",
+  "acquisition": [
+    {
+      "channel": "Founder audience and feature launches",
+      "status": "used",
+      "tactic": "Existing Twitter following and email list generated launch customers; major feature announcements on Product Hunt/Twitter remained productive.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2551,
+        "support_sha256": "1dd3ebed5ddbba45652dc0d7953f920f988133f77f96e8cbea55831517be9bf5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Newsletter sponsorships",
+      "status": "used",
+      "tactic": "A few placements worked, most did not, and successful lists saturated quickly. No quantified return or profitability disclosed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2551,
+        "support_sha256": "1dd3ebed5ddbba45652dc0d7953f920f988133f77f96e8cbea55831517be9bf5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Search and word of mouth",
+      "status": "used",
+      "tactic": "Most converting inbound leads came through Google, interpreted by founder as word of mouth.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2551,
+        "support_sha256": "1dd3ebed5ddbba45652dc0d7953f920f988133f77f96e8cbea55831517be9bf5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Own content",
+      "status": "used",
+      "tactic": "Began interviews, podcasts and a staffed YouTube effort; these channels were still immature.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2551,
+        "support_sha256": "1dd3ebed5ddbba45652dc0d7953f920f988133f77f96e8cbea55831517be9bf5"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly recurring revenue",
+      "value": 30000,
+      "unit": "money per month recurring",
+      "period": "July 2023 interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Greater than 30k; company still expected future profitability",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 53,
+        "char_end": 74,
+        "support_sha256": "ce6afd740698b5da500685d4f75f07b5b4a78cc990d8c213a695c1ead813e7b1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Crowdfunding raised",
+      "value": 1000000,
+      "unit": "money",
+      "period": "Before source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "More than one million financing, not revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 656,
+        "char_end": 683,
+        "support_sha256": "a1624c3c2da617ee3fe2b5aab7965498ded0fcf6ddf33d2396ac0380c2905089"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customers",
+      "value": 2500,
+      "unit": "customers",
+      "period": "At source date",
+      "qualifier": "Founder count; no retention cohort details",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 386,
+        "char_end": 409,
+        "support_sha256": "821c23096fbedadac84436746d1f5ea38c6263ce34e05f8c4e063b6f5b059f2b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-29T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder coded for about a year before hiring engineers. Firebase/Firestore and Vercel/Next.js supported the product. Incorrect editor selection caused a rewrite, and late planning for offline merging/sync required a costly migration. Hosting credits temporarily reduced cash infrastructure cost.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/reflect-80abf444-ccfc-414a-99d1-4eb23d28d181#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2261,
+      "support_sha256": "09056cdca3af6652ddac8ffa471ea6cc7a6086dde76739b914dab1160c3c3203"
+    }
+  },
+  "advantages": [
+    "Experienced technical founder, prior entrepreneurial resources and an established audience supplied capabilities and launch reach."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: founder’s claims of immediate product-market fit are impressions from audience response, not a retention measurement.",
+    "The source calls burn “50k MRR”; this malformed cost label is not normalized into net burn or expense. Free hosting from credits is temporary, and projected profitability is not actual profit."
+  ],
+  "evidence_gaps": [
+    "No CAC, LTV, churn percentage, prices or full expense accounting.",
+    "Month-one churn concentration is stated but unquantified; annual billing changes cash timing as well as cancellations."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

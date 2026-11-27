@@ -1,0 +1,244 @@
+{
+  "id": "story-clearforme",
+  "business_name": "ClearForMe",
+  "business_domain": "clearforme.com",
+  "source_url": "https://www.starterstory.com/stories/clearforme",
+  "content_sha256": "d24c0c7a4f149dd1d9df482d95f6d5436f19c8f2cd19807878bf0143318a0060",
+  "source_published_at": "2022-07-05T00:00:00+00:00",
+  "source_word_count": 2455,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:18.284638+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/clearforme",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1134,
+      "support_sha256": "1e412a851ce22ecf41515cd3c6674b705c9e07351b3c0cb22b164426c44fda05"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/clearforme",
+    "content_sha256": "d24c0c7a4f149dd1d9df482d95f6d5436f19c8f2cd19807878bf0143318a0060",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "operations",
+        "status": "used",
+        "context": "Communication and community.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/clearforme#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 84,
+            "char_end": 109,
+            "support_sha256": "c3045a86d7ab7d11b7aa8dd615ed87db7dba18e9a4cf70df8387847df25f20d7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Internal and external CRM processes.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/clearforme#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 133,
+            "char_end": 140,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "development operations",
+        "status": "used",
+        "context": "Product development workflow.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/clearforme#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 207,
+            "char_end": 211,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Source says Google for business; email and file collaboration.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/clearforme#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 268,
+            "char_end": 287,
+            "support_sha256": "a91c7d5b939c222dc1b46e8b3245eeba472b4cc93eb3b0f9316bd179114f09f2"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ClearForMe supplies ingredient data and a clickable-ingredients API to beauty retailers and brands. It connects ingredient synonyms to accessible information and supports product discovery based on inclusion and exclusion preferences.",
+  "customer": "Beauty brands and retailers, including their shoppers, sales associates, customer-service staff and compliance teams.",
+  "problem": "Inconsistent ingredient naming makes labels difficult to interpret and product selection difficult to personalize.",
+  "business_model": "Recurring B2B licensing of data and services. An early retailer pilot used a revenue-share arrangement funded by the founder.",
+  "pricing_at_source_date": "No license fee or early revenue-share percentage disclosed.",
+  "acquisition": [
+    {
+      "channel": "Warm introductions",
+      "status": "used",
+      "tactic": "Mapped professional connections to a short retailer list and secured an initial beta partner through an introduction.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/clearforme#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2582,
+        "support_sha256": "6e2c50487012619df40c554087ae7c9bf262c119676fcc8c849eeab2564dc499"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Targeted outbound and demonstrations",
+      "status": "used",
+      "tactic": "Repeated emails, a retailer-specific gap analysis, conference contact and a tailored prototype eventually led to an anchor partner.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/clearforme#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1452,
+        "support_sha256": "e834a9e5d689873650cc43c626faa09b28e57834e8f4f52b8574130d6eb15f6d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer partnerships",
+      "status": "used",
+      "tactic": "Ongoing conversations guided the roadmap; founder attributes growth to relationships and reports almost no marketing spending.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/clearforme#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1203,
+        "support_sha256": "583bc83478be71fbc1cc81447d367e9ef4ede56031df5e8451650a5a6eb940c8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "not_used",
+      "tactic": "The account describes organic partnership growth with close-to-zero marketing spend; no paid campaign is reported.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/clearforme#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1203,
+        "support_sha256": "583bc83478be71fbc1cc81447d367e9ef4ede56031df5e8451650a5a6eb940c8"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Initial pilot build cost",
+      "value": 10000,
+      "unit": "money",
+      "period": "First retailer implementation",
+      "currency": "unspecified_dollar",
+      "qualifier": "Founder savings; includes data entry, design, development, servers and fees, not total company investment",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/clearforme#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2361,
+        "char_end": 2401,
+        "support_sha256": "3cdc039dc0431c9fec35e0aeb1fdcbccafd9433ba361ac81d269b2c715b9b8d1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Brand and retailer partners",
+      "value": 350,
+      "unit": "partners",
+      "period": "At July 2022 source date",
+      "qualifier": "More than 350; paying status of every partner not separately specified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/clearforme#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 63,
+        "char_end": 98,
+        "support_sha256": "2529698ef12b2e90e1a82027d9f227281417903d866043556bc150646d12ca84"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Ingredient database size",
+      "value": 1600000,
+      "unit": "ingredient entries",
+      "period": "At source date",
+      "qualifier": "More than 1.6 million reported entries; synonyms and unique substances not separated",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/clearforme",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 836,
+        "char_end": 864,
+        "support_sha256": "24739a9491d217bc0cbc8860b49d31fc18473a5c2bb338bb268ec62dfebc11eb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A clickable consumer-app prototype and small focus group revealed that the product should live inside existing shopping sites. A designer and hired development work supported the first retailer integration. The database is maintained with brand/retailer product data rather than scraped data; the interview does not name backend infrastructure.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/clearforme#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1347,
+      "support_sha256": "3194932c083f7f35b70da5f060cfa2448ec27a602527a320e964f103392cd04a"
+    }
+  },
+  "advantages": [
+    "A specific personal ingredient-discovery problem, focused retailer relationships and an accumulating partner-maintained dataset shaped the offering."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: locating the solution within the customer’s existing shopping workflow changed both distribution and the payer.",
+    "A comparable product needs dependable data maintenance, mappings and retailer integrations; claims of neutral information are not independent accuracy validation."
+  ],
+  "evidence_gaps": [
+    "No revenue amount, license prices, gross-margin percentage, CAC, LTV or measured retention.",
+    "The early revenue-share pilot should not be substituted for the later licensing model."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

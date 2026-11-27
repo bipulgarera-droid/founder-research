@@ -1,0 +1,211 @@
+{
+  "id": "story-eqvista",
+  "business_name": "Eqvista",
+  "business_domain": "eqvista.com",
+  "source_url": "https://www.starterstory.com/stories/eqvista",
+  "content_sha256": "20c70cfb001e5adad37fad3b580286e45de94ac1141f531ef8c972b06df06b42",
+  "source_published_at": "2022-08-28T00:00:00+00:00",
+  "source_word_count": 2218,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:48:48.523839+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/eqvista#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 756,
+      "support_sha256": "c84dea2b03136919891ab7538b5c02daf39bee6b9d232d35580ba52df8fdc289"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/eqvista",
+    "content_sha256": "20c70cfb001e5adad37fad3b580286e45de94ac1141f531ef8c972b06df06b42",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Public website platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eqvista#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 50,
+            "char_end": 75,
+            "support_sha256": "fe09b9cfcaad420cd0b7a4ba773a582ed7e740dff6650d711c58fbd63f4631de"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website measurement.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eqvista#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 232,
+            "char_end": 248,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "development operations",
+        "status": "used",
+        "context": "Bug tracking and communication to engineers.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eqvista#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 455,
+            "char_end": 465,
+            "support_sha256": "9087fb7f319020390d17b23554d6b1ca07b44f4e62819e7ecb5d40fa3da90abb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Client valuation and product calls.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eqvista#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 661,
+            "char_end": 673,
+            "support_sha256": "255c600385129d99b47e67863645f18fcbb4a2bcca58b9b6b4a87bb3da72577e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Eqvista combines equity and cap-table management software with business valuation services. Founders, investors and shareholders can track ownership records and obtain help with valuation and filing needs.",
+  "customer": "Companies from seed stage to pre-IPO, including founders struggling with equity administration.",
+  "problem": "Spreadsheet-based cap tables can contain inconsistent versions, incomplete information and calculation errors.",
+  "business_model": "Software plus valuation services; no breakdown of revenue between those activities is disclosed. Other corporate-services businesses helped finance development.",
+  "pricing_at_source_date": "No platform plan, valuation fee or pricing structure supplied.",
+  "acquisition": [
+    {
+      "channel": "SEO and educational content",
+      "status": "used",
+      "tactic": "Published equity, cap-table and valuation articles, researched keywords and built links. Founder describes organic search as the main growth channel.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/eqvista#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1488,
+        "support_sha256": "804dd11eca7707d5bfea3c2c92a2fb76e91b79eb99e0b454b429e0cb1cba7d80"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer service and feedback",
+      "status": "used",
+      "tactic": "A small team handled customer support while learning to prioritize widely requested features rather than every individual request.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/eqvista#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 1369,
+        "support_sha256": "105c31b8b5c0dc3feed875e96f3022bef83c6c161a780f848c92844760f70444"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "No paid campaign or profitable advertising outcome is established.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/eqvista#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1103,
+        "support_sha256": "2b4e31817e07d2edd317e26411c7ee3140956610011442751339845f991dddf6"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Companies served",
+      "value": 6500,
+      "unit": "companies",
+      "period": "At August 2022 source date",
+      "qualifier": "Greater than 6,500 across cap-table, valuation and filing activities; not a count of paid software subscribers",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/eqvista#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 521,
+        "char_end": 548,
+        "support_sha256": "bd1969a37b77976bfea16e807bff21df38bb6c8f8cc118bef5b4cc1f2bf5aacb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported monthly website visitors",
+      "value": 50000,
+      "unit": "visitors per month",
+      "period": "At source date",
+      "qualifier": "Greater than 50k; another section inconsistently says about 2,000 weekly while also claiming 50k monthly",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/eqvista#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 413,
+        "char_end": 452,
+        "support_sha256": "d6b6e86df10446a33bbd4df5424d83aec66f74754244b1e551d28c0093326fe6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-28T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A single engineer began in late 2018 and produced a workable MVP in early 2020. Unanticipated cap-table complexity, bugs and feedback exceeded that person’s capacity, prompting more engineering hires. WordPress is the public website platform, not an established equity-application backend.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/eqvista#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1199,
+      "support_sha256": "470985e566fc0fe403a335ebe18d163ea723b1b6e0ce33dbd470904e63c4ac56"
+    }
+  },
+  "advantages": [
+    "Existing corporate-service operations exposed repeated administrative problems and supplied financing and domain knowledge."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: the core difficulty includes reliable ownership calculations, service expertise and data maintenance, not merely a dashboard.",
+    "Allow for sustained support and engineering capacity. Search traffic and companies helped do not establish paid conversion or profitable customer acquisition."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, pricing, CAC, LTV or retention cohorts.",
+    "Traffic figures conflict; Cheqly is a separate alpha-stage neobank and must not be counted as Eqvista’s mature product or revenue."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

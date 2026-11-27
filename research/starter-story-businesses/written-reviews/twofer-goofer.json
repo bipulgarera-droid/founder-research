@@ -1,0 +1,380 @@
+{
+  "id": "story-twofer-goofer",
+  "business_name": "Twofer Goofer",
+  "business_domain": "twofergoofer.com",
+  "source_url": "https://www.starterstory.com/stories/twofer-goofer",
+  "content_sha256": "255726c28c4c3257ef5c7753c3bb90138ac22e615dcf427eeed8824a34d59031",
+  "source_published_at": "2023-10-05T00:00:00+00:00",
+  "source_word_count": 1976,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:49:03.756676+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/twofer-goofer",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1013,
+      "support_sha256": "6df624296b5d11c33915015a81fe0eeabd6f784811365707b9f4ca6bad6a2781"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/twofer-goofer",
+    "content_sha256": "255726c28c4c3257ef5c7753c3bb90138ac22e615dcf427eeed8824a34d59031",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Supabase",
+        "role": "Database.",
+        "status": "used",
+        "context": "Database.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 107,
+            "char_end": 115,
+            "support_sha256": "fe7ceb7816ed0e35c7a7378211f1c99e95aaa12536e8bc50be9ae22aaaf95845"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "Deployments.",
+        "status": "used",
+        "context": "Deployments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 132,
+            "char_end": 138,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Code.",
+        "status": "used",
+        "context": "Code.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 155,
+            "char_end": 161,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email.",
+        "status": "used",
+        "context": "Email.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 171,
+            "char_end": 179,
+            "support_sha256": "f66af83f099932ff969bb20e1586f2d1860ed8b697b0fbb4447e12cc0dbb5f7e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ChatGPT",
+        "role": "Puzzle-writing assistance.",
+        "status": "used",
+        "context": "Puzzle-writing assistance.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 234,
+            "char_end": 241,
+            "support_sha256": "50a4122943273ad2f00ea92bff9c7cb6235e199f745321cb4272aa1857840463"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Midjourney",
+        "role": "Daily images.",
+        "status": "used",
+        "context": "Daily images.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 272,
+            "char_end": 282,
+            "support_sha256": "d019cd1dbe3bc3b8782589ede0a95b76c974c0dc11133a875b5c8ded85f3498e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design.",
+        "status": "used",
+        "context": "Design.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 311,
+            "char_end": 316,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "Operations.",
+        "status": "used",
+        "context": "Operations.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 391,
+            "char_end": 404,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mercury",
+        "role": "Bank account.",
+        "status": "used",
+        "context": "Bank account.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 485,
+            "char_end": 492,
+            "support_sha256": "6a7367ef7970d165bf9a60a16ef4365b2b7670f5064a35438e2ea0049dbdb1dd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe Atlas",
+        "role": "Incorporation.",
+        "status": "used",
+        "context": "Incorporation.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 523,
+            "char_end": 535,
+            "support_sha256": "f823d9115b544d16b828cfada8d0eab406b62bcfe5e447d4e8689ddb56a84eb3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Forms",
+        "role": "Initial puzzle tests.",
+        "status": "former",
+        "context": "Initial puzzle tests.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/twofer-goofer#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 366,
+            "char_end": 378,
+            "support_sha256": "805259086913e246645c6e41e82b38dcbee57eb4c2f2d8fd73bb1d631252a4a9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Daily rhyming word puzzle monetized through advertising revenue shares on partner game sites.",
+  "customer": "Casual word-game players and game-distribution publishers.",
+  "problem": "Players want a small daily challenge; publishers need engaging games.",
+  "business_model": "Advertising revenue share from partner distribution; own-site traffic not monetized at interview.",
+  "pricing_at_source_date": "Free to players; distribution contract economics undisclosed.",
+  "build": {
+    "summary": "Three founders tested clues through Google Forms/emails, then built a responsive web app without login, adding timer and old puzzles.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/twofer-goofer#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 950,
+      "support_sha256": "c10efd56279c216fea2f804f848f1078d6304241808892039edb601d06b47ebf"
+    }
+  },
+  "advantages": [
+    "Experienced game/product founder with prior trivia-business exit; engineer and designer cofounders.",
+    "Day-job income and modest pooled cash."
+  ],
+  "replication_notes": [
+    "Distribution contracts, rather than raw own-site traffic, generated revenue.",
+    "Account for recurring puzzle/content labor before treating this as passive income."
+  ],
+  "evidence_gaps": [
+    "$7k annualized revenue is a run-rate, not a completed year.",
+    "Cash profit excludes roughly sixteen monthly hours of founder content work.",
+    "Small failed ad test does not establish scalable paid acquisition."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Publisher distribution",
+      "status": "used",
+      "tactic": "Arkadium deal placed game on AARP, Washington Post and USA Today; source of monetization.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1046,
+        "support_sha256": "0ee10936c1afb436ea5bfcdb91723b759e8a57096fd6b3e5954c472c42e92b3e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PR and topical content",
+      "status": "used",
+      "tactic": "University article and Bard analysis on Hacker News drove traffic/backlinks.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1046,
+        "support_sha256": "0ee10936c1afb436ea5bfcdb91723b759e8a57096fd6b3e5954c472c42e92b3e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email reminders",
+      "status": "used",
+      "tactic": "Daily opt-in puzzle email retained a baseline audience.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 1714,
+        "support_sha256": "ace03720339df540a361f6bb8eff69a41dad5df89cd3d5ece343e67be3905e45"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google ads",
+      "status": "used_unprofitable",
+      "tactic": "Around $100 misdirected to Indian YouTube traffic; did not pay off.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1046,
+        "support_sha256": "0ee10936c1afb436ea5bfcdb91723b759e8a57096fd6b3e5954c472c42e92b3e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Launch produced only 29 upvotes and disappointed.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1145,
+        "support_sha256": "84a1e46f972877ebbd67c05348a217b584ad062ef02cecc38f6cd6c2e7235a78"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 600,
+      "unit": "money",
+      "period": "per month at source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate partner ad share",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 204,
+        "char_end": 231,
+        "support_sha256": "223801e1e36883ff03a4528dd1603832e7a8080c1fb57a9c551bd1bb2837e0c9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-10-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly tools cost",
+      "value": 120,
+      "unit": "money",
+      "period": "per month at source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Software costs; founder labor excluded",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 84,
+        "char_end": 105,
+        "support_sha256": "0b45d2873a97296a788d625f15c128142585d550a489ebba002d3c2f922e760e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-10-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Content production time",
+      "value": 16,
+      "unit": "hours",
+      "period": "per month",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/twofer-goofer#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 474,
+        "char_end": 492,
+        "support_sha256": "9b37fbab8a46047b28fc7ff3b8bd87fc8571c0bc5bf47d229a9b3c00341d360c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-10-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

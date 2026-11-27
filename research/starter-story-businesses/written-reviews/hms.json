@@ -1,0 +1,215 @@
+{
+  "id": "story-hms",
+  "business_name": "HMS",
+  "business_domain": "hms.ca",
+  "source_url": "https://www.starterstory.com/stories/hms",
+  "content_sha256": "c49fd081e92bb58e21387af49080e859d6c87a8fd39712a2aac32a879587efcc",
+  "source_published_at": "2022-12-15T00:00:00+00:00",
+  "source_word_count": 2187,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:09:03.678180+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/hms#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 894,
+      "support_sha256": "ed622a237a94f2b024e1a7c778d31117bd3769c888e9cd31ff85a38dfdb6bbec"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/hms",
+    "content_sha256": "c49fd081e92bb58e21387af49080e859d6c87a8fd39712a2aac32a879587efcc",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Salesforce",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/hms#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 130,
+            "char_end": 140,
+            "support_sha256": "33a7935db79df2a3bf5ac7ff9f2421015ff61623e005da1cf0cc9e1352c98069"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn",
+        "role": "marketing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/hms#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 215,
+            "char_end": 223,
+            "support_sha256": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Oracle Primavera",
+        "role": "product integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/hms#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1527,
+            "char_end": 1572,
+            "support_sha256": "0b9f9b93b38174098c701549c4355dc6a442bc848548d295503ea0be5fcbed7c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "HMS Software publishes TimeControl, an enterprise timesheet system serving both project planning and finance requirements such as payroll, costing and audit reporting.",
+  "customer": "Large public and private organizations needing one activity-based time record across departments.",
+  "problem": "Separate project and finance workflows require different information and controls, making generic timesheets inadequate.",
+  "business_model": "Business software sales and direct SaaS subscriptions, with finder-fee partners; recurring and other sales are not separated.",
+  "pricing_at_source_date": "Not stated.",
+  "acquisition": [
+    {
+      "channel": "Referrals",
+      "status": "used",
+      "tactic": "Largest new-business source: satisfied client contacts recommend TimeControl or carry it to a new employer.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/hms#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3508,
+        "support_sha256": "db0672d4400e7a5d1446e94f41aab699878aef64cec70cb82371e00e2ccf6b07"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Specific-intent SEO / educational content",
+      "status": "used",
+      "tactic": "Targets qualified terms such as project, R&D and Primavera timesheets, supported by detailed white papers and case material for long buying cycles.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/hms#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3508,
+        "support_sha256": "db0672d4400e7a5d1446e94f41aab699878aef64cec70cb82371e00e2ccf6b07"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email / social / speaking",
+      "status": "used",
+      "tactic": "Maintains contact through periodic newsletters, multiple social channels and industry speaking; designed for repeated visibility rather than instant conversion.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/hms#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3508,
+        "support_sha256": "db0672d4400e7a5d1446e94f41aab699878aef64cec70cb82371e00e2ccf6b07"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google / Bing ads",
+      "status": "used",
+      "tactic": "Paid advertising provided some value but was less central than search optimization and client satisfaction; no spend or ROI supplied.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/hms#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3508,
+        "support_sha256": "db0672d4400e7a5d1446e94f41aab699878aef64cec70cb82371e00e2ccf6b07"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual company revenue",
+      "value": {
+        "min": 2000000,
+        "max": 3000000
+      },
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Annual at December 2022 source",
+      "qualifier": "Dollar sign in Canadian company interview; USD versus CAD not established",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/hms#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 333,
+        "char_end": 370,
+        "support_sha256": "1d78d33980af6b09aaccc671ab5ec90d76f94757aa0abc4b8fba4ab3a5b448bc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Net profit margin",
+      "value": {
+        "min": 20,
+        "max": 30
+      },
+      "unit": "percent",
+      "currency": null,
+      "period": "At source",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/hms#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 379,
+        "char_end": 424,
+        "support_sha256": "4ce14db15842824a8eabda0c8d843ef52e39952c3743d593e158e3c8ea9fe985"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-12-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A customer-funded consulting project required repeated redesign to satisfy finance and project teams. After a decade of consulting, published TimeControl in 1994; moved through DOS, Windows, browser and 2011 SaaS/mobile versions. Brief outside investment was bought out by 2006.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/hms#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1735,
+      "support_sha256": "5e6ff6223932e7c839d167dfd432d2b3204eaadda5e03cb3d37f03df2e759c86"
+    }
+  },
+  "advantages": [
+    "Decades of specialist enterprise knowledge, longstanding customers and experienced staff supported trust and retention."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: test a precise cross-department reporting need through paid implementation before building a broad suite. Long enterprise sales cycles and legacy compatibility need patient capital and support."
+  ],
+  "evidence_gaps": [
+    "No SaaS revenue split, prices, exact churn, CAC or acquisition attribution. This mature company’s margins do not establish what a new entrant can achieve.",
+    "Self-funded description has a historical minority-investment exception; no current core development stack named."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,222 @@
+{
+  "id": "story-supademo",
+  "business_name": "Supademo",
+  "business_domain": "supademo.com",
+  "source_url": "https://www.starterstory.com/stories/supademo",
+  "content_sha256": "d30834da071ba79f8749ed844f2047f9693fdc409cdfc3ba3c74cc259c2a5bc7",
+  "source_published_at": "2025-11-01T00:00:00+00:00",
+  "source_word_count": 1335,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:59:14.677332+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/supademo#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 851,
+      "support_sha256": "27695aeae5c8de67d5b7ae52ffa9111aa6718994c4bc0ac0395b38a1e8a9f4b5"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/supademo",
+    "content_sha256": "d30834da071ba79f8749ed844f2047f9693fdc409cdfc3ba3c74cc259c2a5bc7",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "Application framework.",
+        "status": "used",
+        "context": "Application framework.",
+        "evidence": {
+          "section": "How did you build the initial version of Supademo?",
+          "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-build-the-initial-version-of-supademo",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 32,
+            "char_end": 38,
+            "support_sha256": "b92faeeb49115b9ba77041adb763afb5f333aa5e83e1e49002a0aa698c34283a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Prisma",
+        "role": "Data access/ORM.",
+        "status": "used",
+        "context": "Data access/ORM.",
+        "evidence": {
+          "section": "How did you build the initial version of Supademo?",
+          "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-build-the-initial-version-of-supademo",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 41,
+            "char_end": 47,
+            "support_sha256": "e4b88de23274e99ca98b822e9f304564c85d96333a5d35bb218b95654a03c7ab"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PlanetScale",
+        "role": "Database.",
+        "status": "used",
+        "context": "Database.",
+        "evidence": {
+          "section": "How did you build the initial version of Supademo?",
+          "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-build-the-initial-version-of-supademo",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 50,
+            "char_end": 64,
+            "support_sha256": "dc20105181d008412d5638d604c43238e7081ab375b8829f6ccf79d0f2f17013"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "Styling.",
+        "status": "used",
+        "context": "Styling.",
+        "evidence": {
+          "section": "How did you build the initial version of Supademo?",
+          "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-build-the-initial-version-of-supademo",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 67,
+            "char_end": 78,
+            "support_sha256": "dd474236f82c960290f73366a3adc6b8918513ad9d1fe836b402c959d05e433b"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Interactive product-demo platform with shareable workflows, AI voiceovers and localization.",
+  "customer": "Founders, marketers, sales and customer-success teams.",
+  "problem": "Static videos and slides take effort to maintain and fail to demonstrate products interactively.",
+  "business_model": "Freemium SaaS plans and enterprise offering.",
+  "pricing_at_source_date": "Pro $27/month, Scale $38/month; enterprise custom; seat/billing basis not specified.",
+  "build": {
+    "summary": "Built platform with Next.js, Prisma, PlanetScale and Tailwind CSS, iterating weekly around simple demo capture.",
+    "section": "How did you build the initial version of Supademo?",
+    "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-build-the-initial-version-of-supademo",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 78,
+      "support_sha256": "213b998def352a2126f7a0383f44f44197db1e3e4fe41e1f1c503920f7cfc131"
+    }
+  },
+  "advantages": [
+    "Founder previously sold complex software; cofounder produced explainer videos."
+  ],
+  "replication_notes": [
+    "Give prospects a concrete sample demo and let shared outputs expose the product.",
+    "Free utilities, targeted content and responsive onboarding can reinforce each other."
+  ],
+  "evidence_gaps": [
+    "Mid-seven-figure ARR is imprecise; no invented exact amount.",
+    "100k professionals are not paid customers.",
+    "No CAC, margin percentage, retention or demonstrated paid-ad scale."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Product-led sharing and free tools",
+      "status": "used",
+      "tactic": "Shared demos, teammate invitations and ungated utilities drive exposure.",
+      "section": "How did you launch Supademo and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-launch-supademo-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2476,
+        "support_sha256": "b8edf33dd4b0aa5936891feadf385132b64e9ce197ff7e6f2159c28410e20139"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Tutorial demos, comparison pages and product-demo searches.",
+      "section": "How did you launch Supademo and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-launch-supademo-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2476,
+        "support_sha256": "b8edf33dd4b0aa5936891feadf385132b64e9ce197ff7e6f2159c28410e20139"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn founder content",
+      "status": "used",
+      "tactic": "Tactical founder posts grew audience.",
+      "section": "How did you launch Supademo and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-launch-supademo-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2476,
+        "support_sha256": "b8edf33dd4b0aa5936891feadf385132b64e9ce197ff7e6f2159c28410e20139"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community demos and direct outreach",
+      "status": "used",
+      "tactic": "Created free custom demos for Reddit prospects and replied to product announcements with examples.",
+      "section": "How did you launch Supademo and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/supademo#how-did-you-launch-supademo-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2476,
+        "support_sha256": "b8edf33dd4b0aa5936891feadf385132b64e9ce197ff7e6f2159c28410e20139"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Support and onboarding",
+      "status": "used",
+      "tactic": "Hands-on help and check-ins encouraged advocacy.",
+      "section": "What was the growth strategy for Supademo and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/supademo#what-was-the-growth-strategy-for-supademo-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1271,
+        "support_sha256": "120916e880affc110c9a47e51d861649612cfac97b33a35c4f4a711141627ac6"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Professionals using platform",
+      "value": 100000,
+      "unit": "users",
+      "period": "at source date",
+      "qualifier": "At least threshold; paid status not disclosed",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/supademo#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 736,
+        "char_end": 758,
+        "support_sha256": "6603d598a9b1684554829325aa6b3ef8076661393bcb4e4ecf7fb666a5cc5639"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-11-01T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

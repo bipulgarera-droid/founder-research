@@ -1,0 +1,222 @@
+{
+  "id": "story-flywize",
+  "business_name": "Flywize",
+  "business_domain": "flywize.eu",
+  "source_url": "https://www.starterstory.com/stories/flywize",
+  "content_sha256": "8943f5ce962f3c07fb8e5d8478a85ab2bdd098f359833bccbb03333298f2bd70",
+  "source_published_at": "2024-12-19T00:00:00+00:00",
+  "source_word_count": 2049,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:51:25.833904+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/flywize#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1172,
+      "support_sha256": "69915fde6022ce2018580abf6f6d6b0722666e69fde1355a08d30072a2621bff"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/flywize",
+    "content_sha256": "8943f5ce962f3c07fb8e5d8478a85ab2bdd098f359833bccbb03333298f2bd70",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Wix",
+        "role": "website prototype",
+        "status": "former",
+        "context": "Early site later replaced by a professional build.",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/flywize#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 431,
+            "char_end": 450,
+            "support_sha256": "98d38559a2af53fde2ad2710a62866aa53187501794e8c2195001e96d3d50bd4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Fiverr",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "Initial freelance help.",
+        "evidence": {
+          "section": "Give us a step-by-step process for how you built the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/flywize#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 515,
+            "char_end": 535,
+            "support_sha256": "2b0058e99c95818d8af71e1c8263b648c53e539c3f805102969a125e66c8f6fe"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "No implementation stack for the later professional website is established; closing HubSpot text is promotional, not usage evidence."
+  },
+  "business_type": "services",
+  "description": "Flywize helps passengers seek compensation for disrupted flights, particularly people with language barriers or little time to handle the process. Its website supports a claims service rather than a stand-alone SaaS subscription.",
+  "customer": "Passengers affected by delays and cancellations, primarily in Europe, who need assistance dealing with airlines.",
+  "problem": "Passengers may not know the process or have time and language skills to pursue a claim.",
+  "business_model": "Takes an average percentage of compensation recovered. Money obtained for passengers is distinct from the company’s retained revenue.",
+  "pricing_at_source_date": "Founder reports an average 30% cut, with discretionary discounts. Exact contractual terms and country-specific rules are not supplied.",
+  "acquisition": [
+    {
+      "channel": "Friends and referrals",
+      "status": "used",
+      "tactic": "Initial free assistance led to recommendations and the first paid cases.",
+      "section": "How did you land your first customers?",
+      "source_url": "https://www.starterstory.com/stories/flywize#how-did-you-land-your-first-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 700,
+        "support_sha256": "b861133ae8057772e905b887029f7ae3e26e01c631007e5f165554429c84c515"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social education",
+      "status": "used",
+      "tactic": "Shared the service through Facebook and later videos on Instagram, Facebook and LinkedIn; founder says a systematic marketing approach was still developing.",
+      "section": "How have you grown your business?",
+      "source_url": "https://www.starterstory.com/stories/flywize#how-have-you-grown-your-business",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1189,
+        "support_sha256": "b7a1cf1d9999460a4d98bf855621db29d3dca19b3f91791ba517e5a555ada09f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "New-country campaigns",
+      "status": "planned",
+      "tactic": "Planned geographic expansion and campaigns; no results yet established.",
+      "section": "What does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/flywize#what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 864,
+        "support_sha256": "57daff97c933aa8c3c7886e46782ef775eacd68f21dbe009174e3891090e9272"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly compensation recovered for passengers",
+      "value": {
+        "min": 20000,
+        "max": 30000
+      },
+      "unit": "money per month",
+      "period": "At December 2024 source date",
+      "currency": "EUR",
+      "qualifier": "Passenger recovery volume, not company revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/flywize#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1057,
+        "char_end": 1094,
+        "support_sha256": "40d5c6a23c8fe12d0cb19518bdeb4c574e0d65071d24cad20209ba4b5b0a5716"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average service share",
+      "value": 30,
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Average reported share, affected by discounts",
+      "section": "Give us a breakdown of your revenue & financials.",
+      "source_url": "https://www.starterstory.com/stories/flywize#give-us-a-breakdown-of-your-revenue-amp-financials",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 172,
+        "char_end": 199,
+        "support_sha256": "8ff590da7aa47952e41dfbaf1d61fb20830a19db4f9a07b580b93b04e55035bf"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly company revenue",
+      "value": {
+        "min": 5000,
+        "max": 10000
+      },
+      "unit": "money per month",
+      "period": "At source date",
+      "currency": "EUR",
+      "qualifier": "Currency follows the article’s explicit euro compensation context; not profit",
+      "section": "Give us a breakdown of your revenue & financials.",
+      "source_url": "https://www.starterstory.com/stories/flywize#give-us-a-breakdown-of-your-revenue-amp-financials",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 204,
+        "char_end": 240,
+        "support_sha256": "91054cf885e5fcf9a10e17df4fb98a0e8ac026b862bb4197dd5f6361bcbec367"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial prototype spending",
+      "value": 500,
+      "unit": "money",
+      "period": "Early Wix prototype",
+      "currency": "EUR",
+      "qualifier": "Excludes later professional build and continued funding from wages",
+      "section": "Give us a step-by-step process for how you built the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/flywize#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 457,
+        "char_end": 481,
+        "support_sha256": "9357158e2529b93e74f9e9d60ab1d15b4191b92e84c2e2b3917a7a9e4d5da95e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "University mentoring led to a Wix prototype. Freelancers subsequently built a more capable website over several months, funded by the founder’s paid employment. Later growth depended on claims handling and service delivery as well as technical improvement.",
+    "section": "Give us a step-by-step process for how you built the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/flywize#give-us-a-step-by-step-process-for-how-you-built-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2313,
+      "support_sha256": "313224112ee5840e795397d9aa2cbfd2e8819b4f05b0eca5810ca5efef445af9"
+    }
+  },
+  "advantages": [
+    "Aviation-management education, direct passenger experience and initial referral trust supported specialized service delivery."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this is a claims agency with operational work and jurisdiction-specific requirements, not a simple software arbitrage.",
+    "Premature hiring without forecasting nearly exhausted cash; the founder reduced staffing and described current reinvestment and break-even, not high profit."
+  ],
+  "evidence_gaps": [
+    "No CAC, LTV, claim success rate, average processing time or paid-ad performance.",
+    "Annual recovered-compensation statements mix unclear periods and future targets, so they are not a consistent growth series. Legal eligibility claims are source assertions, not verified guidance."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

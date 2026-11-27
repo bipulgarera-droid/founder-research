@@ -1,0 +1,301 @@
+{
+  "id": "story-claspo",
+  "business_name": "Claspo",
+  "business_domain": "claspo.io",
+  "source_url": "https://www.starterstory.com/stories/claspo",
+  "content_sha256": "dd03ba0752a3a8953726619cbdaf4406a0f187413676e54b60da8ed1fcb03aad",
+  "source_published_at": "2024-02-14T00:00:00+00:00",
+  "source_word_count": 1697,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:18.283986+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/claspo",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 781,
+      "support_sha256": "3b8a3b8c00c220aeeb9af8725eebcd5b4c59359b49475eaa46f4f8bd20f3b9c1"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/claspo",
+    "content_sha256": "dd03ba0752a3a8953726619cbdaf4406a0f187413676e54b60da8ed1fcb03aad",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Business operations.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/claspo#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 43,
+            "char_end": 51,
+            "support_sha256": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "customer communication",
+        "status": "used",
+        "context": "Business operations; specific workflow not expanded.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/claspo#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 56,
+            "char_end": 64,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripo",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Partner email tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/claspo#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 121,
+            "char_end": 168,
+            "support_sha256": "d7563a793506b8c198e9df3a1a7e70bbdea2bf81542042042b9cf1a8ccb292ea"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Server hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/claspo#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 182,
+            "char_end": 209,
+            "support_sha256": "3e170167795b7897560912bfc36f1d5a4009e1523f79cad62b570c819a8c78c8"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Claspo is a customizable website-widget builder for lead collection, profile enrichment and on-site journeys. A drag-and-drop editor and template library let marketers create forms and gamified experiences without custom coding.",
+  "customer": "Marketers, small businesses and agencies needing flexible widgets integrated with their existing email and CRM systems.",
+  "problem": "Existing widget products either lacked required integrations and customization or charged enterprise-level prices.",
+  "business_model": "Free and paid software use, developed with an agency team and tested through a related email-platform customer base. The majority of active users were not paying.",
+  "pricing_at_source_date": "An average customer check is reported, but its billing period and precise plan structure are not. The company aimed for future break-even.",
+  "acquisition": [
+    {
+      "channel": "SEO and content",
+      "status": "used",
+      "tactic": "Organic search supplied most traffic. Poor localization introduced unoptimized pages and a prolonged decline before corrections; traffic recovery is not itself revenue growth.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/claspo#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1789,
+        "support_sha256": "636f7efefbc42730a7df9bddd0be23a95400d7bcc7a96e57ed6bb0f18f917352"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "A prominent launch brought attention but the team lacked a plan to extend the publicity into press relationships.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/claspo#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1789,
+        "support_sha256": "636f7efefbc42730a7df9bddd0be23a95400d7bcc7a96e57ed6bb0f18f917352"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid search and social",
+      "status": "used",
+      "tactic": "Some campaigns reportedly had attractive acquisition costs and were being scaled. The stated cost ceiling and payback window are goals, not reported realized averages.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/claspo#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1066,
+        "support_sha256": "2df184be684d932e985077029a148c13de057128eec932caf246895bf8a451f4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Partnerships, influencers and PR",
+      "status": "used",
+      "tactic": "Co-marketing with integrations, LinkedIn expert collaborations and thematic media were active experiments.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/claspo#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1066,
+        "support_sha256": "2df184be684d932e985077029a148c13de057128eec932caf246895bf8a451f4"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual revenue",
+      "value": 25000,
+      "unit": "money per year",
+      "period": "At February 2024 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Reported annual revenue; realized annual period versus run rate unspecified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/claspo#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 133,
+        "char_end": 161,
+        "support_sha256": "b432c0b9e5c39a117664bdc286ebc81a9da97d8c62a039072b8cc55840cb20a4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported LTV",
+      "value": 150,
+      "unit": "money per customer",
+      "period": "At source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Greater than 150; calculation, cohort and margin basis withheld",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/claspo#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 15,
+        "char_end": 31,
+        "support_sha256": "5e0b1bbd54d464dee87e7ffa4151ff7dc44eb45eb676871bd7c1162652a355ab"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average check",
+      "value": 30,
+      "unit": "money",
+      "period": "At source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Billing period and definition unspecified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/claspo#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 41,
+        "char_end": 61,
+        "support_sha256": "da5cb7957b1ac6184630ce634bc1c4b3d69196b655570cf60947d25fad055dc0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Active users",
+      "value": 650,
+      "unit": "users",
+      "period": "At source date",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/claspo#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 473,
+        "char_end": 489,
+        "support_sha256": "8a63be06018359ac9b314a73ed09be57611f842ef895685d825ae6054605c2a6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-02-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying share of active users",
+      "value": 15,
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Approximate share; not visitor conversion rate",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/claspo#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 87,
+        "char_end": 112,
+        "support_sha256": "b75f6a96740c39654d20fc589b6ae9c9f3e76b4ae225acabdd21d5579977230e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Target paid acquisition ceiling",
+      "value": 100,
+      "unit": "money per paying user",
+      "period": "Prospective campaign target",
+      "currency": "unspecified_dollar",
+      "qualifier": "Target tied to desired 2–3 month payback; not measured CAC",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/claspo#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 425,
+        "char_end": 451,
+        "support_sha256": "4d2ed325290e1d03930e0f423cf3ceb3bc4cbb2d999e0f195abae2693236df7a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-14T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An initial ten-person agency team built prototypes and tested with eSputnik customers, followed by a configurable MVP. The architecture supports custom components and embedding into other systems. AWS hosting is identified, but no programming framework or database is supplied.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/claspo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1933,
+      "support_sha256": "5c7f358fa4e5ca5da9f76504ce8a7cffd6d2d3cb94397725ed02c06e02915733"
+    }
+  },
+  "advantages": [
+    "Agency retention-marketing expertise and access to partner clients gave the team early requirements and testers."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: integrations and genuine customization may differentiate a crowded widget product, but require more engineering than a template gallery.",
+    "Validate paid cohorts and contribution margin before treating the target payback as proven; current revenue coexisted with a future profitability goal."
+  ],
+  "evidence_gaps": [
+    "No actual blended CAC, gross margin, churn or LTV method.",
+    "Forecast sixfold revenue growth and future annual target are not achieved results."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

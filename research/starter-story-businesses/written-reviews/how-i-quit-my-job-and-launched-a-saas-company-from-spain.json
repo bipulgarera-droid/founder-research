@@ -1,0 +1,280 @@
+{
+  "id": "story-how-i-quit-my-job-and-launched-a-saas-company-from-spain",
+  "business_name": "Join It",
+  "business_domain": "joinit.com",
+  "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain",
+  "content_sha256": "08b22804c24a94f8b1e01d08d4439d0d3214056b5ba36f9bd5d00dd9d25a4bdf",
+  "source_published_at": "2019-04-24T00:00:00+00:00",
+  "source_word_count": 1785,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.662524+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 527,
+      "support_sha256": "76039b2bc44cf6c9cd01909c2e4c8ae412d9ff8e1d61f6c0357a943bf6b68273"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain",
+    "content_sha256": "08b22804c24a94f8b1e01d08d4439d0d3214056b5ba36f9bd5d00dd9d25a4bdf",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "JavaScript",
+        "role": "programming language",
+        "status": "used",
+        "context": "Used while building first product.",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 176,
+            "char_end": 210,
+            "support_sha256": "3fb95dbcc3956d02c87679a4e5daa2b4036eb8c14d97563b840fff3c3d0539f2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Node.js",
+        "role": "backend runtime",
+        "status": "used",
+        "context": "Initial application development.",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 176,
+            "char_end": 210,
+            "support_sha256": "3fb95dbcc3956d02c87679a4e5daa2b4036eb8c14d97563b840fff3c3d0539f2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe Atlas",
+        "role": "company formation",
+        "status": "used",
+        "context": "Company incorporated through service.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 56,
+            "char_end": 104,
+            "support_sha256": "910249ca7320bdcac29e9a0673ce65a5e88f7446ab597029d256aa8f3bbf635b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe Billing",
+        "role": "subscription billing",
+        "status": "used",
+        "context": "Own SaaS subscriptions.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 107,
+            "char_end": 153,
+            "support_sha256": "b0ae8604a9b8bbc6251ad10d91ce9e28ca2bbbdfb0e336dba37708be0b4cae11"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe Connect",
+        "role": "platform payments",
+        "status": "used",
+        "context": "Organizations collect membership payments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 159,
+            "char_end": 222,
+            "support_sha256": "e20fa86f2faec670a487dd6ca94045c38ae47d235e22bf465e864dd01c2a2e78"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Ads",
+        "role": "advertising",
+        "status": "used",
+        "context": "Initial paid search and continuing acquisition.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 178,
+            "char_end": 198,
+            "support_sha256": "3c5d4ce3403244a91e92cdb545b2319b3432669a73cf4cd86ff8291fc9f61ce3"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Join It helps organizations sell and manage memberships. Mitch Colleran identified an unmet membership integration need while managing Eventbrite’s developer platform, then taught himself web-app development to build a dedicated SaaS.",
+  "customer": "Membership organizations, initially reachable through the Eventbrite ecosystem, needing member records, levels and payment collection.",
+  "problem": "Existing membership systems would not implement the desired Eventbrite connection; buyers needed better member purchasing and administration workflows.",
+  "business_model": "Subscription software using Stripe Billing for its own fees and Stripe Connect for organizations’ membership transactions.",
+  "pricing_at_source_date": "The most popular plan was $29 per month in March 2019. The founder planned to charge larger organizations more because high-touch support strained the low-price model.",
+  "acquisition": [
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Paid search brought early prospective users whose feedback shaped the MVP; by 2019 it was one of three broadly balanced acquisition sources.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1242,
+        "support_sha256": "f02b7e261ce721262ee88c3246012623b8a3c7da7ed97287d80943732b41eed5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Organic search and word of mouth",
+      "status": "used",
+      "tactic": "Both contributed alongside paid search; support remained unusually hands-on for the low price point.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1274,
+        "support_sha256": "7a6e2b2dd0ab908515a00e3652b131f858d821eb653377b95c6aac5ad8dfbc99"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social ads",
+      "status": "used",
+      "tactic": "Facebook/Twitter campaigns produced low-quality leads; no numerical return is provided.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1274,
+        "support_sha256": "7a6e2b2dd0ab908515a00e3652b131f858d821eb653377b95c6aac5ad8dfbc99"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid referrals and cold email",
+      "status": "used",
+      "tactic": "Paid referral incentives underperformed natural recommendations, and cold email struggled to displace systems when buyers were not actively evaluating.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1274,
+        "support_sha256": "7a6e2b2dd0ab908515a00e3652b131f858d821eb653377b95c6aac5ad8dfbc99"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 20000,
+      "unit": "money",
+      "period": "March 2019",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 465,
+        "char_end": 514,
+        "support_sha256": "67b788332d39f721dd59f145ea8aa823402dcaa47b7c280bfd60057ca7b148f3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-04-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying organizations",
+      "value": 700,
+      "unit": "organizations",
+      "period": "March 2019",
+      "qualifier": "Approximate",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 26,
+        "char_end": 56,
+        "support_sha256": "10cb2a2be58f9f21565eea15ac5bfda1059f69a06845b26e1277e9731e97b065"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Most popular plan monthly price",
+      "value": 29,
+      "unit": "money",
+      "period": "March 2019",
+      "currency": "unspecified_dollar",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 217,
+        "char_end": 251,
+        "support_sha256": "07a680747b63bc42da598bda3dfd03614a9ab25ff3fe2df9b81e905339b3e396"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-04-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founder learned JavaScript and Node.js while working nights/weekends, then iterated full-time with direct customer conversations. Early changes were often small but necessary member-experience details rather than novel features.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-i-quit-my-job-and-launched-a-saas-company-from-spain#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2482,
+      "support_sha256": "5e4d57e19628d68ffcbd18ed3c792e540960fd7989bad7b65bd1cd2fdf939da2"
+    }
+  },
+  "advantages": [
+    "Prior platform experience supplied a concrete gap and buyer understanding.",
+    "Hands-on conversations accelerated feedback and initial sales."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: distinguish product demand from a support model that can make money at the chosen price.",
+    "Paid search can be a research channel, but this source does not establish its fully loaded profitability."
+  ],
+  "evidence_gaps": [
+    "No numerical CAC, LTV, churn, profit or ad spend.",
+    "Low churn is qualitative; new pricing is a plan, not an achieved ARPU increase."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

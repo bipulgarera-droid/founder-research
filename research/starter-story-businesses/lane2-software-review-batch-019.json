@@ -1,0 +1,333 @@
+[
+  {
+    "slug": "aun-digital",
+    "business_type": "services",
+    "description": "Aun Digital is a Dubai-focused web and digital agency with a Pakistan delivery office, offering websites and related marketing and development services.",
+    "customer": "UAE startups and small or midsize businesses seeking affordable digital implementation.",
+    "problem": "Clients lack technical capacity and budget to create and maintain a useful online presence.",
+    "business_model": "One-time project fees, maintenance contracts and additional services; not a software subscription product.",
+    "pricing_at_source_date": "Website projects $1,000–$20,000; average project described as $10,000–$15,000. Dollar denomination unspecified.",
+    "acquisition": [
+      {
+        "channel": "SEO / content",
+        "status": "used",
+        "tactic": "Founder attributes leads to organic search and helpful website material; exact keyword and conversion evidence absent.",
+        "section_index": 4
+      },
+      {
+        "channel": "Social / directories / networking",
+        "status": "used",
+        "tactic": "Built local listings, social profiles and professional relationships; launch discounts and targeted emails supported first customers.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid campaigns",
+        "status": "not_used",
+        "tactic": "Explicitly no PPC or paid campaigns at source date.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual revenue",
+        "value": {
+          "min": 200000,
+          "max": 300000
+        },
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "At May 2024 source",
+        "section_index": 0,
+        "support": "$200,000 to $300,000 annually",
+        "qualifier": "Approximate, also illustrated by client-count times project-price calculation"
+      },
+      {
+        "metric": "Regular annual clients",
+        "value": 20,
+        "unit": "clients per year",
+        "currency": null,
+        "period": "At source",
+        "section_index": 0,
+        "support": "about 20 regular clients per year"
+      },
+      {
+        "metric": "Reported startup total",
+        "value": 42000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Initial setup",
+        "section_index": 2,
+        "support": "Total Approximate Starting Costs: $42,000",
+        "qualifier": "Itemized costs in source sum to $36,000, not this stated total"
+      },
+      {
+        "metric": "Monthly organic visitors",
+        "value": {
+          "min": 200,
+          "max": 300
+        },
+        "unit": "visitors",
+        "currency": null,
+        "period": "At source",
+        "section_index": 5,
+        "support": "around 200 to 300 organic visitors"
+      }
+    ],
+    "build": {
+      "summary": "Founder and partner financed the agency, hired delivery staff across two offices and spent about two months building the first website. Later narrowed an overbroad service offering before expanding again. Website chatbot supports inquiries; its provider is unnamed.",
+      "section_index": 2
+    },
+    "advantages": [
+      "More than a decade of industry experience, professional contacts and access to a cross-border delivery team supported launch."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: assess project delivery margin and staffing utilization before copying an affordability positioning. A cross-border agency has operating and management demands beyond the website itself."
+    ],
+    "evidence_gaps": [
+      "Explicitly not yet profitable. No CAC, salary costs, project margins or measured repeat-customer rates.",
+      "Startup cost total does not reconcile with line items; service scope and current/planned outsourcing statements vary. Revenue ranges are unaudited founder estimates."
+    ],
+    "tools": [
+      {
+        "name": "WordPress",
+        "role": "CMS",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "WordPress"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Google Tag Manager",
+        "role": "tag management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Tag Manager"
+      },
+      {
+        "name": "Google Search Console",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Search Console"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Ahrefs"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "Adobe Photoshop",
+        "role": "design",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Adobe Photoshop"
+      },
+      {
+        "name": "Java Beans",
+        "role": "development",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Java Beans"
+      }
+    ]
+  },
+  {
+    "slug": "bagisto",
+    "business_type": "software_product",
+    "description": "Bagisto is an open-source Laravel ecommerce platform supporting custom stores, marketplaces and related commerce extensions. It is part of Webkul’s broader product ecosystem.",
+    "customer": "Developers, agencies and merchants building customizable ecommerce systems.",
+    "problem": "Developers want commerce functionality in a familiar MVC framework without learning a separate specialized platform from scratch.",
+    "business_model": "Free open-source core with paid module licenses, priority support and customization services; recurring versus services/license revenue is not separated.",
+    "pricing_at_source_date": "Early multivendor extension launched around $149 after roughly seven to eight months. Current full price list absent.",
+    "acquisition": [
+      {
+        "channel": "Developer community / ecosystem coverage",
+        "status": "used",
+        "tactic": "Laravel News exposure materially increased traffic; GitHub feedback and contributions supported adoption.",
+        "section_index": 3
+      },
+      {
+        "channel": "Content / tutorials / launch directories",
+        "status": "used",
+        "tactic": "Published instructional videos and listed on Product Hunt and Betapage, helping early visibility.",
+        "section_index": 2
+      },
+      {
+        "channel": "Community support / events",
+        "status": "used",
+        "tactic": "Provided free live support and supported regional community activities; conferences and podcasts added exposure.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Cumulative revenue",
+        "value": 1000000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "First four years to December 2022 source",
+        "section_index": 0,
+        "support": "In the last 4 years, we have generated revenue worth $1M"
+      },
+      {
+        "metric": "Founder-labeled ARR",
+        "value": 350000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Described for past two years; exact as-of basis unclear",
+        "section_index": 0,
+        "support": "$350k ARR the past two years",
+        "qualifier": "Recurring basis unclear given paid licenses and services"
+      },
+      {
+        "metric": "Downloads",
+        "value": 70000,
+        "unit": "downloads",
+        "currency": null,
+        "period": "Cumulative at source",
+        "section_index": 0,
+        "support": "more than 70K downloads",
+        "qualifier": "More than; not paid customers"
+      }
+    ],
+    "build": {
+      "summary": "Released an initial Laravel/PHP commerce MVP in October 2018 and iterated with community feedback. Kept the core free for its first months, then monetized requested extensions, support and customization. Used organization-developed chat, helpdesk and ERP systems.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Webkul’s long ecommerce experience, existing technical organization and an active Laravel community reduced domain and implementation friction."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate developer adoption before building many paid modules. Open-source downloads and GitHub stars can show interest but require a separate conversion and support-cost model."
+    ],
+    "evidence_gaps": [
+      "Profitable is claimed without margin, CAC, payer count or services share. Download, community and broader user-base counts use different definitions.",
+      "Web3 and AI/ML expansion were future goals. Source calls a helpdesk framework Symphony; spelling and role are not silently corrected."
+    ],
+    "tools": [
+      {
+        "name": "Laravel",
+        "role": "commerce framework",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Laravel"
+      },
+      {
+        "name": "PHP",
+        "role": "language",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "PHP framework"
+      },
+      {
+        "name": "chatwhizz",
+        "role": "community chat",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "chatwhizz"
+      },
+      {
+        "name": "UV desk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "UV desk"
+      },
+      {
+        "name": "ODOO",
+        "role": "ERP framework",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "ODOO framework"
+      }
+    ]
+  },
+  {
+    "slug": "balsamiq-6ca3193c-54e3-4004-a5c2-cd0a869cb70f",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Balsamiq is a low-fidelity wireframing tool for communicating product and interface ideas. Its 2024 update centers on organizational maturity and sustainable costs.",
+    "customer": "Founders, product managers, analysts, developers and marketers, with some designers and students.",
+    "problem": "Sketch and discuss interfaces without learning complex visual-design software.",
+    "business_model": "Bootstrapped software business; this update does not detail license or subscription mix.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [
+      {
+        "channel": "Word of mouth",
+        "status": "used",
+        "tactic": "Remains effective after many years; founder gives no referral conversion or customer-acquisition cost.",
+        "section_index": 2
+      },
+      {
+        "channel": "Formal marketing / segmentation",
+        "status": "planned",
+        "tactic": "Hired marketing leadership and began experimenting with channels, customer segmentation and a possible brand refresh.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Team size",
+        "value": 30,
+        "unit": "people",
+        "currency": null,
+        "period": "At July 2024 source",
+        "section_index": 1,
+        "support": "team of 30 spread across Europe and the US"
+      }
+    ],
+    "build": {
+      "summary": "Originally emerged from a Confluence plugin solving a coworker’s specification problem while founder was an Adobe engineering lead. Current work includes pruning feature and technology complexity, introducing managers and monthly analytics, and returning to more efficient product delivery.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Longstanding brand, experienced engineering founder and sixteen years of customer relationships supported continued demand."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a narrow communication job can sustain a durable product, but maturity brings management and maintenance costs. Avoid projecting this established brand’s word of mouth onto a new entrant.",
+      "Simple visible features may mask substantial ongoing organization and infrastructure work."
+    ],
+    "evidence_gaps": [
+      "The $6.6M/year headline is not repeated in the body; no exact revenue, profit, prices, CAC or churn.",
+      "Cost-to-revenue balance was a current improvement goal. New marketing channels and branding had no demonstrated results. Current core stack absent."
+    ],
+    "tools": [
+      {
+        "name": "Confluence",
+        "role": "original plugin platform",
+        "status": "former",
+        "context": "Historical origin of Mockups; current integration status not established.",
+        "section_index": 1,
+        "support": "Confluence"
+      }
+    ]
+  }
+]

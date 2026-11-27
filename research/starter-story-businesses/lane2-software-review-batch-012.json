@@ -1,0 +1,403 @@
+[
+  {
+    "slug": "how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Payment for Stripe is a mobile point-of-sale app using Stripe infrastructure for in-person card collection. Its 2020 update describes pandemic disruption and partial recovery.",
+    "customer": "Merchants and small businesses accepting face-to-face payments.",
+    "problem": "Collect card payments through mobile devices and readers without assembling their own Stripe integration.",
+    "business_model": "Payment-linked app business; exact fee schedule is not restated. Processed merchant volume is distinct from app revenue.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [
+      {
+        "channel": "Organic growth / SEO / blog",
+        "status": "used",
+        "tactic": "Growth had been organic; redesigned the marketing page and started prospect-oriented articles, seeing more traffic without quantified sales.",
+        "section_index": 4
+      },
+      {
+        "channel": "Larger marketing program",
+        "status": "stopped",
+        "tactic": "Scrapped the planned 2020 SEO and marketing push because of budget constraints; planned to revisit it the next year.",
+        "section_index": 2
+      },
+      {
+        "channel": "Customer research",
+        "status": "used",
+        "tactic": "Surveyed merchants during lockdown to understand business impact and likely recovery; not a demonstrated acquisition channel.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Peak processed payment volume",
+        "value": 6000000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Monthly before COVID",
+        "section_index": 1,
+        "support": "over $6M in volume processed per month",
+        "qualifier": "Over; merchant transactions, not platform revenue"
+      },
+      {
+        "metric": "Historical monthly business revenue",
+        "value": 60000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Prior interview roughly one year earlier",
+        "section_index": 1,
+        "support": "making $60K per month on payments",
+        "qualifier": "Founder earnings language; rest of paragraph treats business revenue, not net profit"
+      },
+      {
+        "metric": "Business recovery versus prior peak",
+        "value": 90,
+        "unit": "percent of peak",
+        "currency": null,
+        "period": "Late 2020",
+        "section_index": 2,
+        "support": "recovered to 90% to the previous highs",
+        "qualifier": "Underlying measure not precisely defined"
+      }
+    ],
+    "build": {
+      "summary": "Expanded reader availability across several countries and added WeChat Pay and Alipay support. Founder remained the only full-time employee, prioritizing useful features and support while merchant activity was constrained.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Established Stripe-based app and merchant audience supported recovery without a large payroll burden."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: transaction-linked revenue is exposed to merchants’ economic activity, so recurring usage does not guarantee stable MRR. Model platform dependence and downturn cash needs."
+    ],
+    "evidence_gaps": [
+      "Source confusingly calls $15K to $7.5K weekly figures processed volume despite much larger monthly processing elsewhere; exclude these ambiguous figures.",
+      "Revenue missed a forecast; the reported $200K shortfall is not an operating loss. No fee rate, margin, churn or advertising return."
+    ],
+    "tools": [
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "Stripe payment platform"
+      },
+      {
+        "name": "Terminal",
+        "role": "payment hardware integration",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "Terminal devices"
+      },
+      {
+        "name": "Connect",
+        "role": "payment account integration",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "Connect accounts"
+      }
+    ]
+  },
+  {
+    "slug": "payment-for-stripe-6ec463b2-11cf-48d6-8fe5-e854d18f9e2d",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "A short Payment for Stripe update reports increased platform revenue, more connected accounts and expanded mobile payment acceptance.",
+    "customer": "Individuals and small businesses, with some enterprise users.",
+    "problem": "Accept card payments through mobile devices and supported terminals.",
+    "business_model": "Payment app business; pricing and exact fee model absent. Connected accounts and transaction volume are not paid subscriber revenue.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly revenue",
+        "value": 125000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Past year to December 2024 source",
+        "section_index": 1,
+        "support": "$125K per month over the past year"
+      },
+      {
+        "metric": "Cumulative processed volume",
+        "value": 717000000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Since 2015",
+        "section_index": 1,
+        "support": "processed $717M in volume",
+        "qualifier": "Merchant processing volume, not company revenue"
+      },
+      {
+        "metric": "Cumulative transactions",
+        "value": 10000000,
+        "unit": "transactions",
+        "currency": null,
+        "period": "Since 2015",
+        "section_index": 1,
+        "support": "across 10M transactions"
+      },
+      {
+        "metric": "Connected accounts",
+        "value": 580000,
+        "unit": "accounts",
+        "currency": null,
+        "period": "At source",
+        "section_index": 1,
+        "support": "580,000 connected accounts",
+        "qualifier": "Not established as active or paying accounts"
+      }
+    ],
+    "build": {
+      "summary": "Overhauled iOS and Android apps, launched Tap to Pay on iPhone and installable Android support on Stripe S700 and WisePOS E. No language or hosting details.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Existing payment-platform integration and accumulated merchant reach."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: revenue reportedly rose without more overhead or headcount, but this thin update cannot establish net margin or acquisition scalability."
+    ],
+    "evidence_gaps": [
+      "No ads, CAC, churn, fee schedule, costs or retained-user count. Body says roughly doubled since 2019 while title says tripled; retain body measurements."
+    ],
+    "tools": [
+      {
+        "name": "Tap to Pay on iPhone",
+        "role": "payment integration",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "Tap to Pay on iPhone"
+      },
+      {
+        "name": "Stripe S700",
+        "role": "payment terminal",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "Stripe S700"
+      },
+      {
+        "name": "WisePOS E",
+        "role": "payment terminal",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "WisePOS E"
+      }
+    ]
+  },
+  {
+    "slug": "how-i-started-a-successful-mobile-app-development-agency",
+    "business_type": "services",
+    "description": "Pioneer Mobile Applications builds iOS, Android and supporting web systems for clients, from concept validation through design, development and launch. It is a services agency.",
+    "customer": "Startups and larger organizations commissioning custom applications.",
+    "problem": "Clients need technical delivery and product-development expertise to turn ideas into working software.",
+    "business_model": "Project-based development services with repeat client work; no owned-app subscription revenue established.",
+    "pricing_at_source_date": "Typical client budgets described as $10K–$50K for startups and $100K-plus for enterprises; not a fixed service price list.",
+    "acquisition": [
+      {
+        "channel": "SEO / content",
+        "status": "used",
+        "tactic": "Published targeted material around searches such as affordable app development and built inbound inquiries.",
+        "section_index": 2
+      },
+      {
+        "channel": "Referrals / repeat clients",
+        "status": "used",
+        "tactic": "Transparent project tracking, frequent communication and quality delivery produced repeat projects and recommendations.",
+        "section_index": 3
+      },
+      {
+        "channel": "Google / Facebook ads",
+        "status": "used_unprofitable",
+        "tactic": "Tested both but reported poor conversion; no exact spend or ROI.",
+        "section_index": 4
+      },
+      {
+        "channel": "Social media",
+        "status": "used",
+        "tactic": "Contributed to greater website traffic alongside SEO; no separate conversion attribution.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly website visitors",
+        "value": 10000,
+        "unit": "visitors",
+        "currency": null,
+        "period": "At May 2019 source",
+        "section_index": 4,
+        "support": "over 10,000 visitors to our site",
+        "qualifier": "Over; not clients"
+      },
+      {
+        "metric": "Team size",
+        "value": 7,
+        "unit": "people",
+        "currency": null,
+        "period": "At source; full and part-time combined",
+        "section_index": 4,
+        "support": "team of seven individuals"
+      },
+      {
+        "metric": "Reported failed developer hiring cost",
+        "value": 100000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "After rapid hiring in 2018",
+        "section_index": 5,
+        "support": "spent over $100k on these developers",
+        "qualifier": "Over; founder describes expenditure as a loss"
+      }
+    ],
+    "build": {
+      "summary": "Founder’s campus dining app sold to his university and brought service referrals. Reused internal frameworks and project setup across client work. Rapid hiring without adequate vetting led to rework and costly failures; later limited capacity with a client waitlist.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Computer-science and business education, a real deployed app and recognized client experience supported credibility."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: services can validate demand and fund product learning, but delivery capacity and quality constrain growth. Model labor, support and project risk rather than treating agency sales as SaaS revenue."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit margin, hourly economics, CAC or retention. Referral effectiveness multiplier is unsupported by methodology.",
+      "Goals to double clients and halve build time are forecasts; proprietary frameworks are not named."
+    ],
+    "tools": [
+      {
+        "name": "GitHub",
+        "role": "code collaboration",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "GitHub"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Slack"
+      },
+      {
+        "name": "Asana",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Asana"
+      },
+      {
+        "name": "Xcode",
+        "role": "iOS development",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Xcode"
+      },
+      {
+        "name": "Android Studio",
+        "role": "Android development",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Android Studio"
+      },
+      {
+        "name": "Atom",
+        "role": "editor",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Atom"
+      },
+      {
+        "name": "Google Suite",
+        "role": "collaboration",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Google Suite"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Fabric",
+        "role": "crash monitoring",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Fabric"
+      },
+      {
+        "name": "Crashlytics",
+        "role": "crash monitoring",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Crashlytics"
+      }
+    ]
+  },
+  {
+    "slug": "how-we-increased-our-brand-through-seo",
+    "business_type": "services",
+    "description_section": 1,
+    "description": "Pioneer’s 2020 update describes continued custom mobile-app development and expanded marketing, with potential proprietary platforms still in development.",
+    "customer": "Small and large businesses commissioning app development.",
+    "problem": "Clients need help validating ideas and executing design, development and release.",
+    "business_model": "Custom development services and repeat client projects; planned owned platforms are not established product revenue.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [
+      {
+        "channel": "SEO / content",
+        "status": "used",
+        "tactic": "A frequent source of inbound leads, supported by time-intensive useful content targeted at app buyers.",
+        "section_index": 2
+      },
+      {
+        "channel": "Social media",
+        "status": "used",
+        "tactic": "Hired a dedicated team working across Twitter, Instagram, Facebook, LinkedIn and TikTok; no attribution or returns supplied.",
+        "section_index": 2
+      },
+      {
+        "channel": "Repeat customers",
+        "status": "used",
+        "tactic": "A substantial unspecified share of work came from previous clients, maintained through service and sometimes free help.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Continued its agency development process and began building proprietary platforms for future launch. No implementation details, scope, timeline or revenue for these products provided.",
+      "section_index": 4
+    },
+    "advantages": [
+      "Existing project experience and client relationships offered repeat work and a basis for educational marketing."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: useful search content can produce service inquiries, but count qualified projects and delivery margin rather than social impressions. Free support needs limits to avoid eroding agency economics.",
+      "Separate the service business from any future product when evaluating whether this is an app idea to replicate."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, team count, CAC, ad spend, project values or technical stack. Claims about client app earnings are not Pioneer revenue.",
+      "Founder’s motivational assertion that most quit near success is not measured evidence and should not imply guaranteed outcomes."
+    ],
+    "tools": []
+  }
+]

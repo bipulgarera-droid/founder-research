@@ -1,0 +1,171 @@
+{
+  "id": "story-leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app",
+  "business_name": "Qolty",
+  "business_domain": "qolty.com",
+  "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app",
+  "content_sha256": "4f1e18a81801a05dcd0f84c9a1cbceaa63d22818f74030de8569944a155d5fd1",
+  "source_published_at": "2019-06-01T00:00:00+00:00",
+  "source_word_count": 2313,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:13:22.344109+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1074,
+      "support_sha256": "64d4dbb1d6e275a187c6adf73fec5b30d8399c24c75e45f630f5384704950b07"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app",
+    "content_sha256": "4f1e18a81801a05dcd0f84c9a1cbceaa63d22818f74030de8569944a155d5fd1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Apple HealthKit",
+        "role": "integration",
+        "status": "used",
+        "context": "Source names integration but loosely describes Apple tooling; precise HealthKit versus related framework implementation is not established.",
+        "evidence": {
+          "section": "How did you manage to get this off the ground and attract customers?",
+          "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#how-did-you-manage-to-get-this-off-the-ground-and-attract-customers",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1147,
+            "char_end": 1164,
+            "support_sha256": "c5eeb373a46b601a733776c45968718fe7679b549d5dfe2a657360f91008436a"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Qolty is Shuhan He’s digital patient-data and research platform within the Conduct Science network. The 2019 account emphasizes electronic surveys, symptom tracking and implementation services rather than disclosed revenue.",
+  "customer": "Hospitals, physicians and researchers collecting longitudinal patient information.",
+  "problem": "Paper surveys and separate visits create fragmented data and burdensome follow-up.",
+  "business_model": "Per-patient software plans plus quoted private-label development and assisted institutional integration.",
+  "pricing_at_source_date": "Qolty Web about $10/patient/month; Core $15–$20/patient/month. Private-label development quoted around $10k–$19k, with customer branding.",
+  "acquisition": [
+    {
+      "channel": "Health conferences and institutional outreach",
+      "status": "used",
+      "tactic": "Co-founder met hospital stakeholders at digital-health conferences; Children’s Hospital Los Angeles is cited as an early adopter.",
+      "section": "How did you manage to get this off the ground and attract customers?",
+      "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#how-did-you-manage-to-get-this-off-the-ground-and-attract-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2759,
+        "support_sha256": "08d56bb9f8f782f15f56e619ec3590c9813e01e5f944d15c82a6c5f5b34b7d0f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Consultative implementation",
+      "status": "used",
+      "tactic": "Sales involved needs consultations, assistance applying for grants, installation and training; substantial onboarding work accompanied contracts.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1669,
+        "support_sha256": "3d3b4bf266a5371c857f3dacb6f52b7e350448538cdfb619557cd2a40c745bef"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Web plan price",
+      "value": 10,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "per patient per month, approximately in 2019",
+      "section": "How did you manage to get this off the ground and attract customers?",
+      "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#how-did-you-manage-to-get-this-off-the-ground-and-attract-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2032,
+        "char_end": 2057,
+        "support_sha256": "bcdac7bebb675b76cc4aab5f3bd1d351183b63b082d8b4da0a30bdb3881b3bb5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-06-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Core plan price",
+      "value": {
+        "min": 15,
+        "max": 20
+      },
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "per patient per month",
+      "section": "How did you manage to get this off the ground and attract customers?",
+      "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#how-did-you-manage-to-get-this-off-the-ground-and-attract-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2177,
+        "char_end": 2205,
+        "support_sha256": "8319c8dac6b0d1eacc8e3494501daccf9d747b3768b01beccef6968c0eea5bbc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-06-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Private-label development price",
+      "value": {
+        "min": 10000,
+        "max": 19000
+      },
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "quoted development range, not monthly income",
+      "section": "How did you manage to get this off the ground and attract customers?",
+      "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#how-did-you-manage-to-get-this-off-the-ground-and-attract-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2579,
+        "char_end": 2622,
+        "support_sha256": "27c258dce2e9319d95cf9b033740147301229155846edfa11727eb2520d870bb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-06-01T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Doctor/researcher and contributors identified clinical data problems through their work and patient experience. Digitized established surveys and psychological tests, consulted doctors on geofencing, and paid developers hourly for integration. Original build time and total development spend are absent.",
+    "section": "Take us through the process of designing and planning Qolty’s offerings?",
+    "source_url": "https://www.starterstory.com/stories/leveraging-my-experience-as-a-doctor-to-create-a-digital-health-app#take-us-through-the-process-of-designing-and-planning-qolty-s-offerings",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3375,
+      "support_sha256": "0c47b813c82101d7e63633a5deba8f24282fa1d3e7e6d64f9c9a1ccbde0f04dc"
+    }
+  },
+  "advantages": [
+    "Medical/research background, hospital access and an existing scientific equipment network supplied domain understanding and credibility."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: institutional software needs consent, data governance, validated implementation and buyer trust, beyond an app interface. Test the cost and duration of procurement/onboarding rather than assuming per-patient prices imply easy recurring profit."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, patient count, churn, CAC or engineering stack. Fifty-percent yearly growth is a target. Clinical benefit, elimination of bias and compliance claims are not independently verified; parent-network performance is not Qolty income."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

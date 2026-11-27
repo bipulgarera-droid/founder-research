@@ -1,0 +1,399 @@
+{
+  "id": "story-we-created-a-100k-month-no-code-tool-for-video-game-developers",
+  "business_name": "Scirra Ltd",
+  "business_domain": "construct.net",
+  "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers",
+  "content_sha256": "f2204de026ec5268e15b5e634d0a5c8513b56726f153ca698293ca0719b00d2e",
+  "source_published_at": "2021-09-26T00:00:00+00:00",
+  "source_word_count": 4501,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:44:39.770460+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1489,
+      "support_sha256": "a4b0a04ca39cccdd7335f05badc580ec6b8eef002f5b11980ed9a2be9a7b5919"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers",
+    "content_sha256": "f2204de026ec5268e15b5e634d0a5c8513b56726f153ca698293ca0719b00d2e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "C++",
+        "role": "game engine",
+        "status": "former",
+        "context": "Earlier Construct Classic and Construct 2 engine implementation.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1236,
+            "char_end": 1254,
+            "support_sha256": "e3266c2c713faf632648833f0d0e5930fdeb0f03abf059dbc5f2b874af8b11e4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML5",
+        "role": "game runtime",
+        "status": "used",
+        "context": "Export format and browser technology direction.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1579,
+            "char_end": 1625,
+            "support_sha256": "12deeeace8d9f7ed0b05abc606aa5b5ab885d6afa8771632485efb0bc7ec4248"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ASP.NET",
+        "role": "web backend",
+        "status": "used",
+        "context": "Website framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 101,
+            "char_end": 111,
+            "support_sha256": "0803f5b030dca8cef61c14e3bfe4f9366c1c44fbfc15f7a2e8b389a895a019a2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "C#",
+        "role": "web backend",
+        "status": "used",
+        "context": "Website language.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 101,
+            "char_end": 111,
+            "support_sha256": "0803f5b030dca8cef61c14e3bfe4f9366c1c44fbfc15f7a2e8b389a895a019a2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Visual Studio",
+        "role": "development",
+        "status": "used",
+        "context": "Website development environment.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 115,
+            "char_end": 128,
+            "support_sha256": "026bf2b64617f7c3f5945dcecf5ff629ad7dbbe7a5878662f34b61e17870a467"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft SQL Server",
+        "role": "database",
+        "status": "used",
+        "context": "Website database.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 137,
+            "char_end": 151,
+            "support_sha256": "2d47e16e9c33278e132e0ceca677dc24cb4f2279872504aa1a6fae5484806c5e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon SES",
+        "role": "email delivery",
+        "status": "former",
+        "context": "Earlier custom delivery system replaced by SendGrid.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 357,
+            "char_end": 373,
+            "support_sha256": "a62acd1510874db5487af35d880bd377c29c0a356339d82ecc1029a6e9e40e23"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "email delivery",
+        "status": "used",
+        "context": "Current email delivery.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 493,
+            "char_end": 510,
+            "support_sha256": "5a33057801ad17870f38cb2a6336f7efe0a64fa8d2ea76bcade480020110e80f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Xero",
+        "role": "accounting",
+        "status": "used",
+        "context": "Replaced spreadsheet accounting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 705,
+            "char_end": 720,
+            "support_sha256": "2cf7dd31fc6d98a1eb7419770d04cc492cf78d7138b11086f3942785bc892ef0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Custom checkout payment provider.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 949,
+            "char_end": 973,
+            "support_sha256": "6af12b2eb30ce9cebd20020b5a4e39cb34350f5a034f5f1969d6c6a51cd6f1b7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PayPal",
+        "role": "payments",
+        "status": "used",
+        "context": "Custom checkout payment provider.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 949,
+            "char_end": 973,
+            "support_sha256": "6af12b2eb30ce9cebd20020b5a4e39cb34350f5a034f5f1969d6c6a51cd6f1b7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Azure",
+        "role": "hosting",
+        "status": "used",
+        "context": "Hosts infrastructure.",
+        "evidence": {
+          "section": "Advice for other entrepreneurs who want to get started or are just starting?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 2410,
+            "char_end": 2441,
+            "support_sha256": "85d3e42504f9d3c4a0c96478e6d6629b5b0138cf2af56c0fe2f57c27dbd35127"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website traffic measurement.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1234,
+            "char_end": 1255,
+            "support_sha256": "e11f176c07706f7e6ca3d8941bd42e88295314cddd47f0dd0dcdec1fe124773d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Comparison traffic source.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1325,
+            "char_end": 1345,
+            "support_sha256": "a2323699f98cc433273612e4b76b239d82aaf2c0fa77a6a1a9856edc870ae6e9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Construct 3 is a browser-based game engine combining visual programming with flexible game creation. It succeeded earlier desktop and open-source versions and shifted the business from perpetual licenses to subscriptions.",
+  "customer": "Game creators who want control over game behavior without needing traditional programming, with educational distribution as an additional segment.",
+  "problem": "Simpler game tools can impose rigid templates, while conventional engines demand coding; users want accessible creation without losing creative control.",
+  "business_model": "Monthly and annual subscriptions sold mainly through a custom website checkout, plus an educational curriculum-and-license partner. Early low-price perpetual licenses belong to Construct 2, not current pricing.",
+  "pricing_at_source_date": "Current plan amounts are not supplied. Country-specific monthly and discounted billing improved uptake in one market; no measured conversion lift is given.",
+  "acquisition": [
+    {
+      "channel": "Existing community and referrals",
+      "status": "used",
+      "tactic": "Construct Classic users seeded the commercial launch; word of mouth and a long-running community remained central.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3505,
+        "support_sha256": "5deed1d10d549bcfb7a4cc6510f27dd53bafb0bab258b7e2288e6d9573b5a264"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Technical content and SEO",
+      "status": "used",
+      "tactic": "Substantive blog posts and Hacker News distribution attracted attention and built reputation.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2515,
+        "support_sha256": "24a4830b0bbff5ae230a30f230d26b85000f30a516265677b5918b46305daf34"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Publicity campaign",
+      "status": "used",
+      "tactic": "A deliberately unusual billboard generated online press coverage. Reach is reported, but paid sales attribution and ROI are not.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2515,
+        "support_sha256": "24a4830b0bbff5ae230a30f230d26b85000f30a516265677b5918b46305daf34"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Education partnership",
+      "status": "used",
+      "tactic": "StemFuse distributed curriculum and licenses in the United States.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2909,
+        "support_sha256": "f76e328318cdb44da07bcf98ebcf414621fef1c7d06f32f86446087653f2562b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 100000,
+      "unit": "money",
+      "period": "At September 2021 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate revenue; not net profit",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 873,
+        "char_end": 916,
+        "support_sha256": "e22968c54ed2056bf1362c66071d26c59afe4793c2575113aa492c433348f641"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-26T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Annual revenue growth",
+      "value": {
+        "min": 30,
+        "max": 40
+      },
+      "unit": "percent",
+      "period": "Recent year-on-year growth at source date",
+      "qualifier": "Approximate self-reported range",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 301,
+        "char_end": 342,
+        "support_sha256": "cb2251b2af17e4e0fb9a7fad1ffe572c270dc6ad53a5245a42de6bf7f1dfcf21"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-26T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The brothers supplied complementary engine and web expertise. Earlier engines used substantial C++ code; the product moved toward HTML5 and browser delivery. A custom checkout provides billing flexibility but is hard to maintain. The website uses ASP.NET/C#, SQL Server and Azure; a costly rewrite followed an incompatible initial hosting design.",
+    "section": "What platform/tools do you use for your business?",
+    "source_url": "https://www.starterstory.com/stories/we-created-a-100k-month-no-code-tool-for-video-game-developers#what-platform-tools-do-you-use-for-your-business",
+    "evidence_location": {
+      "section_index": 7,
+      "char_start": 0,
+      "char_end": 1336,
+      "support_sha256": "1e972883655e6fd29388b3c9a851a5a2d215350cc8d6ab6045f07ac68ee98c8c"
+    }
+  },
+  "advantages": [
+    "An established free-product community, deep engineering skills and low living expenses supported the transition into a commercial product."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this outcome reflects years of engine development and community accumulation, not a quick no-code business build.",
+    "Subscription conversion faced resistance, and technical architecture errors caused burnout. Current qualitative profitability does not reveal paid acquisition economics."
+  ],
+  "evidence_gaps": [
+    "No current prices, margins, CAC, LTV or churn cohorts.",
+    "Planned six-figure transition losses did not occur and must not be recorded as actual losses."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

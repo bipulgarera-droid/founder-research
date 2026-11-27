@@ -1,0 +1,420 @@
+[
+  {
+    "slug": "badger-maps-building-a-sales-route-planning-app-to-3-3m-arr",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "Badger Maps combines customer records, maps, route planning and schedules for field salespeople. The mobile and web product helps representatives organize territories and spend more time selling.",
+    "customer": "Outside sales representatives and teams; sales managers and sales-operations staff often make purchasing decisions.",
+    "problem": "Customer data, maps and calendars were disconnected, making it hard to decide whom to visit and plan efficient routes.",
+    "business_model": "Monthly SaaS subscriptions. The founder’s sales experience helped monetize early while an engineering cofounder built the product.",
+    "pricing_at_source_date": "The founder reports a $35 monthly price, unchanged from the initial offer through the March 2019 interview. Seat/package details are not specified.",
+    "acquisition": [
+      {
+        "channel": "Customer referrals and success",
+        "status": "used",
+        "tactic": "Founder says most deals come from satisfied customers recommending the app. Product training, phone, email and chat support are treated as acquisition and retention investments.",
+        "section_index": 3
+      },
+      {
+        "channel": "Direct sales",
+        "status": "used",
+        "tactic": "Approaches industries and companies judged suitable; founder had professional field/software sales experience.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "used",
+        "tactic": "Limited use because clicks are expensive and few clickers sign up. This is a concern about acquisition economics, not a quantified proof of campaign losses.",
+        "section_index": 4
+      },
+      {
+        "channel": "Industry podcast",
+        "status": "used",
+        "tactic": "Hosts Outside Sales Talk and appears on other sales shows; no attributable revenue supplied.",
+        "section_index": 7
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual revenue",
+        "value": 3300000,
+        "unit": "money",
+        "period": "At March 2019 source",
+        "section_index": 0,
+        "support": "we’re making $3.3 million a year",
+        "currency": "unspecified_dollar",
+        "qualifier": "Annual revenue wording; no profit disclosed"
+      },
+      {
+        "metric": "Monthly price",
+        "value": 35,
+        "unit": "money",
+        "period": "At source date and initial offer",
+        "section_index": 2,
+        "support": "what we charge now, $35/month",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Team",
+        "value": 60,
+        "unit": "people",
+        "period": "At source date",
+        "section_index": 0,
+        "support": "have 60 employees"
+      }
+    ],
+    "build": {
+      "summary": "A technical cofounder built a web MVP and basic app. Initial value was simply visualizing customer locations; routing, filters, scheduling and lead data followed customer conversations. Google Maps API and AWS are explicit application infrastructure.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Firsthand field-sales knowledge made customer discovery and selling easier.",
+      "Customers are themselves communicators, potentially strengthening referral distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test a narrow workflow integration with a clear buyer before copying a mature feature suite.",
+      "Account for training and support costs, mapping dependencies and mobile reliability when evaluating margins."
+    ],
+    "evidence_gaps": [
+      "No actual CAC, LTV, churn, net margin, ad spend or startup budget.",
+      "Qualitative referral strength and growth do not establish profitable paid scaling."
+    ],
+    "tools": [
+      {
+        "name": "Google Maps API",
+        "role": "mapping",
+        "status": "used",
+        "context": "Core application platform.",
+        "section_index": 6,
+        "support": "The Google Maps API and AWS are the most important platforms that we leverage with our own app."
+      },
+      {
+        "name": "AWS",
+        "role": "hosting/infrastructure",
+        "status": "used",
+        "context": "Core application infrastructure.",
+        "section_index": 6,
+        "support": "The Google Maps API and AWS are the most important platforms that we leverage with our own app."
+      },
+      {
+        "name": "Google Workspace",
+        "role": "collaboration",
+        "status": "used",
+        "context": "Source calls it Google Apps; documents and slides.",
+        "section_index": 6,
+        "support": "Google Apps are probably the most important"
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "Internal and cross-office messaging.",
+        "section_index": 6,
+        "support": "We also use slack for fast communication"
+      },
+      {
+        "name": "Badger Maps",
+        "role": "sales operations",
+        "status": "used",
+        "context": "Uses own product for field sales.",
+        "section_index": 6,
+        "support": "we use Badger Maps for our field sales efforts."
+      }
+    ]
+  },
+  {
+    "slug": "how-our-podcast-for-field-salespeople-became-one-of-the-most-popular-sales-podcasts",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "The April 2020 Badger Maps update reports a larger field-sales software business, a growing specialist podcast and a shift toward larger customer organizations. Pandemic restrictions simultaneously caused some customers to pause subscriptions.",
+    "customer": "Field salespeople and sales organizations, with an increasing emphasis on larger companies.",
+    "problem": "Sales teams need efficient routing and customer scheduling, but the product’s value depends partly on being able to make physical visits.",
+    "business_model": "Subscription field-sales software. Enterprise-oriented features aim at lower churn and less price sensitivity, with longer sales cycles as a tradeoff.",
+    "pricing_at_source_date": "No updated prices are given. Do not carry the earlier monthly price forward as a current 2020 quote.",
+    "acquisition": [
+      {
+        "channel": "Customer referrals",
+        "status": "used",
+        "tactic": "Customer recommendations remain the largest reported source of awareness and traffic.",
+        "section_index": 2
+      },
+      {
+        "channel": "Outside Sales Talk podcast",
+        "status": "used",
+        "tactic": "Narrow focus on outside-sales skills and expert summaries attracted the intended audience and exposed listeners to Badger. Popularity is claimed without download or conversion metrics.",
+        "section_index": 2
+      },
+      {
+        "channel": "Newsletter",
+        "status": "used",
+        "tactic": "A monthly digest curates free field-sales training resources; founder calls it successful but supplies no attributable revenue.",
+        "section_index": 2
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "This update gives no current ad campaign result or budget.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual revenue",
+        "value": 4300000,
+        "unit": "money",
+        "period": "At April 2020 update",
+        "section_index": 1,
+        "support": "we’re making $4.3 million a year",
+        "currency": "unspecified_dollar",
+        "qualifier": "Annual revenue wording, not profit"
+      },
+      {
+        "metric": "Team",
+        "value": 70,
+        "unit": "people",
+        "period": "At source date",
+        "section_index": 1,
+        "support": "have 70 employees"
+      }
+    ],
+    "build": {
+      "summary": "A larger engineering team enabled features attractive to larger organizations. The company expanded across multiple offices, while leadership increased direct customer contact during the pandemic. Customers pausing now said they intended to return, but future returns were not observed in this source.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Specialist content reaches the same professional niche served by the product.",
+      "Larger buyers reportedly churn less and are less price-sensitive than smaller accounts."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: distribution can come from teaching the buyer’s job rather than only demonstrating software.",
+      "Stress-test external conditions that can suspend the customer workflow; expressed intent to resume is not retained revenue."
+    ],
+    "evidence_gaps": [
+      "No churn rates, CAC, LTV, profit, enterprise contract values or podcast conversion figures.",
+      "The larger-customer retention claim is qualitative and the effects of the pandemic were still unfolding."
+    ],
+    "tools": [
+      {
+        "name": "Google Maps",
+        "role": "mapping integration",
+        "status": "used",
+        "context": "Named component of the field-sales product.",
+        "section_index": 1,
+        "support": "combining Google Maps integrates with your CRM"
+      }
+    ],
+    "stack_note": "Earlier AWS usage is not independently restated in this dated update."
+  },
+  {
+    "slug": "how-i-launched-a-payment-software-side-hustle-with-over-1m-in-transactions",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "Checkout Page lets nontechnical businesses create payment links and embedded checkout forms for products or services. Founder Sander built it as a side project and was adding designer Andy as a cofounder to move beyond slow solo growth.",
+    "customer": "Independent businesses taking payments through websites, chats, social channels or QR codes.",
+    "problem": "Merchants need a simple checkout without custom development; broad customer needs also make positioning and feature prioritization difficult.",
+    "business_model": "At this March 2022 source, revenue comes from fees on processed transactions and fluctuates with merchant activity. Payment volume is not company revenue.",
+    "pricing_at_source_date": "The transaction-fee percentage is not disclosed. The founders were not paying themselves salaries; low reported operating costs therefore exclude their labor.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt and Quora",
+        "status": "used",
+        "tactic": "Launch exposure and continuing listing traffic plus relevant payment-question answers were the strongest reported channels. Initial signups often did not activate.",
+        "section_index": 4
+      },
+      {
+        "channel": "SEO and content",
+        "status": "used",
+        "tactic": "Generic keyword traffic was low quality and the blog had not found a successful approach. Integration-specific landing pages brought better leads at low volume.",
+        "section_index": 4
+      },
+      {
+        "channel": "Personal support",
+        "status": "used",
+        "tactic": "Founder-led support helps solve customer problems and builds relationships; no measured retention improvement.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid-ad channel or return is established.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Processed payment volume",
+        "value": 1000000,
+        "unit": "money",
+        "period": "Previous year, 2021",
+        "section_index": 0,
+        "support": "processed over $1 million in transactions with $13k in annual revenue",
+        "currency": "unspecified_dollar",
+        "qualifier": "More than; merchant transaction volume, not company sales"
+      },
+      {
+        "metric": "Annual revenue",
+        "value": 13000,
+        "unit": "money",
+        "period": "Previous year, 2021",
+        "section_index": 0,
+        "support": "with $13k in annual revenue",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Monthly revenue",
+        "value": 1200,
+        "unit": "money",
+        "period": "At March 2022 source",
+        "section_index": 5,
+        "support": "Our current revenue is around $1200 per month with around $200 in costs.",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate transactional revenue, not MRR"
+      },
+      {
+        "metric": "Monthly operating costs",
+        "value": 200,
+        "unit": "money",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "around $200 in costs",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; excludes founder salaries"
+      }
+    ],
+    "build": {
+      "summary": "A frontend freelancer with limited backend experience built a narrow checkout MVP, then learned from support. Neutral checkout styling fit merchant branding; a designer cofounder later improved decisions and user experience. Frontend hosting is explicitly Vercel.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Simple integration and direct support reduce merchant friction."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate activation and merchant payment volume rather than launch upvotes.",
+      "Customers may outgrow a generic product or require niche features; crowded competition and limited founder time slowed progress."
+    ],
+    "evidence_gaps": [
+      "No fee rate, CAC, LTV, churn rate or paid-ad evidence.",
+      "The monthly cost/revenue gap is not labor-adjusted net profit."
+    ],
+    "tools": [
+      {
+        "name": "GitHub",
+        "role": "development management",
+        "status": "used",
+        "context": "Especially GitHub Projects.",
+        "section_index": 7,
+        "support": "Github (especially Github Projects) for managing development"
+      },
+      {
+        "name": "Telegram",
+        "role": "notifications",
+        "status": "used",
+        "context": "Operational notifications.",
+        "section_index": 7,
+        "support": "Telegram for notifications"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Interface design.",
+        "section_index": 7,
+        "support": "Figma to design interfaces"
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO analytics",
+        "status": "used",
+        "context": "Keyword and backlink monitoring.",
+        "section_index": 7,
+        "support": "To keep track of SEO we use Ahrefs"
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "Cofounder communication.",
+        "section_index": 7,
+        "support": "we use Slack and Trello to communicate and plan"
+      },
+      {
+        "name": "Trello",
+        "role": "planning",
+        "status": "used",
+        "context": "Cofounder planning.",
+        "section_index": 7,
+        "support": "we use Slack and Trello to communicate and plan"
+      },
+      {
+        "name": "Vercel",
+        "role": "frontend hosting",
+        "status": "used",
+        "context": "Frontend and staging environments.",
+        "section_index": 7,
+        "support": "I love Vercel for hosting our frontend"
+      }
+    ]
+  },
+  {
+    "slug": "checkout-page-11cb35ad-5da8-4c4e-bd41-ccd8d65085bd",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "This brief June 2025 Checkout Page update reports doubled MRR in 2024, entry into TinySeed and a growing team. It does not restate the product in detail or disclose a current revenue amount.",
+    "customer": "Not redefined in this short update; the earlier source describes independent businesses needing payment checkout.",
+    "problem": "The founder is moving from a small side-project organization toward a team able to ship more product and expand marketing.",
+    "business_model": "The update uses MRR terminology, unlike the older transaction-fee account, but does not explain current billing or any pricing-model change.",
+    "pricing_at_source_date": "No prices or present MRR disclosed.",
+    "acquisition": [
+      {
+        "channel": "SEO and marketing",
+        "status": "used",
+        "tactic": "A dedicated SEO team member was hired and marketing is being increased; no measured acquisition outcome.",
+        "section_index": 1
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR growth factor",
+        "value": 2,
+        "unit": "multiple",
+        "period": "Calendar 2024",
+        "section_index": 1,
+        "support": "We've doubled our MRR in 2024",
+        "qualifier": "Growth factor only; starting and ending amounts unknown"
+      },
+      {
+        "metric": "Target MRR",
+        "value": 30000,
+        "unit": "money",
+        "period": "End of 2025 goal in June 2025 update",
+        "section_index": 1,
+        "support": "We're aiming to reach $30k MRR by the end of the year.",
+        "currency": "unspecified_dollar",
+        "qualifier": "Target, not achieved revenue"
+      },
+      {
+        "metric": "New team members",
+        "value": 3,
+        "unit": "people",
+        "period": "After joining TinySeed in November 2024",
+        "section_index": 1,
+        "support": "we've hired 3 new team members (1 dev, 1 support, 1 SEO)"
+      }
+    ],
+    "build": {
+      "summary": "Added development, support and SEO capacity, with another developer sought. Product expansion is a stated priority; specific features and stack are not supplied.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Accelerator participation and a team increase available execution capacity."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: the meaningful update is organizational growth; keep the revenue goal separate from realized results."
+    ],
+    "evidence_gaps": [
+      "Very short update: no current amount, profit, pricing, CAC, LTV, churn or ad results."
+    ],
+    "tools": [],
+    "stack_note": "TinySeed is an accelerator/fund, not an implementation tool."
+  }
+]

@@ -1,0 +1,226 @@
+{
+  "id": "story-this-couple-solved-their-own-problem-built-a-profitable-inventory-saas",
+  "business_name": "Inventora",
+  "business_domain": "inventora.com",
+  "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas",
+  "content_sha256": "c990f1a34e58fb8c69f87fd65cf14ad3c2b3e6936663fe2ee64a9aa8ba083631",
+  "source_published_at": "2021-09-04T00:00:00+00:00",
+  "source_word_count": 1867,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:58:24.285201+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 663,
+      "support_sha256": "ea2169ba9db5abd652502aa1eefaeae1fce71f1f1a91575a2dd64d1fb555dc97"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas",
+    "content_sha256": "c990f1a34e58fb8c69f87fd65cf14ad3c2b3e6936663fe2ee64a9aa8ba083631",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Carrd",
+        "role": "Landing page",
+        "context": "Initial minimal website.",
+        "status": "former",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 283,
+            "char_end": 288,
+            "support_sha256": "a042c18889692fc3f1f7e122967162edc3cb2cc625c625b8d6909b58fcfbf793"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Billing",
+        "context": "Existing payment code and current billing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 98,
+            "char_end": 104,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "BaseDash",
+        "role": "Data/admin",
+        "context": "Analytics and data administration.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 122,
+            "char_end": 130,
+            "support_sha256": "5afc75358bede0c7201130eb108be2b0db58c09e73022fdb7790d5ac8d1c4fb9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Inventora links finished-product stock with raw materials and cost calculations for handmade-product businesses.",
+  "customer": "Artisans such as candle makers, textile artists and jewelry designers.",
+  "problem": "Spreadsheets and generic inventory systems did not adequately connect raw-material consumption to finished products at an accessible price.",
+  "business_model": "Freemium inventory SaaS with newly launched premium features.",
+  "pricing_at_source_date": "Free plan retained; exact premium rates absent.",
+  "acquisition": [
+    {
+      "channel": "Founder audience",
+      "tactic": "Founder introduced the tool to her handmade-business audience through Instagram and Facebook.",
+      "status": "used",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 2085,
+        "support_sha256": "de28e902e61ff42929fc9291c23efc2ae57c4d3493237ecd93e28157fbbe944c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Communities/direct messages",
+      "tactic": "Answered existing inventory questions in niche groups and messaged makers on Instagram.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1318,
+        "support_sha256": "7aa9c8d07825db2907fc5078b35aecf08f5a4934fda2cb9bfa1e61f9f419a1d7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "User videos/affiliates",
+      "tactic": "Unsolicited walkthroughs boosted discovery; an affiliate program launched recently to encourage more sharing.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1318,
+        "support_sha256": "7aa9c8d07825db2907fc5078b35aecf08f5a4934fda2cb9bfa1e61f9f419a1d7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO/email",
+      "tactic": "Beginning blog/search content and monthly newsletters.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1318,
+        "support_sha256": "7aa9c8d07825db2907fc5078b35aecf08f5a4934fda2cb9bfa1e61f9f419a1d7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "tactic": "Reports zero marketing spend through soft launch.",
+      "status": "not_used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1318,
+        "support_sha256": "7aa9c8d07825db2907fc5078b35aecf08f5a4934fda2cb9bfa1e61f9f419a1d7"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 500,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "Early premium launch period in 2021",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 551,
+        "char_end": 566,
+        "support_sha256": "ad31c23fae108b7c2dc9664eb9f6a245f452130ce20222c9a21be6e7b41d72b4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Users",
+      "value": 2500,
+      "unit": "users",
+      "currency": null,
+      "period": "Four months after free soft launch",
+      "qualifier": "Lower bound; includes free users",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 469,
+        "char_end": 492,
+        "support_sha256": "88c28afc2a8fc304997e76de4826793db2db39f0273f5526350ec16080f41549"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Built from founder’s own fragrance-shop spreadsheets, then linked materials to products. Technical cofounder reused user accounts, billing and signup code from a defunct side project. Frontend calculations deliberately matched small artisan data volumes; initial landing page used Carrd.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1405,
+      "support_sha256": "6daa3cada6a03f5c69b9f97e18c09ba74ee254e2a920ca5928134e15d6286e74"
+    }
+  },
+  "advantages": [
+    "One founder was the exact target user with an artisan network; the other had substantial startup experience as an Adalo founder.",
+    "Existing reusable code and outside business income kept launch needs modest."
+  ],
+  "replication_notes": [
+    "Reusable code and trusted community access are part of the initial advantage, not universally available free inputs.",
+    "Early free usage and premium MRR remain small; future revenue goals and pending grant application are not achieved results.",
+    "The statement that founders cannot fail is optimism, not evidence."
+  ],
+  "evidence_gaps": [
+    "No price, paid subscriber count, CAC, churn, costs or profit amount.",
+    "Publication and relative timing are imprecise; grant/investor interest did not establish committed financing."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

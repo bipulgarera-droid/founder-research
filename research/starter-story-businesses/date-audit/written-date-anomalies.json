@@ -1,0 +1,139 @@
+{
+  "summary": {
+    "audited_at": "2026-11-20T07:18:03.670358+00:00",
+    "audit_as_of_date": "2026-11-20",
+    "scope": "Every saved case-record and blog record; all retained matching HTML; read-only review date consistency. No network or source mutation.",
+    "totals": {
+      "written_case": {
+        "all_saved_records": {
+          "records": 3325,
+          "publication_present": 3166,
+          "publication_missing": 159,
+          "publication_valid": 3166,
+          "displayed_date_present": 1642,
+          "displayed_date_missing": 1683,
+          "displayed_date_valid": 1642,
+          "visible_publication_labels": 1638,
+          "visible_modified_labels": 4,
+          "retained_html_available": 10,
+          "modified_present": 3166,
+          "retrieved_present": 3325,
+          "profile_revenue_with_unknown_measurement_date": 2693,
+          "date_basis_counts": {
+            "saved_meta_and_displayed_label_agree": 1637,
+            "missing_in_saved_record": 155,
+            "archived_html_meta_field_only": 1523,
+            "retained_html_metadata_confirms_saved_publication": 6,
+            "recovered_from_retained_html_publication_metadata": 4
+          },
+          "flag_counts": {}
+        },
+        "collected_prose": {
+          "records": 3166,
+          "publication_present": 3166,
+          "publication_missing": 0,
+          "publication_valid": 3166,
+          "displayed_date_present": 1642,
+          "displayed_date_missing": 1524,
+          "displayed_date_valid": 1642,
+          "visible_publication_labels": 1638,
+          "visible_modified_labels": 4,
+          "retained_html_available": 6,
+          "modified_present": 3166,
+          "retrieved_present": 3166,
+          "profile_revenue_with_unknown_measurement_date": 2693,
+          "date_basis_counts": {
+            "saved_meta_and_displayed_label_agree": 1637,
+            "archived_html_meta_field_only": 1523,
+            "retained_html_metadata_confirms_saved_publication": 6
+          },
+          "flag_counts": {}
+        },
+        "statuses": {
+          "collected": 3166,
+          "episode_or_other_format": 125,
+          "no_public_article": 32,
+          "insufficient_article_text": 1,
+          "unsupported_body_structure": 1
+        },
+        "publication_years": {
+          "2018": 84,
+          "2019": 241,
+          "2020": 208,
+          "2021": 540,
+          "2022": 1061,
+          "2023": 543,
+          "2024": 319,
+          "2025": 110,
+          "2026": 60
+        },
+        "modified_2026_with_publication_before_2025": 1543
+      },
+      "blog": {
+        "all_saved_records": {
+          "records": 86,
+          "publication_present": 86,
+          "publication_missing": 0,
+          "publication_valid": 86,
+          "displayed_date_present": 86,
+          "displayed_date_missing": 0,
+          "displayed_date_valid": 86,
+          "visible_publication_labels": 86,
+          "visible_modified_labels": 0,
+          "retained_html_available": 86,
+          "modified_present": 86,
+          "retrieved_present": 86,
+          "profile_revenue_with_unknown_measurement_date": 3,
+          "date_basis_counts": {
+            "retained_html_metadata_confirms_saved_publication": 86
+          },
+          "flag_counts": {}
+        },
+        "collected_prose": {
+          "records": 86,
+          "publication_present": 86,
+          "publication_missing": 0,
+          "publication_valid": 86,
+          "displayed_date_present": 86,
+          "displayed_date_missing": 0,
+          "displayed_date_valid": 86,
+          "visible_publication_labels": 86,
+          "visible_modified_labels": 0,
+          "retained_html_available": 86,
+          "modified_present": 86,
+          "retrieved_present": 86,
+          "profile_revenue_with_unknown_measurement_date": 3,
+          "date_basis_counts": {
+            "retained_html_metadata_confirms_saved_publication": 86
+          },
+          "flag_counts": {}
+        },
+        "statuses": {
+          "collected": 86
+        },
+        "publication_years": {
+          "2017": 5,
+          "2018": 42,
+          "2019": 29,
+          "2020": 1,
+          "2022": 6,
+          "2023": 3
+        },
+        "modified_2026_with_publication_before_2025": 4
+      }
+    },
+    "anomaly_records": 0,
+    "overrides_count": 4,
+    "collected_prose_override_count": 0,
+    "reviewed_cases_checked": 604,
+    "html_files_checked": 96,
+    "limitations": [
+      "Most written case HTML responses were not retained. Saved metadata and visible labels are publisher claims, not independent proof of first publication.",
+      "Matching HTML/meta/JSON-LD values are corroborating publisher fields, not independent sources.",
+      "Page modification does not prove updated interview claims, product pricing or revenue.",
+      "Publication may postdate the founder interview or describe historical stages; numeric metrics retain their own periods.",
+      "No automatic date is inferred from an article title, founder business start date, body year, sitemap or collection timestamp."
+    ]
+  },
+  "records": []
+}

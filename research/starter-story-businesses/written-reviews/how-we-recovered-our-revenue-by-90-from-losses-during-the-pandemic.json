@@ -1,0 +1,214 @@
+{
+  "id": "story-how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic",
+  "business_name": "Payment for Stripe",
+  "business_domain": "paymentforstripe.com",
+  "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic",
+  "content_sha256": "6418a3f63860265a82f45122aa97a0dbcf70294af965fb58d297ae0cc0b99732",
+  "source_published_at": "2020-12-20T00:00:00+00:00",
+  "source_word_count": 1058,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:12:45.157958+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 981,
+      "support_sha256": "9f2df1ccf1f91c5a99f4925781c954015d668311f94ece229fde4cf301ce19dd"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic",
+    "content_sha256": "6418a3f63860265a82f45122aa97a0dbcf70294af965fb58d297ae0cc0b99732",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 285,
+            "char_end": 308,
+            "support_sha256": "e80f1983ea75cd770da94556a65866109cf607360ec0ad797fd32685160b669a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Terminal",
+        "role": "payment hardware integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 326,
+            "char_end": 342,
+            "support_sha256": "4054d5ecac66ef9d42f8c36cbf66ca880f17b89ce468cef18813332e02f6dc37"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Connect",
+        "role": "payment account integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 347,
+            "char_end": 363,
+            "support_sha256": "a7223ac1dda9806ae35221686ddd704227d131092ba7658b1e1524551e57aeae"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Payment for Stripe is a mobile point-of-sale app using Stripe infrastructure for in-person card collection. Its 2020 update describes pandemic disruption and partial recovery.",
+  "customer": "Merchants and small businesses accepting face-to-face payments.",
+  "problem": "Collect card payments through mobile devices and readers without assembling their own Stripe integration.",
+  "business_model": "Payment-linked app business; exact fee schedule is not restated. Processed merchant volume is distinct from app revenue.",
+  "pricing_at_source_date": "Not stated.",
+  "acquisition": [
+    {
+      "channel": "Organic growth / SEO / blog",
+      "status": "used",
+      "tactic": "Growth had been organic; redesigned the marketing page and started prospect-oriented articles, seeing more traffic without quantified sales.",
+      "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+      "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1300,
+        "support_sha256": "e7776c7d71aed65f517eed7e63a8de68bcbdbc79e6f986d1d7e91beec3d2d10e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Larger marketing program",
+      "status": "stopped",
+      "tactic": "Scrapped the planned 2020 SEO and marketing push because of budget constraints; planned to revisit it the next year.",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2097,
+        "support_sha256": "b91ce0acdaaf79f5c4942b8db7b8733d83e9332a9e34e1c712d7315c29ef660b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer research",
+      "status": "used",
+      "tactic": "Surveyed merchants during lockdown to understand business impact and likely recovery; not a demonstrated acquisition channel.",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2097,
+        "support_sha256": "b91ce0acdaaf79f5c4942b8db7b8733d83e9332a9e34e1c712d7315c29ef660b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Peak processed payment volume",
+      "value": 6000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Monthly before COVID",
+      "qualifier": "Over; merchant transactions, not platform revenue",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 138,
+        "char_end": 176,
+        "support_sha256": "86053e22fb3235d92a74807fb0ea936fa9ee45c9c2c496f5a17a480030126fd8"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2020-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Historical monthly business revenue",
+      "value": 60000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Prior interview roughly one year earlier",
+      "qualifier": "Founder earnings language; rest of paragraph treats business revenue, not net profit",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 503,
+        "char_end": 536,
+        "support_sha256": "57f0d0907d552b5fe23ac1f87f94675604d4c2cf2bfe6e00b5f1bb734ad4f248"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2020-12-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Business recovery versus prior peak",
+      "value": 90,
+      "unit": "percent of peak",
+      "currency": null,
+      "period": "Late 2020",
+      "qualifier": "Underlying measure not precisely defined",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1327,
+        "char_end": 1365,
+        "support_sha256": "209b099335fd7dc34880cfd3952ec081dcb77fc4e2096ce5667cc98024d53767"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2020-12-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Expanded reader availability across several countries and added WeChat Pay and Alipay support. Founder remained the only full-time employee, prioritizing useful features and support while merchant activity was constrained.",
+    "section": "Tell us about what you’ve been up to! Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/how-we-recovered-our-revenue-by-90-from-losses-during-the-pandemic#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2097,
+      "support_sha256": "b91ce0acdaaf79f5c4942b8db7b8733d83e9332a9e34e1c712d7315c29ef660b"
+    }
+  },
+  "advantages": [
+    "Established Stripe-based app and merchant audience supported recovery without a large payroll burden."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: transaction-linked revenue is exposed to merchants’ economic activity, so recurring usage does not guarantee stable MRR. Model platform dependence and downturn cash needs."
+  ],
+  "evidence_gaps": [
+    "Source confusingly calls $15K to $7.5K weekly figures processed volume despite much larger monthly processing elsewhere; exclude these ambiguous figures.",
+    "Revenue missed a forecast; the reported $200K shortfall is not an operating loss. No fee rate, margin, churn or advertising return."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

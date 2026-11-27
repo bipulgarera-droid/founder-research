@@ -1,0 +1,151 @@
+{
+  "id": "story-templated",
+  "source_url": "https://www.starterstory.com/stories/templated",
+  "retrieved_at": "2026-11-16T21:43:45.867613+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "I Launched My First SaaS And Had Paying Customers Within A Few Days",
+  "business_name": "Templated",
+  "business_url": "https://templated.io",
+  "business_domain": "templated.io",
+  "founder": "Pedro Campos",
+  "published_at": "2024-02-24T00:00:00+00:00",
+  "modified_at": "2025-04-17T18:51:01+00:00",
+  "displayed_date": null,
+  "location": "São Paulo, State of São Paulo, Brazil",
+  "started": "October 2023",
+  "current_profile_revenue_usd_month": 100.0,
+  "current_profile_revenue_raw": "$100",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 0,
+  "category": "technology",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Templated.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "Hello! My name is Peter and I’ve just launched Templated .\n\nTemplated is a solution to automate the creation of images and PDFs using an API or no code integrations. It’s a Canva-like editor + API for automation.\n\nWe recently went slightly viral on Reddit and got thousands in traffic to the site but still did not convert much.\n\nThen we launched on ProductHunt and got our first paid customer.\n\nWe’re currently just short of $100 MRR and excited about the future!",
+      "source_url": "https://www.starterstory.com/stories/templated"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I’ve been a developer for almost 14 years now and have worked on companies of all sizes throughout my career. From large corporations to small startups which gave some different perspectives on how to build a company.\n\nLast September I received the news that the company I work for was only going to be able to have me as a part-time engineer and they offered me only that. It was tough news to receive but I took it as an opportunity to build something for myself.\n\nWith the extra time I had and still having an income, it would be possible for me to work on something for myself.\n\nAs I already had some experience with implementing in-browser editors and image rendering engines I thought why not implement something to put in use this expertise?\n\nThere were a few companies on the market with similar solutions and I thought I could do the same.\n\nThen at the beginning of October, I started working on the idea.\n\nI knew I had the know-how.\n\nNow I just had to put the work in.\n\nI believe we have an edge on the ease of use as we’re focusing on the experience our users will have when designing their templates.\n\nAnd users want that.\n\nWrite your first line of code and ship it. We overestimate what our MVP should be so don’t wait too long to show to others what you have built.",
+      "source_url": "https://www.starterstory.com/stories/templated#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "At first, I tried to start the project with a SaaS boilerplate. I paid $399 on that just to find out it wasn’t going to work for me.\n\nThe boilerplate was made with Next.js and I had no practical experience with that.\n\nIt didn’t take long for me to realize it was going to take longer for me to understand that code in a framework I had no experience in than to write the code for myself on a framework I know how things work.\n\nSo I went back to what I know: Spring + Kotlin + React + AWS.\n\nIt’s not the hot framework of the moment but it works. I know how to work with that.\n\nAfter the framework was decided, I challenged myself to build a simple template editor.\n\nI wanted to build something people were familiar with and easy to use.\n\nSo I tried to build an editor very similar to Canva. And it worked.\n\nThen I started focusing on the API part and after some initial issues, I was able to have a first prototype. And it was great seeing the idea come to life.\n\nAfter that, I set up the initial deploy system to AWS and got approved for $1,000 in credits to use there.\n\nFor the business model, I tried to replicate what the other competitors were doing and offer different plans for monthly API credits. So a user has a maximum number of images and PDFs to generate each month and then that’s reset at the end of the month.\n\nWe also offer a trial plan with 50 free API credits for users to try before signing up for a paid plan with more credits.\n\nWhile developing and implementing things we tend to focus on things that we’re used to and not see the corner cases and different workflows that a real user can take. So it’s important to understand how real customers are using the product and where they find the most value.",
+      "source_url": "https://www.starterstory.com/stories/templated#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "It took around 3 months to have the MVP ready and that was the easy part.\n\nNow comes the era of finding users and it’s a first for me.\n\nIt’s been hard but I’ve learned a lot along the way.\n\nThe launch was not super smooth as we had some issues with initial users, but I managed to figure those out as soon as they appeared.\n\nThe first name was RenderChef but at a second thought, I found that Templated makes more sense as we’re using a template to create similar renders. So I bought a new domain and deployed to it.\n\nAt first, I tried some outreach to friends and on X for people to try the solution and it was great to receive initial feedback.\n\nMy brother also helped me a lot in designing a few templates directly on our editor tool to have on our gallery.\n\nThen we launched on ProductHunt and from there we got our first paid users.\n\nIt was great seeing my first ever transaction Stripe notification, haha.\n\nWe got featured and ended the day in the top 10 position and as the top 1 launch from a Solo Founder!\n\nAnother cool thing that happened from the launch was that Ryan Hoover , the founder of Product Hunt, upvoted and commented on the launch. I’ve been following him since the beginning of PH and it was great to have some feedback from him.",
+      "source_url": "https://www.starterstory.com/stories/templated#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "What I’ve learned since we launched is that the most important thing is to hear and learn from the early users.\n\nWhile developing and implementing things we tend to focus on things that we’re used to and not see the corner cases and different workflows that a real user can take. So it’s important to understand how real customers are using the product and where they find the most value.\n\nCurrently, we have around 150 registered users and 2 paid customers.\n\nThe paid ones are on the $29/mo plan and the others are on the free trial plan with the 50 free credits. So the hope is that some of those will convert after their free credits ends.\n\nWe’re focusing on measuring and improving the experience and the initial setup so users integrate with our API easily.",
+      "source_url": "https://www.starterstory.com/stories/templated#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "We’re just starting! And we’re slightly profitable.\n\nSo far the costs to maintain the infrastructure are quite low and with the credits from AWS, we’re able to not expend much on that for now.\n\nAs we’re an API product I do expect that those costs will increase in the future but we should be alright while adding new customers. Right now I’m not taking any money away from the company and reinvesting every cent that comes to us.\n\nThe goal is to spend 2024 growing the company and eventually, I will be able to quit this part-time job for good.\n\nThe focus now is on SEO to attract new customers who could be interested in automating images and PDFs. I’ve been adding a lot of content to the blog with articles focusing on developers finding ways to automate PDF generation and offering Templated as a solution.\n\nI’m also giving it a try outreach and for that I’m using Apollo . Let’s see how it goes in the following months.",
+      "source_url": "https://www.starterstory.com/stories/templated#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "As an engineer, it’s hard to do marketing and I’ve been learning it the hard way.\n\nLet me write code for 10 hours a day, but writing a blog post for 1 hour is a difficult task for me.\n\nThe implementation part is important but without marketing it people will never find out your solution and your idea will not live long enough to solve real world issues.\n\nSo I’ve learned that I need to focus on the hard things. I need to learn those new skills and not fool myself that this part is not important.\n\nI’m slowly getting better at marketing and things are starting to get a bit easier.\n\nSo now that the implementation is mostly done and it’s working, most of my time is now spent on learning what I need to do to attract customers.\n\nReading and watching at StarterStory, watching videos on the basics of SEO, prompting at ChatGPT, and reading blog articles are a few things I’ve been doing to get better at promoting Templated.",
+      "source_url": "https://www.starterstory.com/stories/templated#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "I’ve been focusing a lot on SEO recently so Google Search Console and Google Analytics have been my browser home these days.\n\nAlso, I’ve added a chat bubble to the site and Crisp is great to have some quick interactions with the users.",
+      "source_url": "https://www.starterstory.com/stories/templated#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I’m not much of a book person but I’ve been studying and hearing a lot about SEO and a great source for that that I found is Julian Goldie Youtube channel .\n\nAlso, X/Twitter and the #buildinpublic community a great sources to meet like-minded people who are on the same journey.",
+      "source_url": "https://www.starterstory.com/stories/templated#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "Write your first line of code and ship it. We overestimate what our MVP should be so don’t wait too long to show to others what you have built.\n\nI struggled with that for so long and these days I regret now having shipped earlier.\n\nPeople can find value in your initial product and it’s easier for you to expand/pivot/improve after your initial launch.\n\nDon’t. Be. Afraid.",
+      "source_url": "https://www.starterstory.com/stories/templated#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "Not yet.\n\nWe’re still learning what customers need so at this point we dont have the capital for expanding and for now I can manage things for myself.\n\nBut the future is bright and hopefully, we will need more people to help soon!",
+      "source_url": "https://www.starterstory.com/stories/templated#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website X/Twitter Facebook Youtube Instagram Pinterest LinkedIn\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/templated#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1709,
+  "content_sha256": "0cbf92721c80f1cd6ae909d6621488052b9cbc08b39d1207fd33ec76ebb6d6f5",
+  "raw_text_path": "articles/templated.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "We’re currently just short of $100 MRR and excited about the future!",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/templated",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Product Hunt",
+      "excerpt": "So I bought a new domain and deployed to it.\n\nAt first, I tried some outreach to friends and on X for people to try the solution and it was great to receive initial feedback.\n\nMy brother also helped me a lot in designing a few templates directly on our editor tool to have on our gallery.\n\nThen we launched on ProductHunt and from there we got our first paid users.\n\nIt was great seeing my first ever transaction Stripe notification, haha.\n\nWe got featured and ended the day in the top 10 position and as the top 1 launch from a Solo Founder!\n\nAnother cool thing that happened from the launch was that Ryan Hoover , the founder of Product Hunt, upvoted and commented on the launch.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/templated#describe-the-process-of-launching-the-business",
+      "match_start": 1104,
+      "match_end": 1116
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "It took around 3 months to have the MVP ready and that was the easy part. Now comes the era of finding users and",
+    "source_url": "https://www.starterstory.com/stories/templated#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/templated#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/templated#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "business_url_raw": "https://templated.io",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

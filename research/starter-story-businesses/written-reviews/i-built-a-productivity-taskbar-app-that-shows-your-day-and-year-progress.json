@@ -1,0 +1,207 @@
+{
+  "id": "story-i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress",
+  "business_name": "ProgressBar",
+  "business_domain": "progressbarwindows.com",
+  "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress",
+  "content_sha256": "b8ba894fbbc149b05249e600ab103fb9b18480b129a5d396a9846d34e20e82cb",
+  "source_published_at": "2022-03-28T00:00:00+00:00",
+  "source_word_count": 1983,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:14:22.667711+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 679,
+      "support_sha256": "9f40286a8f06f42043ad588b3d1c90755a818350f3c6a19900f40b7b426e6757"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress",
+    "content_sha256": "b8ba894fbbc149b05249e600ab103fb9b18480b129a5d396a9846d34e20e82cb",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Windows SDK",
+        "role": "Desktop development",
+        "context": "Taskbar application implementation.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1418,
+            "char_end": 1429,
+            "support_sha256": "2e38f174b1cfb897b48212eda9260b558d45186e8463eb1df09283388ef4194a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Squarespace",
+        "role": "Website and store",
+        "context": "Landing page and payments.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 392,
+            "char_end": 403,
+            "support_sha256": "a783da6ff363105335e82ea53e7070ced0a5e43c187256862d8e877283813ee6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Store payment option.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 525,
+            "char_end": 531,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PayPal",
+        "role": "Payments",
+        "context": "Store payment option.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 536,
+            "char_end": 542,
+            "support_sha256": "ab8a4f6bb84d161b3622afe130be97ddfa367e1b8707e49e5437a0b87ba1ae55"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Operations",
+        "context": "Personal and work organization.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 622,
+            "char_end": 628,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ProgressBar was a Windows utility showing day and year progress. A later archive notice says it shut down in 2025.",
+  "customer": "Windows users seeking a simple visual time-awareness tool.",
+  "problem": "Users can lose track of available time while working through tasks.",
+  "business_model": "One-time purchase desktop software, not recurring SaaS.",
+  "pricing_at_source_date": "No purchase price supplied; money-back guarantee added to reduce hesitation.",
+  "acquisition": [
+    {
+      "channel": "Founder communities",
+      "tactic": "Ramen Club, Indie London and Indie Hackers supplied early feedback, users and support.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1906,
+        "support_sha256": "b7ebfa9e2ef1fc2322988783f339bad56371c93ff07cd3e7417d94f05879142d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt and Twitter",
+      "tactic": "Launch posts and voluntary sharing by early users generated exposure.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1906,
+        "support_sha256": "b7ebfa9e2ef1fc2322988783f339bad56371c93ff07cd3e7417d94f05879142d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Productivity reviews",
+      "tactic": "Independent enthusiast reviews were the largest reported source of customers.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1094,
+        "support_sha256": "e5feab90b8837d41d0d5e914caa065f90456ae13266559e1804a1983f13e25d2"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reddit ads",
+      "tactic": "Only a potential future experiment; no test result.",
+      "status": "planned",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 676,
+        "support_sha256": "a8d65e2c28dfc6224f052590d7fbb41c320e41ca29087e2dca39f5d62606846d"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "Restricted scope to core taskbar icons and built with a Windows SDK. Used user feedback to choose visual design and iterated the landing page before launch; Squarespace handled the site and store.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-productivity-taskbar-app-that-shows-your-day-and-year-progress#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 2190,
+      "support_sha256": "aba6cf98786d67b9b3259ddbc0bb17152137b27c75d3e4d1690f618b122fd1c8"
+    }
+  },
+  "advantages": [
+    "Senior engineering experience, first-hand productivity need and supportive founder communities."
+  ],
+  "replication_notes": [
+    "A small utility can validate payment quickly but offers no demonstrated recurring revenue.",
+    "The claim of hands-off income still included support work and future compatibility needs.",
+    "Later closure notice prevents interpreting the historical launch as proof of a durable operating business."
+  ],
+  "evidence_gaps": [
+    "No revenue, price, paying-customer count, refund rate or ad economics.",
+    "Closure reason is only stated as shut down; no causal explanation.",
+    "Historical interview date and later editorial closure notice must remain distinct."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

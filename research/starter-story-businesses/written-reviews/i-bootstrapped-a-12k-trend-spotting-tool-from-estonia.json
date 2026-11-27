@@ -1,0 +1,207 @@
+{
+  "id": "story-i-bootstrapped-a-12k-trend-spotting-tool-from-estonia",
+  "business_name": "Treendly",
+  "business_domain": "treendly.com",
+  "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia",
+  "content_sha256": "1f92d6efea8824e8c907104f18a82af5be0da18874df4d58c1e1c43835c94bd6",
+  "source_published_at": "2022-01-02T00:00:00+00:00",
+  "source_word_count": 2051,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:44:28.562740+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1193,
+      "support_sha256": "aa00172017f6964b2fa5665642affffb82a4b3ceebc75bbb823c4d8de5b92e1f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia",
+    "content_sha256": "1f92d6efea8824e8c907104f18a82af5be0da18874df4d58c1e1c43835c94bd6",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Trends",
+        "role": "Initial source/wrapper for trend monitoring.",
+        "status": "used",
+        "context": "Initial source/wrapper for trend monitoring.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 108,
+            "char_end": 121,
+            "support_sha256": "7e364e8fbdb43161cc81d382eb9ac203c189d70b4267b9ce717fdf11acbba411"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Telegram",
+        "role": "Bot offered as an acquisition utility.",
+        "status": "used",
+        "context": "Bot offered as an acquisition utility.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 467,
+            "char_end": 475,
+            "support_sha256": "acdd1e734125f341604c0efbabdcc4c4b0597e8f6235d66c2445edd1812838c1"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Product source data and distribution surfaces identified; programming languages and hosting not disclosed."
+  },
+  "description": "Trend-discovery SaaS that broadens a feature from the founder’s ecommerce-data product.",
+  "customer": "SEO practitioners, investors, merchants and journalists seeking emerging topics.",
+  "problem": "Users miss trends outside their existing interests and need earlier signals.",
+  "business_model": "Freemium subscription; newsletter monetization also discussed.",
+  "pricing_at_source_date": "$99/year low-ticket plan introduced recently.",
+  "build": {
+    "summary": "Extracted trend spotting from Cart, initially wrapping Google Trends with historical monitoring; founder describes a weekend build and following-week launch.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1773,
+      "support_sha256": "a7b181b49289287b2e7648dea2629f96eb9f0bbd68cfc1faf431264dd121a0f6"
+    }
+  },
+  "advantages": [
+    "Experienced data collector with multiple products and prior launch-platform experience."
+  ],
+  "replication_notes": [
+    "A narrow feature can serve a separate audience; free related tools give repeated launch opportunities.",
+    "Do not confuse portfolio income with one product’s sales."
+  ],
+  "evidence_gaps": [
+    "$8k/month and $100k ARR concern the wider SaaS portfolio, not Treendly.",
+    "No framework/hosting provider or ad return disclosed.",
+    "Opening no-team statement differs from later first assistant hire."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Reddit and Hacker News",
+      "status": "used",
+      "tactic": "Value-first community posts and technical explanation adapted to audience.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1202,
+        "support_sha256": "49de502dc319a6c30b85c695076edc72d6341c5eda691ff4228b544ba0ce28fb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Launch informed by prior launches and competitor objections.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1202,
+        "support_sha256": "49de502dc319a6c30b85c695076edc72d6341c5eda691ff4228b544ba0ce28fb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PR and media placements",
+      "status": "used",
+      "tactic": "Articles and a physical book continued to send signups.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1210,
+        "support_sha256": "0795bcd65eb1b81faf599292eb018a90d90e2cb8c55ad5e813ccc660865f1d0e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free tools and education",
+      "status": "used",
+      "tactic": "Free course, newsletter, Chrome extension and Telegram bot promoted separately.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1210,
+        "support_sha256": "0795bcd65eb1b81faf599292eb018a90d90e2cb8c55ad5e813ccc660865f1d0e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "unclear",
+      "tactic": "Founder says growth is essentially organic because of limited cash flow; not a quantified zero-spend claim.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1210,
+        "support_sha256": "0795bcd65eb1b81faf599292eb018a90d90e2cb8c55ad5e813ccc660865f1d0e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly product revenue",
+      "value": 1000,
+      "unit": "money",
+      "period": "monthly at source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate product income; portfolio excluded",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 210,
+        "char_end": 236,
+        "support_sha256": "215a24d2ee0558336ba8270588b7b92c689d648df83e56ecadca697ad27a4046"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-02T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Newsletter subscribers",
+      "value": 8000,
+      "unit": "subscribers",
+      "period": "at source date",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-bootstrapped-a-12k-trend-spotting-tool-from-estonia#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1179,
+        "char_end": 1196,
+        "support_sha256": "20b9e0544a1421ba9e2a18e44d91a3627b4fbecf7123185cadf9dc5f53d58bd2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-02T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,191 @@
+{
+  "id": "story-pgmustard",
+  "source_url": "https://www.starterstory.com/stories/pgmustard",
+  "retrieved_at": "2026-11-16T21:43:21.953299+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "My PostgreSQL Side Project Makes $30K ARR",
+  "business_name": "pgMustard",
+  "business_url": "https://pgmustard.com",
+  "business_domain": "pgmustard.com",
+  "founder": "Michael Christofides",
+  "published_at": "2024-03-10T00:00:00+00:00",
+  "modified_at": "2026-09-17T06:24:46+00:00",
+  "displayed_date": "March 10th, 2024",
+  "location": "Guildford, UK",
+  "started": "April 2019",
+  "current_profile_revenue_usd_month": 2500.0,
+  "current_profile_revenue_raw": "$2,500",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 1,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about pgMustard.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "Hi, I’m Michael Christofides. I run pgMustard , which is an online tool for developers that helps them troubleshoot slow PostgreSQL queries.\n\nI love working in small, high-trust, fun teams and wanted to design a dream job I could enjoy for decades. Developers are wonderful customers but can be tricky when it comes to pricing.\n\nAfter a bumpy start, we fixed our pricing, and have been growing steadily ever since — recently passing $30k ARR.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I started pgMustard with a friend and former colleague, Dave. We met several years before, at Redgate Software , building various database tools. We started it as a side project, and both went down to working 4 days per week at our jobs to make time for it.\n\nPostgres seemed an awesome platform to build for, since it was growing in popularity, and had a wonderful community. It is also not controlled by a single commercial entity, meaning less platform risk. I knew a lot of Postgres fans from my time at GoCardless , so was able to speak with them as a starting point.\n\nLots of people I spoke with already used a tool already for reading query execution plans. While a couple were well-loved, we saw that folks were still often needing to ask for help, which gave us a bunch of ideas.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "Having been in software for nearly 10 years by this point, we were keen to keep the MVP scope as small as possible! Dave was super keen to use technologies he already used and loved, including Clojure, ClojureScript, Google Cloud, and Kubernetes. I had my doubts but trusted his judgment, and these choices have held up well to this day.\n\nFor the rest of the business, we didn’t need many tools, but still tried to use ones we were already familiar with, or that were easy to use — some examples include G Suite, Trello, and Balsamiq . Even so, only working one day per week (plus some evenings and weekends) progress was pretty slow.\n\nWe lived several hours apart in the UK, so worked mostly remotely. When Dave came to stay with me in Guildford, we put together a founder's agreement that has served us well and agreed on some milestones where we’d quit our jobs and go full-time.\n\nView from a walk we did when meeting up, in Guildford UK:\n\nHowever, with progress slow, and the day job taking its toll, Dave quit his job way before we agreed! I soon got jealous, so quit to go full-time too, albeit with a 3-month notice period to serve first.\n\nWe got some great suggestions from our alpha users, iterated a bunch, then set a date to launch v1…",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "Our launch strategy was far from great. One thing we’d done ok was to blog a bit along the way and grow a small newsletter, so we let those folks know at least.\n\nLuckily, the Postgres community had a couple of wonderful resources we could also make use of. Planet PostgreSQL sharing our educational blog posts helped folks know we existed. The official site’s news policy also allowed for an announcement email to their list, as well as showing on the homepage for a few days (until newer news stories came in).\n\nWe launched with a 7-day trial, and options to pay either 50€ per month or 500€ per year for up to 10 users. We didn’t want teams to stick to their current process of relying on one or two people to do performance work since part of our value was empowering others to be able to do it too.\n\nWe’d heard the advice “charge more” and “charge for value”, but I’m now of the opinion that being too cheap, or too good value, in the early days would have led to much easier problems!\n\nGiven we had a 7-day unlimited trial, we were shocked when the first subscription came through only 3 days after launch! They paid 500€ for a year, having had no contact with us, which was a huge boost. Well… it was, after we panicked, wondered if it could somehow be a scam, and then scrambled to give them access to the product (we hadn’t quite automated that part yet)!\n\nWe also got a ton of new trial users and feedback. We offered pgMustard t-shirts to early supporters, and to anyone who filled out our feedback questionnaire. Ordering t-shirts yourselves is not a good idea btw — while we have great quality ones, ordering the right number, the right sizes, and the right fits are not worth the hassle. I still have several women’s fits and a couple of small men's ones in my cupboard.\n\nOne feature we quickly added as a result of the early feedback was a new visualization to show the timing of each operation. This is such an important part of the product to this day!\n\nSadly, it took us a couple of (long) months to get our second subscription, so without the initial boost of confidence from those first ones, it’s unlikely I’d be writing this today.\n\nIn the months afterward, we tried several small paid experiments too. Google Ads and sponsoring an excellent community newsletter looked promising, but it was hard to see how they’d be profitable. Since we were living off savings, we were cautious about paid channels.\n\nFor our launch swag t-shirts — we went for the classic, minimalist, absolutely massive logo design 🙈",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "We spent a year making the product better with only limited commercial success. In early 2020 we changed our pricing to charge per-user, which lowered the entry price a lot. We immediately saw that it was working, but less than 2 months later the start of COVID slammed the brakes on.\n\nIt seemed to us that most organizations were cautious with spending at this time. Dave went back to full-time work elsewhere, and I started contracting part-time to pay the bills.\n\nDespite the lower revenue per user (<$10/user/month), things picked up, and we started seeing some word of mouth for the first time! The other thing that started to work in 2020 was that we began ranking for some relevant things in Google searches. I learned a lot about it and decided to put together a glossary for EXPLAIN . It’s a maintenance nightmare, but people like it, and it’s working well for our niche.\n\nOur customer retention has always been decent. Our product can be low use, but can also sometimes pay for itself in a single use. As such, our churn tends to be low, even taking into account that we only offer annual subscriptions now. I’m a big believer in optimizing for the long term, fixing issues when they come up, and doing right by folks. These help with retention, but also with sleeping well.\n\nAbout 18 months ago I also started a weekly postgres.fm podcast with Nikolay Samokhvalov . We now get more than 1000 listeners per episode, and recently shared our other stats . Podcasting is a lot of work, but I find it easier than blogging for some reason.\n\nI’ve also kept up a monthly newsletter of the best performance articles and videos I come across each month, as well as any pgMustard news (most of this is things I’m doing anyway, but some months it serves as a welcome forcing function).\n\nA couple of years ago, we added an optional “How did you hear about us?” question when people start a pgMustard trial, which about 22% of folks share. It’s likely very biased but suggests a bunch is word of mouth, a bunch is Google searches, the podcast helps, and there is a long tail of other ways too (that vary from week to week).\n\nThe most recent answers to “How did you hear about pgMustard?”",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "pgMustard has great gross profit margins. It took a lot of R&D and time to build and doesn’t yet pay me well, but it doesn’t have high hosting costs. Also, our setup won’t need to scale with user growth for quite some time yet (I dream of the day we have database performance issues ourselves!)\n\nAnother friend and former colleague of mine is currently handling the infrastructure and adding some features. They’re happy working when needed for equity in the business, which works great for both of us.\n\nUntil it can afford to pay two great salaries I plan to continue contracting about 10 hours per week. For the past 18 months, this has been with the wonderful folks at Userlist . I’ve loved working for small companies with impressive teams, that are (quite) a few steps ahead of pgMustard. I learn a lot of relevant stuff, and it keeps me sane too.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "Our founders' agreement worked well to keep things fair and also as a reminder of what we said (it was years before we needed it). I’m super grateful to still have Dave as a cheerleader, friend, and sounding board.\n\nThe biggest mistakes we made were all around pricing at the beginning. We’d heard the advice “charge more” and “charge for value”, but I’m now of the opinion that being too cheap, or too good value, in the early days would have led to much easier problems!",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "Our app is Clojure (and ClojureScript), deployed via Kubernetes, backed by a PostgreSQL database (of course), all running on the Google Cloud Platform in Finland.\n\nWe chose Squarespace for a quick landing page and initial blog in 2018, and are still on it today. I am planning to migrate off it this year, for something faster and with better uptime, but it has served us for longer than expected.\n\nThe rest of our tooling is mostly boring — Stripe , Quaderno , Starling Bank, Mailchimp, Fathom Analytics, and Slack.\n\nOn the dev side, I do have a couple of editors I love and would highlight — Nova and Postico .",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "The most influential by far was Small Giants by Bo Burlingham. It was so eye opening to see that you didn’t have to optimize for growth, and could still run a successful and fulfilling business.\n\nIn a similar vein, the six-episode Panic Podcast was a wonderful reminder to keep things fun along the way too.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "In my teens and twenties, I used to love giving advice! These days, I try to resist — at least before understanding what someone’s goals are. Instead of advice, here are a few quotes I’ve found surprisingly helpful myself…\n\nThe market can stay irrational longer than you can stay solvent (Keynes)\n\nThe most basic form of human stupidity is forgetting what we are trying to accomplish (Nietzsche)",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Personal website",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1889,
+  "content_sha256": "4755d0c7b52a61f9c5b3b49e5ad4359a1e78ceda53c868ed1e11dcd144738771",
+  "raw_text_path": "articles/pgmustard.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "After a bumpy start, we fixed our pricing, and have been growing steadily ever since — recently passing $30k ARR.",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#hello-who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "Despite the lower revenue per user (<$10/user/month), things picked up, and we started seeing some word of mouth for the first time! The other thing that started to work in 2020 was that we began ranking for some relevant things in Google searches. I learned a lot about it and decided to put together a glossary for EXPLAIN . It’s a maintenance nightmare, but people like it, and it’s working well for our niche.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Search ads",
+      "classification": "mention_only",
+      "matched_text": "Google Ads",
+      "excerpt": "Google Ads and sponsoring an excellent community newsletter looked promising, but it was hard to see how they’d be profitable.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#describe-the-process-of-launching-the-business",
+      "match_start": 2224,
+      "match_end": 2234
+    },
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "blog posts",
+      "excerpt": "Planet PostgreSQL sharing our educational blog posts helped folks know we existed.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#describe-the-process-of-launching-the-business",
+      "match_start": 299,
+      "match_end": 309
+    },
+    {
+      "channel": "Email",
+      "classification": "mention_only",
+      "matched_text": "newsletter",
+      "excerpt": "One thing we’d done ok was to blog a bit along the way and grow a small newsletter, so we let those folks know at least.\n\nLuckily, the Postgres community had a couple of wonderful resources we could also make use of.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#describe-the-process-of-launching-the-business",
+      "match_start": 112,
+      "match_end": 122
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "community",
+      "excerpt": "One thing we’d done ok was to blog a bit along the way and grow a small newsletter, so we let those folks know at least.\n\nLuckily, the Postgres community had a couple of wonderful resources we could also make use of.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#describe-the-process-of-launching-the-business",
+      "match_start": 184,
+      "match_end": 193
+    },
+    {
+      "channel": "Word of mouth",
+      "classification": "mention_only",
+      "matched_text": "word of mouth",
+      "excerpt": "Dave went back to full-time work elsewhere, and I started contracting part-time to pay the bills.\n\nDespite the lower revenue per user (<$10/user/month), things picked up, and we started seeing some word of mouth for the first time! The other thing that started to work in 2020 was that we began ranking for some relevant things in Google searches.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 566,
+      "match_end": 579
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "Our launch strategy was far from great. One thing we’d done ok was to blog a bit along the way and grow a small",
+    "source_url": "https://www.starterstory.com/stories/pgmustard#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pgmustard#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "business_url_raw": "https://pgmustard.com",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

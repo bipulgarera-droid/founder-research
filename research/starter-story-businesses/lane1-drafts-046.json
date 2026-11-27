@@ -1,0 +1,499 @@
+[
+  {
+    "slug": "repurposepie",
+    "business_type": "software_product",
+    "description": "Repurpose Pie converts creators’ text posts into narrated videos and automates distribution to video platforms. At the source date, platform connections and video-background capabilities were still expanding.",
+    "customer": "X/Twitter creators wanting to reuse content on video channels without manual editing for every post.",
+    "problem": "Creators faced significant time or contractor expense maintaining several platforms and wanted to reduce reliance on a single audience channel.",
+    "business_model": "Basic and premium subscriptions, with higher-priced automation and annual options. Expensive voice generation and compute are material delivery costs.",
+    "pricing_at_source_date": "Basic $49 and premium $99; premium example establishes monthly billing. Early-adopter lifetime discount was 50%, launch discount 40% for an initial limited group. Annual cash receipts differ from normalized MRR.",
+    "acquisition": [
+      {
+        "channel": "Direct creator outreach",
+        "status": "used",
+        "tactic": "Pitched existing creators with samples and a steep early discount, delivering some work manually while collecting product feedback.",
+        "section_index": 2
+      },
+      {
+        "channel": "Founder audiences, testimonials and waitlist",
+        "status": "used",
+        "tactic": "A cofounder’s large X audience and early creators’ endorsements fed an active email waitlist and launch campaign.",
+        "section_index": 3
+      },
+      {
+        "channel": "Affiliate program and SEO",
+        "status": "planned",
+        "tactic": "Planned commissions and search content expansion; outcome not established.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid sponsorships and ads",
+        "status": "planned",
+        "tactic": "X ads and newsletter sponsorships were deferred until revenue grew.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported monthly recurring revenue",
+        "value": 6000,
+        "unit": "money per month recurring",
+        "period": "About one month after launch; January 2024 publication",
+        "section_index": 5,
+        "support": "got to $6000 monthly recurring revenue",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Early prelaunch MRR",
+        "value": 1000,
+        "unit": "money per month recurring",
+        "period": "Early-adopter version",
+        "section_index": 2,
+        "support": "$1000+ MRR before even launching",
+        "currency": "unspecified_dollar",
+        "qualifier": "Greater than 1000, historical stage"
+      },
+      {
+        "metric": "Three-day MRR milestone",
+        "value": 5000,
+        "unit": "money per month recurring",
+        "period": "First three launch days",
+        "section_index": 3,
+        "support": "crossed the 5K MRR mark in 3 days",
+        "currency": "unspecified_dollar",
+        "qualifier": "Reported normalized MRR, distinct from almost 10k gross receipts including annual prepayments"
+      }
+    ],
+    "build": {
+      "summary": "React frontend ran on AWS Amplify; Python backend rendered videos and stored them on S3. Backend MVP took weeks, then automation and polished delivery took months. Early videos were delivered through Telegram with staff assistance, exposing voice-quality and customization needs. Hosting credits reduced early cash cost.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Complementary technical and marketing founders, an established creator audience and existing working relationships gave unusually strong launch access."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: the launch depended on warm distribution and large creator endorsements, so it is not evidence that cold paid ads will reproduce the outcome.",
+      "Hypothetical follower-to-sales math is a sales argument, not measured customer ROI. Recurring billing does not eliminate churn; lifetime discounts must be assessed against continuing compute costs."
+    ],
+    "evidence_gaps": [
+      "No actual gross/net margin, CAC, LTV or churn.",
+      "The 40% profit figure is advice, not measured company margin; malformed future MRR target is excluded. Introduction describes template randomization as available while roadmap calls it upcoming."
+    ],
+    "tools": [
+      {
+        "name": "ReactJS",
+        "role": "frontend",
+        "status": "used",
+        "context": "Initial interface.",
+        "section_index": 2,
+        "support": "ReactJS"
+      },
+      {
+        "name": "AWS Amplify",
+        "role": "frontend hosting",
+        "status": "used",
+        "context": "Initial frontend hosting.",
+        "section_index": 2,
+        "support": "AWS Amplify"
+      },
+      {
+        "name": "S3",
+        "role": "media storage",
+        "status": "used",
+        "context": "Generated video storage.",
+        "section_index": 2,
+        "support": "S3"
+      },
+      {
+        "name": "Telegram",
+        "role": "customer feedback/delivery",
+        "status": "used",
+        "context": "Early manual delivery and feedback.",
+        "section_index": 2,
+        "support": "Telegram"
+      },
+      {
+        "name": "Carrd",
+        "role": "website",
+        "status": "used",
+        "context": "Waitlist landing page.",
+        "section_index": 3,
+        "support": "Carrd"
+      },
+      {
+        "name": "Google Forms",
+        "role": "waitlist capture",
+        "status": "used",
+        "context": "Collected early interest.",
+        "section_index": 3,
+        "support": "Google Forms"
+      },
+      {
+        "name": "Google Sheets",
+        "role": "waitlist storage",
+        "status": "used",
+        "context": "Stored form responses.",
+        "section_index": 3,
+        "support": "Google Sheets"
+      },
+      {
+        "name": "Notion",
+        "role": "product management",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "Notion"
+      },
+      {
+        "name": "LemonSqueezy",
+        "role": "payments/affiliates",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "LemonSqueezy"
+      },
+      {
+        "name": "Slack",
+        "role": "error alerts",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "ConvertKit",
+        "role": "marketing email",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "ConvertKit"
+      },
+      {
+        "name": "Mailgun",
+        "role": "transactional email",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "Mailgun"
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "AWS"
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "GitHub"
+      },
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "Python"
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "React"
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicit operating/build tool.",
+        "section_index": 7,
+        "support": "JavaScript"
+      }
+    ],
+    "stack_note": "AI voice provider/model not named; payment methods supported by LemonSqueezy do not prove direct processor integrations."
+  },
+  {
+    "slug": "rootd",
+    "business_type": "software_product",
+    "description": "Rootd is a mobile anxiety and panic-support app with accessible exercises and a prominent free support feature. The founder built it from personal experience and graphic-design skills.",
+    "customer": "People seeking portable anxiety/panic support, with a newer organizational channel for employee access.",
+    "problem": "Founder could not readily find affordable, accessible support at the moment she needed it. The article does not independently establish clinical effectiveness.",
+    "business_model": "Bootstrapped consumer app with a free core feature and a developing organizational revenue channel. Exact monetization arrangements are not explained.",
+    "pricing_at_source_date": "No consumer plan prices or organization fees supplied; core panic-support button is explicitly free.",
+    "acquisition": [
+      {
+        "channel": "App Store Optimization and reviews",
+        "status": "used",
+        "tactic": "Focused on a specific panic-relief search need, screenshots and descriptions, while responding personally to user reviews.",
+        "section_index": 3
+      },
+      {
+        "channel": "Editorial features and calendar-based PR",
+        "status": "used",
+        "tactic": "Coordinated new features/events and stories with relevant calendar moments, earning app-store and publication attention.",
+        "section_index": 4
+      },
+      {
+        "channel": "Organization distribution",
+        "status": "planned",
+        "tactic": "New focus on helping employers and organizations provide access; scale and signed contracts not supplied.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid campaign or return documented.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported users",
+        "value": 2000000,
+        "unit": "users",
+        "period": "April 2023 interview",
+        "section_index": 0,
+        "support": "over 2 million users",
+        "qualifier": "More than two million; not paying users or a defined active cohort"
+      }
+    ],
+    "build": {
+      "summary": "Founder created illustrations, wireframes and Photoshop mockups, then worked with a student developer to launch an initial mobile app. Narrow functionality came first and broader features followed. Total startup cash is only described as a few thousand dollars; implementation framework is not established.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Firsthand problem familiarity and visual-design ability helped create focused positioning, while extensive direct support supplied feedback."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: large reported reach does not establish revenue or paid retention. App-store editorial features are earned outcomes, not a controllable advertising channel.",
+      "The founder’s clinical-validation claim has no study details in this source and should not become a verified efficacy badge. The future user target is not achieved scale."
+    ],
+    "evidence_gaps": [
+      "No revenue, net profit, CAC, LTV, churn, exact development cost or ad results.",
+      "Use of nights/weekends for support means lean cash spending does not imply low founder effort."
+    ],
+    "tools": [
+      {
+        "name": "Photoshop",
+        "role": "design",
+        "status": "used",
+        "context": "Initial app mockups.",
+        "section_index": 2,
+        "support": "Photoshop"
+      },
+      {
+        "name": "Creative Cloud",
+        "role": "design",
+        "status": "used",
+        "context": "Explicit design/operations tool, not proof of runtime framework.",
+        "section_index": 8,
+        "support": "Creative Cloud"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Explicit design/operations tool, not proof of runtime framework.",
+        "section_index": 8,
+        "support": "Figma"
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicit design/operations tool, not proof of runtime framework.",
+        "section_index": 8,
+        "support": "Trello"
+      },
+      {
+        "name": "Google Suite",
+        "role": "communication",
+        "status": "used",
+        "context": "Explicit design/operations tool, not proof of runtime framework.",
+        "section_index": 8,
+        "support": "Google Suite"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email",
+        "status": "used",
+        "context": "Explicit design/operations tool, not proof of runtime framework.",
+        "section_index": 8,
+        "support": "Mailchimp"
+      },
+      {
+        "name": "Flutter",
+        "role": "mobile development",
+        "status": "mentioned",
+        "context": "Mentioned in developer recruiting; current implementation unconfirmed.",
+        "section_index": 10,
+        "support": "Flutter"
+      }
+    ],
+    "stack_note": "No named runtime or backend established; Flutter is a hiring mention."
+  },
+  {
+    "slug": "rule-marketing-group",
+    "business_type": "services",
+    "description": "Rule Marketing Group provides digital-marketing consulting, recorded customer-experience audits, strategy and implementation. It was a part-time consultancy shifting toward SaaS clients, not a software product.",
+    "customer": "Small businesses and B2B/SaaS marketers lacking time or expertise to analyze and improve their digital presence.",
+    "problem": "Clients have websites and analytics but insufficient capacity to interpret data and execute useful changes.",
+    "business_model": "Consulting projects billed from an hourly basis with written maximum-hour caps for defined line items. Ongoing relationships generate repeat assignments.",
+    "pricing_at_source_date": "No hourly rate or package price supplied; caps give clients a maximum charge for scoped work.",
+    "acquisition": [
+      {
+        "channel": "Personal introductions and relationships",
+        "status": "used",
+        "tactic": "First client came through the founder’s wife and an existing community connection; continued helpful check-ins encouraged repeat work.",
+        "section_index": 3
+      },
+      {
+        "channel": "LinkedIn conversations",
+        "status": "used",
+        "tactic": "Helpful public discussions led to direct contact and a client; founder also shared educational video clips.",
+        "section_index": 4
+      },
+      {
+        "channel": "Own paid acquisition",
+        "status": "not_used",
+        "tactic": "Explicitly avoiding paid channels while refining the new positioning and service offers.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Current monthly revenue",
+        "value": 750,
+        "unit": "money per month",
+        "period": "May 2023 interview",
+        "section_index": 0,
+        "support": "Currently, we make $750/mo",
+        "currency": "unspecified_dollar",
+        "qualifier": "Part-time consulting, not SaaS MRR"
+      },
+      {
+        "metric": "Historical engaged-period revenue",
+        "value": 1500,
+        "unit": "money per month",
+        "period": "Earlier active periods",
+        "section_index": 0,
+        "support": "at times we’ve averaged $1,500/mo",
+        "currency": "unspecified_dollar",
+        "qualifier": "Intermittent historical average, not current revenue"
+      }
+    ],
+    "build": {
+      "summary": "Defined services around an initial nonprofit’s website and analytics gaps, using existing marketing skills rather than building software. Incorporation, a basic website and a scoped statement of work supported launch. Later recorded audits made expertise easier to demonstrate.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Nearly a decade of marketing experience, complementary spouse skills and trusted introductions created a low-cash-cost start."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: the relevant replication question is whether a practitioner can deliver a specific audit or improvement, not whether a SaaS can be cloned.",
+      "The founder’s Google Ads anecdote concerns client delivery and a personal skill gap, not profitable acquisition for this consultancy. Qualitative profitability excludes any clear accounting of opportunity cost."
+    ],
+    "evidence_gaps": [
+      "No profit amount, hourly utilization, customer LTV, CAC or repeat-client rate.",
+      "Recommended tools are not all confirmed current usage; future SaaS-client growth was still uncertain."
+    ],
+    "tools": [
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Discussed as business productivity suite.",
+        "section_index": 7,
+        "support": "Google Workspace"
+      },
+      {
+        "name": "Search Analytics for Sheets",
+        "role": "SEO reporting",
+        "status": "used",
+        "context": "Explicit frequent use to import Search Console data.",
+        "section_index": 7,
+        "support": "Search Analytics for Sheets"
+      },
+      {
+        "name": "Google Sheets",
+        "role": "reporting",
+        "status": "used",
+        "context": "Automated search-performance reporting.",
+        "section_index": 7,
+        "support": "Google Sheets"
+      },
+      {
+        "name": "Google Search Console",
+        "role": "SEO data",
+        "status": "used",
+        "context": "Source of automated reporting data.",
+        "section_index": 7,
+        "support": "Google Search Console"
+      },
+      {
+        "name": "Tinyjpg",
+        "role": "image compression",
+        "status": "mentioned",
+        "context": "Recommended resource; use not explicitly established.",
+        "section_index": 7,
+        "support": "Tinyjpg"
+      },
+      {
+        "name": "TinyPNG",
+        "role": "image compression",
+        "status": "mentioned",
+        "context": "Recommended resource; use not explicitly established.",
+        "section_index": 7,
+        "support": "TinyPNG"
+      },
+      {
+        "name": "SparkToro",
+        "role": "audience research",
+        "status": "mentioned",
+        "context": "Recommended resource; use not explicitly established.",
+        "section_index": 7,
+        "support": "SparkToro"
+      },
+      {
+        "name": "Canva",
+        "role": "design",
+        "status": "mentioned",
+        "context": "Recommended resource; use not explicitly established.",
+        "section_index": 7,
+        "support": "Canva"
+      },
+      {
+        "name": "BeFunky",
+        "role": "design",
+        "status": "mentioned",
+        "context": "Recommended resource; use not explicitly established.",
+        "section_index": 7,
+        "support": "BeFunky"
+      },
+      {
+        "name": "AlsoAsked",
+        "role": "content research",
+        "status": "mentioned",
+        "context": "Recommended resource; use not explicitly established.",
+        "section_index": 7,
+        "support": "AlsoAsked"
+      },
+      {
+        "name": "Outgrow",
+        "role": "interactive content",
+        "status": "mentioned",
+        "context": "Recommended resource; use not explicitly established.",
+        "section_index": 7,
+        "support": "Outgrow"
+      }
+    ],
+    "stack_note": "Services business; no proprietary software architecture."
+  }
+]

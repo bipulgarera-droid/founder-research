@@ -1,0 +1,191 @@
+{
+  "id": "story-syself",
+  "business_name": "Syself",
+  "business_domain": "syself.com",
+  "source_url": "https://www.starterstory.com/stories/syself",
+  "content_sha256": "cce735fe4788e3f0d06b1fa0e10cb22bd8231c976005c5425f22451336c65f34",
+  "source_published_at": "2025-03-19T00:00:00+00:00",
+  "source_word_count": 1016,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:59:14.678825+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/syself#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1140,
+      "support_sha256": "47c655c752c171a16b7df7dbbeb677c7785b0137916db4f8de22ddfe92203871"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/syself",
+    "content_sha256": "cce735fe4788e3f0d06b1fa0e10cb22bd8231c976005c5425f22451336c65f34",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Kubernetes",
+        "role": "Managed cluster technology.",
+        "status": "used",
+        "context": "Managed cluster technology.",
+        "evidence": {
+          "section": "How did you build the initial version of Syself?",
+          "source_url": "https://www.starterstory.com/stories/syself#how-did-you-build-the-initial-version-of-syself",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 178,
+            "char_end": 188,
+            "support_sha256": "a37d07fe30048d3ae9db9a02c8c16da029bb44a586c5adaea2a1ce7be2c9d904"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cluster API",
+        "role": "Lifecycle/provisioning foundation.",
+        "status": "used",
+        "context": "Lifecycle/provisioning foundation.",
+        "evidence": {
+          "section": "How did you build the initial version of Syself?",
+          "source_url": "https://www.starterstory.com/stories/syself#how-did-you-build-the-initial-version-of-syself",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1029,
+            "char_end": 1040,
+            "support_sha256": "6a3d485d5e3cfe9c0108fbcf11b441c2dd29a7814bbbe4d722ad1e9988052689"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hetzner Cloud",
+        "role": "Initial target infrastructure.",
+        "status": "used",
+        "context": "Initial target infrastructure.",
+        "evidence": {
+          "section": "How did you build the initial version of Syself?",
+          "source_url": "https://www.starterstory.com/stories/syself#how-did-you-build-the-initial-version-of-syself",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1006,
+            "char_end": 1019,
+            "support_sha256": "f4b707e6d01f7b42c196d1a432cb47ce423a5e65c986d721122be4422a8c7aea"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Kubernetes management platform automating cluster provisioning, scaling and updates across infrastructure.",
+  "customer": "DevOps teams, startups and enterprises running Kubernetes.",
+  "problem": "Managed cloud expense or manual self-hosted cluster operations.",
+  "business_model": "Commercial infrastructure platform with trials and enterprise support; plan terms unspecified.",
+  "pricing_at_source_date": "Not disclosed.",
+  "build": {
+    "summary": "Interviewed technical buyers then built Hetzner provisioning MVP using Cluster API and custom controller, with CLI and biweekly user-feedback iterations.",
+    "section": "How did you build the initial version of Syself?",
+    "source_url": "https://www.starterstory.com/stories/syself#how-did-you-build-the-initial-version-of-syself",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1677,
+      "support_sha256": "cd2d8365dde605b09f442ac50a64aa7722431746e5954ad891d53fa73fb3f855"
+    }
+  },
+  "advantages": [
+    "Founder cloud/DevOps expertise and open-source ecosystem participation."
+  ],
+  "replication_notes": [
+    "Start with one painful infrastructure workflow and demonstrate reliability to technical evaluators.",
+    "Platform-neutral claims do not remove the operational burden of supporting production clusters."
+  ],
+  "evidence_gaps": [
+    "No revenue, customer count, CAC, margins or retention.",
+    "Up-to-eighty-percent savings is a promotional claim with no benchmark configuration.",
+    "Any-cloud and security claims not independently tested."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Developer communities",
+      "status": "used",
+      "tactic": "Technical questions and discussions across Reddit, Slack and forums.",
+      "section": "How did you launch Syself and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/syself#how-did-you-launch-syself-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1351,
+        "support_sha256": "74c91a8fbd01bbe59d8cb5448675fcaaeeca68f9dd63da4706fe10eda37919ef"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Open source",
+      "status": "used",
+      "tactic": "Cluster API contributions and shared tools developed trust.",
+      "section": "How did you launch Syself and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/syself#how-did-you-launch-syself-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1351,
+        "support_sha256": "74c91a8fbd01bbe59d8cb5448675fcaaeeca68f9dd63da4706fe10eda37919ef"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Technical content",
+      "status": "used",
+      "tactic": "Blogs and case studies illustrate workflow benefits.",
+      "section": "How did you launch Syself and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/syself#how-did-you-launch-syself-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1351,
+        "support_sha256": "74c91a8fbd01bbe59d8cb5448675fcaaeeca68f9dd63da4706fe10eda37919ef"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free trials and direct support",
+      "status": "used",
+      "tactic": "Guided evaluations; first paid company after about five months.",
+      "section": "How did you launch Syself and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/syself#how-did-you-launch-syself-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1351,
+        "support_sha256": "74c91a8fbd01bbe59d8cb5448675fcaaeeca68f9dd63da4706fe10eda37919ef"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Time to first paying customer",
+      "value": 5,
+      "unit": "months",
+      "period": "initial customer acquisition",
+      "qualifier": "Approximate; starting point not precisely defined",
+      "section": "How did you launch Syself and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/syself#how-did-you-launch-syself-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 904,
+        "char_end": 921,
+        "support_sha256": "da55a65c912ea0a2d23f5ae24a4103411e9b46defc4022d5fc881784c0c2e2b3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-03-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

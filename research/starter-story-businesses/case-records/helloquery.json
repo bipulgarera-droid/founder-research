@@ -1,0 +1,181 @@
+{
+  "id": "story-helloquery",
+  "source_url": "https://www.starterstory.com/stories/helloquery",
+  "retrieved_at": "2026-11-16T21:49:05.307836+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "Why We Shut Down A Product Making $250K/Year To Start Over!",
+  "business_name": "HelloQuery",
+  "business_url": "https://helloquery.com",
+  "business_domain": "helloquery.com",
+  "founder": "Colleen Schnettler",
+  "published_at": "2023-08-11T00:00:00+00:00",
+  "modified_at": "2026-09-08T10:31:41+00:00",
+  "displayed_date": null,
+  "location": "San Diego, CA, USA",
+  "started": "March 2022",
+  "current_profile_revenue_usd_month": 540.0,
+  "current_profile_revenue_raw": "$540",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 1,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about HelloQuery.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "Hello there! My name is Colleen Schnettler, and I am the co-founder of HelloQuery , an embeddable report builder for your customers.\n\nSo, what does that mean? Essentially, our software frees businesses from the need to create custom reports for their clients. Instead, they can use our tool to allow their customers to build their reports. HelloQuery sits inside existing applications and allows users to filter, format, and export their data. We are a bridge between database data and Excel.\n\nOur primary customers are sometimes labeled as \"boring\" businesses – those dealing with significant amounts of data, such as inventory tracking, swag management, CRMs, and tax compliance.\n\nSometimes in the startup world, we're so focused on the next big thing we forget that a large part of our economy is driven by these traditional, less flashy businesses. Recognizing this was crucial to our decision-making process when selecting our target market.\n\nOur journey has a unique twist because HelloQuery is our second product in the data space.\n\nWe grew our first product to $20,000 MRR before deciding to shut it down.\n\nYou may wonder why we shut down a product that was doing so well. Stay tuned - I’ll explain soon!",
+      "source_url": "https://www.starterstory.com/stories/helloquery"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I'm a Ruby on Rails developer, and my co-founder, Aaron Francis, is a Laravel developer. Aaron previously worked at a tax property company and found himself constantly swamped with requests for reports. These demands were coming from every direction - customers, the C-suite, management, finance, and numerous other departments.\n\nHe felt this was a massive waste of his time and something people should be able to do themselves.\n\nBuild their reports? Seems easy!\n\nNope. All the necessary information was stored in a database, and he was the only person with access to it. Not only that but in order to pull data out of the database, the user needed to know SQL. The data was not accessible to non-technical people.\n\nTo solve this problem, he designed and built a Laravel software package that allowed people to generate their reports from database data.\n\nAaron joined forces with a front-end developer, and they began trying to sell his productized reporting package. Around the same time, a large enterprise customer approached them and asked for the reporting package written in Ruby on Rails. Not only that, but this customer offered to fund the development of such a package. Neither Aaron nor his colleague were Rails developers, so they were in a bind.\n\nMeanwhile, I was consulting full-time as a Ruby on Rails developer. Here’s a video of me in my early days as a consultant;\n\nIn addition to my consulting, I started a side project called Simple File Upload and grew it to $1,500 in monthly recurring revenue (MRR). I was also the co-host of a popular podcast and frequently spoke at prominent conferences.\n\nDespite these signs of external success, I was experiencing the loneliness of being a solo founder and struggling to balance my full-time consulting work with my side projects and family obligations. In an interesting twist, I took a full-time job to lighten my load. That’s right - working full-time as an employee was less stressful and time-consuming than consulting.\n\nI’d be remiss if I didn’t tell you that my dream has always been to build a Software as a Service (SaaS) business. It’s what powered me through late nights and many weekends learning to code on my own when I couldn’t afford a boot camp and what kept me going when I was barely making any money as a software developer.\n\nIf you’re interested in my journey, I spoke about it at Codeland in 2018;\n\nBack to the main story.\n\nAaron and I were part of the same startup community but didn’t know each other well. Still, he knew about my Rails expertise and my knack for product development. One day, he pitched the idea of me joining his team.\n\nThe offer took me by surprise. The prospect of quitting my job and diving headfirst into the startup world was intimidating. Yet, the thrill of joining an early-stage company, one with the significant advantage of customer-funded development, was incredibly appealing. We hashed out the details, and before long, I joined the business as a co-founder.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "Building the initial version of our product was a labor of love. We spent over a year on software development and our early journey was marked by several unexpected detours and challenges.\n\nOur initial product was technically not a SaaS, even though we tried to convince ourselves it was.\n\nThis was a mistake - we were so confident in our product and business model because we had landed such a prominent early customer that we never questioned the basic principles of what we were doing. Our product was sold as a software package, which meant that once a customer had purchased the software, they owned it.\n\nIn theory, our customers would continue to pay us an annual licensing fee. We weren’t sure how that would play out in practice. Also, the nature of our software packaging narrowed our target market to only customers building with Ruby on Rails or Laravel — a tremendous limitation!\n\nBut that's not all. Because the software lived natively in our customers' applications, they wanted the styling, formatting, and user experience to perfectly match their application. This caused additional headaches as integration became a time-consuming challenge.\n\nDespite all of this, we confidently brought our software package to market. We thought our most significant challenges were technical and were behind us. We quickly realized we were wrong…\n\nI taught myself how to code on nights and weekends to enable me to build my products. I couldn't afford a boot camp, so I cobbled together free resources on the internet.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "We pre-sold about $5,000 of this product and believed that was an early validation signal. \"This is it!\" we thought. \"We've done it! This business is going to work!!”\n\nAs soon as we got the product into our customers' hands, we hit a snag. The customization each customer needed was more than we could deliver as a two-person team. We hired contractors to help, but as the business grew, it became clear: we weren't building a SaaS business; we were building a productized consulting business. More customers meant more developer hours. This wasn't necessarily bad, but it wasn't our goal. We wanted to create a scalable business, not a consultancy.\n\nWe wanted to be all in on SaaS.\n\nSo what now?\n\nFortunately, around this time we were accepted into an accelerator called Tiny Seed. The accelerator is designed explicitly for bootstrapped businesses and provides both funding and mentorship. With the confidence and funding from Tiny Seed, we took a long hard look at our options. We realized that to build a scalable software business, we would have to make some drastic changes.\n\nWe made the hard decision to let go of our team, shut down the existing product, and start over. I knew that this would either be the worst decision we had ever made for the business or the best.\n\nWalking away from a growing business making $250K/year is very, very scary. But sometimes, as entrepreneurs, we have to take big risks.\n\nThis was our big risk.\n\nBy now, we had nearly 2 years of learning and experience in the data access space. We decided to take what we had learned and try again. This time, we deliberately selected our market and business model. We were determined to build the kind of business that we wanted to own - a scalable, low-cost SaaS.\n\nWe began an extensive round of customer interviews. After many, many conversations and late-night brainstorming sessions, we felt we had a solution.\n\nExcited but cautious, we unveiled our new product - an embeddable report builder that allows non-technical people to build their reports.\n\nThis product solves the same problem but approaches it from a different angle. Instead of a software package, it's now a hosted service that resides on our domain and can be embedded into our customers' applications via a secure link. A similar product, with a completely different packaging. This gives us creative control and removes integration hurdles. Plus, it's now compatible with any language or framework, broadening our customer base.\n\nWe're taking a measured and purposeful approach to our pivot and new product launch. Instead of rushing to go to market, we're introducing the product at a gradual pace. This allows us to maintain close connections with our early customers and gain insight into the product's performance. This way, we can better understand its value to our customers and make necessary adjustments as we move forward.\n\nWe’re not yet back to what we walked away from, but things look promising!",
+      "source_url": "https://www.starterstory.com/stories/helloquery#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "We’ve leaned heavily on our existing social media networks to spread the word about our product. Our “build in public” strategy is working very well. When we add features to the product, we share it on Twitter. Here is an example tweet that led to many customer interviews:\n\nThe value our product delivers is our primary retention strategy. We also take a personalized approach to sales, onboarding, and customer success.\n\nI talk to each customer and place importance on every interaction. I'm focused on building long-term, sustainable relationships with our customers so we can constantly keep our pulse on the product's value.\n\nPutting myself out there in an honest and vulnerable way helped me widen my network, and opportunities came my way.\n\nOutside of social media, I’ve also run cold outreach campaigns on Linkedin. I built a lead list using SalesNavigator and used an automated tool to send connection requests to potential leads. If they accept my connection request, I send a follow-up request with one question. This has led to many Linkedin DMs and at least one cold video interview.\n\nWe’ve also run Google ads. These have performed pretty well but also had some unexpected results - for example, our ad was showing for the search - “hackerrank SQL challenge”- which was not our target market.\n\nMarketing is an ongoing game - I describe it as trying to do a puzzle without all the pieces.\n\nWe run experiments, see if something is working, and adjust accordingly. Wash, rinse, repeat.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "We’re very early in our pivot and focused heavily on product and high-touch sales. Early signs look good, and we’re incredibly optimistic about the future of HelloQuery.\n\nStill, we must remember this is a small software business with unpredictable outcomes. Will it turn into the next unicorn? Will we run out of money? It’s too soon to know.\n\nOur burn rate is low and we have funding, so the future looks bright!\n\nThis is a very exciting time in the growth of the business as we figure things out and make big decisions that will impact the future of our company.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "The last few years have been quite a tumultuous journey to find product/market fit. I’ve learned and grown tremendously as a leader, decision maker, and CEO.\n\nA few lessons I've learned along the way.....\n\nManaging people is a skill: Don’t take management for granted. It’s an art that must be studied, learned, and practiced. Sometimes you have to ignore everyone and follow your gut. Survivorship bias is real, and for every decision you have to make, there will be successful people arguing opposite sides. Every person who has succeeded in business has done it differently. You can learn a lot from those who have traveled the path before you, but take all advice with a grain of salt. Talk to customers. Then talk to them again. Not enough can be said about the importance of customer discovery and interviews. This is another critical skill that requires practice. Does the potential customer have the budget and urgency to solve the problem you're trying to solve? Have a co-founder (if possible). Having someone to ride the emotional roller coaster of starting a business with you is so helpful. No one else can truly understand the immense highs and low lows of your journey like a partner who's going through the same thing. Founder burnout is real. As a founder, I think it’s essential to be aware of your physical and mental health. We work a lot. We think about our business constantly. This is a marathon, not a sprint. Commit to your physical, mental, and relationship health early and often.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "We're a software business so we use a lot of tools!\n\nHere are a few:\n\nAccounting -> Quickbooks for accounting, I use Spark for email, Mercury for banking,\n\nEmail -> Spark\n\nSaleCRM -> Close.io\n\nHosted Forms -> Reform\n\nAPI integration -> Zapier\n\nEmail Marketing -> Mailchimp\n\nSales -> Linkedin SaleNavigator\n\nCold Emails -> Lavender.ai\n\nSEO -> AHREFS\n\nCMS -> ButterCMS\n\nI'm sure there's more that I'm forgetting, but that's a good start!",
+      "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I’m a podcast junkie and could probably list 10 here. If I had to pick one it would be “Startups For the Rest of Us”. It has a friendly, informal tone and features interesting, actionable content.\n\nI am also a prolific reader, so I have many book recommendations. Here’s the honor’s list:\n\n“Can’t Hurt Me” by David Goggins. It’s not startup specific, but it is an inspirational story of grit and tenacity. “Deploy Empathy” by Michelle Hanson (a fantastic book on conducting customer interviews). Never Split the Difference (a book about communication and negotiations). Crucial Conversations (about how to have hard talks with people - especially useful if you have co-founders) Obviously Awesome by April Dunforth (a great read on positioning for startups). Lean Startup (the OG of startup books)",
+      "source_url": "https://www.starterstory.com/stories/helloquery#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "In a word: start. Just start. Stop reading blogs or books or Twitter, and just start. What do you want to do? Start a Shopify store? Build a SaaS? Sell a course? It doesn’t matter what you do, it just matters that you do something.\n\nFigure out what you want, then take the first step.\n\nI keep this quote on my wall:\n\n“Discipline is remembering what you want.”\n\nIt is not easy. But it’s worth it.\n\nMy journey has been long and deliberate. Every step I took was intentionally aimed at my goal of running a SaaS. This unwavering focus drove me for years and still drives me today.\n\nI taught myself how to code on nights and weekends to enable me to build my products. I couldn't afford a boot camp, so I cobbled together free resources on the internet. I then embarked on a consulting career to give myself the flexibility to launch a side project. I started a podcast before I was ready, not knowing what I was doing or what I'd be talking about. For two years, I recorded SoftwareSocial every week and shared my journey trying to build and sell a product.\n\nPutting myself out there in an honest and vulnerable way helped me widen my network, and opportunities came my way. Eventually, I was in a position to join HelloQuery and we raised accelerator funding. All of these steps were designed to put me where I am today. They didn't happen overnight. They happened over years of consistent effort and dedication.\n\nAnd the scary thing is - it STILL might not work. But I’ll never stop trying. The goal isn’t to win, it’s to keep playing the game.\n\n“Success is a journey, not a destination. The doing is often more important than the outcome.” — Arthur Ashe.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Twitter Contact\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/helloquery#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 2690,
+  "content_sha256": "6e0886adbb7318ed949ad758b664f42c6712296434549cca86742da10f8973ac",
+  "raw_text_path": "articles/helloquery.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "We grew our first product to $20,000 MRR before deciding to shut it down.",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/helloquery",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "In addition to my consulting, I started a side project called Simple File Upload and grew it to $1,500 in monthly recurring revenue (MRR). I was also the co-host of a popular podcast and frequently spoke at prominent conferences.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Search ads",
+      "classification": "mention_only",
+      "matched_text": "Google ads",
+      "excerpt": "This has led to many Linkedin DMs and at least one cold video interview.\n\nWe’ve also run Google ads.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 1113,
+      "match_end": 1123
+    },
+    {
+      "channel": "Cold outreach",
+      "classification": "mention_only",
+      "matched_text": "cold outreach",
+      "excerpt": "I'm focused on building long-term, sustainable relationships with our customers so we can constantly keep our pulse on the product's value.\n\nPutting myself out there in an honest and vulnerable way helped me widen my network, and opportunities came my way.\n\nOutside of social media, I’ve also run cold outreach campaigns on Linkedin.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 787,
+      "match_end": 800
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "social media",
+      "excerpt": "e’ve leaned heavily on our existing social media networks to spread the word about our product.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 37,
+      "match_end": 49
+    },
+    {
+      "channel": "Partnerships",
+      "classification": "mention_only",
+      "matched_text": "integration",
+      "excerpt": "This gives us creative control and removes integration hurdles.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#describe-the-process-of-launching-the-business",
+      "match_start": 2370,
+      "match_end": 2381
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "We pre-sold about $5,000 of this product and believed that was an early validation signal. \"This is it!\" we thought. \"We've done it! This",
+    "source_url": "https://www.starterstory.com/stories/helloquery#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://helloquery.com",
+  "business_link_status": "unverified_source_link"
+}

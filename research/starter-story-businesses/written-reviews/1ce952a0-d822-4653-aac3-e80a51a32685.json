@@ -1,0 +1,414 @@
+{
+  "id": "story-1ce952a0-d822-4653-aac3-e80a51a32685",
+  "business_name": "Watermelon",
+  "business_domain": "watermelon.to",
+  "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685",
+  "content_sha256": "f0caab14d1651e37c18d46a2d74e18a667c5d8452fb6730b99f90d1bfeb8809c",
+  "source_published_at": "2024-03-20T00:00:00+00:00",
+  "source_word_count": 1943,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:04:40.868639+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 938,
+      "support_sha256": "640621918b506538efc5f6baa5fd15876f3775cb2512e9b9898b60963778a4d8"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685",
+    "content_sha256": "f0caab14d1651e37c18d46a2d74e18a667c5d8452fb6730b99f90d1bfeb8809c",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Flutter",
+        "role": "Mobile framework",
+        "status": "used",
+        "context": "Mobile framework",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 6,
+            "char_end": 13,
+            "support_sha256": "c903759742b75021c0daffedc7592cbc303fce8d37909a875f7eac996ae266d2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "dart",
+        "role": "Programming language",
+        "status": "used",
+        "context": "Programming language",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 39,
+            "char_end": 43,
+            "support_sha256": "b775a2a2139069969e0cc3ed738cfc464b386fba2fc68d8c1a7e8fddf07b34b7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase",
+        "role": "Backend, analytics and messaging",
+        "status": "used",
+        "context": "Backend, analytics and messaging",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 194,
+            "char_end": 202,
+            "support_sha256": "4f3a3e91015ed845f6eb5550bc3334001c9501620b1d75299234903fe95f527e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase Cloud functions",
+        "role": "Custom backend functions",
+        "status": "used",
+        "context": "Custom backend functions",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 363,
+            "char_end": 387,
+            "support_sha256": "4ca7e9e3c774633adc68dfa8f9b66170a14ed431a23c7a8d107cf4667a48f188"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Brevo",
+        "role": "Transactional email",
+        "status": "used",
+        "context": "Transactional email",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 430,
+            "char_end": 435,
+            "support_sha256": "e3bf4d1b4f5b4965090f01e75565eaec291e28e689cdbf65a2853eea6151ed5d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google App Engine",
+        "role": "Custom-domain serving with load balancer",
+        "status": "used",
+        "context": "Custom-domain serving with load balancer",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 547,
+            "char_end": 564,
+            "support_sha256": "7e967274aa1e52388c36e9465ee75c95510e1a861d81e116cb088d2b03b992a7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare",
+        "role": "Domain hosting and SSL",
+        "status": "used",
+        "context": "Domain hosting and SSL",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 642,
+            "char_end": 652,
+            "support_sha256": "f9191531404c401686ab9b96e57d6a30825f3487b3375c8b90a2245b65f40551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Product analytics",
+        "status": "used",
+        "context": "Product analytics",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 971,
+            "char_end": 979,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sveltekit",
+        "role": "Customer websites",
+        "status": "used",
+        "context": "Customer websites",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1051,
+            "char_end": 1060,
+            "support_sha256": "115ed0e1f43144a1fc062ae9f7972acbd632c852e53162b519cc0ce12c8dd291"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "status": "used",
+        "context": "Design",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 626,
+            "char_end": 631,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flutter Web",
+        "role": "Former customer-site implementation",
+        "status": "former",
+        "context": "Former customer-site implementation",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1377,
+            "char_end": 1388,
+            "support_sha256": "1f3084ca4f78338377c46cb5aa163274595f9da954916ae5f0f9ac7924e11756"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO research",
+        "status": "used",
+        "context": "SEO research",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2056,
+            "char_end": 2062,
+            "support_sha256": "9ecf0af4cbc14b1277457c6b5bcdd48558642c1114220250a3dbeea7e42f4654"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Chat GPT",
+        "role": "Paid assistant and API; source spelling",
+        "status": "used",
+        "context": "Paid assistant and API; source spelling",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2072,
+            "char_end": 2080,
+            "support_sha256": "3563cc5ad413ddf1c8b8b9f32a0540d694befe489dc48dc611c4f62a2661e4a8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bubble",
+        "role": "General recommendation, not identified as implementation",
+        "status": "mentioned",
+        "context": "General recommendation, not identified as implementation",
+        "evidence": {
+          "section": "Advice for other entrepreneurs who want to get started or are just starting out?",
+          "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 220,
+            "char_end": 226,
+            "support_sha256": "77d87b0061d4094d1c654a07a04a3d312076f385cb69f140de5073160a305c34"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Mobile-first AI website builder for small businesses, pivoted from a Linktree-style app after customers requested full sites and custom domains.",
+  "customer": "Small business owners who primarily use mobile devices",
+  "problem": "Publishing business pages, images and custom domains without desktop access or web-development skills.",
+  "business_model": "Free iOS app with paid website subscriptions, mostly annual plans.",
+  "pricing_at_source_date": "Paid plan amounts not disclosed.",
+  "build": {
+    "summary": "Founder learned Flutter over several years, designed in Figma, launched iOS first and replaced Flutter Web sites with Sveltekit for speed and SEO. Survey respondents from the prior app became first customers.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2129,
+      "support_sha256": "c392f058662857aa4382c56c4a82757c3b1d2474f885661cd385870c331453ae"
+    }
+  },
+  "advantages": [
+    "UX and product-management experience plus an existing app audience supplied a concrete problem and launch list.",
+    "Founder built the app himself while freelancing, avoiding cash development fees but investing substantial learning and labor."
+  ],
+  "replication_notes": [
+    "A mobile-first niche emerged from customer requests, not generic AI capability. Custom-domain provisioning and good onboarding were core product requirements.",
+    "Organic app-store and web search worked better than early Apple ads; this is evidence against assuming every similar app can profit from ads.",
+    "Keep Watermelon’s $5,000 MRR separate from the $8,000 combined portfolio figure and future revenue goals."
+  ],
+  "evidence_gaps": [
+    "Annual subscriptions described as affecting MRR; recognition method not explained.",
+    "No cohort retention, actual paid-plan price, CAC, profit or paid conversion rate.",
+    "Founder labor and ongoing freelance income excluded from stated operating costs."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "ASO and SEO",
+      "status": "used",
+      "tactic": "Main organic acquisition; planned additional low-competition content and programmatic SEO.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 531,
+        "support_sha256": "4cb53c018504fc7c3ebb0da95d29548227d2f24db857cf1ba359df0c145d88bc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Apple Search Ads",
+      "status": "used_unprofitable",
+      "tactic": "Tested but CPC was reported too high for sustainable use.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 395,
+        "support_sha256": "a5fa5d1a6ab2c9e3da722e4c3f34ab55278a20283155511264cb3f2b216a8583"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "TikTok",
+      "status": "used",
+      "tactic": "Brief content test generated few downloads.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 531,
+        "support_sha256": "4cb53c018504fc7c3ebb0da95d29548227d2f24db857cf1ba359df0c145d88bc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "planned",
+      "tactic": "Future paid-search experiment; no successful result yet.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 997,
+        "support_sha256": "bb4fac894a736c2e9b6c1ee81792c2d92f842a5a0bcdb990ff58f5a4e9f0e3ae"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Existing users",
+      "status": "used",
+      "tactic": "Surveyed prior app users and emailed interested users at launch.",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2129,
+        "support_sha256": "c392f058662857aa4382c56c4a82757c3b1d2474f885661cd385870c331453ae"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Watermelon MRR",
+      "value": 5000,
+      "unit": "money",
+      "period": "Monthly at interview",
+      "currency": "USD",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 831,
+        "char_end": 871,
+        "support_sha256": "41f6dacacdf2c268a56ee19fef018a2394cb674aa830534f5a0bd9ccee7e778b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-03-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Hosting and SaaS expense",
+      "value": 300,
+      "unit": "money",
+      "period": "Monthly at interview",
+      "currency": "USD",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/1ce952a0-d822-4653-aac3-e80a51a32685#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2094,
+        "char_end": 2128,
+        "support_sha256": "062f9d1ce468e7aa059552b06a1d0a6a4c87b0f1171b77800cad4b0bac6a43b1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-03-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

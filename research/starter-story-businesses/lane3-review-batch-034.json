@@ -1,0 +1,256 @@
+[
+  {
+    "slug": "chat-date-match-breakdown",
+    "business_type": "software_product",
+    "description": "Plenty of Fish is an online dating platform. This saved source is a short editorial breakdown, not a detailed founder interview.",
+    "customer": "People seeking romantic partners.",
+    "problem": "Finding compatible partners with shared preferences and goals.",
+    "business_model": "Free dating service supported primarily by advertisements in this historical account.",
+    "pricing_at_source_date": "Free access; no advertising rates or paid tier terms.",
+    "acquisition": [
+      {
+        "channel": "Free product/word of mouth",
+        "tactic": "Editorial account attributes initial adoption to free access and product-led discovery, with a personality questionnaire supporting matching.",
+        "section_index": 6,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported acquisition price",
+        "value": 575000000,
+        "unit": "USD",
+        "currency": "USD",
+        "section_index": 1,
+        "support": "about US$575 million in 2015",
+        "period": "2015",
+        "qualifier": "Approximate secondary-source exit claim; not annual revenue or founder take-home proceeds"
+      }
+    ],
+    "build": {
+      "summary": "Editorial account says founder built the initial site in two weeks while learning ASP.NET, then operated Microsoft-based software and a small server setup. No original development artifact or cost account provided.",
+      "section_index": 5
+    },
+    "advantages": [
+      "Founder programming ability and historical free-access positioning."
+    ],
+    "replication_notes": [
+      "Advertising here is monetization, not evidence of buying customers through paid ads.",
+      "A historic exit does not establish present market opportunity or repeatable acquisition economics."
+    ],
+    "evidence_gaps": [
+      "Very thin secondary account: no revenue, CAC, costs, retention, profit or verified matching outcomes.",
+      "Some biographical/current-role wording is historical or imprecise; not verified beyond archive."
+    ],
+    "tools": [
+      {
+        "name": "ASP.NET",
+        "role": "Web development",
+        "context": "Editorially reported original stack.",
+        "section_index": 5,
+        "support": "ASP.NET tech stack",
+        "status": "used"
+      }
+    ],
+    "stack_note": "Technology is reported by a short editorial source, not an independently verified implementation audit."
+  },
+  {
+    "slug": "fireflies-ai-breakdown",
+    "business_type": "software_product",
+    "description": "Fireflies.ai transcribes and summarizes meetings into searchable records. This is a short editorial breakdown.",
+    "customer": "Teams, creators and executives needing meeting notes and recall.",
+    "problem": "Manual notes are slow and discussions are difficult to retrieve later.",
+    "business_model": "Freemium meeting-assistant SaaS.",
+    "pricing_at_source_date": "Article lists Free, Pro $10/month, Business $19/month and Enterprise $39/month as of May 2024; seat and annual-billing assumptions not stated.",
+    "acquisition": [
+      {
+        "channel": "Product-led/word of mouth",
+        "tactic": "Editorial account highlights customer Twitter posts and reuse of testimonials; no quantified attribution.",
+        "section_index": 6,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Account describes early remote-team transcription, a searchable dashboard, costly audio streaming and transcription-quality work. Seed financing in late 2019 preceded a January 2020 launch and engineering expansion. No provider or programming stack is named.",
+      "section_index": 5
+    },
+    "advantages": [
+      "Founders’ software/product backgrounds and early user feedback, as summarized editorially."
+    ],
+    "replication_notes": [
+      "No financial result in this body substantiates a revenue headline or profitable acquisition.",
+      "Streaming and transcription economics were explicit development challenges; nominal plan prices alone do not establish margin."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, CAC, retention, provider costs, customer count with precise support or funding amount.",
+      "Short source contains naming typos and a stray image credit; these are not proof of Firebase use."
+    ],
+    "tools": [],
+    "stack_note": "No specific implementation tool established; Firebase-like image credit is not a stack claim."
+  },
+  {
+    "slug": "foodetective",
+    "business_type": "software_product",
+    "description": "Foodetective integrates restaurant software and data into a management platform and API, with a consumer-facing restaurant directory.",
+    "customer": "Restaurants and food businesses, integration partners and enterprise technology buyers; consumers use discovery features.",
+    "problem": "Fragmented delivery, stock, reservation and marketing systems create disconnected data and administrative work.",
+    "business_model": "B2B software subscription and newly opened API licensing alongside a B2C directory; exact monetization split unstated.",
+    "pricing_at_source_date": "No subscription price, API license fee or consumer charging details disclosed.",
+    "acquisition": [
+      {
+        "channel": "Direct sales",
+        "tactic": "Founder and team visited businesses and pitched to understand needs and recruit early adopters.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Search/content",
+        "tactic": "Invested in SEM and later newsroom/blog content for SEO and education.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Social/paid advertising",
+        "tactic": "Most leads reportedly came through social channels such as Instagram, guiding paid advertising placement; no spend or CAC.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "PR/incubators",
+        "tactic": "Accelerators, associations and journalist relationships provided credibility and exposure.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Affiliates/partners",
+        "tactic": "Complementary restaurant software companies joined performance-based affiliate/integration programs.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Consumer app downloads",
+        "value": 12000,
+        "unit": "downloads",
+        "currency": null,
+        "section_index": 4,
+        "support": "12K downloads of Foodetective on the first release",
+        "period": "Initial B2C release",
+        "qualifier": "Downloads, not paying restaurant accounts"
+      },
+      {
+        "metric": "Directory restaurants",
+        "value": 23000,
+        "unit": "listings",
+        "currency": null,
+        "section_index": 5,
+        "support": "lists over 23k restaurants across Europe",
+        "period": "September 2022",
+        "qualifier": "Lower bound; directory listings are not established paid customers"
+      },
+      {
+        "metric": "Team size",
+        "value": 30,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "established team of 30 innovators",
+        "period": "At source date",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Hospitality founder assembled a cross-functional design/product/engineering team, testing prototypes before prioritizing development. Uses Figma and Jira workflows; started with family investment and accelerator support. Integration partners and restaurants initially waited for each other to join.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder operated food businesses and understood workflow fragmentation firsthand.",
+      "Hospitality contacts, family funding, incubators and advisory network."
+    ],
+    "replication_notes": [
+      "Unified integrations require ongoing partner cooperation and maintenance, not merely a directory frontend.",
+      "Consumer downloads, restaurant listings and paying software customers are different measures.",
+      "Intelligence features were under development; revenue-improvement promises lack measured outcomes."
+    ],
+    "evidence_gaps": [
+      "No own revenue, margin, paying accounts, CAC, retention, funding total or build budget.",
+      "Named affiliate partners are integrations, not confirmed internal tools. Hiring React Native does not independently establish product stack."
+    ],
+    "tools": [
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "context": "Deals, sequences and web lead forms.",
+        "section_index": 7,
+        "support": "Hubspot",
+        "status": "used"
+      },
+      {
+        "name": "Monday",
+        "role": "Project management",
+        "context": "Marketing collaboration.",
+        "section_index": 7,
+        "support": "Monday.com",
+        "status": "used"
+      },
+      {
+        "name": "Hootsuite",
+        "role": "Social",
+        "context": "Scheduling and account management.",
+        "section_index": 7,
+        "support": "Hootsuite",
+        "status": "used"
+      },
+      {
+        "name": "Fiverr",
+        "role": "Freelance hiring",
+        "context": "Video work.",
+        "section_index": 7,
+        "support": "Fiverr",
+        "status": "used"
+      },
+      {
+        "name": "Canva",
+        "role": "Design",
+        "context": "Reusable graphics templates.",
+        "section_index": 7,
+        "support": "Canva",
+        "status": "used"
+      },
+      {
+        "name": "Figma",
+        "role": "UX/UI",
+        "context": "Collaborative prototypes.",
+        "section_index": 7,
+        "support": "Figma",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "Development",
+        "context": "Tickets and roadmaps.",
+        "section_index": 7,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "Confluence",
+        "role": "Documentation",
+        "context": "Shared company resources.",
+        "section_index": 7,
+        "support": "Confluence",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Distributed team messaging.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      }
+    ]
+  }
+]

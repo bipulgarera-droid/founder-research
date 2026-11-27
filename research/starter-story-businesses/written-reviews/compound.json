@@ -1,0 +1,413 @@
+{
+  "id": "story-compound",
+  "business_name": "Compound",
+  "business_domain": "compound.uk.com",
+  "source_url": "https://www.starterstory.com/stories/compound",
+  "content_sha256": "7f2499950ae0d84b69b80b93255b9e00706ceef4c9f2a95d09c610f205d36f26",
+  "source_published_at": "2022-09-14T00:00:00+00:00",
+  "source_word_count": 2770,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:44:57.756267+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/compound#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 906,
+      "support_sha256": "4abfc7397f90051e1df31563b355fc9e58382acabb53a479035f1d71c3ffe26d"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/compound",
+    "content_sha256": "7f2499950ae0d84b69b80b93255b9e00706ceef4c9f2a95d09c610f205d36f26",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Make.com",
+        "role": "automation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1645,
+            "char_end": 1664,
+            "support_sha256": "3c1c30e6ae4f7e96859c84028c417ba83022a75451bc4c194be382aaaae1c2e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "automation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1645,
+            "char_end": 1664,
+            "support_sha256": "3c1c30e6ae4f7e96859c84028c417ba83022a75451bc4c194be382aaaae1c2e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "client database",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1541,
+            "char_end": 1590,
+            "support_sha256": "cf52abaab7d0384957e0872ae40825b7d854d46994ce459686b5155f9567de87"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ClickUp",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 230,
+            "char_end": 260,
+            "support_sha256": "44e0ea4f5e21f939521379c773609cb93421df4efd08af177487ad427786a0d3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Coda",
+        "role": "reporting and billing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 672,
+            "char_end": 711,
+            "support_sha256": "4a887eaa7c94138cff3c7fc37974f05c6b1c754d41363a818e5f9313abab155e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Quickbooks",
+        "role": "accounting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 836,
+            "char_end": 859,
+            "support_sha256": "57e6844197899d3c2ab30af12fd9eb9af4a85203e4c51795cd236523e2537bf0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 963,
+            "char_end": 980,
+            "support_sha256": "f72d8db9992c6f02e1d2dec2045f4cc0d02544ceb8fa61e9a989670fc3b33ec1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SavvyCal",
+        "role": "scheduling",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 982,
+            "char_end": 1004,
+            "support_sha256": "d5a7b37decc0281be0b77d516861e333d375a7b3032483f22d37bd45e693c09e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1073,
+            "char_end": 1097,
+            "support_sha256": "0b82778b7eeb73500447a146b3c703a783da80242548fc3094fe9e6f719063bd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1127,
+            "char_end": 1141,
+            "support_sha256": "3a3c8d792931936cf6eb0147b92851e0e5cc4d94a42af10e6db7b9089c903fda"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Whereby",
+        "role": "video calls",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1171,
+            "char_end": 1202,
+            "support_sha256": "187c7c8be7f960c9890b32063ff2c21c8efbf15e4b1a49c53c20623f0a610071"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1442,
+            "char_end": 1470,
+            "support_sha256": "0a431a17c1404d4930bf1f05e283109c163c569b50eec358f5999e6da982cb60"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jotform",
+        "role": "forms",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/compound#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1777,
+            "char_end": 1797,
+            "support_sha256": "0086a9041b9e6d1736a6875cfb4ff956246f6044d6cc927508cee71144f07074"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "BuiltWith.com",
+        "role": "sales research",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/compound#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 537,
+            "char_end": 559,
+            "support_sha256": "20ba7b1a2db5390c1bb9e08284c2100ec780f8be300d84bbaec624447f989636"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Miro",
+        "role": "systems design",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/compound#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1352,
+            "char_end": 1374,
+            "support_sha256": "b4a4d037f2669d4a9cc5d0b26ce00af5be4d50f98af32fc514bbc9583a28090c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "Compound is an ecommerce automation agency building integrations and internal tools for Shopify-centered businesses. Specializing from general freelance marketing into ecommerce operations improved the sales message; planned SaaS products were not yet established revenue.",
+  "customer": "DTC and D2B brands, particularly businesses responsible for production as well as online sales, with multiple disconnected systems.",
+  "problem": "Manual B2B ordering and fragmented inventory, finance, CRM and production data create costly operational work.",
+  "business_model": "Bespoke automation and integration engagements plus workflow monitoring/reactive support. Fully outsourced flat-fee automation and independent SaaS products were being explored.",
+  "pricing_at_source_date": "No actual fee schedule. Fixed-scope/fixed-fee work was rarely offered because requirements evolve; monthly outsourced pricing was still under consideration.",
+  "acquisition": [
+    {
+      "channel": "Professional communities and referrals",
+      "status": "used",
+      "tactic": "Joined automator groups and checked project boards; other specialists referred larger jobs they did not want to handle.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/compound#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2320,
+        "support_sha256": "1d23330883da617107995b1de969a72496f42c27db7cd7bf04c0d008b21838d1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Consultative sales",
+      "status": "used",
+      "tactic": "Free discovery calls followed advance stack/social research; Miro systems diagrams made requirements tangible. A niche-specific operations workshop became a repeatable selling framework.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/compound#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2320,
+        "support_sha256": "1d23330883da617107995b1de969a72496f42c27db7cd7bf04c0d008b21838d1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO content",
+      "status": "planned",
+      "tactic": "Large ecommerce/Shopify content pipeline and website refresh intended to build search visibility; not reported as proven results.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/compound#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1768,
+        "support_sha256": "af9a51d827f7c06ed47b490f88d10f0f271b7bd037ae96821a6af6f5fdc7965f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter",
+      "status": "used",
+      "tactic": "Founder began sharing expertise and found it useful for recruitment; no client revenue attributed.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/compound#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1768,
+        "support_sha256": "af9a51d827f7c06ed47b490f88d10f0f271b7bd037ae96821a6af6f5fdc7965f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Full-time team",
+      "value": 5,
+      "unit": "people",
+      "currency": null,
+      "period": "at September 2022 interview",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/compound#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 2758,
+        "char_end": 2786,
+        "support_sha256": "7087d8832b55558c1ec6ed2bbf29db7552d47f45c5d04971e6a4c9846daca1a9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-09-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Project pipeline horizon",
+      "value": 4,
+      "unit": "months",
+      "currency": null,
+      "period": "minimum forward pipeline at interview",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/compound#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 2879,
+        "char_end": 2912,
+        "support_sha256": "21c96a7fabe05f9e3537dd2ab42719734d01530ed3c714f8f98bbf0e673e4ac1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-09-14T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder had used Zapier since 2012 and freelanced in digital marketing. A pandemic-era medical booking system brought his technically skilled brother into the business, then an ecommerce client prompted specialization. A management workshop evolved into a reusable ecommerce operations framework; a project manager and collaborators expanded capacity.",
+    "section": "What's your backstory and how did you come up with the idea?",
+    "source_url": "https://www.starterstory.com/stories/compound#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 2913,
+      "support_sha256": "d923409c1962b7cafa386e419bec1bfaadbefa0003a46c7d72bbaaa07882310f"
+    }
+  },
+  "advantages": [
+    "Long experience connecting business systems, brother’s development skills, certified platform expertise and referrals from automation communities."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a narrow operational niche can make no-code expertise easier to sell, but bespoke support and developer capacity remain core costs. Service demand alone does not validate a standalone SaaS opportunity."
+  ],
+  "evidence_gaps": [
+    "The $17.5k/month headline lacks a dated supporting body statement, so it is not treated as confirmed operating revenue.",
+    "No margins, paid-ad performance, CAC or retention; 30% future SaaS share and tripled service revenue are aspirations."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

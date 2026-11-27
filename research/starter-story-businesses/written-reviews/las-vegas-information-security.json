@@ -1,0 +1,365 @@
+{
+  "id": "story-las-vegas-information-security",
+  "business_name": "Las Vegas Information Security",
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/las-vegas-information-security",
+  "content_sha256": "0b70e202d22947e4c581a4788ab09e5179b3738d8c0395959f63acd79f264f47",
+  "source_published_at": "2022-07-08T00:00:00+00:00",
+  "source_word_count": 3418,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:19:38.945649+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1450,
+      "support_sha256": "b1171e7dd484a95ab91df102cdf9556f981389d641d5efd859303655659e7b95"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/las-vegas-information-security",
+    "content_sha256": "0b70e202d22947e4c581a4788ab09e5179b3738d8c0395959f63acd79f264f47",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Kali Linux",
+        "role": "Security work",
+        "context": "Tools of the trade.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 140,
+            "char_end": 150,
+            "support_sha256": "724f40bbb5cfd4d387b27ade0036f66bb943363d289102061b7a6ccdbd9ce835"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "TickTick",
+        "role": "Tasks",
+        "context": "Personal work planning.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 212,
+            "char_end": 220,
+            "support_sha256": "27f4cd525501f871c9b0c0910d3a3b1a1f1015906ea509fd2aa3360dfff77787"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ClickUp",
+        "role": "Projects",
+        "context": "Client project coordination.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 317,
+            "char_end": 324,
+            "support_sha256": "95ce1ec7edce8dc7e69211f2bb0daa35a326683c4cb3ce6cc01c930f1d50be5c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Teams",
+        "role": "Communication",
+        "context": "Meetings and chat.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 476,
+            "char_end": 491,
+            "support_sha256": "a7b52b269a23c025905190cdd81a2123f01b23aba7e7458b46f56dd0ab5a6ee8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "Communication",
+        "context": "Meetings.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 494,
+            "char_end": 498,
+            "support_sha256": "509c517ede79fef060a5f3a109fd1f45951eef2c7970b25c20992011e36a4070"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Chat.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 501,
+            "char_end": 506,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Office 365",
+        "role": "Operations",
+        "context": "LVIS documents, email and auditing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 546,
+            "char_end": 566,
+            "support_sha256": "c717c11bbbe13a18bb2a7c87c4a149f2e58037e527010e37416c209732858df2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WordPress",
+        "role": "Website",
+        "context": "Business website.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1105,
+            "char_end": 1114,
+            "support_sha256": "712297890c221ff0492423f14d5df9faf5f9171813c32428c07c196b335d6fc9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Elementor",
+        "role": "Website editor",
+        "context": "Page editing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1158,
+            "char_end": 1167,
+            "support_sha256": "99866b8889e984810d076f58ae1e3ff0ca69a1956ff2aeac2d5721ba648836c3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Astra",
+        "role": "Website theme",
+        "context": "Site theme.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1179,
+            "char_end": 1184,
+            "support_sha256": "1d4cb09b2753550e2d2b815adcb76e79583c76fc8b16d0a66bf2287cbbcedaf1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Web package purchases.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1194,
+            "char_end": 1200,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SquareUp",
+        "role": "Finance",
+        "context": "Payroll and client invoices.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1203,
+            "char_end": 1211,
+            "support_sha256": "5a9353639ce260e60c0e65e02053b7f63b1d527895629594590b71ec18f78ca7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft .NET",
+        "role": "Development",
+        "context": "Custom shopping cart.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1457,
+            "char_end": 1471,
+            "support_sha256": "a2f8b01ac69440ae7e5aab28105e5523e9e4091bf003b72f19e4922c203db532"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Apps",
+        "role": "Operations",
+        "context": "Parent LLC email/documents; LVIS uses Microsoft.",
+        "status": "used",
+        "scope": "other_product",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 571,
+            "char_end": 582,
+            "support_sha256": "8e3f2fedc1c900d3145ee885c3e70359f91d6686fce7401255c13e09d30b95b7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "Las Vegas Information Security offers preventive cybersecurity consulting and education for small businesses and consumers.",
+  "customer": "Startups, smaller organizations and individuals lacking dedicated security expertise.",
+  "problem": "Customers underestimate security exposure and need practical protections that fit limited resources.",
+  "business_model": "Consulting, service packages and training; related CISO and development work helped fund the operation.",
+  "pricing_at_source_date": "No actual package rate card; illustrative prevention/recovery costs are not treated as sold service prices.",
+  "acquisition": [
+    {
+      "channel": "Television, email and Facebook",
+      "tactic": "A local marketing company generated exposure and traffic, but substantially less business than hoped.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2679,
+        "support_sha256": "51e7fa8d5a57644ef6dc25e84dfe314092c2c565e772f34ab6a567111cf36ef6"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals and LinkedIn",
+      "tactic": "Professional contacts and inbound LinkedIn inquiries supplied projects.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2679,
+        "support_sha256": "51e7fa8d5a57644ef6dc25e84dfe314092c2c565e772f34ab6a567111cf36ef6"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Podcasts and direct mail",
+      "tactic": "Planned educational appearances and local professional mailers.",
+      "status": "planned",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2522,
+        "support_sha256": "e18cc83697cef78bf091f913ebec0b2eac1608f9108e514ec94020d79c2d46a1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Self-service tools",
+      "tactic": "Planned apps and assessment tools as educational lead-generation mechanisms.",
+      "status": "planned",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2522,
+        "support_sha256": "e18cc83697cef78bf091f913ebec0b2eac1608f9108e514ec94020d79c2d46a1"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "Adapted security controls to small organizations rather than imposing large-company processes. Built a WordPress site and custom .NET cart; mobile guidance and web assessment products remained plans.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/las-vegas-information-security#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2195,
+      "support_sha256": "b71588838b81f7ee5716f734d52195a47c50dd54f702dcc44c1db6f598aa36b3"
+    }
+  },
+  "advantages": [
+    "Long software/IT career, cybersecurity education and CISO experience.",
+    "Existing professional relationships and other paid work supported bootstrapping."
+  ],
+  "replication_notes": [
+    "Technical need did not automatically create buyer awareness or sales.",
+    "Longstanding software-development customers are not proof of retention for the newer security offer.",
+    "A consultancy requiring judgment and trust should not be classified as SaaS because it plans tools."
+  ],
+  "evidence_gaps": [
+    "No revenue totals, actual prices, CAC, campaign spend or margins.",
+    "Broad risk-reduction and ransomware-cost claims lack supporting research here and are not adopted.",
+    "Teaching and CISO income are not isolated from company finances."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports.",
+  "domain_note": "Saved profile calls this Now TCM Security and links tcm-sec.com, but the archived interview describes Alex Tushinsky LVIS/Left To My Own Devices consultancy without establishing that transition. Current profile identity and figures should not be attributed to the interview business.",
+  "profile_identity_conflict": true,
+  "reviewed_business_name": "Las Vegas Information Security / Left To My Own Devices"
+}

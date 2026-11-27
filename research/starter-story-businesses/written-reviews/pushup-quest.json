@@ -1,0 +1,123 @@
+{
+  "id": "story-pushup-quest",
+  "business_name": "pushup.quest",
+  "business_domain": "pushup.quest",
+  "source_url": "https://www.starterstory.com/stories/pushup-quest",
+  "content_sha256": "4de2c87819f1c630a7340f04a2b63711d0f3bb9ac10136c4ea0b894c1cc00af8",
+  "source_published_at": "2026-09-17T00:00:00+00:00",
+  "source_word_count": 824,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:12:08.151770+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/pushup-quest#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 567,
+      "support_sha256": "9983e8ea577663ba91bf57dbb7292ab812f2afe9fc9e22c39d49b780fa6375f9"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/pushup-quest",
+    "content_sha256": "4de2c87819f1c630a7340f04a2b63711d0f3bb9ac10136c4ea0b894c1cc00af8",
+    "review_status": "stack_passages_reviewed",
+    "tools": [],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Pushup RPG is Yerasyl Amanbek’s fitness game that uses a phone camera to turn pushups and squats into battle actions. The body reports $2,000 revenue in August 2026, distinct from the older-looking $800/month headline.",
+  "customer": "People who enjoy games but struggle to maintain exercise habits.",
+  "problem": "Conventional exercise lacks the immediate goals, progress and rewards that motivate these users.",
+  "business_model": "Free core workouts with optional memberships or in-app purchases; exact monetization mix unreported.",
+  "pricing_at_source_date": "No purchase or membership prices.",
+  "acquisition": [
+    {
+      "channel": "Gameplay social videos",
+      "status": "used",
+      "tactic": "TikTok and Instagram clips demonstrate the counter, exercise and battles together; head-to-head duels and a daily challenge series attracted views, some exceeding two million.",
+      "section": "What was the growth strategy for pushup.quest and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pushup-quest#what-was-the-growth-strategy-for-pushup-quest-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1385,
+        "support_sha256": "db9055a3a4157b3f858c638713ce7c78ad06f71e3711dd315cb5b09dfdf19bdd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Apple Search Ads",
+      "status": "used",
+      "tactic": "Campaigns grouped by country or region to compare acquisition costs and adjust budgets; no actual costs or paid revenue attribution.",
+      "section": "What was the growth strategy for pushup.quest and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pushup-quest#what-was-the-growth-strategy-for-pushup-quest-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1385,
+        "support_sha256": "db9055a3a4157b3f858c638713ce7c78ad06f71e3711dd315cb5b09dfdf19bdd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "ASO and website content",
+      "status": "used",
+      "tactic": "Tested app title, subtitle and keywords. Guides and directory submissions were still being evaluated.",
+      "section": "What was the growth strategy for pushup.quest and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pushup-quest#what-was-the-growth-strategy-for-pushup-quest-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1385,
+        "support_sha256": "db9055a3a4157b3f858c638713ce7c78ad06f71e3711dd315cb5b09dfdf19bdd"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "App revenue",
+      "value": 2000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "approximately August 2026 across iOS and Android; not stated as MRR",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pushup-quest#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 532,
+        "char_end": 556,
+        "support_sha256": "4b16cf3061a438dd3a97fe9edd30b67b146c46ff79b0a8b616e48e86a19cbf7b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-09-17T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Software engineer built camera tracking and gameplay, launched iOS June 25, 2026, then Android. Device differences, lighting and movement speeds caused missed reps and required repeated testing. Editorial build section gives about six months but speculates about Unity, so that framework is not treated as confirmed.",
+    "section": "What were the biggest lessons learned from building pushup.quest?",
+    "source_url": "https://www.starterstory.com/stories/pushup-quest#what-were-the-biggest-lessons-learned-from-building-pushup-quest",
+    "evidence_location": {
+      "section_index": 5,
+      "char_start": 0,
+      "char_end": 675,
+      "support_sha256": "d04d609477f037491bed204a27890b571141694abf0b587a1e74058e79c93e64"
+    }
+  },
+  "advantages": [
+    "Software engineering background enabled in-house core mechanics and rapid updates; gameplay makes the product visually demonstrable."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: test accuracy and repeated workouts before scaling promotion. A compelling demo can earn views while unreliable tracking undermines retention; assess purchases and sustained use per acquisition cohort."
+  ],
+  "evidence_gaps": [
+    "No margin, paid CAC, retention, refunds or actual engineering framework. Unity appears only as editorial speculation. Individual fitness-improvement anecdotes are not verified efficacy evidence; $2k monthly revenue is not necessarily recurring."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

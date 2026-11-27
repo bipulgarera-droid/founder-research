@@ -1,0 +1,248 @@
+{
+  "id": "story-bagisto",
+  "business_name": "Bagisto",
+  "business_domain": "bagisto.com",
+  "source_url": "https://www.starterstory.com/stories/bagisto",
+  "content_sha256": "cd946f4fa89fb8fd88c35b8ccca0b0ee060a189fd09436da459c8ec3ad0dff2b",
+  "source_published_at": "2022-12-31T00:00:00+00:00",
+  "source_word_count": 2343,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:38:41.762965+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/bagisto#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 996,
+      "support_sha256": "72f25f08d5fcf458fdee921960e1316385819492aa5391920b5a8f8856a4f39d"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/bagisto",
+    "content_sha256": "cd946f4fa89fb8fd88c35b8ccca0b0ee060a189fd09436da459c8ec3ad0dff2b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Laravel",
+        "role": "commerce framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and release of your initial version.",
+          "source_url": "https://www.starterstory.com/stories/bagisto#take-us-through-the-process-of-designing-prototyping-and-release-of-your-initial-version",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 577,
+            "char_end": 584,
+            "support_sha256": "ab5d684a5cac66c6a7c902dda743fb642827b01b8bd4d9514d46834e4c425ff2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHP",
+        "role": "language",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and release of your initial version.",
+          "source_url": "https://www.starterstory.com/stories/bagisto#take-us-through-the-process-of-designing-prototyping-and-release-of-your-initial-version",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 562,
+            "char_end": 575,
+            "support_sha256": "ab4ede78b676ce3acb4adf96fd9d90c0a0bc6d094535a71d6ab1f58f62ccab0f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "chatwhizz",
+        "role": "community chat",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bagisto#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 240,
+            "char_end": 249,
+            "support_sha256": "a4558a0b1451067fa6dec9f8a75210a689457f444094714e8b8ad6ddcf652d5d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "UV desk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bagisto#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 389,
+            "char_end": 396,
+            "support_sha256": "73f19651b0288818800e177c7ae60cc2e3febc9478084cf494043ecfd165f9cf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ODOO",
+        "role": "ERP framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bagisto#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 484,
+            "char_end": 498,
+            "support_sha256": "0f85738baddcb9f5257c6a6e66c2aa4f8b80b8163d5441349ad112512005cf0f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Bagisto is an open-source Laravel ecommerce platform supporting custom stores, marketplaces and related commerce extensions. It is part of Webkul’s broader product ecosystem.",
+  "customer": "Developers, agencies and merchants building customizable ecommerce systems.",
+  "problem": "Developers want commerce functionality in a familiar MVC framework without learning a separate specialized platform from scratch.",
+  "business_model": "Free open-source core with paid module licenses, priority support and customization services; recurring versus services/license revenue is not separated.",
+  "pricing_at_source_date": "Early multivendor extension launched around $149 after roughly seven to eight months. Current full price list absent.",
+  "acquisition": [
+    {
+      "channel": "Developer community / ecosystem coverage",
+      "status": "used",
+      "tactic": "Laravel News exposure materially increased traffic; GitHub feedback and contributions supported adoption.",
+      "section": "Describe the process of launching the business and attracting your first customer",
+      "source_url": "https://www.starterstory.com/stories/bagisto#describe-the-process-of-launching-the-business-and-attracting-your-first-customer",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2123,
+        "support_sha256": "6b14190f5668d523495908e02f75d46cc497c3e705feb60cb6542e468a9166e0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content / tutorials / launch directories",
+      "status": "used",
+      "tactic": "Published instructional videos and listed on Product Hunt and Betapage, helping early visibility.",
+      "section": "Take us through the process of designing, prototyping, and release of your initial version.",
+      "source_url": "https://www.starterstory.com/stories/bagisto#take-us-through-the-process-of-designing-prototyping-and-release-of-your-initial-version",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3249,
+        "support_sha256": "aed04b298ea62b6ebff6662ca955afc39248b8888f9ae172f5cb8e07d466a0ec"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community support / events",
+      "status": "used",
+      "tactic": "Provided free live support and supported regional community activities; conferences and podcasts added exposure.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/bagisto#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 915,
+        "support_sha256": "fe5b6e86fbb20ddd1e0a9a0055845ee6bc675d2414acfcdb3f75951fb4cb8c22"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative revenue",
+      "value": 1000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "First four years to December 2022 source",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/bagisto#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 705,
+        "char_end": 761,
+        "support_sha256": "90ff16b1eceb6288bc65e22f809f474dcd5eda3fd753c9470df0f806afd060fc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-12-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Founder-labeled ARR",
+      "value": 350000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Described for past two years; exact as-of basis unclear",
+      "qualifier": "Recurring basis unclear given paid licenses and services",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/bagisto#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 767,
+        "char_end": 795,
+        "support_sha256": "07dc4123d82ce21f3526abdd9bba7c0c5adb11ed30c9b24b172651bc659e2660"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-31T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Downloads",
+      "value": 70000,
+      "unit": "downloads",
+      "currency": null,
+      "period": "Cumulative at source",
+      "qualifier": "More than; not paid customers",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/bagisto#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 816,
+        "char_end": 839,
+        "support_sha256": "cd6063e46b676ad92e1874273e62f6fbaa41a9731dc00183fdf590a71a0d7e0f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-31T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Released an initial Laravel/PHP commerce MVP in October 2018 and iterated with community feedback. Kept the core free for its first months, then monetized requested extensions, support and customization. Used organization-developed chat, helpdesk and ERP systems.",
+    "section": "Take us through the process of designing, prototyping, and release of your initial version.",
+    "source_url": "https://www.starterstory.com/stories/bagisto#take-us-through-the-process-of-designing-prototyping-and-release-of-your-initial-version",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3249,
+      "support_sha256": "aed04b298ea62b6ebff6662ca955afc39248b8888f9ae172f5cb8e07d466a0ec"
+    }
+  },
+  "advantages": [
+    "Webkul’s long ecommerce experience, existing technical organization and an active Laravel community reduced domain and implementation friction."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: validate developer adoption before building many paid modules. Open-source downloads and GitHub stars can show interest but require a separate conversion and support-cost model."
+  ],
+  "evidence_gaps": [
+    "Profitable is claimed without margin, CAC, payer count or services share. Download, community and broader user-base counts use different definitions.",
+    "Web3 and AI/ML expansion were future goals. Source calls a helpdesk framework Symphony; spelling and role are not silently corrected."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

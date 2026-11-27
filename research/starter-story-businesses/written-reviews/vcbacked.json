@@ -1,0 +1,263 @@
+{
+  "id": "story-vcbacked",
+  "business_name": "VCbacked",
+  "business_domain": "vcbacked.co",
+  "source_url": "https://www.starterstory.com/stories/vcbacked",
+  "content_sha256": "ac797de230a3637a23f9e9ae57820e901ddf39250bd490664454cbcd469b5161",
+  "source_published_at": "2023-10-16T00:00:00+00:00",
+  "source_word_count": 2132,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:08:12.023814+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/vcbacked#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1650,
+      "support_sha256": "94bfad1ff776b732d14de65ada6958a9034dc5d4f7c9f505339da536bc66f840"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/vcbacked",
+    "content_sha256": "ac797de230a3637a23f9e9ae57820e901ddf39250bd490664454cbcd469b5161",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Bubble",
+        "role": "Application builder",
+        "status": "used",
+        "context": "Application builder",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/vcbacked#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 11,
+            "char_end": 17,
+            "support_sha256": "77d87b0061d4094d1c654a07a04a3d312076f385cb69f140de5073160a305c34"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Algolia",
+        "role": "Database search",
+        "status": "used",
+        "context": "Database search",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/vcbacked#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 333,
+            "char_end": 340,
+            "support_sha256": "597dca7f2c0e9d7854cf59a6786e1ff4382efa783b4ab22d688e8093ddf280b3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Smartlead",
+        "role": "Cold outreach",
+        "status": "used",
+        "context": "Cold outreach",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/vcbacked#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 466,
+            "char_end": 475,
+            "support_sha256": "2862f92d90e227b66421b06a1373077e81b56a95216369eda14764b0f0e56db0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SEMrush",
+        "role": "Planned SEO research",
+        "status": "planned",
+        "context": "Planned SEO research",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/vcbacked#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 842,
+            "char_end": 849,
+            "support_sha256": "832458c812fd654bd45fdbee29acae8ed12975437eea53246dad13ba1d8c2156"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Searchable database of VC-funded startup founders, combining funding and contact data with unlimited exports.",
+  "customer": "Marketing agencies selling to startups; other service providers were prospective segments",
+  "problem": "Broad lead newsletters do not filter tightly enough by industry, geography and company size.",
+  "business_model": "Recurring database access with ongoing lead updates.",
+  "pricing_at_source_date": "A $150 monthly spending example is discussed, but a definitive plan table is absent.",
+  "build": {
+    "summary": "Compiled about 6,000 leads from multiple undisclosed sources before building a minimal Bubble and Algolia interface. Data preparation took far longer than the roughly one-day app build.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/vcbacked#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1150,
+      "support_sha256": "fc177a4d78e78b4cfb275b842be820b31a0c7e1f891cc5cd806fbcd11dde3f12"
+    }
+  },
+  "advantages": [
+    "Founder had previous internet businesses and cold-email experience.",
+    "Existing primary business funded a part-time, low-overhead launch."
+  ],
+  "replication_notes": [
+    "The data-quality and freshness operation is the product: founder spent about 70% of time updating it and 30% on outreach. A fast no-code interface does not imply a fast full business build.",
+    "Weekly update emails countered the incentive to download everything and cancel; actual retention statistics are absent.",
+    "Product Hunt produced upvotes but no customers. Paid search, affiliates and SEO were future diversification ideas, not demonstrated successes."
+  ],
+  "evidence_gaps": [
+    "Data sourcing process withheld, accuracy not audited, and ongoing collection effort unspecified.",
+    "Profit excludes founder compensation; no churn, CAC or LTV figures.",
+    "No tested Google Ads result."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Cold email",
+      "status": "used",
+      "tactic": "First paying customers arrived within days; founder had prior channel experience.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1280,
+        "support_sha256": "57355c0737a3012950ed6c39536c5950cb87dae29aeff2393a89f90670f74b4e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "About 140 upvotes but no customers reported.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1280,
+        "support_sha256": "57355c0737a3012950ed6c39536c5950cb87dae29aeff2393a89f90670f74b4e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Lifecycle email",
+      "status": "used",
+      "tactic": "Weekly database-update emails retained interest and reportedly converted registered users.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 979,
+        "support_sha256": "7b0548e63601a313d1918910083afd8fd03ecf90bb50553e5f96f62fca847ddd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads and affiliates",
+      "status": "planned",
+      "tactic": "Proposed channel tests, not results.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1280,
+        "support_sha256": "57355c0737a3012950ed6c39536c5950cb87dae29aeff2393a89f90670f74b4e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "status": "planned",
+      "tactic": "Planned content and backlink work, potentially outsourced.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 979,
+        "support_sha256": "7b0548e63601a313d1918910083afd8fd03ecf90bb50553e5f96f62fca847ddd"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 1500,
+      "unit": "money",
+      "period": "Monthly at interview",
+      "currency": "unspecified_dollar",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 88,
+        "char_end": 97,
+        "support_sha256": "fd397c2373075758d2edd180008a0268976407ffad4dd654ac6f037e88e356af"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-10-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly project spending",
+      "value": 250,
+      "unit": "money",
+      "period": "Monthly at interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Founder not paying himself; excludes compensation.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 425,
+        "char_end": 444,
+        "support_sha256": "c7cd0ecc9490c0795d5194cb5716a47c39f60fe69a5a7f7857e249f79babd030"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-10-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP spending",
+      "value": 1000,
+      "unit": "money",
+      "period": "Initial build and data",
+      "currency": "unspecified_dollar",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/vcbacked#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1038,
+        "char_end": 1062,
+        "support_sha256": "08674682e7739a67810f9fb417dd1231985ae9058d3dd0d4d10d966207408a42"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-10-16T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

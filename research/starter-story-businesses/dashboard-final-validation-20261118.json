@@ -1,0 +1,56 @@
+{
+  "completed_at": "2026-11-17T20:23:42.205580+00:00",
+  "local_url": "http://127.0.0.1:4179",
+  "login_required": false,
+  "api_spend_inr": 0,
+  "collection": {
+    "business_records": 2637,
+    "written_sources": 3166,
+    "blog_resources": 86,
+    "saved_transcripts": 580,
+    "catalogued_videos": 586,
+    "unavailable_captions": 6,
+    "pending_transcripts": 0
+  },
+  "analysis": {
+    "written_full_source_reviews": 657,
+    "software_candidate_pass": {
+      "complete": 604,
+      "target": 604
+    },
+    "written_indexed_only": 2509,
+    "regular_video_reviews": 200,
+    "short_summaries": 380,
+    "businesses_with_reported_tools": 659,
+    "reviewed_software_product_records": 394
+  },
+  "validation": {
+    "python_tests_passed": 19,
+    "calculator_tests_passed": 4,
+    "javascript_syntax": "passed",
+    "new_review_provenance_references": 8682,
+    "new_review_provenance_errors": [],
+    "enrichment_references": 20923,
+    "final_snapshot_assertions": "passed",
+    "fresh_browser_checks": [
+      "Final coverage657/604complete/2509indexed-only",
+      "TeacherMade acquisition excluded from shutdown filter",
+      "MDZ disputed profile figure withheld from main revenue",
+      "Flutter + reviewed software filter returns6records",
+      "Reviewed software-product filter returns394records",
+      "Local-only header and source evidence drawers"
+    ],
+    "browser_download_test": "Not verified; earlier browser permission declined",
+    "caption_audio_accuracy": "Not independently verified",
+    "founder_financial_claims": "Source-reported, not independently audited",
+    "whole_website_coverage": "Not verified beyond bounded public-source inventories"
+  },
+  "screenshots": [
+    "dashboard-final-coverage.jpg",
+    "dashboard-final-software.jpg"
+  ],
+  "runtime": {
+    "local_server_retained_for_user": true,
+    "background_research_remaining": false
+  }
+}

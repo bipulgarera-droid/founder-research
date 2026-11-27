@@ -1,0 +1,346 @@
+{
+  "id": "story-subscrible",
+  "business_name": "Subscrible",
+  "business_domain": "subscrible.com",
+  "source_url": "https://www.starterstory.com/stories/subscrible",
+  "content_sha256": "777f89e48f8bc210ba89841b37ee559a9a6bdb921586d13e605e4a568d3b92a2",
+  "source_published_at": "2024-05-22T00:00:00+00:00",
+  "source_word_count": 2692,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:54:58.151316+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/subscrible#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2336,
+      "support_sha256": "3839a89cfeadbd30b7ecfac9b6b02ca0ae8a741c837beec97fb8f7d3e7fd846b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/subscrible",
+    "content_sha256": "777f89e48f8bc210ba89841b37ee559a9a6bdb921586d13e605e4a568d3b92a2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AppsFlyer",
+        "role": "Attribution and funnel testing.",
+        "status": "used",
+        "context": "Attribution and funnel testing.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/subscrible#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 556,
+            "char_end": 565,
+            "support_sha256": "f99bd10c6791ce309415b6c7de34cb6ac0d2b30339bf6f04960164a8df221add"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amplitude",
+        "role": "Analytics.",
+        "status": "used",
+        "context": "Analytics.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/subscrible#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 570,
+            "char_end": 579,
+            "support_sha256": "af20d3048029ab28a06aa6826c3df53393accb3c57e3ff9c0219b2a9e8696489"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pipedrive",
+        "role": "Studio CRM.",
+        "status": "used",
+        "context": "Studio CRM.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 437,
+            "char_end": 446,
+            "support_sha256": "0c5e9bb40fa16b92c81955144a9d70b8f31badece20ffef8fbc5d6614221e485"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Task management.",
+        "status": "used",
+        "context": "Task management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 561,
+            "char_end": 567,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "Team workspace.",
+        "status": "used",
+        "context": "Team workspace.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 651,
+            "char_end": 658,
+            "support_sha256": "053bc65874ad6098e58c41c57b378a2f36b0220e5e0b46722245e6c2f796818c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Calendly",
+        "role": "Scheduling.",
+        "status": "used",
+        "context": "Scheduling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 786,
+            "char_end": 794,
+            "support_sha256": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flutter",
+        "role": "Mobile app framework.",
+        "status": "used",
+        "context": "Mobile app framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 874,
+            "char_end": 881,
+            "support_sha256": "c903759742b75021c0daffedc7592cbc303fce8d37909a875f7eac996ae266d2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Dart",
+        "role": "App language.",
+        "status": "used",
+        "context": "App language.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 886,
+            "char_end": 890,
+            "support_sha256": "5a5c3f75ebced12129fcfd5391e500813b9c9b22ae6be6ff6ac7de707d8215d7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHP",
+        "role": "Backend.",
+        "status": "used",
+        "context": "Backend.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1089,
+            "char_end": 1092,
+            "support_sha256": "0a6a15345ad0c7e36ed9dc3ec9c8ce843af4bc765d1019eb6d563e0836b962f3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Yii",
+        "role": "Backend framework.",
+        "status": "used",
+        "context": "Backend framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/subscrible#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1102,
+            "char_end": 1105,
+            "support_sha256": "be2afd1f7777310c06b6ff4cac95086741440ff0ea6a81f91e3ee258d4661996"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Free mobile game-discovery catalogue financed by game developers sharing user-acquisition costs.",
+  "customer": "Gamers wanting less intrusive advertising and game studios seeking users.",
+  "problem": "Individual ad-removal purchases are fragmented and game acquisition costs high.",
+  "business_model": "Developer-funded acquisition pool; catalogue free to players.",
+  "pricing_at_source_date": "Studio fees and revenue-share details undisclosed.",
+  "build": {
+    "summary": "Landing-page Facebook test preceded two-app feasibility prototype; reduced initial scope to games already without disruptive ads, with SDK integration deferred.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/subscrible#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2336,
+      "support_sha256": "a118cfe9244e427fea96c57d4642876165cb8c698daffe4fae268ec8331906e7"
+    }
+  },
+  "advantages": [
+    "Gaming/MarTech background, experienced acquisition cofounder and industry-event business development hires."
+  ],
+  "replication_notes": [
+    "Validate both player behavior and developer willingness to fund distribution.",
+    "Catalogue installs are insufficient: users must install and engage with partner games."
+  ],
+  "evidence_gaps": [
+    "No actual revenue, margins, CAC or advertiser return.",
+    "Quoted industry CPI is external benchmark, not Subscrible’s actual costs.",
+    "Planned ad network, crowdfunding and marketplace are not operating features."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Facebook ads",
+      "status": "used",
+      "tactic": "Prebuild landing-page test exceeded 5% CTR and fifty waitlist subscriptions.",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/subscrible#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2336,
+        "support_sha256": "a118cfe9244e427fea96c57d4642876165cb8c698daffe4fae268ec8331906e7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Game-industry events",
+      "status": "used",
+      "tactic": "Direct studio partnerships through conferences and booth presence.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/subscrible#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1605,
+        "support_sha256": "3227cb5d1c5a8c853e4cbadbb24b15f7cb8ddf0e37faaba8984e74c3a3a474ab"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn and webinars",
+      "status": "used",
+      "tactic": "Studio outreach and education; webinars above fifty attendees.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/subscrible#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1605,
+        "support_sha256": "3227cb5d1c5a8c853e4cbadbb24b15f7cb8ddf0e37faaba8984e74c3a3a474ab"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "App Store conversion optimization",
+      "status": "used",
+      "tactic": "Google Play copy, images and in-app navigation tests improved installs.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/subscrible#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 993,
+        "support_sha256": "4f94fcedf174c92e202a28f15c5cfc5019d0b15d10af9c89aa84c2f63e648f8b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Catalogue users",
+      "value": 15000,
+      "unit": "users",
+      "period": "at interview",
+      "qualifier": "More than threshold; players not paying business clients",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/subscrible#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 542,
+        "char_end": 559,
+        "support_sha256": "91c140cfcdec4915502eaaa5e778123333232243abca91718216c8c502a616c4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-05-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Landing-page ad CTR",
+      "value": 5,
+      "unit": "percent",
+      "period": "prelaunch test",
+      "qualifier": "More than threshold; not paid conversion",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/subscrible#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 239,
+        "char_end": 254,
+        "support_sha256": "ec1cc39f86b851cdd64c69b7e12aae548a1bae2dce11bb83e1d03ea8cd6ca23b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-05-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Prelaunch signups",
+      "value": 50,
+      "unit": "users",
+      "period": "landing-page test",
+      "qualifier": "More than threshold; waitlist, not paid subscriptions",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/subscrible#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 259,
+        "char_end": 288,
+        "support_sha256": "4ef70984879acc616db9f5f9eb11320c53ee11d2bad35f159c304a4807a2f11b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-05-22T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

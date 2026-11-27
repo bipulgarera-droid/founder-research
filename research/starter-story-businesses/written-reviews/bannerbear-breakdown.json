@@ -1,0 +1,140 @@
+{
+  "id": "story-bannerbear-breakdown",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown",
+  "content_sha256": "2352fbf28fa79909413a140d7bc892f7a16be8184dd943c045e40c8820118a2e",
+  "source_published_at": "2024-05-15T00:00:00+00:00",
+  "source_word_count": 617,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:55:42.682034+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 239,
+      "support_sha256": "121808afaa4c67f6a3f8df73e594614abc6e7a685ccec93fdf687f2ba89115be"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown",
+    "content_sha256": "2352fbf28fa79909413a140d7bc892f7a16be8184dd943c045e40c8820118a2e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "backend framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Jon Yongfook Cockle build the initial version of Bannerbear?",
+          "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown#how-did-jon-yongfook-cockle-build-the-initial-version-of-bannerbear",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 991,
+            "char_end": 1025,
+            "support_sha256": "a39b59f675dd3c3965112e8c34759f2239f43366f9c5b4661eaac424ab0ab958"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Jon launch Bannerbear and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown#how-did-jon-launch-bannerbear-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 142,
+            "char_end": 167,
+            "support_sha256": "e3dae836e0a1ca69dc78c04ac4bebf6a210f43761ac08f73ca40ce5c9cec3263"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Bannerbear automates marketing images through an API and integrations. This publisher-written breakdown centers on Jon Yongfook’s pivot from narrow image-generation tools to a more flexible automation product, rather than providing a detailed financial interview.",
+  "customer": "Marketing teams and businesses generating social visuals or ecommerce banners repeatedly, including no-code workflow users.",
+  "problem": "Repeatedly designing similar marketing assets consumes manual time.",
+  "business_model": "Tiered software/API plans for automated visual generation and workflow integration.",
+  "pricing_at_source_date": "Automate $49, Scale $149 and Enterprise $299; billing interval is not stated in this source, so these are not assumed monthly prices.",
+  "acquisition": [
+    {
+      "channel": "Integration ecosystem",
+      "status": "used",
+      "tactic": "Zapier integration unexpectedly attracted no-code community tutorials and word of mouth.",
+      "section": "How did Jon launch Bannerbear and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown#how-did-jon-launch-bannerbear-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 377,
+        "support_sha256": "380b14f3113655ff1ee36d68925a32804a2c40ea03e816259c1be4919df74113"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder content and communities",
+      "status": "used",
+      "tactic": "Twitter posts, community participation, blogs and newsletters supported discovery. Public weekly development/marketing logs documented progress.",
+      "section": "What was the growth strategy for Bannerbear and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown#what-was-the-growth-strategy-for-bannerbear-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 443,
+        "support_sha256": "a04dbe772895ab3ec94b46b612c5c597531b87bc1d967804eddb5bd41cc212ca"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer referrals",
+      "status": "used",
+      "tactic": "Quality output encouraged recommendations, according to the breakdown; no quantified referral results.",
+      "section": "What was the growth strategy for Bannerbear and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown#what-was-the-growth-strategy-for-bannerbear-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 443,
+        "support_sha256": "a04dbe772895ab3ec94b46b612c5c597531b87bc1d967804eddb5bd41cc212ca"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "An experienced Ruby on Rails developer first built Previewmojo for templated open-graph images; initial Product Hunt interest did not produce sufficient demand. A Shopify version also struggled because customers needed to add code. March 2020 API repositioning widened use cases, though some initial users churned.",
+    "section": "How did Jon Yongfook Cockle build the initial version of Bannerbear?",
+    "source_url": "https://www.starterstory.com/stories/bannerbear-breakdown#how-did-jon-yongfook-cockle-build-the-initial-version-of-bannerbear",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 1085,
+      "support_sha256": "76a3e2dde9438d7b03be5e75749a436edd3fc18b5f32e561d500bdef3567115d"
+    }
+  },
+  "advantages": [
+    "Two decades of design/programming experience and prior digital product leadership informed both implementation and the repeated marketing-task problem."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: examine the user’s workflow and integration friction before broadening a tool. An API can unlock higher-value automation, but it also changes the buyer and may lose early users."
+  ],
+  "evidence_gaps": [
+    "$50k MRR in three years appears in the headline without a corresponding dated financial statement in body sections.",
+    "No costs, current revenue, margins, paid-ad results, conversion or churn cohort; stated pricing period absent.",
+    "Summary claims about growth do not establish which channel produced each customer."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

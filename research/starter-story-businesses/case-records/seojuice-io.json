@@ -1,0 +1,165 @@
+{
+  "id": "story-seojuice-io",
+  "source_url": "https://www.starterstory.com/stories/seojuice-io",
+  "retrieved_at": "2026-11-16T21:33:35.186492+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "I Bootstrapped My SEO App to $8K/Month",
+  "business_name": "SEOJuice",
+  "business_url": "https://seojuice.io",
+  "business_domain": "seojuice.io",
+  "founder": "Vadim Kravcenko",
+  "published_at": "2025-05-31T00:00:00+00:00",
+  "modified_at": "2026-11-03T14:22:31+00:00",
+  "displayed_date": "May 31st, 2025",
+  "location": "Zurich",
+  "started": "May 2024",
+  "current_profile_revenue_usd_month": 8000.0,
+  "current_profile_revenue_raw": "$8,000",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 0,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about SEOJuice.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Who are you and what business did you start?",
+      "anchor": "who-are-you-and-what-business-did-you-start",
+      "text": "I’m Vadim Kravcenko, a developer with a product itch and very little patience for bloated marketing tools. Alongside my co-founder, Lida Stepul, we built SEOJuice — a fully automated SEO optimization tool designed for business owners who have better things to do than optimize their 10'000 pages by hand or pay expensive retainers to agencies to do that for them.\n\nCurrent version of the dashboard\n\nWe’re bootstrapped, profitable, and currently doing around $8K in MRR with slow and steady growth. Lida handles the operations, brand, and growth (and keeps me from overengineering everything). I handle the tech and product, mostly by building stuff I wish had existed five years ago.\n\nSlow and steady",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "How do you come up with the idea for SEOJuice?",
+      "anchor": "how-do-you-come-up-with-the-idea-for-seojuice",
+      "text": "SEOJuice started as a frustration project. I was maintaining my own blog and realized I was wasting so many hours manually adding internal links , fixing image metadata, and double-checking accessibility tags.\n\nI tried to build a simple WordPress plugin — but ended up not wanting to meddle with the database. So I tried approaching this from a different perspective — all search engines don’t have any issues rendering javascript nowadays (NextJS, Angular, React are proof of that), so I built a separate backend and a JS snippet. It pulled page data, analyzed content, suggested links, and updated the pages on-the-fly.\n\nInitial dashboard, built fully with bootstrap CSS\n\nIt was built for one user: me. It was basic HTML with a python backend. It had no polish, and definitely no onboarding. But it worked.\n\nI put together some user management, minimal dashboard, added stripe payments, and wrapped the backend in something functional, and set up a simple landing page using Flowbite explaining what the tool does. No full website, a single page.\n\nI posted on Hacker News ShowHN first, where it wasn’t received that well by the dev community (but it isn’t a dev tool, so I wasn’t surprised).\n\nProductHunt Launch with 351 Upvotes and 63 Comments\n\nThe first real validation came from Product Hunt. I dropped it there with zero expectations, just a clear description and a few screenshots. That post brought in our first wave of paying customers and we reached #2 product of the day. Most of them were solo founders and small teams eager to provide feedback.\n\nAfter the Product Hunt launch, I followed up with nearly everyone who upvoted, commented, or signed up. I asked what confused them, what they expected, and what they actually wanted. Those early chats shaped everything: the pricing, the onboarding, even the copy. Instead of “learning SEO” most people wanted a reliable sidekick that quietly fixed what mattered.\n\nWe reached 1K MRR quite quickly (first three months until switching to Paddle)",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#how-do-you-come-up-with-the-idea-for-seojuice"
+    },
+    {
+      "heading": "How did you build the initial version of SEOJuice?",
+      "anchor": "how-did-you-build-the-initial-version-of-seojuice",
+      "text": "Vadim Kravcenko built the initial version of SEOJuice as a frustration project, starting with a basic HTML frontend and a python backend. The first prototype was focused on automating SEO optimizations like internal linking and image metadata. He avoided meddling with the database by using a separate backend and a JS snippet to analyze content and suggest links. The first version was built in a short timeframe for one user, lacking polish and onboarding but it worked. The experience of building it was challenging, as Vadim had to test different approaches before finding the right solution.",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#how-did-you-build-the-initial-version-of-seojuice"
+    },
+    {
+      "heading": "How did you launch SEOJuice and get initial traction?",
+      "anchor": "how-did-you-launch-seojuice-and-get-initial-traction",
+      "text": "About seven months after I launched the service in May, Lida Stepul joined as co-founder. She's the one who really started telling the world that we were running a real business.\n\nLida and Vadim\n\nShe came from a completely different background — she’d been running a home bakery and had zero exposure to SEO — but that turned out to be an asset. Once she joined, we started working on marketing the product, clarified what we were actually selling, and focused our messaging on the people who just wanted their DIY SEO handled — without a steep learning curve. That shift helped us move from a functional tool to something people understood, trusted, and were willing to pay (more) for.\n\nI, as many, underestimated, how much marketing really matters, even now, it's not enough to have a good product, you have to yell about it for people to see and use.",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#how-did-you-launch-seojuice-and-get-initial-traction"
+    },
+    {
+      "heading": "What was the growth strategy for SEOJuice and how did you scale?",
+      "anchor": "what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "text": "We’ve tested the usual suspects: Google Ads, Social, niche communities. Some brought clicks, fewer brought qualified users. Google ads are what worked well during the initial 6 months, but now we see more conversions from newsletters or just referrals (from our affiliate program).\n\nWe've wasted so much money on google ads without really knowing what we were doing, but at least now we know how NOT to do ad campaigns.\n\nI, Vadim, also tried doing building in public on Twitter (now X), but I didn't have much time for this, as I'm still working my main job and being present on social media is a huge effort that many people underestimate.\n\nRight now, our best channel (in terms of quality of customers it attracts) is word of mouth. Referred people stay for longer and choose higher plans. Second best channel that's working for us is Reddit and Social Media. It does take a lot out of Lida's working day — but it's well worth it.\n\nOne thing we learned early: retention comes from showing users exactly what’s being done, and why it matters.\n\nWe have Customer.io campaigns, that educate users and try to keep them engaged\n\nSEOJuice delivers two types of reports. The first shows what our tool has already taken care of: internal links added, on-page optimizations performed, accessibility improved. This builds trust. Users can see that real work is being done behind the scenes. We also convert that number into hours saved and money saved, so people see a quantified version of what they’re getting.\n\nThe second is a broader SEO audit. A clear action plan highlighting what still needs attention. It covers everything from content gaps to technical issues. We don’t dump data — here do it yourselves. We prioritize it and show it in a way that users can sustainably improve their website over time.\n\nWe've recently celebrated 10 million optimized pages\n\nCompetitor tracking turned out to be another strong hook. Users love seeing where they’re falling short and what similar sites are doing to rank. For each competitor, you get tailored recommendations: what content to create, which keywords to target, where to improve internal links, and how to fix issues.",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale"
+    },
+    {
+      "heading": "What were the biggest lessons learned from building SEOJuice?",
+      "anchor": "what-were-the-biggest-lessons-learned-from-building-seojuice",
+      "text": "I don't have any \"wisdom\" or advice for other founders. We're working every day to improve the product and listening to what our clients want (and especially stuff they don't want)\n\nEvery day moving the needle forward\n\nRight now, churn is the top challenge. Users have an existing website, they come in, get optimizations, but some don’t stick. But those are usually the smaller websites, we’re still trying to nail down our ICP and find product market fit, we’re close but not there yet. As we see it right now, bigger clients (50K plus pages) are the ones that stick with us the longest and want to continue paying.\n\nWe're getting lower by educating people of what value we bring.\n\nWe’re also working on making the product feel more indispensable, surfacing value sooner, and staying top-of-mind without being noisy. We’re still hovering around 10% churn though, and this is our main challenge for 2025 — find product market fit so we serve only those customers who stay with us long-term, rather than those who’re looking for a silver bullet.\n\nMost of our best decisions came from listening to people mid-rant, those that churned or disliked the service. Even though it might not be pleasant to hear that your tools is not solving the users problem, it gives great insights.\n\nIf people leave, it’s not personal, but it is a signal. Message them. Ask what didn’t click. We write to everyone personally to ask what went wrong and to schedule a session to discuss what the expectations were. Most won’t respond, but the ones who do will save you weeks of guessing.\n\nAvoid the trap of building features just because competitors have them. We’ve scrapped ideas that were technically impressive but added zero value to the user.\n\nIn short: we’ve built something people like, but now we’re learning how to get the right people to try it, and give them a reason to keep coming back.",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-were-the-biggest-lessons-learned-from-building-seojuice"
+    }
+  ],
+  "word_count": 1439,
+  "content_sha256": "37adb22f741f109e042ebf33ed4745ebc4dc01d6d0a2a446cc039afd95024199",
+  "raw_text_path": "articles/seojuice-io.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "We’re bootstrapped, profitable, and currently doing around $8K in MRR with slow and steady growth. Lida handles the operations, brand, and growth (and keeps me from overengineering everything). I handle the tech and product, mostly by building stuff I wish had existed five years ago.",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Search ads",
+      "classification": "mention_only",
+      "matched_text": "Google Ads",
+      "excerpt": "e’ve tested the usual suspects: Google Ads, Social, niche communities.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "match_start": 33,
+      "match_end": 43
+    },
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "SEO",
+      "excerpt": "She's the one who really started telling the world that we were running a real business.\n\nLida and Vadim\n\nShe came from a completely different background — she’d been running a home bakery and had zero exposure to SEO — but that turned out to be an asset.",
+      "section": "How did you launch SEOJuice and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#how-did-you-launch-seojuice-and-get-initial-traction",
+      "match_start": 304,
+      "match_end": 307
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Twitter",
+      "excerpt": "Google ads are what worked well during the initial 6 months, but now we see more conversions from newsletters or just referrals (from our affiliate program).\n\nWe've wasted so much money on google ads without really knowing what we were doing, but at least now we know how NOT to do ad campaigns.\n\nI, Vadim, also tried doing building in public on Twitter (now X), but I didn't have much time for this, as I'm still working my main job and being present on social media is a huge effort that many people underestimate.\n\nRight now, our best channel (in terms of quality of customers it attracts) is word of mouth.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "match_start": 470,
+      "match_end": 477
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "communities",
+      "excerpt": "e’ve tested the usual suspects: Google Ads, Social, niche communities.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "match_start": 59,
+      "match_end": 70
+    },
+    {
+      "channel": "Word of mouth",
+      "classification": "mention_only",
+      "matched_text": "referrals",
+      "excerpt": "Google ads are what worked well during the initial 6 months, but now we see more conversions from newsletters or just referrals (from our affiliate program).\n\nWe've wasted so much money on google ads without really knowing what we were doing, but at least now we know how NOT to do ad campaigns.\n\nI, Vadim, also tried doing building in public on Twitter (now X), but I didn't have much time for this, as I'm still working my main job and being present on social media is a huge effort that many people underestimate.\n\nRight now, our best channel (in terms of quality of customers it attracts) is word of mouth.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "match_start": 242,
+      "match_end": 251
+    },
+    {
+      "channel": "Affiliates",
+      "classification": "mention_only",
+      "matched_text": "affiliate",
+      "excerpt": "Google ads are what worked well during the initial 6 months, but now we see more conversions from newsletters or just referrals (from our affiliate program).\n\nWe've wasted so much money on google ads without really knowing what we were doing, but at least now we know how NOT to do ad campaigns.\n\nI, Vadim, also tried doing building in public on Twitter (now X), but I didn't have much time for this, as I'm still working my main job and being present on social media is a huge effort that many people underestimate.\n\nRight now, our best channel (in terms of quality of customers it attracts) is word of mouth.",
+      "section": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale",
+      "match_start": 262,
+      "match_end": 271
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "About seven months after I launched the service in May, Lida Stepul joined as co-founder. She's the one who really started telling the world",
+    "source_url": "https://www.starterstory.com/stories/seojuice-io#how-did-you-launch-seojuice-and-get-initial-traction",
+    "section": "How did you launch SEOJuice and get initial traction?",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "How did you launch SEOJuice and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#how-did-you-launch-seojuice-and-get-initial-traction"
+    },
+    {
+      "heading": "What was the growth strategy for SEOJuice and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/seojuice-io#what-was-the-growth-strategy-for-seojuice-and-how-did-you-scale"
+    }
+  ],
+  "business_url_raw": "https://seojuice.io",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

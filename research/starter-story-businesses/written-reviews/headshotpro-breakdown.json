@@ -1,0 +1,143 @@
+{
+  "id": "story-headshotpro-breakdown",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown",
+  "content_sha256": "7c6f366649dd2ffd3586aaa925156b20f7df34b7c821cca84c086a51c6681e87",
+  "source_published_at": "2024-12-12T00:00:00+00:00",
+  "source_word_count": 922,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:56:41.962101+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "What problem does HeadshotPro solve?",
+    "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown#what-problem-does-headshotpro-solve",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 226,
+      "support_sha256": "65b3116aed59421b1b98162710ab811ed0eb1d239e0bbc0156d6073e95ea781f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown",
+    "content_sha256": "7c6f366649dd2ffd3586aaa925156b20f7df34b7c821cca84c086a51c6681e87",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Stable Diffusion",
+        "role": "AI image generation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Danny Postma build the initial version of HeadshotPro?",
+          "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown#how-did-danny-postma-build-the-initial-version-of-headshotpro",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 160,
+            "char_end": 188,
+            "support_sha256": "7bac8f043babda19c4a789e6a9b0d820e8168daad0c62d189d99e4aee9cca89c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LLaVa",
+        "role": "image quality evaluation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Danny Postma build the initial version of HeadshotPro?",
+          "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown#how-did-danny-postma-build-the-initial-version-of-headshotpro",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 700,
+            "char_end": 730,
+            "support_sha256": "c5c24f81a24f4679ec4c5b14351f8cc145d1f0d826f2084f8742047e05fe817c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Codeformer",
+        "role": "image artifact correction",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Danny Postma build the initial version of HeadshotPro?",
+          "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown#how-did-danny-postma-build-the-initial-version-of-headshotpro",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 735,
+            "char_end": 768,
+            "support_sha256": "4b194a1fa7c3c4999c64124f4d05e870ee9aaff31e3b285a64502b36241a064e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "HeadshotPro generates professional headshots from AI models. This publisher breakdown links Danny Postma’s prior image-product experiments, launch audience and search distribution to the business, while supplying limited financial evidence.",
+  "customer": "Busy professionals seeking headshots without booking a conventional photography session.",
+  "problem": "Professional photos can require substantial time, scheduling and expense.",
+  "business_model": "Transactional AI photo generation sold by session or multi-session bundle, rather than an established subscription model.",
+  "pricing_at_source_date": "The December 2024 breakdown lists $29 per session or $69 for three sessions; this is the archived source price, not a current offer.",
+  "acquisition": [
+    {
+      "channel": "Programmatic SEO",
+      "status": "used",
+      "tactic": "Over two hundred location/use-case pages targeted long-tail headshot searches alongside broader educational content.",
+      "section": "SEO",
+      "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown#seo",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1130,
+        "support_sha256": "e7ef936255fef15c927e83f10e585e4aa7ea8c76e1c622d592f1894d6e37718e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social and Product Hunt launches",
+      "status": "used",
+      "tactic": "Existing followers, shareable outputs and launches of related image tools supplied attention and backlinks. Attribution between HeadshotPro and predecessor products is incomplete.",
+      "section": "Product and Social Media Launches",
+      "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown#product-and-social-media-launches",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 765,
+        "support_sha256": "5ec34fe0393c19a97babaf24251d26636bade271243dabdbb4c4a19627536829"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "Publisher describes an initial version within thirty hours, followed by a year of model-quality improvements and early server failures. Stable Diffusion and custom models generated output, with LLaVa and Codeformer supporting quality checks and artifact removal. The narrative also discusses predecessor products, so precise attribution of the earliest build milestone is uncertain.",
+    "section": "How did Danny Postma build the initial version of HeadshotPro?",
+    "source_url": "https://www.starterstory.com/stories/headshotpro-breakdown#how-did-danny-postma-build-the-initial-version-of-headshotpro",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 912,
+      "support_sha256": "a9e6c3ed6ca1ef9227a3263750e0b3a5290795f990e7381e29939cf8a40c765b"
+    }
+  },
+  "advantages": [
+    "Web-marketing and software skills, an existing social audience, prior AI-image experiments and a developer collaborator preceded the headshot specialization."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a specific paid outcome and high-intent search pages may be more useful than a broad image-generation tool. Model quality, infrastructure reliability and existing distribution materially affect replication costs."
+  ],
+  "evidence_gaps": [
+    "The $300k/month headline has no dated supporting body financial statement.",
+    "No margin, GPU/inference cost, refund rate, CAC or paid-ad performance.",
+    "Rapid launch time excludes continued model work and may blend predecessor history; publisher explanations of channel causality are not controlled evidence."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

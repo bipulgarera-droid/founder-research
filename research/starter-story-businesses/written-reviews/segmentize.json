@@ -1,0 +1,232 @@
+{
+  "id": "story-segmentize",
+  "business_name": "Segmentize",
+  "business_domain": "segmentize.co",
+  "source_url": "https://www.starterstory.com/stories/segmentize",
+  "content_sha256": "c0b77b9b5ae5a50e7dad3f7d56c6b926e3bc13ffd402eb0c32401000d4618bc0",
+  "source_published_at": "2023-10-02T00:00:00+00:00",
+  "source_word_count": 1387,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:16:44.333458+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/segmentize",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 894,
+      "support_sha256": "bf3a835195aeca852d8f97ea92c1862d9166d6a7a803d5d0535ef167fab0b034"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/segmentize",
+    "content_sha256": "c0b77b9b5ae5a50e7dad3f7d56c6b926e3bc13ffd402eb0c32401000d4618bc0",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Webflow",
+        "role": "application and hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/segmentize#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 219,
+            "char_end": 226,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OpenAI",
+        "role": "AI embeddings",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/segmentize#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 756,
+            "char_end": 786,
+            "support_sha256": "d8155bdfdf9cf273b88ef407b9618e77d98856e8a9fea9148ec37de2ef72a29e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments setup",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/segmentize#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 566,
+            "char_end": 572,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "automation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/segmentize#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 598,
+            "char_end": 604,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GoDaddy",
+        "role": "domain",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/segmentize#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 724,
+            "char_end": 731,
+            "support_sha256": "95f21714ecbdb47b2b99254b67f82d812d352e0195b46fa41edc8ea209d370e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "productivity",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/segmentize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 76,
+            "char_end": 82,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Todoist",
+        "role": "productivity",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/segmentize#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 83,
+            "char_end": 90,
+            "support_sha256": "764d4c6d3e32933ab4e76ff66485d5c8eea280fb75bdfec87b77833bb1950907"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Segmentize was Vedant Verma’s prelaunch AI investing project in this 2023 interview. It had not publicly launched its full service and provides no established revenue or paid-customer evidence.",
+  "customer": "People seeking investing guidance and financial understanding, initially described in the founder’s local market.",
+  "problem": "Founder perceived low financial awareness and wanted an automated investing experience.",
+  "business_model": "Planned platform fees and affiliate links to investment options; neither established as operating revenue.",
+  "pricing_at_source_date": "No prices; one-thousand paid customers was a projection, not an achieved count.",
+  "acquisition": [
+    {
+      "channel": "Founder blog and Instagram",
+      "status": "used",
+      "tactic": "Founder says prelaunch visits mainly came from his blog and Instagram, with no absolute visitor count.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/segmentize#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1131,
+        "support_sha256": "a7cefc7cf972ea7e61aa6b666f234483beb5696828eff730afd8027eb69dd461"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social, outbound and SEO",
+      "status": "planned",
+      "tactic": "Content, Facebook groups, LinkedIn messages and email subscriptions were planned launch channels.",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/segmentize#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 911,
+        "support_sha256": "51e92d10e715666f13be64a757121b3076d706953449f78b9b935f9541f5edbe"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Prelaunch visit growth",
+      "value": {
+        "min": 8,
+        "max": 10
+      },
+      "unit": "percent",
+      "currency": null,
+      "period": "monthly, base absent",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/segmentize#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1012,
+        "char_end": 1025,
+        "support_sha256": "f08cc9ec2e97b2c398ace82e05c853a6321eade5b7b501a163ea5309d0a43217"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-10-02T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Used Webflow, OpenAI API/embeddings, Zapier and Stripe with custom code. Received free Webflow access for an initial three months and an additional year. Product remained private because financial-advice legal issues required work; a fine-tuned chatbot was only planned.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/segmentize#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1030,
+      "support_sha256": "220c22dc0efcc428955097ecfc599de196847f3c85be85743f617de71fc9a86d"
+    }
+  },
+  "advantages": [
+    "Founder cites prior startup experience, investor/developer contacts and startup-program credits, though the previous venture failed."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: treat this as an unvalidated build case, not evidence of a successful finance SaaS. Establish lawful scope, reliable information and real willingness to pay before evaluating marketing scale."
+  ],
+  "evidence_gaps": [
+    "No public product outcome, revenue, paid customers, model cost, retention or proof of investment performance. Prior NFT venture’s million-dollar valuation is neither cash nor Segmentize revenue. Credits do not establish external endorsement of product quality."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

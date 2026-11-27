@@ -1,0 +1,162 @@
+{
+  "id": "story-progressbar",
+  "business_name": "ProgressBar",
+  "business_domain": "progressbarwindows.com",
+  "source_url": "https://www.starterstory.com/stories/progressbar",
+  "content_sha256": "6eee747e0a4208920fa27237b7de90b5199ae8ebd490d931e0f9e3877dd1e454",
+  "source_published_at": "2023-09-26T00:00:00+00:00",
+  "source_word_count": 1347,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:14:22.669046+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/progressbar#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 801,
+      "support_sha256": "d7bd1772df6e4076ef44032d3d900eb2e197098be28d658f69e7fc04a2074119"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/progressbar",
+    "content_sha256": "6eee747e0a4208920fa27237b7de90b5199ae8ebd490d931e0f9e3877dd1e454",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Windows SDK",
+        "role": "Desktop development",
+        "context": "Historical ProgressBar build; described as deprecated.",
+        "status": "used",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/progressbar#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 534,
+            "char_end": 545,
+            "support_sha256": "2e38f174b1cfb897b48212eda9260b558d45186e8463eb1df09283388ef4194a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Squarespace",
+        "role": "Storefront",
+        "context": "Historical ProgressBar site.",
+        "status": "used",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/progressbar#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 601,
+            "char_end": 612,
+            "support_sha256": "a783da6ff363105335e82ea53e7070ced0a5e43c187256862d8e877283813ee6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "ProgressBar purchase flow.",
+        "status": "used",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/progressbar#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 693,
+            "char_end": 699,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PayPal",
+        "role": "Payments",
+        "context": "ProgressBar purchase flow.",
+        "status": "used",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/progressbar#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 704,
+            "char_end": 710,
+            "support_sha256": "ab8a4f6bb84d161b3622afe130be97ddfa367e1b8707e49e5437a0b87ba1ae55"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "This ProgressBar follow-up recaps the Windows utility before discussing the founder joining koodos to build a separate consumer app, Shelf. Archive notes ProgressBar closed in 2025.",
+  "customer": "ProgressBar: Windows productivity users. Shelf: consumers sharing media interests.",
+  "problem": "ProgressBar visualizes passing time; Shelf addresses media-based self-expression and identity.",
+  "business_model": "Historical ProgressBar paid utility; Shelf monetization not specified.",
+  "pricing_at_source_date": "No prices or subscription terms disclosed.",
+  "acquisition": [
+    {
+      "channel": "Communities and launches",
+      "tactic": "Recaps founder-community users, Product Hunt and Twitter exposure for ProgressBar.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/progressbar#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2018,
+        "support_sha256": "fe26e67b0f11e9b6c49871ae4d6bb4dd655f078a6187efbd11f40f6fba538d6c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Productivity-site reviews",
+      "tactic": "Reviews were the largest customer source; no precise attribution totals.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/progressbar#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2018,
+        "support_sha256": "fe26e67b0f11e9b6c49871ae4d6bb4dd655f078a6187efbd11f40f6fba538d6c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "ProgressBar used a deprecated Windows SDK and Squarespace storefront. Later work on Shelf involved researching how people shared media on existing platforms; implementation details for Shelf are not provided.",
+    "section": "Tell us about what you’ve been up to. Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/progressbar#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2018,
+      "support_sha256": "fe26e67b0f11e9b6c49871ae4d6bb4dd655f078a6187efbd11f40f6fba538d6c"
+    }
+  },
+  "advantages": [
+    "Engineering and prior launch experience plus founder-community relationships."
+  ],
+  "replication_notes": [
+    "Separate the sold utility from the later employer/product; Shelf hiring and vision are not ProgressBar growth.",
+    "Consumer demand research differed from the founder previous B2B experience.",
+    "Deprecated platform tooling created maintenance difficulty; no later resolution described."
+  ],
+  "evidence_gaps": [
+    "No revenue, prices, retention, CAC or measured growth for either product.",
+    "Solo entrepreneurship was paused; later editorial closure notice supplies no reason beyond shutdown.",
+    "Shelf data-interoperability plans are not achieved outcomes."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

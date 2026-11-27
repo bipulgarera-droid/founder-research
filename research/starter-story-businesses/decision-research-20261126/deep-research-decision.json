@@ -1,0 +1,251 @@
+{
+  "checked_at_local": "2026-11-27",
+  "research_spend_inr": 0,
+  "decision": "No candidate qualifies as a validated build recommendation. Strongest new problem to validate: inventory discrepancies for existing Card Dealer Pro/CollX/eBay sellers. Competitive quality opportunity, not an untapped category.",
+  "scope": {
+    "video_records_screened": 200,
+    "screening_depth": "All saved video-case names/descriptions screened; selected complete structured reviews read, not 200 fresh full transcript rereads. Consumer and workflow scans overlap and are not added together.",
+    "written_models_screened": 30,
+    "written_raw_sources_inspected": 7,
+    "all_2637_businesses_freshly_reviewed": false,
+    "new_selected_us_keyword_estimates": 18,
+    "new_us_trends_comparisons": 3,
+    "accounts_created": 0,
+    "customer_outreach": false,
+    "competitor_hands_on_tests": false,
+    "paid_API_calls": 0
+  },
+  "filters": [
+    "Specific repeated customer job with payment evidence",
+    "Current independent buyer complaints, excluding vendor announcements as validation",
+    "Reason to choose new product after checking native and current specialist alternatives",
+    "Exact US search intent separate from broad/category/branded demand",
+    "Trends checked against a measured-volume benchmark, current completed months and prior-year seasonality",
+    "Searchable demonstrations, marketplaces or naturally shared output as possible free distribution",
+    "Self-build feasibility within INR50000 including ads; founder expertise and platform access considered",
+    "AI substitution: recurring reliable workflow rather than a one-shot generated answer"
+  ],
+  "lead": {
+    "name": "Independent inventory discrepancy check for existing card dealers",
+    "plain_description": "Compare a dealer’s inventory and marketplace exports, identify cards marked sold or unavailable that still have active listings, and show the evidence and review steps for each mismatch.",
+    "buyer": "Existing small sports-card dealers listing one-of-a-kind inventory through Card Dealer Pro across CollX and eBay; export-access tier restrictions narrow the segment.",
+    "corpus_precedent": {
+      "source_url": "https://www.youtube.com/watch?v=xWnqY2Mav4s",
+      "published_at": "2026-06-07",
+      "product": "Cardstock / Scanon scanning and collecting apps",
+      "claimed_cardstock_mrr_usd": 75000,
+      "claimed_scanon_mrr_usd": 17000,
+      "limits": "Adjacent collectible software, not proof of demand for our proposed audit. Separate 120000 portfolio monthly-revenue figure conflicts with combined92000MRR; not combined or represented as profit.",
+      "acquisition": "Reddit launch updates; repeated TikTok slideshow formats. Pay-per-view creator distribution discussed, so do not claim an entirely free growth engine.",
+      "founder_advantage": "Existing collector knowledge, coding experience, years building card data and a team."
+    },
+    "independent_problem_sources": [
+      {
+        "url": "https://www.reddit.com/r/sportscards/comments/1v3in1d/maybe_im_dumb_crosslisting_cards/",
+        "date": "2026-07-22",
+        "finding": "Established seller reports timed manual listing beats paid automation workflow."
+      },
+      {
+        "url": "https://www.reddit.com/r/collxapp/comments/1wut9o5/card_dealer_pro_should_still_be_in_beta/",
+        "date": "2026-10-01",
+        "finding": "Subscriber reports failed delisting, duplicate sales and cancellation."
+      },
+      {
+        "url": "https://www.reddit.com/r/sportscards/comments/1qrajni/card_dealer_pro_not_removing_sold_listings_on/",
+        "date": "2026-01-30 with later comments",
+        "finding": "Multiple users describe sales not removing other listings; initial author was on trial, some later commenters explicitly paying. Positive user also says advantages outweigh occasional delays."
+      },
+      {
+        "url": "https://www.reddit.com/r/collxapp/comments/1xypvsx/card_dealer_pro_bug_tracker/",
+        "date": "November2026 thread; relative timestamps not converted into exact publication date",
+        "finding": "User reports two-day delayed sale propagation. Self-identified CEO acknowledges reliability importance and claims98% sync within30minutes; unaudited and current fixes may change experience."
+      }
+    ],
+    "current_competition": [
+      {
+        "url": "https://listperfectly.com/selling/list-perfectlys-auto-delist-and-issue-finder-are-here/",
+        "finding": "Already detects sold-but-active, missingIDs and status mismatches. Generic audit is not an absent feature."
+      },
+      {
+        "url": "https://www.reliqra.com/pricing.html",
+        "finding": "Inventory audit and reconciliation included in free tier up to500items; Pro19.99USD/mo. A current offer, not independently verified quality or sales."
+      },
+      {
+        "url": "https://www.cardluma.com/",
+        "finding": "Scan/list/clean-up workflows from10USD/mo; site includes seller testimonials, which remain vendor-selected."
+      },
+      {
+        "url": "https://support.carddealerpro.com/hc/en-us/articles/48312488646811-Inventory-Sync-and-Auto-Delisting",
+        "finding": "Live browser displayed update25Nov2026. Native sale-event plus background resync already exist; normal timing statedwithin30min, contact support if24hours. Externally CSV-created listings are not linked/synced. Docs do not establish real-world reliability."
+      }
+    ],
+    "remaining_advantage_hypothesis": "A low-friction, second check for dealers who want to keep their existing CDP/CollX workflow and avoid migration. Must prove useful against existing issue finders; no verified separate willingness to pay.",
+    "data_access": [
+      {
+        "url": "https://support.carddealerpro.com/hc/en-us/articles/48636541999771-Export-Inventory-CSV",
+        "status": "documented",
+        "finding": "Full/filtered/sold inventory CSV; All-Star planandup. Docs inspected live, not an actual export. Column identity/quantity semantics not tested."
+      },
+      {
+        "url": "https://www.ebay.com/help/file-exchange/selling-tools/seller-hub-reports?id=4096",
+        "status": "documented",
+        "finding": "Order/listing reports downloadable. Actual paired files not tested."
+      },
+      {
+        "url": "https://www.collx.app/collx-pro",
+        "status": "collection export documented",
+        "finding": "CSV collection/carddetails including pricing and imageURLs. Does not establish independent complete sold-order history or shared physical-item IDs."
+      },
+      {
+        "url": "https://share.collx.app/release-notes",
+        "status": "current changelog inspected",
+        "finding": "Nov4collectionexport enriched withcategory/sport; not evidence a complete sales ledger is exportable."
+      }
+    ],
+    "blind_spots": [
+      "A CollX sale missed by CDP cannot be detected using CDP as the sole sales ledger.",
+      "An absent inventory row alone is not proof of a sale.",
+      "Identical card titles are not identical physical copies. Match exact IDs/SKUs, quantities and snapshot times; send ambiguities for review.",
+      "A snapshot checker is not continuous protection or guaranteed prevention of duplicate sales.",
+      "Source completeness and independent sale IDs remain unverified; a production build is not recommended."
+    ],
+    "us_demand": {
+      "card_dealer_pro": 12100,
+      "card_dealer_pro_alternative": 70,
+      "sports_card_inventory_software": 50,
+      "sell_sports_cards_on_ebay": 720,
+      "source": "deep-demand-evidence.json",
+      "interpretation": "Branded audience is substantial; narrow purchase/switching searches are small. Do not sum aliases or convert brand searches to buyers."
+    },
+    "recency": {
+      "brand_last12_ratio": 3.2413793103448274,
+      "brand_aug_oct_yoy_ratio": 2.489795918367347,
+      "brand_jun2026_index": 68,
+      "brand_oct2026_index": 36,
+      "interpretation": "Brand interest higher year-over-year but below June peak. This is not evidence of audit-tool demand or revenue growth."
+    },
+    "organic_route": {
+      "mechanism": "Practical troubleshooting/search videos → free checklist or sample inventory check → optional paid repeat audit if validated. No community spam or unapproved outreach.",
+      "content_topics": [
+        "Card Dealer Pro sold on CollX but still on eBay: how to check",
+        "How to audit sports-card inventory before crosslisting",
+        "Find duplicate listings without deleting valid copies",
+        "Why exporting CDP cards to CSV does not preserve inventory sync"
+      ],
+      "observed_audience_example": {
+        "url": "https://www.youtube.com/watch?v=5XaYiryTyQQ",
+        "published_at": "2026-05-04",
+        "search_snapshot_views": 16083,
+        "limitation": "Search-captured view count, not independently current live count, US-only audience, or conversion evidence."
+      }
+    },
+    "pricing_hypothesis": "Test a19USD one-time audit or19-29USD/month only if repeat-use demand is demonstrated. Neither price is validated.",
+    "budget_inr": {
+      "research_spent": 0,
+      "initial_pilot_cap": 5000,
+      "self_built_version_cap_if_validated": 25000,
+      "optional_ads_cap_after_organic_conversion": 10000,
+      "reserve": 10000,
+      "total_ceiling": 50000,
+      "basis": "Planning caps, not contractor quotes. Excludes founder labor. No purchase or paid implementation authorized by this report."
+    },
+    "validation_before_build": [
+      "Obtain permissioned independent export schemas with stable physical-item identifiers; cannot substitute synthetic fixtures for source feasibility.",
+      "On real dealer cases, detect known discrepancies without marking legitimate duplicate physical copies as sold.",
+      "Compare total effort with ListPerfectly/Reliqra/CDP native troubleshooting; if no advantage, stop.",
+      "Seek actual payment from existing dealers before spending beyond pilot cap; interviews/signups alone are insufficient."
+    ]
+  },
+  "other_screen_results": [
+    {
+      "business": "Klaviyo client reporting",
+      "precedent": "Hiro Analytics reported $96,200 MRR in its June 2026 interview.",
+      "verdict": "Do not build generic version",
+      "reason": "Native Report Builder, Hiro and SendLens already cover reports. Sendfire also advertises source-backed, editable, frozen monthly reports, matching the suggested differentiation.",
+      "sources": [
+        "https://help.klaviyo.com/hc/en-us/articles/42789551068699",
+        "https://sendlens.io/pricing",
+        "https://sendfire.ai/reports",
+        "https://sendfire.ai/pricing"
+      ]
+    },
+    {
+      "business": "Stage timer",
+      "precedent": "StageTimer reported $25,000 monthly revenue in its June 2025 interview; about half its traffic came from Google and a third from referrals. It also spent $1,400 per month on ads.",
+      "verdict": "Competitive execution only; not selected",
+      "reason": "Free OnTime, StageTime and other local tools cover core functions. Price complaints do not establish an advantage. US stage timer estimate is 1,000 searches/month; recent search interest is above last year but below its midyear peak.",
+      "sources": [
+        "https://www.reddit.com/r/VIDEOENGINEERING/comments/1vi3i9j/how_are_you_guys_solving_stage_rundown_timer_and/",
+        "https://www.stagetime.app/"
+      ]
+    },
+    {
+      "business": "Approved DOCX translations into InDesign catalogs",
+      "precedent": "Redokun reported over $125,000 MRR in October 2025.",
+      "verdict": "Second problem worth a quality benchmark, not a build recommendation",
+      "reason": "Independent professionals describe this problem, but Sync.indd and WordsFlow already address it. Requires InDesign expertise and comparative real-file results. US keyword volume was not measured in this pass.",
+      "sources": [
+        "https://www.reddit.com/r/indesign/comments/1qr2a3u/whats_the_best_way_to_create_a_5language/",
+        "https://emsoftware.com/products/wordsflow/",
+        "https://redokun.com/pricing/"
+      ]
+    },
+    {
+      "business": "Novel series continuity",
+      "precedent": "Novel Factory reported around $10,000/month in 2023; its 2025 update describes relative growth without a new absolute figure.",
+      "verdict": "Park",
+      "reason": "PlotLens already offers source-cited canon and a Scrivener companion checking changed scenes. The story bible keyword is dominated by religious intent and is excluded.",
+      "sources": [
+        "https://plotlens.ai/integrations/scrivener/",
+        "https://plotlens.ai/use-cases/novelists/"
+      ]
+    },
+    {
+      "business": "Pickleball events",
+      "precedent": "LiveTourney reported $350,000 ARR in a July 2026 golf-software interview.",
+      "verdict": "Generic scheduler rejected",
+      "reason": "Paid Swish complaints are real, but current free tools already handle fair rotations, late arrivals and offline work. Golf revenue does not establish pickleball product demand.",
+      "sources": [
+        "https://www.reddit.com/r/Pickleball/comments/1pzieuc/caution_for_tournament_organizers_mandatory_swish/",
+        "https://courtturn.viagle.com/",
+        "https://pkl.rsvp/round-robin"
+      ]
+    },
+    {
+      "business": "Yoga class planning",
+      "precedent": "Floa/Floga, with substantial existing founder audience and assets.",
+      "verdict": "Park",
+      "reason": "Yoga sequence builder has an estimated 210 US searches/month. Paid customers exist, but current visual sequencing, timing and cue competitors are strong; no compelling buying reason emerged.",
+      "sources": [
+        "https://www.tummee.com/yoga-sequence-builder/pricing",
+        "https://floga.io/pages/app"
+      ]
+    },
+    {
+      "business": "Maker inventory migration",
+      "precedent": "Inventora reported $500 early MRR in 2021, which is not fresh scale evidence.",
+      "verdict": "Genericcheaperinventory/migrationnotselected",
+      "reason": "Inventora currently offers help migrating from Craftybase. Older price complaints alone do not establish an unmet current need.",
+      "sources": [
+        "https://inventora.com/inventora-vs-craftybase-software-comparison/"
+      ]
+    },
+    {
+      "business": "Bank-statement conversion",
+      "precedent": "Saved $40,000 monthly recurring revenue claim; founder stopped unprofitable ads.",
+      "verdict": "Genericconverterrejected",
+      "reason": "Many current PDF, OCR and reconciliation competitors exist. The founder described about $300 sales from $1,000 ad spend and years improving the product. Revenue alone does not establish paid-acquisition viability.",
+      "sources": [
+        "https://www.youtube.com/watch?v=EF3uyvHHBfM"
+      ]
+    }
+  ],
+  "artifacts": [
+    "deep-consumer-pass.json",
+    "deep-workflow-pass.json",
+    "deep-written-pass.json",
+    "deep-demand-evidence.json"
+  ],
+  "likelihood_limit": "Successful-founder case studies cannot estimate unconditional success probabilities; no percentage forecast assigned.",
+  "recommended_next_action": "Keep the full build budget unspent. Only a permissioned real-file and paid-buyer pilot for the card-dealer problem merits the next small commitment; drop it if independent data or a measurable advantage is absent."
+}

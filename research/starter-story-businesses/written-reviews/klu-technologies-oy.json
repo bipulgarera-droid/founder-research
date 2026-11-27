@@ -1,0 +1,367 @@
+{
+  "id": "story-klu-technologies-oy",
+  "business_name": "Klu Technologies Oy",
+  "business_domain": "klu.so",
+  "source_url": "https://www.starterstory.com/stories/klu-technologies-oy",
+  "content_sha256": "ae572197fba702cdda710a3c77eaa646937c8937b4a375ba5a647c2b61277f40",
+  "source_published_at": "2023-05-13T00:00:00+00:00",
+  "source_word_count": 2226,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:59:35.343833+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/klu-technologies-oy",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2210,
+      "support_sha256": "9365ebf8f05b9be8a87cf809bb237ca21a8f57312074e32189479753bbf1beba"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/klu-technologies-oy",
+    "content_sha256": "ae572197fba702cdda710a3c77eaa646937c8937b4a375ba5a647c2b61277f40",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Postgres",
+        "role": "Database",
+        "context": "Application data.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 431,
+            "char_end": 439,
+            "support_sha256": "44368adad746bc27c3f1133f81ad8938a444ddb3789a3f15bce4544bc1459801"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Typesense",
+        "role": "Search",
+        "context": "Search indexes.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 458,
+            "char_end": 467,
+            "support_sha256": "79cc4525a6dbadaadc210f4fef0fdcffb6d7d15805f54a46f8bdbe1c848338c3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hasura",
+        "role": "API",
+        "context": "GraphQL.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 481,
+            "char_end": 487,
+            "support_sha256": "80041ddbd31d292503d6b856a235bdebf94525ebc0ae90ceadaca43c7b2c2afa"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Next.js",
+        "role": "Frontend",
+        "context": "Web frontend.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 501,
+            "char_end": 508,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "Deployment",
+        "context": "Frontend deployment.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 523,
+            "char_end": 529,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub Actions",
+        "role": "CI/CD",
+        "context": "Build pipeline.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 546,
+            "char_end": 559,
+            "support_sha256": "9eab3a8406cbbbd9d5119042d6565e07476895ea6d94d88100e7324acd09e8a5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Task execution",
+        "context": "Task runner.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 571,
+            "char_end": 574,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Product design.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 226,
+            "char_end": 231,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bugsnag",
+        "role": "Monitoring",
+        "context": "Error reporting.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 610,
+            "char_end": 617,
+            "support_sha256": "8c8b50ed954e37426c60d3316a3ecb246d83bbf452e1aa21feb4e010712555bb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "Email",
+        "context": "Customer marketing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 404,
+            "char_end": 413,
+            "support_sha256": "9ddaab184c1403cce202b648f1acabfc37d6f9919aa9ec36734b1415802b4803"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Klu",
+        "role": "Internal search",
+        "context": "Uses own product.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 193,
+            "char_end": 199,
+            "support_sha256": "02f9d499ddc0f1884f24de5836a438d296ff4ce8e07acf8fa9f4910a6727aa0d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Klu searches information across connected cloud applications and was adding AI question-answering.",
+  "customer": "Professionals and teams using multiple document, messaging and productivity apps.",
+  "problem": "Internal information is scattered across tools and difficult to locate or share.",
+  "business_model": "Monthly and annual software plans, with early annual prepayments and VC funding.",
+  "pricing_at_source_date": "Annual and monthly plans mentioned; prices absent.",
+  "acquisition": [
+    {
+      "channel": "Direct beta sales",
+      "tactic": "Contacted ten companies that reportedly prepaid for a year before private beta.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1976,
+        "support_sha256": "4906f3f0e6a9fca4b9c57fe41795db9d3b8190a3166b030bf5f317672db4ce21"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Build in public",
+      "tactic": "Twitter updates attracted initial users and community feedback.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1039,
+        "support_sha256": "382ee83cb917e7704a0b9c524b27c42f58474c4993cada78968c8fbb8ab165c6"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "tactic": "April 2023 launch reportedly placed third and attracted roughly a thousand users.",
+      "status": "used",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/klu-technologies-oy",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 0,
+        "char_end": 2210,
+        "support_sha256": "9365ebf8f05b9be8a87cf809bb237ca21a8f57312074e32189479753bbf1beba"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email/customer feedback",
+      "tactic": "Newsletters, updates and incentives encouraged return use; no measured retention.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1383,
+        "support_sha256": "c307f559c7f7d45eb2c13bf053f74991e83408fd939f56f8256c93c8d9289e35"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Initial annual-prepay companies",
+      "value": 10,
+      "unit": "companies",
+      "currency": null,
+      "period": "Private beta period",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 875,
+        "char_end": 903,
+        "support_sha256": "fe980f19c524edce59b9353a9ace06b440c266ac44b838aaf4a8282d68be35eb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Product Hunt users",
+      "value": 1000,
+      "unit": "users",
+      "currency": null,
+      "period": "April 18, 2023 launch",
+      "qualifier": "Approximate signups/users, not necessarily paying",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/klu-technologies-oy",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 800,
+        "char_end": 834,
+        "support_sha256": "4342a43430017fe5fc5eff1f0fddb3059cf6f4c8cee523226d18a05d9af84661"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Working prototype time",
+      "value": 2,
+      "unit": "weeks",
+      "currency": null,
+      "period": "Initial prototype",
+      "qualifier": "Rough prototype; integration and interface work continued",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 271,
+        "char_end": 333,
+        "support_sha256": "7a234e55d30ae30f86db5d148442db190107aa769d13b6175484ac5ce04c67bd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced startup team built integrated search using Postgres, Typesense, Hasura and Next.js, then expanded integrations after beta feedback. Antler invested before launch. AI functionality is described inconsistently as available and forthcoming, so exact release state is uncertain.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/klu-technologies-oy#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1976,
+      "support_sha256": "4906f3f0e6a9fca4b9c57fe41795db9d3b8190a3166b030bf5f317672db4ce21"
+    }
+  },
+  "advantages": [
+    "Prior founder exit, technical CTO and team familiarity with the problem.",
+    "VC program resources and a supportive founder/social audience."
+  ],
+  "replication_notes": [
+    "Enterprise search requires integration coverage, access control and reliable retrieval beyond a quick demo.",
+    "Timeline mixes retrospective launch results with earlier future-tense plans; do not infer precise mature usage.",
+    "Earlier startup Tira became open source and is separate from Klu revenue."
+  ],
+  "evidence_gaps": [
+    "No revenue, prices, margin, CAC, churn, funding amount or AI model/provider.",
+    "No data-security assessment, retrieval accuracy or quantified customer time savings."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,316 @@
+{
+  "id": "story-ecomtent",
+  "business_name": "Ecomtent",
+  "business_domain": "ecomtent.ai",
+  "source_url": "https://www.starterstory.com/stories/ecomtent",
+  "content_sha256": "792edb7edc5294901885bbb9ae3a375a7fdbab7264ecd59c6154708f291ba304",
+  "source_published_at": "2023-12-03T00:00:00+00:00",
+  "source_word_count": 2128,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.654823+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/ecomtent#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 557,
+      "support_sha256": "d691ebdd30394b94f2cc3c1d0c45f10cda1c04c9689859fa649f2d9a0e3b8c82"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/ecomtent",
+    "content_sha256": "792edb7edc5294901885bbb9ae3a375a7fdbab7264ecd59c6154708f291ba304",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Stable Diffusion",
+        "role": "AI prototype",
+        "status": "used",
+        "context": "Initial demonstration and product-specific MVP context; current production model not established.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/ecomtent#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 362,
+            "char_end": 425,
+            "support_sha256": "d3d1b23b07c916ba96d1d9f4943736c459ac8b3eec891fd688be40ff398dc047"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website builder",
+        "status": "used",
+        "context": "Company website.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecomtent#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 31,
+            "support_sha256": "ba8a4097b65eab2625c09516a38ee171dab4dcbe636453d4ae54166d33699352"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "product analytics",
+        "status": "used",
+        "context": "User-data tracking.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecomtent#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 34,
+            "char_end": 64,
+            "support_sha256": "699d72679d3d170f020816030a3129b1ac5040329cdc736ab168afb1708340ea"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Payments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecomtent#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 67,
+            "char_end": 98,
+            "support_sha256": "fa0e727f643768d0326096a61d0eff0428a2b2ea43eb00b424d6b002386949cf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Asana",
+        "role": "project management",
+        "status": "used",
+        "context": "Internal projects.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecomtent#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 101,
+            "char_end": 142,
+            "support_sha256": "856284b6a249ae92430f9d6d90b3d59819960b37bff2dd2c92b46305b4af867c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Qualtrics",
+        "role": "surveys",
+        "status": "used",
+        "context": "Customer feedback.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ecomtent#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 149,
+            "char_end": 199,
+            "support_sha256": "ed7d33d0c66e3030c3b880c09ee6b42e358f5aff06925ccc6e1f69c00c6c36fe"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WhatsApp",
+        "role": "customer community",
+        "status": "used",
+        "context": "Seller group used for feedback and testing.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/ecomtent#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 1190,
+            "char_end": 1256,
+            "support_sha256": "cf04b2fe9eaf0658984cfc85f211269883d04b3fcf91246879d0b0af17e403cb"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Ecomtent generates ecommerce listing content, including product lifestyle images, infographics and copy. An Amazon-experienced commercial founder and an AI-trained technical cofounder iterated from a labor-heavy image service toward a more scalable product.",
+  "customer": "Ecommerce and marketplace leaders at larger companies and owners at smaller sellers, often without the time or design skills to edit images manually.",
+  "problem": "Sellers need accurate product-specific merchandising assets quickly. Early AI output distorted products and required more input images than customers possessed.",
+  "business_model": "AI software for generating listing content; an enterprise bulk-generation version was being piloted. The source gives ARR but no exact billing tiers.",
+  "pricing_at_source_date": "No plan prices, per-image charges or generation costs are disclosed.",
+  "acquisition": [
+    {
+      "channel": "Founder sales and warm introductions",
+      "status": "used",
+      "tactic": "Existing ecommerce contacts bought first; targeted company lists and introductions through former colleagues expanded the pipeline.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1850,
+        "support_sha256": "e4cf64d1e67f3ba466bd32f671bd8fa6218296993e92a917e93fcf47893690d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO/content",
+      "status": "used",
+      "tactic": "A useful article produced a large temporary search-traffic increase. The source does not supply paid conversions from that spike.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1850,
+        "support_sha256": "e4cf64d1e67f3ba466bd32f671bd8fa6218296993e92a917e93fcf47893690d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer community",
+      "status": "used",
+      "tactic": "A seller WhatsApp group provided feedback, feature testers and event follow-up, but also exposed users to competitors.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 2537,
+        "support_sha256": "f581224e47ad2b024a052d7f1c910c7eefe4f13d551040f11964755fe6627ad2"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "unclear",
+      "tactic": "No paid-acquisition experiment or profitability result is supplied.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1850,
+        "support_sha256": "e4cf64d1e67f3ba466bd32f671bd8fa6218296993e92a917e93fcf47893690d0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ARR",
+      "value": 100000,
+      "unit": "money",
+      "period": "At December 2023 source",
+      "currency": "unspecified_dollar",
+      "qualifier": "Annual recurring revenue run rate",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 376,
+        "char_end": 390,
+        "support_sha256": "bc231baaaa7d708f73cf3dde103bb153f19b62c13768b434dd856582a638b04e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Month-over-month growth",
+      "value": 25,
+      "unit": "percent",
+      "period": "At source date; exact metric/window unspecified",
+      "qualifier": "Reported growth without a defined measurement series",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 357,
+        "char_end": 375,
+        "support_sha256": "4688020221af1e974c98ff61bed82eb51b834fa699104c98bdad4ebc87bbfef2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Relative churn reduction",
+      "value": {
+        "fraction": 0.6666666666666666
+      },
+      "unit": "proportion",
+      "period": "After early-September model upgrade",
+      "qualifier": "Relative reduction; original/end rates, period and cohort absent",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 2127,
+        "char_end": 2158,
+        "support_sha256": "5e758374aa7a69834453950e19efd02f4675057e89de17b762e8933fd3e1399a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Pre-seed funding",
+      "value": 225000,
+      "unit": "money",
+      "period": "Raised before December 2023 source",
+      "currency": "unspecified_dollar",
+      "qualifier": "Funding, not revenue",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/ecomtent#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 783,
+        "char_end": 823,
+        "support_sha256": "fc16a99cd06954ec3028b30dcf84f51d9d07ee81ad3e282f15658effe76be1b3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-03T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The initial approach trained a custom model for each product and failed on labor, distortions and excessive input requirements. A second MVP addressed those problems; later editing and base-model improvements followed observed customer behavior.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/ecomtent#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 982,
+      "support_sha256": "53e5cd08d0b33b80653b00a87d6ba0a6f84de4ad12654d117eec5e972b6d5f33"
+    }
+  },
+  "advantages": [
+    "Industry experience supplied buyer access while specialist AI capability enabled technical iteration."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: measure usable output and customer setup friction before judging an AI demo’s business value.",
+    "Bulk workflows may differentiate a crowded category, but pilot interest is not established enterprise revenue."
+  ],
+  "evidence_gaps": [
+    "No price, margin, CAC, LTV, absolute churn or paid-ad return.",
+    "Model improvement and retention move together in the founder account without causal isolation."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

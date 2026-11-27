@@ -1,0 +1,294 @@
+{
+  "id": "story-flipner-ai",
+  "business_name": "Flipner AI",
+  "business_domain": "flipner.com",
+  "source_url": "https://www.starterstory.com/stories/flipner-ai",
+  "content_sha256": "179cd79ef2224ca85b9868e6969451b70933656d17091262e5f2d22c626ae9a0",
+  "source_published_at": "2024-03-18T00:00:00+00:00",
+  "source_word_count": 2873,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:50:04.915481+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/flipner-ai",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1935,
+      "support_sha256": "35f0f6bb8ba7b052f7375f5151645b140090a323765985b3bbdd92975774eaef"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/flipner-ai",
+    "content_sha256": "179cd79ef2224ca85b9868e6969451b70933656d17091262e5f2d22c626ae9a0",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Public website.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/flipner-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 84,
+            "char_end": 114,
+            "support_sha256": "33f61882d2a798d206294c69ca9dcdc41169d50f822ab265779b0e5fdf9f4596"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OpenAI API",
+        "role": "AI provider",
+        "status": "used",
+        "context": "Proprietary application uses API; model not specified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/flipner-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 176,
+            "char_end": 199,
+            "support_sha256": "1d12017f9c68d0dadfaf2eb14b598dce5a21b75761d8b4de000d8638f2effb95"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LemonSqueezy",
+        "role": "billing",
+        "status": "used",
+        "context": "Payment system.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/flipner-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 242,
+            "char_end": 258,
+            "support_sha256": "8a7bdec8df87b69c4b680780b853e29ad8cb29c183f4590334ec5365a80092f1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Analytics tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/flipner-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 282,
+            "char_end": 298,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Semrush",
+        "role": "SEO analytics",
+        "status": "used",
+        "context": "Search analysis.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/flipner-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 300,
+            "char_end": 307,
+            "support_sha256": "54a11cd6462911483485f44678ffa994147f8fb28eebd0eacdc631e597fb5c52"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hotjar",
+        "role": "behavior analytics",
+        "status": "used",
+        "context": "Analytics tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/flipner-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 313,
+            "char_end": 319,
+            "support_sha256": "8196f35b2478f6df5afbf8a45d2c901f4c9e2d7003897a27ba578444ecd25abe"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn Premium",
+        "role": "launch outreach",
+        "status": "used",
+        "context": "Paid account used in launch preparation; specific workflow not supplied.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/flipner-ai#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1460,
+            "char_end": 1492,
+            "support_sha256": "967ca2eb1e4823fac93f502137180c8f83ca8a3a573faf5da52c09008b3567d4"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Flipner turns short voice and text notes into structured writing while retaining the user’s ideas. A note repository and organization workflow distinguish its intended use from generating generic text from a prompt.",
+  "customer": "Bloggers, writers, social-content creators and other professionals organizing ideas before drafting.",
+  "problem": "Ideas are scattered across notes and recordings, while generic AI drafts may lack the writer’s substantive input or voice.",
+  "business_model": "Paid AI writing application launched recently; no confirmed recurring-versus-one-time billing structure supplied.",
+  "pricing_at_source_date": "No product prices, paid-user count or inference cost disclosed. Personal-style adaptation was a planned feature.",
+  "acquisition": [
+    {
+      "channel": "Prepared Product Hunt launch",
+      "status": "used",
+      "tactic": "Built a coming-soon audience, marketing assets and coordinated outreach before launch; ranking and registrations were the principal reported outcomes.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/flipner-ai#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2384,
+        "support_sha256": "7acb9c465711f964821a55c745a47a4889b89d26eb3730675b62350c1f023428"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Directories and newsletters",
+      "status": "used",
+      "tactic": "Free listings, backlinks and newsletter features increased discovery and registrations.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/flipner-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 903,
+        "support_sha256": "f0cdedadcc7521dbdb6701627cb936036ef46c42b5fbec550506baa6b59b77db"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "User interviews and onboarding improvements",
+      "status": "used",
+      "tactic": "Early feedback showed that many users did not understand the workflow, leading the team to focus on explanations and testing.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/flipner-ai#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 2383,
+        "support_sha256": "be9756f812dd84de0b6755a57182bf7a4cc09862b3443aacf805b68921df9c9c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "AppSumo and creator partnerships",
+      "status": "planned",
+      "tactic": "A second launch and partnerships were planned for later; no resulting sales are established.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/flipner-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1604,
+        "support_sha256": "9c35a491c709767cf2f30ce3ce6a2c2098312cdd486e27954a73d609577d7b2c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Launch registrations",
+      "value": 500,
+      "unit": "registrations",
+      "period": "Product Hunt launch, February 1, 2024",
+      "qualifier": "Registrations, not paying or retained users",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/flipner-ai#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1884,
+        "char_end": 1901,
+        "support_sha256": "7f02788668864a32a36304dbe50b81d2fa322ef820b5f42a21526c9371b42d9a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-03-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Prelaunch email list",
+      "value": 300,
+      "unit": "email addresses",
+      "period": "Before February 2024 launch",
+      "qualifier": "More than 300 interested users",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/flipner-ai#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1328,
+        "char_end": 1353,
+        "support_sha256": "219e8750db7af70f090b4b77ce53147ed9d11b8a954ba5b758ee87f09c28a095"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-03-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial validation and development duration",
+      "value": 7,
+      "unit": "months",
+      "period": "Before first launch",
+      "qualifier": "Includes positioning validation and technical development",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/flipner-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 55,
+        "char_end": 89,
+        "support_sha256": "dd9a61d09801e3fea6bb3b12b54505a73b9d49f29294b2aa7558c05b64b234c1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-03-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Customer interviews changed the concept from lengthy dictated drafts to short reorganizable audio and text notes. Developers built a progressive web app to support mobile testing without native-store delays. The proprietary application uses the OpenAI API; Webflow serves the website and LemonSqueezy handles billing.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/flipner-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1959,
+      "support_sha256": "984e3abf9445a3c6f0200a324e6dcc8429a9e8abfaca594017ea7fc991a12cdc"
+    }
+  },
+  "advantages": [
+    "Prior startup experience, an assembled development team and substantial launch preparation supplied early visibility."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a highly ranked launch can still leave users unable to understand the product. Measure activation and repeat paid use before buying growth.",
+    "The differentiator is the capture-and-organization workflow, but the source provides no evidence yet of durable demand or defensible economics in a crowded AI-writing market."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, prices, CAC, LTV, churn or measured writing-quality advantage.",
+    "Product Hunt votes and backlinks are not purchase validation; planned launches and journalist-market hypotheses remain untested."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

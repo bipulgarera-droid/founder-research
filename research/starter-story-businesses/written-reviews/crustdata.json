@@ -1,0 +1,340 @@
+{
+  "id": "story-crustdata",
+  "business_name": "Crustdata",
+  "business_domain": "crustdata.com",
+  "source_url": "https://www.starterstory.com/stories/crustdata",
+  "content_sha256": "a5788aeb095db73c9f527d04e6c3517fc6169fba44dda2829d20d3f9cad8556d",
+  "source_published_at": "2023-02-19T00:00:00+00:00",
+  "source_word_count": 2465,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:45:49.649659+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/crustdata#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 664,
+      "support_sha256": "351300ff6987f28e4b91c3f932a0a177180f41b52eb8e2ec520b7bfde2659cfb"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/crustdata",
+    "content_sha256": "a5788aeb095db73c9f527d04e6c3517fc6169fba44dda2829d20d3f9cad8556d",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Python",
+        "role": "Backend",
+        "context": "Application backend.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/crustdata#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1152,
+            "char_end": 1181,
+            "support_sha256": "725aaf33752fe887e458a68953347b14df0557f26e329f0eab38a44b88a838d4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "Frontend",
+        "context": "Application frontend.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/crustdata#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1191,
+            "char_end": 1219,
+            "support_sha256": "50aa12c77653bf015d8938675c6dc88efa12ed91a5eec9dae3aae96d242e82dd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Postgres",
+        "role": "Database",
+        "context": "Application database.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/crustdata#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1224,
+            "char_end": 1249,
+            "support_sha256": "b821c1f511cd173490f5f2db9a83617a5fc95f53e36145669ac108b508dbe755"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Remote developer coordination.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/crustdata#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1351,
+            "char_end": 1356,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Issues and source workflow.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/crustdata#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1361,
+            "char_end": 1374,
+            "support_sha256": "b1f5866f204f32ea7fc959b83a33fb3437da37b9a53f835d134c9208a778d3f8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Cloud",
+        "context": "Cloud credits reduced server cost.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/crustdata#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1559,
+            "char_end": 1570,
+            "support_sha256": "349f83defa9c5f6a113dd58e9b7fea9ee44141760f9cd3e65a1c8e320685fa33"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DocuSign",
+        "role": "Documents",
+        "context": "Named paid SaaS subscription.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/crustdata#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1725,
+            "char_end": 1733,
+            "support_sha256": "3dec998a84c39a7da6ff05565c08a5d6aa9d275ed21d76bcfa254865b5df2e8a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apollo",
+        "role": "Sales",
+        "context": "Lead research and email sequences.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/crustdata#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 9,
+            "support_sha256": "f5b90a25630b87fb314fe7ebe31fce787539ef29095f365bcaae85bab0bab1b1"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Crustdata indexes public-web activity to identify and track private companies using growth and traction signals.",
+  "customer": "Private institutional investors and go-to-market teams at growth-stage startups.",
+  "problem": "Prospects and investments are difficult to identify using fragmented, stale company information.",
+  "business_model": "Annual enterprise subscriptions to a web app and APIs, with some customized plans.",
+  "pricing_at_source_date": "Yearly plans plus custom arrangements; actual prices not disclosed.",
+  "acquisition": [
+    {
+      "channel": "Cold email",
+      "tactic": "More than a thousand emails to Indian public-market investors produced no customers. Switching to private investors found the first customer in under a hundred emails; later pitches were continually refined.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/crustdata#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1734,
+        "support_sha256": "fded1af6b256688a844f0715955c090f6d911e8c9963697cc348b5eff9b42eeb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content/social",
+      "tactic": "Initial data stories generated some attention but no users; founder attributes lost time to avoiding direct customer conversations.",
+      "status": "used",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/crustdata#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 1530,
+        "support_sha256": "fe4ba49217cfcd9f83488920c806275a51718db545bae263fca4ced01d6f4857"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer support",
+      "tactic": "Founders personally resolve issues, but simultaneous requests strain the two-person team.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/crustdata#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3787,
+        "support_sha256": "660f2ebb5dc48777fdaf887ee1209f581e9498006361d25317a7337f19f05feb"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative revenue",
+      "value": 20000,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "Since March 2022 launch to interview",
+      "qualifier": "Lower bound; not MRR",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/crustdata#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 557,
+        "char_end": 610,
+        "support_sha256": "f96efdf244112b109888e53fd6b112b5fecac6b9cf79f2871cb5b0f11f059f1a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly sales",
+      "value": 5000,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "November 2022",
+      "qualifier": "Lower bound; annual/custom contract sales not established MRR",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/crustdata#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 613,
+        "char_end": 664,
+        "support_sha256": "234649adac778624c01d3c902abd20f429f872e05cbda45d4766d81f7a8321ed"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying enterprise customers",
+      "value": 11,
+      "unit": "customers",
+      "currency": null,
+      "period": "February 2023",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/crustdata#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 265,
+        "char_end": 295,
+        "support_sha256": "b8a70857bfeda7de81d5d35a1e4e8fa708453e083f856299c19b8751dfa39f83"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported gross margin",
+      "value": 97,
+      "unit": "percent",
+      "currency": null,
+      "period": "Previous year",
+      "qualifier": "Founder calculation accounts for SaaS subscriptions and subsidized cloud costs; not net profit or normalized margin",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/crustdata#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 84,
+        "char_end": 160,
+        "support_sha256": "061d0824a0a75b124bc493960080e82ac158a78455eb99061034deaec631f896"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Recent pitch conversion",
+      "value": 3,
+      "unit": "percent",
+      "currency": null,
+      "period": "One recent cold-email pitch",
+      "qualifier": "Selected campaign; denominator, sample and definition not given",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/crustdata#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 3028,
+        "char_end": 3078,
+        "support_sha256": "87b031e26778d590ceb03fa99320949c6738b68bcdc556933c95d1b6aaac781b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder brought alternative-data engineering experience and built nights/weekends; cofounder supplied React frontend skills. Used Python, React and Postgres, with roughly three further months on essential features. Salary and AWS credits funded a long pre-customer period.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/crustdata#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1434,
+      "support_sha256": "6bbb07d07ba06b7f471c367ea240db96f4490dd67229a5a80f4fe4fe3aa54011"
+    }
+  },
+  "advantages": [
+    "Direct experience building comparable data infrastructure and complementary technical founders.",
+    "Cloud credits and outside income reduced immediate cash pressure."
+  ],
+  "replication_notes": [
+    "Targeting and direct discovery changed the outcome more clearly than copying competitor features.",
+    "Data collection, entity coverage and maintenance are continuing work; early subsidy-supported gross margin is not proof of mature economics.",
+    "The revenue goal was a target, not achieved performance."
+  ],
+  "evidence_gaps": [
+    "No plan prices, net margin, CAC, churn, data accuracy measures or ongoing unsubsidized cloud cost.",
+    "Paid ads are not reported. Advisory email tools are not necessarily tools actually used."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

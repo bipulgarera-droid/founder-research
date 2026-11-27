@@ -1,0 +1,246 @@
+{
+  "id": "story-no-code-map-app",
+  "business_name": "No Code Map App",
+  "business_domain": "nocodemapapp.com",
+  "source_url": "https://www.starterstory.com/stories/no-code-map-app",
+  "content_sha256": "b3a5aa346d68ba38791dae4bc383f046dc6fd66e9e7bb01f8c3a26eeb5ef8a2a",
+  "source_published_at": "2022-06-29T00:00:00+00:00",
+  "source_word_count": 1840,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:10:09.172241+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/no-code-map-app#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 618,
+      "support_sha256": "cf4aa1b9e6c35280f4d8e4ac90f019b47e7bd051e72bfbdec74b496e75658fa5"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/no-code-map-app",
+    "content_sha256": "b3a5aa346d68ba38791dae4bc383f046dc6fd66e9e7bb01f8c3a26eeb5ef8a2a",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Firebase",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicit platform implementation.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/no-code-map-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 34,
+            "char_end": 42,
+            "support_sha256": "4f3a3e91015ed845f6eb5550bc3334001c9501620b1d75299234903fe95f527e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Maps APIs",
+        "role": "mapping",
+        "status": "used",
+        "context": "Core maps and variable provider costs.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/no-code-map-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 47,
+            "char_end": 63,
+            "support_sha256": "64a87a7290c589f9ac4fb37006342c412260b435b587c76ddd62243e18a0c004"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Wix",
+        "role": "website",
+        "status": "used",
+        "context": "Landing page and blog.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/no-code-map-app#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 527,
+            "char_end": 530,
+            "support_sha256": "5157f45d83c81fd3197062f9f2d8363c3eb74ca71e3f93cb02f059c6ca7e80ae"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "data integration",
+        "status": "used",
+        "context": "Integration already released.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/no-code-map-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 985,
+            "char_end": 998,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "data integration",
+        "status": "planned",
+        "context": "Integration in development; source spells CMS as CSM.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/no-code-map-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1031,
+            "char_end": 1042,
+            "support_sha256": "544062ea4c0bea3a9d3034088db7d0ea06ef5bf1e956ca0eec536b3fa9b2b8c1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "data integration",
+        "status": "planned",
+        "context": "Integration in development.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/no-code-map-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1047,
+            "char_end": 1055,
+            "support_sha256": "61a463ae2530e7960c35f1ac06b8bf310d3b587de79ef9da386289ed3782089d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "No Code Map App converts spreadsheet-like location data into branded interactive maps with automatically generated filters. Use cases include directories, venue lists and event maps.",
+  "customer": "Businesses wanting customized maps without commissioning bespoke development.",
+  "problem": "Existing simple map tools offered limited filtering and visual customization, while bespoke maps were costly and time-consuming.",
+  "business_model": "Paid map-building software with usage-based map-view charges to cover Google Maps costs. Operating expenses were covered, but founders were not yet paid.",
+  "pricing_at_source_date": "Source states a one-cent charge per map view; currency is not explicitly identified. Complete plan pricing is absent.",
+  "acquisition": [
+    {
+      "channel": "SEO and social communities",
+      "status": "used",
+      "tactic": "Founder marketed during development through a descriptive site, blog, Twitter and LinkedIn; most registered users were inbound.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/no-code-map-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1018,
+        "support_sha256": "7214b92fe44f7de4ed3a7feb5741ccb067419f131023dd8f75dabfd649af90fa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Kickstarter",
+      "status": "used",
+      "tactic": "Tried a crowdfunding launch without good results; no funding or expense numbers supplied.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/no-code-map-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1018,
+        "support_sha256": "7214b92fe44f7de4ed3a7feb5741ccb067419f131023dd8f75dabfd649af90fa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "No paid campaign documented.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/no-code-map-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 601,
+        "support_sha256": "1959ee4c060c340ac3844026f864fea6463a994c36804090e9adc98c891aadeb"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "First full paid month revenue",
+      "value": 400,
+      "unit": "money",
+      "period": "April 2022",
+      "currency": "unspecified_dollar",
+      "qualifier": "Greater than 400; actual month-specific sales, not established recurring run rate",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/no-code-map-app#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 607,
+        "char_end": 617,
+        "support_sha256": "83c5d9abc90813703c3adecb84ec4fc4b4d4f8f1559d2d62d0f0ffbe60fc8222"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-06-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Registered users",
+      "value": 400,
+      "unit": "users",
+      "period": "Early launch period",
+      "qualifier": "Approximate registrations; not paying or retained customers",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/no-code-map-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 20,
+        "char_end": 41,
+        "support_sha256": "3c7308dee5dff6970a0bc4e8a8d3d38b7a5db3953830a47b70d8680fb15df758"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-06-29T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Reused mapping expertise from a separate travel app to build a narrow MVP in under two months. Firebase and Google Maps APIs underpin the product; a Wix site handled marketing. Added Google Sheets integration and was developing Webflow and Airtable integrations.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/no-code-map-app#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1712,
+      "support_sha256": "aacf211f09a90980128d7ee51abea6d6db3695be09a05c47afc161a5c7697a3d"
+    }
+  },
+  "advantages": [
+    "Years of mapping-interface work and unsolicited requests from businesses informed the new product. Free credits and founder spare-time work limited early cash outlay."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: per-view provider charges create real variable costs, so pricing must account for customer traffic as well as subscriptions.",
+    "Coverage of operating bills excludes founder salaries. Prior travel-app traffic loss and self-sufficiency are separate product outcomes, not results for this app."
+  ],
+  "evidence_gaps": [
+    "No paid customer count, margin, CAC, LTV, churn or ad economics.",
+    "No total startup cost; title, publication and relative launch timing are not fully aligned."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,417 @@
+{
+  "id": "story-eventbookings",
+  "business_name": "EventBookings",
+  "business_domain": "eventbookings.com",
+  "source_url": "https://www.starterstory.com/stories/eventbookings",
+  "content_sha256": "5fa3515631e5897b3d64f2051b8d485dc4be599296671ea7b0efa0859f42349f",
+  "source_published_at": "2023-01-12T00:00:00+00:00",
+  "source_word_count": 2660,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:48:48.524548+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/eventbookings#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1285,
+      "support_sha256": "54c43a55f2a1449673a1d7ab44842b71be708fff7e3ea82454a4e7599256fee2"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/eventbookings",
+    "content_sha256": "5fa3515631e5897b3d64f2051b8d485dc4be599296671ea7b0efa0859f42349f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Named among current technologies; exact application boundary unspecified.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1991,
+            "char_end": 2018,
+            "support_sha256": "0d86f0d22feac950921e2c250701b9ca144b260a043100e230ae0ea666df99b5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "application technology",
+        "status": "used",
+        "context": "Source says JS, role unspecified.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 2009,
+            "char_end": 2033,
+            "support_sha256": "53431d421620b34851addc884552df1cee142e7387a9c2378fa27803699abdb6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHP",
+        "role": "application technology",
+        "status": "used",
+        "context": "Named current technology.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 2021,
+            "char_end": 2033,
+            "support_sha256": "99123716f2b9013e602ee6a9aad1b33dcdbd5d346f808afa4bc4242a05218f52"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Semrush",
+        "role": "SEO",
+        "status": "used",
+        "context": "Early demand and keyword research.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1481,
+            "char_end": 1496,
+            "support_sha256": "4b46bca2d22fa384cac83a289c61fd63f9e20ebd596ced882db512c9157bc759"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoho CRM",
+        "role": "CRM",
+        "status": "used",
+        "context": "Sales, marketing and organization.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 216,
+            "char_end": 224,
+            "support_sha256": "462068cf8c4b7410fa5bf5ddb99de0ec9ce3ed183a63c8381e980fca9f015f09"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoho Desk",
+        "role": "support",
+        "status": "used",
+        "context": "Customer-support workflow.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 345,
+            "char_end": 354,
+            "support_sha256": "91a57fdda33a700e08fd16cc12b4be501da386c73f6fe2a4a19a08d847db52f9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoho SalesIQ",
+        "role": "customer engagement",
+        "status": "used",
+        "context": "Digital engagement.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 523,
+            "char_end": 536,
+            "support_sha256": "e7fb11e85b38585e83d3726d6d0563202e596fa52a803253cbc6be995e2ca487"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Work tracking.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 646,
+            "char_end": 661,
+            "support_sha256": "1dd682d4be88427fbcc665f55859e90342b5c401cb2ff9aa2eddc707f799d0c1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "status": "used",
+        "context": "Collaborative information.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 646,
+            "char_end": 661,
+            "support_sha256": "1dd682d4be88427fbcc665f55859e90342b5c401cb2ff9aa2eddc707f799d0c1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "Links and search analysis.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 877,
+            "char_end": 883,
+            "support_sha256": "9ecf0af4cbc14b1277457c6b5bcdd48558642c1114220250a3dbeea7e42f4654"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Customer payment processing.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1066,
+            "char_end": 1072,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SecurePay",
+        "role": "payments",
+        "status": "used",
+        "context": "Card and mobile payments.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1158,
+            "char_end": 1167,
+            "support_sha256": "c508daf867b014d770ff9895bc17e7740ac613f57e85483b1b714d24f35d097a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Teams",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/eventbookings#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1253,
+            "char_end": 1258,
+            "support_sha256": "1e1a1c078af2887a56987f6da6ffc8f9b98261c9b2b8910e3b9ee23f294e2007"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "EventBookings combines online ticket sales with event registration, planning, promotion and management. It supports in-person, hybrid and virtual events, with integrated video functionality added during the pandemic.",
+  "customer": "Organizations hosting entertainment, sports, academic, business, community and charity events.",
+  "problem": "Organizers must coordinate registration, payments, communication and multiple stakeholders while managing high support demands.",
+  "business_model": "Event software with free signup and sample-event creation plus paid functionality. The precise subscription or ticket-fee revenue structure is not disclosed.",
+  "pricing_at_source_date": "No actual prices supplied; claims of low cost relative to competitors are not independently supported.",
+  "acquisition": [
+    {
+      "channel": "Paid digital campaigns",
+      "status": "used",
+      "tactic": "Following a soft launch, ran social, paid-search and display advertising; Google Ads continued. No campaign spend or return is supplied.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1664,
+        "support_sha256": "8d3dddae28cc94a6c38730abefa015d3fdadd3b1320f0fdc8c7cc4f4cd728083"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Search and content",
+      "status": "used",
+      "tactic": "Published event ideas and management advice on its own site and third-party sites, using keyword research to guide structure.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2510,
+        "support_sha256": "137f206c52be424f71e89de4d482847e9db7e26292c251297367f186f933137d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free trial experience",
+      "status": "used",
+      "tactic": "Users can sign in and create a sample event without cost to explore the product.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2510,
+        "support_sha256": "137f206c52be424f71e89de4d482847e9db7e26292c251297367f186f933137d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer feedback and feature expansion",
+      "status": "used",
+      "tactic": "Lower-risk initial clients tested the platform; later virtual-event tools responded to changing needs.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1664,
+        "support_sha256": "8d3dddae28cc94a6c38730abefa015d3fdadd3b1320f0fdc8c7cc4f4cd728083"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Created events",
+      "value": 10000,
+      "unit": "events",
+      "period": "Cumulative through January 2023 source date",
+      "qualifier": "More than 10k cumulative events, not monthly volume",
+      "section": "Take us through the process of designing, and prototyping, your first product.",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#take-us-through-the-process-of-designing-and-prototyping-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2836,
+        "char_end": 2866,
+        "support_sha256": "1f28e77e1a6f0c406e59e3390b9f2f4cf85cc3439eff643c3af7011e736ff02c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Event organizers",
+      "value": 1500,
+      "unit": "organizers",
+      "period": "Cumulative through source date",
+      "qualifier": "Paid status and active period not specified",
+      "section": "Take us through the process of designing, and prototyping, your first product.",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#take-us-through-the-process-of-designing-and-prototyping-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2862,
+        "char_end": 2893,
+        "support_sha256": "340c41764e1ca09ac282dcaeb841e1d97eced606017573ad1bf4d66d35ce313b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly traffic",
+      "value": 20000,
+      "unit": "visits per month",
+      "period": "At source date",
+      "qualifier": "Approximate traffic, not paying customers",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 484,
+        "char_end": 511,
+        "support_sha256": "7add047c599f6758a094a4e467d6b67cb359b68dd7ceacd13e56954d343419b4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported conversion rate",
+      "value": {
+        "min": 5,
+        "max": 10
+      },
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Conversion event and denominator undefined; not established as visitor-to-paying customer conversion",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/eventbookings#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 512,
+        "char_end": 533,
+        "support_sha256": "036a94720302d9f66bc4cddba47bd76129a1b83411d5716748bc5db23e96d3a7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-12T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An experienced engineering and product team worked with design, QA, analysts and customers to define a broad event workflow. Multiple revisions and testing preceded launch. The source lists WordPress, JavaScript and PHP without separating their roles across the public site and application.",
+    "section": "Take us through the process of designing, and prototyping, your first product.",
+    "source_url": "https://www.starterstory.com/stories/eventbookings#take-us-through-the-process-of-designing-and-prototyping-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3780,
+      "support_sha256": "84228ceaa5c932cb4e9bfd8e3a152bb3e1ad5bf94035f32f81eefe274d22fb46"
+    }
+  },
+  "advantages": [
+    "Long exposure to educational events, existing organizational relationships and experienced technical leadership informed requirements."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: ticket sales processed for customers are not the platform’s revenue, and the next revenue milestone is explicitly a target.",
+    "A broad event product needs dependable payments, communications and support; reported profitability is qualitative and does not establish marginal ad profitability."
+  ],
+  "evidence_gaps": [
+    "No actual revenue, net margin, ticket-fee schedule, CAC, LTV or churn.",
+    "First-year ticket value lacks an explicit currency; excluded from comparable company revenue metrics."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

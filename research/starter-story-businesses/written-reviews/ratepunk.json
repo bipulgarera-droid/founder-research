@@ -1,0 +1,344 @@
+{
+  "id": "story-ratepunk",
+  "business_name": "RatePunk",
+  "business_domain": "ratepunk.com",
+  "source_url": "https://www.starterstory.com/stories/ratepunk",
+  "content_sha256": "517a5473d2c2815a36de280a07171369fca213b01205a1c6997550d8c11a19d0",
+  "source_published_at": "2022-07-05T00:00:00+00:00",
+  "source_word_count": 4396,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:30.187857+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/ratepunk#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1233,
+      "support_sha256": "478771b80484b5322d5c9251556b4dc3a0233763d99b7fdace316feee1cd7bee"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/ratepunk",
+    "content_sha256": "517a5473d2c2815a36de280a07171369fca213b01205a1c6997550d8c11a19d0",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Node.js",
+        "role": "backend runtime",
+        "status": "used",
+        "context": "Backend, despite source loosely calling it a language.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 885,
+            "char_end": 909,
+            "support_sha256": "3e456aa701cc2c95060af3c3c72ce29728992b338686d9cd9653c131212ab23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cheerio",
+        "role": "HTML parsing",
+        "status": "used",
+        "context": "Backend tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 959,
+            "char_end": 978,
+            "support_sha256": "0cb7b9cc103a1a431c9152a1497bef9e1956aaad20236a9a2b2ba39d3a478d98"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Puppeteer",
+        "role": "browser automation",
+        "status": "used",
+        "context": "Backend tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 959,
+            "char_end": 978,
+            "support_sha256": "0cb7b9cc103a1a431c9152a1497bef9e1956aaad20236a9a2b2ba39d3a478d98"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MongoDB",
+        "role": "database",
+        "status": "used",
+        "context": "Developer data store.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1059,
+            "char_end": 1082,
+            "support_sha256": "f93313d40ef8853a509479e5423224e2026402016d2ecbf39a7182cf2c1dec2e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Render",
+        "role": "hosting",
+        "status": "used",
+        "context": "Server hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1114,
+            "char_end": 1151,
+            "support_sha256": "30ae1b19df1dcaabb1538370a1c3a6934571fc41b8b17251dba6988177cb397d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Extension frontend.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1258,
+            "char_end": 1310,
+            "support_sha256": "b1ad5ead713d1406aae4cf70f97fbba001da80e57bb236e9637122af1a8f5412"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics 4",
+        "role": "analytics",
+        "status": "used",
+        "context": "Tracking user actions.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1542,
+            "char_end": 1596,
+            "support_sha256": "20078041ff06e2b3e454a72ccbde0e620e3ae27d0ebf35e48d1e75f4d1773b30"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Omnisend",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Newsletter; considering alternatives due operational issues.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 3886,
+            "char_end": 3915,
+            "support_sha256": "56b2aa3b88543e7254798a41267cd24dc3ca87d4d1504d663910ecbc73218690"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Topolio",
+        "role": "newsletter design",
+        "status": "used",
+        "context": "Named spelling retained from source.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 504,
+            "char_end": 545,
+            "support_sha256": "de00ee2cc65960d17f5a32ab724636d078f3c968b4052730516130a42cc2641b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Grammarly",
+        "role": "writing assistance",
+        "status": "used",
+        "context": "Content writing.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 327,
+            "char_end": 382,
+            "support_sha256": "a3f79d132a9eb67f8e9e61793092c765e3809eb8fdb56916d3f7f55c8b407195"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Canva",
+        "role": "design",
+        "status": "used",
+        "context": "Ads and posters.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ratepunk#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 643,
+            "char_end": 661,
+            "support_sha256": "336ea92d07b70472befa1aeca4b8fe5709dc4b4d2dc0c060bd0c5d097585f11e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "RatePunk is a free browser extension comparing hotel prices across booking providers. It earns affiliate commissions from participating booking sites rather than charging travelers for a SaaS subscription.",
+  "customer": "Travelers comparing accommodation prices, especially frequent bookers using desktop browsers.",
+  "problem": "Checking multiple booking sites is tedious, and price comparisons must reconcile taxes, currencies, stay lengths and location-dependent displays.",
+  "business_model": "Free consumer software monetized through hotel-booking affiliate partnerships. Previous travel products funded this project; installs are not paying customers.",
+  "pricing_at_source_date": "Free to travelers. Affiliate commission rates and recognized booking revenue are not disclosed.",
+  "acquisition": [
+    {
+      "channel": "Influencer collaborations",
+      "status": "used",
+      "tactic": "Paid travel-video promotion and a free collaboration with a known journalist increased installs. Founder explicitly says paid collaboration payback was still unresolved.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ratepunk#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 6495,
+        "support_sha256": "858b8117ff1d3c958ad43cb6713379f8bfbaad1e51c422c381175d39da3cae24"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Travel communities and PR",
+      "status": "used",
+      "tactic": "Localized community posts and media coverage produced install spikes. Prior personal relationships helped obtain an influential free placement.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ratepunk#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 6495,
+        "support_sha256": "858b8117ff1d3c958ad43cb6713379f8bfbaad1e51c422c381175d39da3cae24"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook ads",
+      "status": "used",
+      "tactic": "Primary paid platform at this date. TikTok was only a small test; the readable body supplies no cost, attributed revenue or profit sufficient to compute return.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/ratepunk#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2853,
+        "support_sha256": "140501c06314f1a1c75a5ad6179fc37bc6638ebb4441fdf2c576ede1784ba580"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email and SEO",
+      "status": "used",
+      "tactic": "Collected emails and tested newsletters; email results were weak initially. Search work was intended to compound over time.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ratepunk#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 6495,
+        "support_sha256": "858b8117ff1d3c958ad43cb6713379f8bfbaad1e51c422c381175d39da3cae24"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Early organic installs",
+      "value": 390,
+      "unit": "installs",
+      "period": "First two months after launch",
+      "qualifier": "Acquisition count, not active users, bookings or revenue",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ratepunk#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 333,
+        "char_end": 405,
+        "support_sha256": "77650093e0d98976ac900be2bd49373d7b459a054bd78db384cb4bc34e982029"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported weekly install pace",
+      "value": 1000,
+      "unit": "installs",
+      "period": "Recent period at July 2022 source",
+      "qualifier": "Reported short-term pace, not sustained annual rate",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ratepunk#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1545,
+        "char_end": 1587,
+        "support_sha256": "98c9b5d4f9f8b27d7ec9fe3d722dd7dc53b3051eb1e8f6c5c266f9c3996b9fa6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A small existing travel-tech team built provider-specific comparisons and tracking. Taxes, localization and browser-store review delays complicated reliability. A Safari mobile extension was still in development because mobile visitors could not readily install the desktop product.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/ratepunk#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3450,
+      "support_sha256": "f5f4d8a24f86b82fea25cc1212ac7bb84143b7d5d73aedb169bc53f26c3173f8"
+    }
+  },
+  "advantages": [
+    "Previous travel products supplied funding and industry knowledge."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: measure booking commissions per acquired user, not installs alone.",
+    "Cross-provider normalization, broken-page maintenance and desktop/mobile mismatch are central costs of this model."
+  ],
+  "evidence_gaps": [
+    "No revenue amount, commission rate, true CAC/LTV, retention or ad profitability.",
+    "Some ad-cost evidence appears only in source images; body text does not establish a usable cost series."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

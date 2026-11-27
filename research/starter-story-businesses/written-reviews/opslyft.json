@@ -1,0 +1,218 @@
+{
+  "id": "story-opslyft",
+  "business_name": "OpsLyft",
+  "business_domain": "opslyft.com",
+  "source_url": "https://www.starterstory.com/stories/opslyft",
+  "content_sha256": "458f1bd3dc8c082ab0d6e5704832af46a9cc9e12235402fb7600b60c3a521b37",
+  "source_published_at": "2022-08-30T00:00:00+00:00",
+  "source_word_count": 1662,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:09:01.201257+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/opslyft#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 430,
+      "support_sha256": "24f2c0d5dc998765b05a13d8b21fc8a523e4496d247429085cd90269e3aecc32"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/opslyft",
+    "content_sha256": "458f1bd3dc8c082ab0d6e5704832af46a9cc9e12235402fb7600b60c3a521b37",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/opslyft#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 5,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/opslyft#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 8,
+            "char_end": 15,
+            "support_sha256": "5f5f6ddd5dbf171077a052fe33f2d349f2b3ee91a732c461fb380d801a482d3e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GSuite",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/opslyft#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 18,
+            "char_end": 24,
+            "support_sha256": "7a9cb05fbc4b81e70b5bb03a80664c7832c76803771ed2d8860e774867389098"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "OpsLyft is Aayush’s cloud-cost management business for enterprise software companies. The 2022 account describes customer-funded development and seed investment; profitability remained a forecast.",
+  "customer": "Growing software companies with substantial cloud infrastructure and multiple engineering stakeholders.",
+  "problem": "Variable cloud bills are hard to attribute and reduce while developers prioritize product work.",
+  "business_model": "Enterprise cloud-management product with at least annual customer engagements; pricing basis undisclosed.",
+  "pricing_at_source_date": "No contract prices. The $20k/month title lacks a matching body revenue figure.",
+  "acquisition": [
+    {
+      "channel": "Customer referrals",
+      "status": "used",
+      "tactic": "First paid customer financed development upfront; asking customers for introductions secured the first five enterprise customers and remained the strongest channel.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/opslyft#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2112,
+        "support_sha256": "fe5704b244df7a5ec5b1de6c28256f7ba126dfa40bcee21fe814b2cf30254a9b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email and LinkedIn",
+      "status": "used",
+      "tactic": "Started conventional marketing once product capacity and value were clearer; no performance figures supplied.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/opslyft#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2112,
+        "support_sha256": "fe5704b244df7a5ec5b1de6c28256f7ba126dfa40bcee21fe814b2cf30254a9b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Managed cloud investments",
+      "value": 100000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "more than per year at interview; customer cloud spend, not revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/opslyft#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 349,
+        "char_end": 378,
+        "support_sha256": "e6b24e46b9bae26b29c7e0fd714f9405c272ec0f3d3ad4755f90cfd2c4016813"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Seed funding",
+      "value": 500000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "raised by interview; not operating revenue",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/opslyft#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1416,
+        "char_end": 1437,
+        "support_sha256": "08e756d2e995f212725ad7695866da19f9ec4b87c46af45661110c5210b5a741"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 25,
+      "unit": "people",
+      "currency": null,
+      "period": "at interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/opslyft#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 355,
+        "char_end": 372,
+        "support_sha256": "4e9473b55f16f6bc37612b7fa9b478c57a35831d48ba4e5d5e34611ef193a3ca"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue growth",
+      "value": 100,
+      "unit": "percent",
+      "currency": null,
+      "period": "greater than quarter-over-quarter, base absent",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/opslyft#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 450,
+        "char_end": 499,
+        "support_sha256": "8a133a02f8afd875977f4f689b787939989aed58836c3a983eb1f4f5339c1096"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-30T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder had two years of DevOps experience and had built an internal cloud-saving solution at a former employer. After six or seven months without customers, consulting for friends’ companies sustained the effort until an upfront customer contract funded the product. Growth brought a twenty-five-person team, so solo founder does not mean solo operation.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/opslyft#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1155,
+      "support_sha256": "8701e225e9877853e55db76656e3a67bb99d8fb8144c9ade82a894c7cb87b473"
+    }
+  },
+  "advantages": [
+    "Hands-on exposure to large cloud bills, contacts inside potential buyers and customer investors supported enterprise access."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a paid diagnostic or implementation engagement can fund discovery, but enterprise procurement requires credibility with several stakeholders. Cloud spend under management is an opportunity measure, not evidence of pricing power or profit."
+  ],
+  "evidence_gaps": [
+    "No body revenue amount, cost structure, engineering stack, CAC, churn or independently verified savings. Profitability in one or two quarters was a forecast; $500k funding contradicts a simplistic purely bootstrapped interpretation."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

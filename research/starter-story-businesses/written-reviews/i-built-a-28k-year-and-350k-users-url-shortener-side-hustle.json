@@ -1,0 +1,229 @@
+{
+  "id": "story-i-built-a-28k-year-and-350k-users-url-shortener-side-hustle",
+  "business_name": "T.LY",
+  "business_domain": "t.ly",
+  "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle",
+  "content_sha256": "bea24fef816b67430844dd3ae6bee8e5a127a55d2ec5140ae343c0ef8d61763c",
+  "source_published_at": "2021-11-27T00:00:00+00:00",
+  "source_word_count": 1495,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:55:27.080842+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 528,
+      "support_sha256": "4b973ba69e35108e1c5dc300d7196f244bcd481ff3ab7b27c348ee6c3023e586"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle",
+    "content_sha256": "bea24fef816b67430844dd3ae6bee8e5a127a55d2ec5140ae343c0ef8d61763c",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Cloudflare",
+        "role": "Site protection discussed in business tools section.",
+        "status": "used",
+        "context": "Site protection discussed in business tools section.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 26,
+            "char_end": 36,
+            "support_sha256": "f9191531404c401686ab9b96e57d6a30825f3487b3375c8b90a2245b65f40551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Laravel",
+        "role": "Framework favored in tools section; deployment detail not given.",
+        "status": "used",
+        "context": "Framework favored in tools section; deployment detail not given.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 355,
+            "char_end": 362,
+            "support_sha256": "ab5d684a5cac66c6a7c902dda743fb642827b01b8bd4d9514d46834e4c425ff2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vue.js",
+        "role": "Framework favored in tools section; deployment detail not given.",
+        "status": "used",
+        "context": "Framework favored in tools section; deployment detail not given.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 367,
+            "char_end": 372,
+            "support_sha256": "36223a270fa79c84d5d42677647f6b249df2ea8f6f7fea656be88cf4b8a31127"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "URL shortener and link-management API connected to a popular browser extension.",
+  "customer": "People and small businesses sharing/tracking short links.",
+  "problem": "Need convenient short links, statistics and affordable customization.",
+  "business_model": "Paid account features; pricing and recurring split not disclosed.",
+  "pricing_at_source_date": "Not disclosed.",
+  "build": {
+    "summary": "Built shorten/expand API within days, then account UI; integrated it into existing extension with roughly 60k users, supported by a specially acquired short domain.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1099,
+      "support_sha256": "0a36f548cba69c4a58824766524f1e87c483348d5c0acc02ec391fc61e6fceae"
+    }
+  },
+  "advantages": [
+    "Eleven years software-development experience, existing extensions and distribution knowledge.",
+    "Domain partnership and Google shortener shutdown timing."
+  ],
+  "replication_notes": [
+    "Fast API build did not create the starting audience; existing extension delivered adoption.",
+    "Link abuse, blocklisting and long-lived redirect reliability are core operating work."
+  ],
+  "evidence_gaps": [
+    "350k extension users are not paid T.LY accounts.",
+    "Monthly making figure does not explicitly distinguish revenue from profit.",
+    "Facebook ad effectiveness unclear; no CAC, retention or hosting cost."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Existing browser extensions",
+      "status": "used",
+      "tactic": "Cross-distribution and API migration delivered immediate use.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1346,
+        "support_sha256": "93ed72a2260dcd38461cb9b90d24225ce0e6d23424c3b595ff6182c7e592c197"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product-led sharing",
+      "status": "used",
+      "tactic": "Every shared short URL exposes the domain.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1088,
+        "support_sha256": "2efa391695a4c6fec15d91bb25d95cfd2628e7c39d2a3e6178e75bf1fa59f19c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Indie Hackers",
+      "status": "used",
+      "tactic": "Founder progress and extension-building content.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1088,
+        "support_sha256": "2efa391695a4c6fec15d91bb25d95cfd2628e7c39d2a3e6178e75bf1fa59f19c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook ads",
+      "status": "unclear",
+      "tactic": "Founder lacked confidence in results and felt budget wasted.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1088,
+        "support_sha256": "2efa391695a4c6fec15d91bb25d95cfd2628e7c39d2a3e6178e75bf1fa59f19c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported monthly making",
+      "value": 2600,
+      "unit": "money",
+      "period": "monthly at interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "More than threshold; revenue/income meaning not defined",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 501,
+        "char_end": 527,
+        "support_sha256": "e2bf1c1736f2939b5223f11176e42fa92a52b9c4079af9550257fb37868ef1da"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-11-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Active extension users",
+      "value": 350000,
+      "unit": "users",
+      "period": "at interview",
+      "qualifier": "Extension users, not paying SaaS accounts",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 395,
+        "char_end": 420,
+        "support_sha256": "5fafbfb5c6a1c9f17bc154e0f31ac85b01cde6675f310ed61a0f95c182adde6a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-11-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial API users",
+      "value": 60000,
+      "unit": "users",
+      "period": "July 2019 integration",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-28k-year-and-350k-users-url-shortener-side-hustle#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 870,
+        "char_end": 894,
+        "support_sha256": "91349be0b764d459b3c9bad12093603d05929893b2bccd62b62a4043d05a864e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-11-27T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

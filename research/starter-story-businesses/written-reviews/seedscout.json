@@ -1,0 +1,429 @@
+{
+  "id": "story-seedscout",
+  "business_name": "Seedscout",
+  "business_domain": "seedscout.com",
+  "source_url": "https://www.starterstory.com/stories/seedscout",
+  "content_sha256": "528ca072dec4703f88b0a90b366ba65bf9958eadeabcbda00e5e17d5b3724e84",
+  "source_published_at": "2023-08-10T00:00:00+00:00",
+  "source_word_count": 3120,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:17:22.981076+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/seedscout#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 652,
+      "support_sha256": "97b857b3e0a0c6d8f94736d54a1e8a18fe08dbb57e6d2b3133b87112da225aa3"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/seedscout",
+    "content_sha256": "528ca072dec4703f88b0a90b366ba65bf9958eadeabcbda00e5e17d5b3724e84",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Crunchbase",
+        "role": "prospecting",
+        "context": "Prospect data.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 278,
+            "char_end": 288,
+            "support_sha256": "e1f0660fd384cbb593fd301f55013346f74039dad3d59fdf416fca34b99e9927"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Neverbounce",
+        "role": "email verification",
+        "context": "Email cleaning.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 312,
+            "char_end": 323,
+            "support_sha256": "b87951e51a38b3ee109363c16c25667e1999192496f83d279c9974c84622a8dd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailshake",
+        "role": "outreach",
+        "context": "Outbound email.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 351,
+            "char_end": 360,
+            "support_sha256": "955b910c76592f78a9a466265238f1aa6904831b2f2fcae17ac5cbae395c6025"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Dripify",
+        "role": "LinkedIn automation",
+        "context": "Investor network outreach.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 563,
+            "char_end": 570,
+            "support_sha256": "cb7b7c7120bf92dd7aa94651d63b59aedac3bc82ebc9bdf42e20137bcdf56c0e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "database",
+        "context": "Early user database.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 117,
+            "char_end": 125,
+            "support_sha256": "61a463ae2530e7960c35f1ac06b8bf310d3b587de79ef9da386289ed3782089d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Typeform",
+        "role": "forms",
+        "context": "Collects user data.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 202,
+            "char_end": 210,
+            "support_sha256": "2bcaf210c1ce27b87f7f388b38f0c75581b7e028eec0acaece6a55698676321f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "automation",
+        "context": "Moves data between tools.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 213,
+            "char_end": 219,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stacker",
+        "role": "interface",
+        "context": "Database-backed product UI.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 226,
+            "char_end": 233,
+            "support_sha256": "1d01836efffe3c567eab3f7df86f724cadfbf1348ec139597a50f6f4efa30b17"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM",
+        "context": "CRM and engagement emails.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 501,
+            "char_end": 508,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Superhuman",
+        "role": "email",
+        "context": "Founder email client.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 682,
+            "char_end": 692,
+            "support_sha256": "83a622850e8c65bff99520028138b59a90842e077e3c7c26d142e88adab3edc2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "calls",
+        "context": "Calls and podcasts.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 761,
+            "char_end": 765,
+            "support_sha256": "509c517ede79fef060a5f3a109fd1f45951eef2c7970b25c20992011e36a4070"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Loom",
+        "role": "demos",
+        "context": "Recorded demonstrations.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 803,
+            "char_end": 807,
+            "support_sha256": "33d0fa882c35523c6b87229e26a9de74dc6447a71a34219c6945182d09654ceb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Descript",
+        "role": "audio editing",
+        "context": "Podcast editing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/seedscout#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 879,
+            "char_end": 887,
+            "support_sha256": "92f21d81061823419c3e7f4a8d731e2cc2fcdd7f8c12c6790c3487f57f23e18d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Seedscout was a paid introduction network for startup founders, investors and jobseekers. The publisher now records a 2025 shutdown.",
+  "customer": "Startup professionals seeking introductions beyond their existing networks.",
+  "problem": "Access to investors and useful professional relationships depends heavily on established networks.",
+  "business_model": "Paid introduction-network access after experiments with investor data subscriptions, manual introductions and equity compensation.",
+  "pricing_at_source_date": "Current plan prices absent. Earlier investors paid $1,000 monthly for data access and mostly left quickly; that was a previous model.",
+  "acquisition": [
+    {
+      "channel": "outbound email and LinkedIn",
+      "tactic": "Targeted founders/investors with data tools, email campaigns and LinkedIn automation.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/seedscout#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2515,
+        "support_sha256": "e6574fe5cd88da4fe0841192056705b6d7c9b6cfb7b4f97cefc3e4dd793c036a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "organic social and referrals",
+      "tactic": "Founder’s podcast, public journey, social presence and recommendations brought awareness.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/seedscout#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2515,
+        "support_sha256": "e6574fe5cd88da4fe0841192056705b6d7c9b6cfb7b4f97cefc3e4dd793c036a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "paid experiments",
+      "tactic": "Adjusted experiments to monthly cash availability and acknowledges overinvesting in unnamed expensive channels before proving them.",
+      "status": "used",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/seedscout#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 1097,
+        "support_sha256": "b3e7cfea0ae1472c3c801295e9512016314b72a22812d44dfd107543b4b354d2"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 8826,
+      "unit": "MRR",
+      "currency": "unspecified_dollar",
+      "period": "July 1, 2023",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/seedscout#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 42,
+        "char_end": 70,
+        "support_sha256": "6852a21c03129f4c68d2056b7365b63ad079cf922a655cf779984dead63c2435"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying users",
+      "value": 65,
+      "unit": "paying_users",
+      "currency": null,
+      "period": "at 2023 interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/seedscout#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 553,
+        "char_end": 568,
+        "support_sha256": "eaa5a0774c2da50df7a1e97b40384cba65b67b6cb766f563dfdc1bab8d3d35d1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly churn",
+      "value": {
+        "min": 10,
+        "max": 30
+      },
+      "unit": "percent",
+      "currency": null,
+      "period": "monthly at interview",
+      "qualifier": "Founder-reported range; denominator and revenue/logo basis unspecified",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/seedscout#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1906,
+        "char_end": 1945,
+        "support_sha256": "deef4a064b4a53ff19b0ed19898f33c64f199cb56d3c1b02cc9130192986e94d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported customer LTV",
+      "value": 364.21,
+      "unit": "LTV",
+      "currency": "unspecified_dollar",
+      "period": "at interview",
+      "qualifier": "Method and gross-margin adjustment undisclosed",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/seedscout#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 71,
+        "char_end": 94,
+        "support_sha256": "ef24d70d76061a3760bfa1421362524ccd97ee1bcacfc0182d6298a2300f8e6f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-10T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Angel funding",
+      "value": 435000,
+      "unit": "funding",
+      "currency": "unspecified_dollar",
+      "period": "2020–2023",
+      "qualifier": "Raised in small increments, not one cash balance",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/seedscout#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1199,
+        "char_end": 1238,
+        "support_sha256": "d0006e3a7cdd4ce8a941ff96559c3099e545c747d4dd1295ce3960e6bc9a3c01"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-08-10T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Began from a large founder-interview podcast and an Airtable directory. Tested investor subscriptions, equity-for-introductions and manual cash services before launching a self-service product in November 2022. Early no-code operations used forms, automation and a database interface.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/seedscout#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 3255,
+      "support_sha256": "a7d36880ac8af2d7e357c9f586fad32420c4778120154b413ed15f1931d298b2"
+    }
+  },
+  "advantages": [
+    "A substantial podcast network and public startup history supplied relationships and investor interest.",
+    "Manual introductions exposed the workflow before self-service development."
+  ],
+  "replication_notes": [
+    "High churn and unknown CAC limited the interpretation of marginal profitability.",
+    "Equity compensation produced illiquid assets that could not fund payroll.",
+    "Treat all 2023 metrics as historical: the saved publisher notice reports shutdown in 2025."
+  ],
+  "evidence_gaps": [
+    "No known CAC or channel-specific return; founder explicitly did not know CAC.",
+    "Reason beyond the publisher’s shutdown label is not explained.",
+    "Earlier $16,000 MRR involved a different, manual model; prior PubLoft revenue is separate."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

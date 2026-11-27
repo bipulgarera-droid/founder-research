@@ -1,0 +1,284 @@
+{
+  "id": "story-ramp-global",
+  "business_name": "RAMP Global",
+  "business_domain": "rampglobal.com",
+  "source_url": "https://www.starterstory.com/stories/ramp-global",
+  "content_sha256": "509f2e8519d53e20cebc748ea7215a25624d429c49f83541313f015001e9a679",
+  "source_published_at": "2024-04-08T00:00:00+00:00",
+  "source_word_count": 2133,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:15:57.221506+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/ramp-global",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2301,
+      "support_sha256": "b0e13a916e2356a7e7a4dd1dac1bab65b2c63f42ebd3847af96ee12fa6514e0b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/ramp-global",
+    "content_sha256": "509f2e8519d53e20cebc748ea7215a25624d429c49f83541313f015001e9a679",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "SPACE",
+        "role": "internal framework",
+        "status": "used",
+        "context": "Own Service Provider And Consumer Enablement framework.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/ramp-global#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1536,
+            "char_end": 1541,
+            "support_sha256": "7ed62da858e13cb37ad0e4669d774a02699d024d49abcf89bf2e14cdd6da0d26"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LAMP",
+        "role": "web stack",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ramp-global#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 47,
+            "char_end": 51,
+            "support_sha256": "0a03fdd5ab558d93c9ba86fc160697c07f2fdf3b187822ad603076d7175b5a16"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Python",
+        "role": "analytics/reporting",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ramp-global#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 232,
+            "char_end": 238,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "NodeJS",
+        "role": "analytics/reporting",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ramp-global#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 240,
+            "char_end": 246,
+            "support_sha256": "25c39c57444358a2d524f6db2444556bb375532308504d7dcac5152559862dc3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "mongo",
+        "role": "data/analytics",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ramp-global#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 248,
+            "char_end": 253,
+            "support_sha256": "ba1c464e18573b1f54a78563d8c3a4eeadb817db5cd7fb8d626456783369f0e2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Android",
+        "role": "mobile development",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ramp-global#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 321,
+            "char_end": 328,
+            "support_sha256": "6d612a86bee4b0a659b8b3affd6f1fbcad15c4cbbbbdc4996c6c01c786711a21"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flutter",
+        "role": "mobile development",
+        "status": "used",
+        "context": "Explicit platform technology.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/ramp-global#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 333,
+            "char_end": 340,
+            "support_sha256": "c903759742b75021c0daffedc7592cbc303fce8d37909a875f7eac996ae266d2"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "RAMP GLOBAL builds automotive workshop and fleet-management software. RAMP WMS began with billing and repair processes; FUPO extends the portfolio to construction-equipment utilization and maintenance.",
+  "customer": "Repair workshops, fleet operators and construction companies managing heavy vehicles.",
+  "problem": "Paper-based and fragmented operations make expenses, repairs, utilization and maintenance difficult to manage consistently.",
+  "business_model": "Multiple SaaS products with license/subscriber, value-added-service and vehicle-count revenue models.",
+  "pricing_at_source_date": "Described as premium-priced but no actual plan or per-vehicle rates supplied.",
+  "acquisition": [
+    {
+      "channel": "Relationship-led field sales and onboarding",
+      "status": "used",
+      "tactic": "Visited workshops, trained staff and built trust across management levels to overcome resistance to new workflows.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/ramp-global#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1494,
+        "support_sha256": "cc7496d972bb7dbf1e132d63bfd328ac9b92fc88b578ce910b7e703e944df715"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer support and feedback",
+      "status": "used",
+      "tactic": "Continued site visits and added daily-expense tracking after observing how workshops operated.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/ramp-global#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 2471,
+        "support_sha256": "e1637b60faae91c4ce6fee440af4b21fadbd994b804aac187bbd1eaf07141bbc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "No ad campaign, budget or outcome established.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ramp-global#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 990,
+        "support_sha256": "26bc466cbfb61147af1358b7e5de1938b328853638157b23731c045565af3350"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Initial development expense",
+      "value": {
+        "min": 1500000,
+        "max": 2000000
+      },
+      "unit": "money",
+      "period": "Initial basic product",
+      "currency": "INR",
+      "qualifier": "Excludes founder efforts; funded by cofounders",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/ramp-global#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1188,
+        "char_end": 1213,
+        "support_sha256": "689e0f33441d34f7fc570d4a5033a53d4f08e22681a3d1c88bc793f4d961cc76"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-04-08T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial development time",
+      "value": 8,
+      "unit": "months",
+      "period": "Before first basic launch",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/ramp-global#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 905,
+        "char_end": 927,
+        "support_sha256": "e63491daa2c69912652aff0498d2af6c02f1c97d08f6056897024f71e8fb035f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-04-08T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Pre-pandemic dropout rate",
+      "value": 5,
+      "unit": "percent",
+      "period": "Historical period before COVID-19",
+      "qualifier": "Less than five percent; time interval and customer/revenue basis absent, not current monthly churn",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/ramp-global#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 522,
+        "char_end": 553,
+        "support_sha256": "ccffd70a6b841f06f315d80f6ff32c1a6159b7b5b2b87649d6da029251c643c5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-04-08T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Spent time observing repair shops before building an eight-month initial product. Created an internal SPACE framework with open-source technologies; most of the platform uses LAMP, with Python, NodeJS and mongo for analytics/reporting and Android/Flutter mobile apps.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/ramp-global#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2211,
+      "support_sha256": "11c5ba2cc7c7810e393b59e8b9726ab3289e84dbfcd9376f81ec98a3499c9c79"
+    }
+  },
+  "advantages": [
+    "Founder funding, iterative field access and complementary entrepreneurs supported a specialized vertical product."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: deployment requires process change and hands-on support, especially for less technical users. A dashboard alone does not reproduce that service effort.",
+    "Reported customer savings are benefits claimed for a client case, not RAMP revenue or verified company profitability. Product and vehicle scopes differ across the portfolio."
+  ],
+  "evidence_gaps": [
+    "No revenue, net profit, CAC, LTV, exact retention period or ad outcomes.",
+    "Current customer count and total funded cost are absent."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

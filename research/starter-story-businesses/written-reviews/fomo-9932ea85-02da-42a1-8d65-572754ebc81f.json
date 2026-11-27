@@ -1,0 +1,267 @@
+{
+  "id": "story-fomo-9932ea85-02da-42a1-8d65-572754ebc81f",
+  "business_name": "Fomo",
+  "business_domain": "fomo.com",
+  "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f",
+  "content_sha256": "419646829fd06dcf90fb617f2303384898f71640fca1c2d7fcdcf6f9c074aa63",
+  "source_published_at": "2022-07-24T00:00:00+00:00",
+  "source_word_count": 2440,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:51:25.834720+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1265,
+      "support_sha256": "b0023cea097d1e6d0155c9abad7fd697be87323a527452ac01c0118f3d86d772"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f",
+    "content_sha256": "419646829fd06dcf90fb617f2303384898f71640fca1c2d7fcdcf6f9c074aa63",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Shopify",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Original host platform.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 201,
+            "char_end": 237,
+            "support_sha256": "f624a957d1adbf41bbfe023b7bbb6ad7a5e7c36f5057168f588694a5359c7c50"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "BigCommerce",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Early expansion integration.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 652,
+            "char_end": 687,
+            "support_sha256": "0158194d3d6cc1e89147e8f1c8d512706bdb2cf1a740809f922777e6256a54f9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WooCommerce",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Early expansion integration.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 652,
+            "char_end": 687,
+            "support_sha256": "0158194d3d6cc1e89147e8f1c8d512706bdb2cf1a740809f922777e6256a54f9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "website integration",
+        "status": "used",
+        "context": "Embeddable website snippet; not a complete backend stack.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 548,
+            "char_end": 573,
+            "support_sha256": "a8ed8454f0cab6e9ee6b524d1c3207421a4f64a5e20005d8196033b3979b5aaa"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "No production backend language, database or hosting service is identified in this interview."
+  },
+  "business_type": "software_product",
+  "description": "Fomo displays social-proof activity on websites. It grew from the acquired Shopify app Notify into a cross-platform tool with integrations, an API and a JavaScript embed; the interview follows its sale to Relay Commerce.",
+  "customer": "Online stores and other websites that want to show real customer activity and build trust with visitors.",
+  "problem": "A business’s own claims may be less persuasive than visible customer behavior, while connecting that behavior across tools requires integrations.",
+  "business_model": "Paid software plans, including annual subscriptions. An early generous free plan was discontinued for new users while existing users were grandfathered.",
+  "pricing_at_source_date": "No actual plan prices disclosed. Some requested integrations were built after the customer prepaid an annual plan.",
+  "acquisition": [
+    {
+      "channel": "Integration partnerships",
+      "status": "used",
+      "tactic": "Built requested integrations, enlisted beta customers, then negotiated co-marketing with the connected platform through case studies, posts and newsletter exchanges.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2591,
+        "support_sha256": "e9fb4a3d599ac5de77e1ddf462003baaf27a91c9037d6ad01945d2c50bb968c3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reviews and case studies",
+      "status": "used",
+      "tactic": "Collected genuine customer reviews across software marketplaces and published detailed customer stories.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2591,
+        "support_sha256": "e9fb4a3d599ac5de77e1ddf462003baaf27a91c9037d6ad01945d2c50bb968c3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Advertising",
+      "status": "used",
+      "tactic": "Founder reports ad CPA and cohort LTV, but does not define the conversion action, attribution or profit basis.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1575,
+        "support_sha256": "24af3476e6358ea199535a89d4ca73f52a04307fa3dd90901336ebb4aec15778"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Acquisitions, SEO and conferences",
+      "status": "used",
+      "tactic": "Also acquired small competitors and related sites and tested search content and speaking; individual returns vary and are not quantified.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2591,
+        "support_sha256": "e9fb4a3d599ac5de77e1ddf462003baaf27a91c9037d6ad01945d2c50bb968c3"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ARR",
+      "value": 1000000,
+      "unit": "money per year",
+      "period": "At July 2022 source date around acquisition",
+      "currency": "unspecified_dollar",
+      "qualifier": "Greater than one million",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 294,
+        "char_end": 307,
+        "support_sha256": "cc530d6e376bfa5d3e8e694c6c055ffc040d0543d0cb08ddb964dad13b37611c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported margin",
+      "value": 65,
+      "unit": "percent",
+      "period": "Recent operating period",
+      "qualifier": "Greater than 65%; gross versus net basis and cost treatment not specified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 364,
+        "char_end": 389,
+        "support_sha256": "febf2874bdbdeaeb34cc3d5aba5ff957c374bf0ec63c097765b1868e3e555191"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Advertising CPA",
+      "value": 24,
+      "unit": "money per acquisition",
+      "period": "At source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; conversion event and included costs unspecified, not independently verified CAC",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 746,
+        "char_end": 790,
+        "support_sha256": "929b7af8415907062c35f396415cb1dcc7d21118e8465c5c6c59fc392ea95d69"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported cohort LTV",
+      "value": {
+        "min": 400,
+        "max": 700
+      },
+      "unit": "money per customer",
+      "period": "At source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Varies by cohort; revenue-versus-contribution basis and calculation withheld",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 800,
+        "char_end": 820,
+        "support_sha256": "87695652df80ef3c2ec35c9a011e1c3767966b4e2df4145c3cd33266bf559b1e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The existing Shopify-only code could not directly support the intended platform. Early BigCommerce and WooCommerce extensions informed a backend redesign, financed through reinvested revenue, founder employment and temporary debt. An agency supplied design and engineering while the founder learned enough to fix smaller issues.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/fomo-9932ea85-02da-42a1-8d65-572754ebc81f#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2330,
+      "support_sha256": "2fc42c402237424b39fe62ae13c059479c1d51d5456a7fe634ef1a6c220156f1"
+    }
+  },
+  "advantages": [
+    "A purchased product with existing demand, marketing experience and a growing integration network supported expansion beyond Shopify."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this is one of the stronger advertising-economics leads, but CPA cannot be equated to paid-customer CAC without the missing definition.",
+    "Customer-funded integrations reduced specific development risk; the original asset, financing and partnership work are material parts of the growth story."
+  ],
+  "evidence_gaps": [
+    "No plan prices, ad spend, attributed paid cohorts, LTV methodology or acquisition valuation.",
+    "Annual revenue, margin and advertising figures do not by themselves establish a transferable return on ad spend."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

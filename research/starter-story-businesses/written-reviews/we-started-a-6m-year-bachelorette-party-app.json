@@ -1,0 +1,282 @@
+{
+  "id": "story-we-started-a-6m-year-bachelorette-party-app",
+  "business_name": "BACH",
+  "business_domain": "thebach.com",
+  "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app",
+  "content_sha256": "328b5b7eeda8e5ce2c847be070acc6302a6222964080af7d66858bd1ba7649cb",
+  "source_published_at": "2021-10-04T00:00:00+00:00",
+  "source_word_count": 1569,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:56:26.631537+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 639,
+      "support_sha256": "4d548328d5ea21e85cfc90b13fdaa5929adb3d1ade88dfeea9a270b3eb0dab75"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app",
+    "content_sha256": "328b5b7eeda8e5ce2c847be070acc6302a6222964080af7d66858bd1ba7649cb",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "React Native",
+        "role": "Mobile frontend.",
+        "status": "used",
+        "context": "Mobile frontend.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 42,
+            "char_end": 54,
+            "support_sha256": "cda0becfc462f232789b68b7ee54a35cb2bea28bf16f70b968bfc7c1c6b7b8fc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "Backend language as written in source.",
+        "status": "used",
+        "context": "Backend language as written in source.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 67,
+            "char_end": 78,
+            "support_sha256": "77f42d4f91e207160ab73c0921938625d9b6494439882603989c93766926d4b4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Backend/vendor operations.",
+        "status": "used",
+        "context": "Backend/vendor operations.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 64,
+            "char_end": 67,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Iterable",
+        "role": "Marketing automation.",
+        "status": "used",
+        "context": "Marketing automation.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 125,
+            "char_end": 133,
+            "support_sha256": "ff787b502b1f282a7741902836e4ee891032453a92e5bdc38695ba69b90d28fd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "User analytics.",
+        "status": "used",
+        "context": "User analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 171,
+            "char_end": 179,
+            "support_sha256": "6c51a29724410569cd66bb47a17fe04f1db0654abde7ff786fa4ee0c31e0f992"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AppsFlyer",
+        "role": "Acquisition attribution.",
+        "status": "used",
+        "context": "Acquisition attribution.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 221,
+            "char_end": 230,
+            "support_sha256": "e25a0408c8e3d20f7a21f4c41559152a0f99633d3bce2c1e840febdbe0af964a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Transactions.",
+        "status": "used",
+        "context": "Transactions.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 269,
+            "char_end": 275,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Party-planning app and local-experience booking marketplace for bachelor/bachelorette groups.",
+  "customer": "Party organizers, invited friends and experience vendors.",
+  "problem": "Group planning and booking are fragmented across messages and services.",
+  "business_model": "Marketplace net revenue from experience bookings; fee/take rate undisclosed.",
+  "pricing_at_source_date": "Consumer/vendor pricing not disclosed.",
+  "build": {
+    "summary": "Contracted initial planning app launched January 2020; after user demand, small team built supply of 1,500 experiences across twelve cities.",
+    "section": "Take us through the process of designing and launching the MVP",
+    "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#take-us-through-the-process-of-designing-and-launching-the-mvp",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1063,
+      "support_sha256": "5b96486b9d24e8faa2a5bbd1b94d2eaeba1332fead0adb80f23fddabf7588d7a"
+    }
+  },
+  "advantages": [
+    "Prior ecommerce ventures, investor-supplied idea and connected cofounder.",
+    "Built a large paid-campaign waitlist before app launch."
+  ],
+  "replication_notes": [
+    "Group invitations can multiply acquired organizers, but marketplace supply and local availability are essential.",
+    "Separate gross bookings, net platform revenue and marketing return."
+  ],
+  "evidence_gaps": [
+    "$1m net revenue run-rate opening does not define period; title cannot resolve it.",
+    "Almost 400k monthly bookings are gross sales, not company net revenue.",
+    "Reported $2.25 per marketing dollar lacks net/gross and attribution definition; repeat-party estimate is a forecast."
+  ],
+  "business_type": "marketplace",
+  "acquisition": [
+    {
+      "channel": "Facebook and Instagram campaigns",
+      "status": "used",
+      "tactic": "Targeted engaged people with contest signup offers to build waitlist.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 829,
+        "support_sha256": "3abb169e604e1fbd2631e05f98afb51279418a5d5e622c14cf04c54c5d7a00b3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Group invitation loop",
+      "status": "used",
+      "tactic": "One organizer invites rest of party.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 245,
+        "support_sha256": "7175caf67e6c933f2c9641ffc82d23deb40382357ac1e4a72269af58ee7a3fb1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google and Pinterest",
+      "status": "used",
+      "tactic": "Additional digital channels supporting invitation loop; paid/organic mix unclear.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 245,
+        "support_sha256": "7175caf67e6c933f2c9641ffc82d23deb40382357ac1e4a72269af58ee7a3fb1"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported marketing return",
+      "value": 2.25,
+      "unit": "multiple",
+      "period": "at source period",
+      "qualifier": "Revenue basis and attribution undefined; not verified ROAS or profit",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 96,
+        "char_end": 133,
+        "support_sha256": "b435fd3a672290e09c69f692f0587f5d36c1dbc41974ec5b01d397848732f012"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-10-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly gross bookings",
+      "value": 400000,
+      "unit": "money",
+      "period": "recent monthly gross sales",
+      "qualifier": "Approximate gross bookings; currency not explicit in sentence, not net platform revenue",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 60,
+        "char_end": 86,
+        "support_sha256": "74e79e48449a30744f33ef92fcf02e6f9f4e668825274f028746401afa2eb7cc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-10-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Parties using app",
+      "value": 40000,
+      "unit": "parties",
+      "period": "source month",
+      "qualifier": "More than threshold; not paid bookings",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/we-started-a-6m-year-bachelorette-party-app#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 124,
+        "char_end": 161,
+        "support_sha256": "2466f32efbb1f12a23e957afb951a5c138ba9eea8280bdc36ce9bed534ea6332"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-10-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

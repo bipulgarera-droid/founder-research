@@ -1,0 +1,335 @@
+{
+  "id": "story-faino",
+  "business_name": "Faino",
+  "business_domain": "faino.help",
+  "source_url": "https://www.starterstory.com/stories/faino",
+  "content_sha256": "8c14a07d8c1506b296fbfa70aaf010416cbd51e5defde1c4d69e89382efda566",
+  "source_published_at": "2023-12-18T00:00:00+00:00",
+  "source_word_count": 3210,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:49:17.180487+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/faino",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 3166,
+      "support_sha256": "39bbc7d9a02739404e7f5a744a7b5105db4b78337239114521747a49f5688e31"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/faino",
+    "content_sha256": "8c14a07d8c1506b296fbfa70aaf010416cbd51e5defde1c4d69e89382efda566",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Telegram",
+        "role": "Product platform",
+        "context": "Initial chatbot delivery.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 110,
+            "char_end": 118,
+            "support_sha256": "acdd1e734125f341604c0efbabdcc4c4b0597e8f6235d66c2445edd1812838c1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Cloud",
+        "role": "Hosting",
+        "context": "Server hosting with donated support.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 475,
+            "char_end": 487,
+            "support_sha256": "69bd2211a05e151338291eb88add1fcdd30966b4d92a1de7f3fb651f3e5078db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DataGrip",
+        "role": "Analytics",
+        "context": "User-behavior data analysis.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 500,
+            "char_end": 508,
+            "support_sha256": "40d0235c42ad09e78b893cb08e3182e8612cfecc4806b598f6af705f84001550"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sentry",
+        "role": "Monitoring",
+        "context": "Error monitoring with donated support.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 579,
+            "char_end": 585,
+            "support_sha256": "5ece526b2e72c2e5004c95dcada14bb8fc8ecbc099e22d17c5afcdb853be46a2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tilda",
+        "role": "Website",
+        "context": "Website builder.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 616,
+            "char_end": 621,
+            "support_sha256": "7e994beaf1e9e9fa6eb21e29c4f76f167e638ef15405b0f88fdf5d95b1ecab50"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MindMeister",
+        "role": "Prototyping",
+        "context": "Dialogue-tree design.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1112,
+            "char_end": 1123,
+            "support_sha256": "1ebfdd2666f4d82d62adda816c3394f738a5816d02fa6e19deeb6ed179da649c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Dataquest",
+        "role": "Learning",
+        "context": "Founder learned data analysis.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1473,
+            "char_end": 1482,
+            "support_sha256": "4fc44f3fbcdfa0d5393e6abf8ebde5b79475c8eaa89778a98e80acd8cad1eff6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ChatGPT",
+        "role": "Learning assistance",
+        "context": "Used while learning analytics; not stated as bot engine.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/faino#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1537,
+            "char_end": 1544,
+            "support_sha256": "50a4122943273ad2f00ea92bff9c7cb6235e199f745321cb4272aa1857840463"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Faino began as a free Telegram psychological self-help chatbot for people in crisis; a commercial wellbeing product was still being researched.",
+  "customer": "People seeking immediate stress support, with future individual and corporate segments under exploration.",
+  "problem": "People may need accessible self-help when a specialist is unavailable, especially during crisis events.",
+  "business_model": "Volunteer-supported free tool with donated infrastructure; planned social enterprise to fund the free product through future commercial offerings.",
+  "pricing_at_source_date": "Core chatbot free; no commercial price or revenue established.",
+  "acquisition": [
+    {
+      "channel": "Word of mouth",
+      "tactic": "Users, psychologists and people assisting others recommend the bot; strongest reported channel.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/faino#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 840,
+        "support_sha256": "b98b1864175496ba7bffce7b99022e95e17a9a5bb20a40fb1ce1e4ae6495a43d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social/PR",
+      "tactic": "Founders, volunteers and influencers shared the launch, and network contacts enabled media interviews.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/faino#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 840,
+        "support_sha256": "b98b1864175496ba7bffce7b99022e95e17a9a5bb20a40fb1ce1e4ae6495a43d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Notifications",
+      "tactic": "User-requested reminders increased repeat usage in an experiment; measurement details incomplete.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/faino#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1805,
+        "support_sha256": "aac5ef641b1afb042d70c9fe75ad16d5c43efb63057154504ab0add14d690173"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Crisis-driven demand",
+      "tactic": "Large usage spikes followed major crises, limiting generalization to ordinary consumer demand.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/faino#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1805,
+        "support_sha256": "aac5ef641b1afb042d70c9fe75ad16d5c43efb63057154504ab0add14d690173"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative users",
+      "value": 53000,
+      "unit": "users",
+      "currency": null,
+      "period": "December 2023",
+      "qualifier": "Lower bound, free users rather than paying customers",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/faino",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1891,
+        "char_end": 1927,
+        "support_sha256": "220ce07aa8383d132fdfc5a61047d704d4a4bff530275fb453e04b94fb3c5c8b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Self-reported immediate relief",
+      "value": 74,
+      "unit": "percent",
+      "currency": null,
+      "period": "Second bot version",
+      "qualifier": "User feedback, not controlled clinical efficacy or a causal treatment estimate",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/faino#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 708,
+        "char_end": 755,
+        "support_sha256": "34f7068319df5cc7f293324250d1ed0b1f3d68ddd05afe3a2a224e95e9a399e4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Daily repeat-user share",
+      "value": 64,
+      "unit": "percent",
+      "currency": null,
+      "period": "Daily usage snapshot",
+      "qualifier": "Repeat-user composition, not cohort retention rate",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/faino#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1226,
+        "char_end": 1256,
+        "support_sha256": "c773397eb32ac160d56551583971d8a29b814ab286fce5d18258d3ec9f0cef47"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Decision to first feedback",
+      "value": 24,
+      "unit": "days",
+      "currency": null,
+      "period": "Initial 2022 launch",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/faino#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 208,
+        "char_end": 299,
+        "support_sha256": "7c31e2a9c9fa73b1eb2d681cf6e22b41e5a974d35d405e5fe51ce6150dcb9f1b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced entrepreneur and crisis psychologist recruited an international volunteer team. Built and localized a structured chatbot, reviewed exercises with independent psychologists and tested with volunteers. A cross-platform app remained in development.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/faino#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3619,
+      "support_sha256": "9d32b685aadb168e0e496b23fb20e51c0e4fb291e5f857b853f7c301fefc8d3e"
+    }
+  },
+  "advantages": [
+    "Psychological expertise, prior company exit, established professional networks and donated specialist labor.",
+    "Telegram reduced access friction for users unwilling to install another app."
+  ],
+  "replication_notes": [
+    "Free adoption and crisis response do not demonstrate a paid wellbeing business.",
+    "Reported relief cannot substantiate clinical outcomes; content expertise, testing and safety design were central to development.",
+    "Volunteering and free infrastructure subsidized operations, while founders describe severe burnout after launch."
+  ],
+  "evidence_gaps": [
+    "No revenue, cost base, paid conversion, controlled outcome study or defined longitudinal retention.",
+    "Commercial target segment and funding model were unresolved."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

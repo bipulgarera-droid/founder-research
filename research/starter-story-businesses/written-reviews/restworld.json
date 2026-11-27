@@ -1,0 +1,356 @@
+{
+  "id": "story-restworld",
+  "business_name": "Restworld",
+  "business_domain": "restworld.it",
+  "source_url": "https://www.starterstory.com/stories/restworld",
+  "content_sha256": "202dddbb48387d03a897c8ebcbeb6f582bfd76d8aea7763cc56ecb4e99635629",
+  "source_published_at": "2023-07-25T00:00:00+00:00",
+  "source_word_count": 1863,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:14:08.086693+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/restworld#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 625,
+      "support_sha256": "1ea0bbf2ae65d23fa7eab8e6c361cab965f79b9062a3c98bd64ee78125a6dede"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/restworld",
+    "content_sha256": "202dddbb48387d03a897c8ebcbeb6f582bfd76d8aea7763cc56ecb4e99635629",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Calendar",
+        "role": "scheduling",
+        "context": "Founder calendar.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/restworld#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 102,
+            "char_end": 117,
+            "support_sha256": "b074310e911fb15960b2f2596400df34e3a5724811e6d316f1aeb110cf5aac1c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "context": "Calls and sales funnel.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/restworld#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 122,
+            "char_end": 130,
+            "support_sha256": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Team coordination.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/restworld#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 181,
+            "char_end": 186,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Polly",
+        "role": "team feedback",
+        "context": "Team feedback automation.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/restworld#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 189,
+            "char_end": 194,
+            "support_sha256": "3e13715a02fbe15f89903746a41dd1e884c583d9c9043993a3e6d29a912f5c4e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Geekbot",
+        "role": "team updates",
+        "context": "Standups.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/restworld#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 201,
+            "char_end": 208,
+            "support_sha256": "d5e5feb0a1397bf4c8a606ce04e6a6e53795b0049e619e190bab6e4b0413eb54"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Typeform",
+        "role": "forms",
+        "context": "Acquisition and other forms.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/restworld#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 314,
+            "char_end": 322,
+            "support_sha256": "2bcaf210c1ce27b87f7f388b38f0c75581b7e028eec0acaece6a55698676321f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "investory.io",
+        "role": "investor relations",
+        "context": "Investor updates.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/restworld#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 391,
+            "char_end": 403,
+            "support_sha256": "85176f32faf446cc220eba2cb9bd71dfd4f82f047935db755a43aca8a2a5ddda"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gmail",
+        "role": "email",
+        "context": "Initial manual recruiting workflow.",
+        "status": "former",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/restworld#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 245,
+            "char_end": 250,
+            "support_sha256": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Docs",
+        "role": "documents",
+        "context": "Initial manual recruiting workflow.",
+        "status": "former",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/restworld#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 232,
+            "char_end": 243,
+            "support_sha256": "77fe460fd5b42382396d3ad031f800d1e00aefd909b282ac3cff16b4f4f88dd2"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "Restworld matches Italian restaurant employers with hospitality workers using software plus human recruitment support.",
+  "customer": "Restaurants seeking staff and jobseekers in Italy; employers are customers while candidates form a separate user community.",
+  "problem": "Hospitality hiring involves fragmented requirements and applicants, and restaurant owners were not ready to run a self-service matching system.",
+  "business_model": "Recruiting as a service supported by matching software, deliberately chosen over pure SaaS.",
+  "pricing_at_source_date": "No employer fees, contract terms or worker charges disclosed.",
+  "acquisition": [
+    {
+      "channel": "direct outreach",
+      "tactic": "Visited restaurants, sent flyers/emails and made calls for first customers; later moved away from unscalable visits.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/restworld#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1421,
+        "support_sha256": "1310b8657e978c938b31dc4b3b1034f34fbbe05fbfd4a163ae51f6bdd79f2d2e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Meta ads and sales funnel",
+      "tactic": "Main later employer funnel was ad to Typeform, Calendly, sales call and onboarding; reputation also contributed.",
+      "status": "used",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/restworld#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 977,
+        "support_sha256": "824a1bd2793a466356cba34a1fe8ff2dead8077777e37ad22817f80317fe3df0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "referrals",
+      "tactic": "Encouraged satisfied customers to recommend the service without paid referral rewards.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/restworld#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1315,
+        "support_sha256": "5be62351880bb8d21fe2335e03e204991cb1ddce152b49772bde9c51012c0522"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "job boards",
+      "tactic": "Primary candidate acquisition channel, with additional channels planned to reduce acquisition cost.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/restworld#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1315,
+        "support_sha256": "5be62351880bb8d21fe2335e03e204991cb1ddce152b49772bde9c51012c0522"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Employer customers",
+      "value": 800,
+      "unit": "customers",
+      "currency": null,
+      "period": "at July 2023 interview",
+      "qualifier": "Over 800; active-paying definition unspecified",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/restworld#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 297,
+        "char_end": 320,
+        "support_sha256": "cd565479f21afb1a122c0cfdf6f072067f80093a2df95dc5687150b9d7897424"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Candidate community",
+      "value": 72000,
+      "unit": "subscribers",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Jobseeker community, not paying employer accounts",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/restworld#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 340,
+        "char_end": 368,
+        "support_sha256": "914bfa7d1cbe2e399e12c7d8bd51f83a2f3216350c8f3d654f69e3ec5d7bed8b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Claimed LTV/CAC ratio",
+      "value": 20,
+      "unit": "ratio",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Greater than twenty; lifetime estimation, gross margin and CAC cost scope omitted",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/restworld#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 376,
+        "char_end": 411,
+        "support_sha256": "f4dd137ea3c39caadbce06247b8fbd5ac4fff85adeaf0fb5d2f576a3854ad53c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Daily new customers",
+      "value": {
+        "min": 2,
+        "max": 5
+      },
+      "unit": "customers",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Founder-reported acquisition pace, not audited cohort economics",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/restworld#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 928,
+        "char_end": 968,
+        "support_sha256": "9dbb7ffc0dff6e253ac0734413c4b5701c34ed559849703f0e5e3625cf7dd100"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-25T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Validated with visits to 102 restaurants and worker interviews. Began with documents, forms and manual selection, then developed complex matching systems with two developers. Sequential fundraising and founder savings supported repeated experiments and a long pandemic period with little revenue.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/restworld#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1761,
+      "support_sha256": "475a5174b7b25f03ee78b833873535efa26cb222f9d47db3c7b24d1d5f96bc3d"
+    }
+  },
+  "advantages": [
+    "Founder combined restaurant work with psychology/HR training and complementary technical cofounders.",
+    "Hands-on recruiting exposed why human assistance remained necessary."
+  ],
+  "replication_notes": [
+    "Include recruiter labor and candidate acquisition in unit economics; this is not a high-margin self-service app by default.",
+    "Assess both employer and worker supply, and account for industry hiring cycles.",
+    "The reported high LTV/CAC did not make the company profitable; total investment exceeded revenue."
+  ],
+  "evidence_gaps": [
+    "No exact gross margin, fees, ad spend or retention data.",
+    "Half-million 2023 revenue wording is temporally ambiguous in a July publication and lacks currency.",
+    "Growth ambitions and funding-step amounts do not establish current profitability."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

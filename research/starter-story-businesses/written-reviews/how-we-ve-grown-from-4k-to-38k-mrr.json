@@ -1,0 +1,220 @@
+{
+  "id": "story-how-we-ve-grown-from-4k-to-38k-mrr",
+  "business_name": "Plausible Analytics",
+  "business_domain": "plausible.io",
+  "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr",
+  "content_sha256": "6b1c750775770a31e79ff672c3ab59044e17325a718730cbca4f322847607216",
+  "source_published_at": "2022-01-12T00:00:00+00:00",
+  "source_word_count": 2428,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:11:51.094246+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 519,
+      "support_sha256": "ec59d1f46287bc094ee296372ba0d0cf249b21f226827f38b3877140d18f8c89"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr",
+    "content_sha256": "6b1c750775770a31e79ff672c3ab59044e17325a718730cbca4f322847607216",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "context": "Payment processor supplying the MRR chart.",
+        "status": "used",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 512,
+            "char_end": 518,
+            "support_sha256": "5994e96176393822785b3d26a9917b75655d3bd0c643be0573c96d6a53e858b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "context": "Hosts source, roadmap and development activity.",
+        "status": "used",
+        "evidence": {
+          "section": "Where can we go to learn more?",
+          "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#where-can-we-go-to-learn-more",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 308,
+            "char_end": 314,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "This follow-up documents Plausible Analytics scaling its privacy-focused, open-source website analytics service.",
+  "customer": "Website owners and businesses wanting a lighter, privacy-oriented alternative to Google Analytics.",
+  "problem": "Users seek clear website insights without the tracking approach and complexity associated with the incumbent.",
+  "business_model": "Bootstrapped paid hosted analytics alongside open-source software; two full-time cofounders plus part-time support.",
+  "pricing_at_source_date": "No subscription tiers disclosed in this follow-up.",
+  "acquisition": [
+    {
+      "channel": "content and search",
+      "tactic": "Fewer than twenty posts over the previous year included several Hacker News front-page stories and increased organic search traffic.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3585,
+        "support_sha256": "4c7af753a38271e9fc1950cd7ec982628779a732350134b48696c30155e3f00e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "customer recommendations",
+      "tactic": "Unsolicited recommendations and social mentions, including a prominent customer endorsement, supported discovery.",
+      "status": "used",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3585,
+        "support_sha256": "4c7af753a38271e9fc1950cd7ec982628779a732350134b48696c30155e3f00e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "paid marketing",
+      "tactic": "Explicitly reports no paid ads or other paid marketing and no payments for recommendations.",
+      "status": "not_used",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3585,
+        "support_sha256": "4c7af753a38271e9fc1950cd7ec982628779a732350134b48696c30155e3f00e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 38865,
+      "unit": "MRR",
+      "currency": "unspecified_dollar",
+      "period": "September 28, 2021",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 69,
+        "char_end": 126,
+        "support_sha256": "3b5d5f2f17014072b2cc492028f28ee7a1c504111a4b32d670415b5878b208ba"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying subscribers",
+      "value": 4500,
+      "unit": "subscribers",
+      "currency": null,
+      "period": "at writing in 2021",
+      "qualifier": "More than 4,500",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 210,
+        "char_end": 235,
+        "support_sha256": "7ba7594fda6a4434ef5a4db7897dddbf76985366350933f1cdf01aef31c04774"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Tracked websites",
+      "value": 25000,
+      "unit": "websites",
+      "currency": null,
+      "period": "at writing",
+      "qualifier": "Approximate websites, not distinct paying customers",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1061,
+        "char_end": 1082,
+        "support_sha256": "27b8f39a871325042dad829cacbe893c0bdc87a3fae3d069fa0f8ac6d7e9def1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly processed pageviews",
+      "value": 500000000,
+      "unit": "pageviews",
+      "currency": null,
+      "period": "monthly at writing",
+      "qualifier": "More than half a billion across customer sites",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1102,
+        "char_end": 1147,
+        "support_sha256": "375cbbc9f8a030c40ec2b7c40e428877445508450708d4efa3b211463745e23b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-01-12T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Original development started in December 2018. A marketing cofounder joined after roughly a year, splitting product engineering from marketing/support. This update focuses on infrastructure scaling and additional analytics features; no fresh original build budget is provided.",
+    "section": "Advice for other entrepreneurs who might be struggling to grow their business?",
+    "source_url": "https://www.starterstory.com/stories/how-we-ve-grown-from-4k-to-38k-mrr#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+    "evidence_location": {
+      "section_index": 6,
+      "char_start": 0,
+      "char_end": 2506,
+      "support_sha256": "a886f9659de77c69703cd8b16232cb9c6c75d9c05afd085f6921163f94bd978b"
+    }
+  },
+  "advantages": [
+    "Complementary cofounder roles and clear privacy positioning supported consistent product and marketing effort.",
+    "Existing users supplied voluntary recommendations and feedback."
+  ],
+  "replication_notes": [
+    "Date the metrics to September 2021 despite the January 2022 publication date.",
+    "Infrastructure and technical support costs grow with tracked traffic, not just subscriber count.",
+    "The team changed its open-source license after concerns about resale without contribution; licensing strategy is part of this model."
+  ],
+  "evidence_gaps": [
+    "No net margin, CAC, churn or subscription price.",
+    "No proof that this organic approach generalizes to a different product or audience.",
+    "Current profile revenue may refer to a later period and must not replace this update’s dated MRR."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,236 @@
+{
+  "id": "story-fleet-tracking",
+  "business_name": "One Step GPS - Fleet Tracking",
+  "business_domain": "onestepgps.com",
+  "source_url": "https://www.starterstory.com/stories/fleet-tracking",
+  "content_sha256": "ad71062cbed713a40f5238e2bb212234b97c2b99129ca10e1f75111554f7abd7",
+  "source_published_at": "2022-10-15T00:00:00+00:00",
+  "source_word_count": 1361,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:09:32.667852+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/fleet-tracking",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 761,
+      "support_sha256": "acbae7f1a5ca74108461c9f7961c992c7b01cee81d3bad8db6a730b54fe30c94"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/fleet-tracking",
+    "content_sha256": "ad71062cbed713a40f5238e2bb212234b97c2b99129ca10e1f75111554f7abd7",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "WooCommerce",
+        "role": "billing",
+        "context": "Replaced by a custom billing system.",
+        "status": "former",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/fleet-tracking#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 19,
+            "char_end": 30,
+            "support_sha256": "b03e8dbab897d53b24c100cbc3b0a9d20d109ab199ccd888f5032a131af87ed3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Frequent team communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/fleet-tracking#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 266,
+            "char_end": 271,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Teams",
+        "role": "communication",
+        "context": "Team collaboration.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/fleet-tracking#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 407,
+            "char_end": 412,
+            "support_sha256": "1e1a1c078af2887a56987f6da6ffc8f9b98261c9b2b8910e3b9ee23f294e2007"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "meetings",
+        "context": "Meetings.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/fleet-tracking#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 414,
+            "char_end": 418,
+            "support_sha256": "509c517ede79fef060a5f3a109fd1f45951eef2c7970b25c20992011e36a4070"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "context": "Programmer work tracking.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/fleet-tracking#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 421,
+            "char_end": 425,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "cloud infrastructure",
+        "context": "Cloud services.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/fleet-tracking#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 447,
+            "char_end": 450,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "One Step GPS combines fleet tracking software, devices, reports and mobile apps with customer support.",
+  "customer": "Businesses managing vehicles and employees working away from an office.",
+  "problem": "Founders experienced unreliable tracking, inaccessible support, obsolete equipment and restrictive contracts at another provider.",
+  "business_model": "Commercial fleet monitoring platform with tracking hardware and support; interview emphasizes no contracts but does not disclose billing structure.",
+  "pricing_at_source_date": "No price, device cost, installation fee or contract-free cancellation details supplied.",
+  "acquisition": [
+    {
+      "channel": "customer referrals and reviews",
+      "tactic": "Founder links extra customer care to reviews and recommendations, but supplies no attributable referral count.",
+      "status": "used",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/fleet-tracking#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1287,
+        "support_sha256": "d8341aecbdf22a0d0a3594482799afa9bc43135bcd0af5d077c7fb4499a439d7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "sales and support",
+      "tactic": "Started with programmers and sales/support staff; specific prospecting channels are not described.",
+      "status": "used",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/fleet-tracking#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 986,
+        "support_sha256": "678362f7a3cebbc750512b9af549de7930b2ad2d13d40bd5618981c1a632a452"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Companies served",
+      "value": 15000,
+      "unit": "companies",
+      "currency": null,
+      "period": "at October 2022 interview",
+      "qualifier": "More than 15,000; active-paying definition absent",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/fleet-tracking#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 747,
+        "char_end": 768,
+        "support_sha256": "a45a2b436f8575c6e84553643acd7bf6121e725d4ce1cfe6c27f98b344a23994"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported growth",
+      "value": 2000,
+      "unit": "percent",
+      "currency": null,
+      "period": "four years before interview",
+      "qualifier": "Underlying metric unspecified; title says three years, body says four",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/fleet-tracking#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 946,
+        "char_end": 985,
+        "support_sha256": "89008ae8c6ab6d10362b88bf0475bd3b246a0fae6c225e89635a983b908815c1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Built first for the founders’ own operational needs, then added reports, dashboards, alerts and device features from customer feedback. Expanded from a small technical and support team. Replaced WooCommerce billing with a custom system better suited to the business.",
+    "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+    "source_url": "https://www.starterstory.com/stories/fleet-tracking#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 986,
+      "support_sha256": "678362f7a3cebbc750512b9af549de7930b2ad2d13d40bd5618981c1a632a452"
+    }
+  },
+  "advantages": [
+    "Founders directly understood fleet-tracking failures as customers.",
+    "Interviewed cofounder had previously built and sold an insurance agency."
+  ],
+  "replication_notes": [
+    "Account for hardware, connectivity, installation and ongoing support rather than pricing only a software dashboard.",
+    "Reliability and responsive service are the stated differentiation, but no comparative performance test is supplied.",
+    "Contracts and equipment economics need evaluation before copying the no-contract offer."
+  ],
+  "evidence_gaps": [
+    "No revenue, margins, acquisition spend, CAC or churn disclosed.",
+    "Customer satisfaction and cost-saving claims are promotional and lack measured evidence here.",
+    "Growth timeframe differs between headline and body; growth denominator is not identified."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

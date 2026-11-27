@@ -1,0 +1,389 @@
+{
+  "id": "story-how-we-are-building-profitable-shopify-apps-from-our-consulting-experience",
+  "business_name": "Bonify",
+  "business_domain": "bonify.io",
+  "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience",
+  "content_sha256": "ced4b9af1d5b882a975fff8175649e11791fed292ae4cc01881d08c4facf2539",
+  "source_published_at": "2019-04-14T00:00:00+00:00",
+  "source_word_count": 2615,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:05:22.679966+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1682,
+      "support_sha256": "db909e3d59199c8ce639959089d4e3df854c57d33a4c766fe415bbbe83c7a059"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience",
+    "content_sha256": "ced4b9af1d5b882a975fff8175649e11791fed292ae4cc01881d08c4facf2539",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Drupal 8",
+        "role": "framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 84,
+            "char_end": 92,
+            "support_sha256": "f8a91fddc8a25b5ad2fcd8df92df111f5d5ae616d849d452840d8efd522848e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon S3",
+        "role": "file storage",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 515,
+            "char_end": 524,
+            "support_sha256": "a4f63529d272ecf5bba3d81a58b532085e4b93dab1f81bbc7cbd6519460a4a9d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudfront CDN",
+        "role": "content delivery",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 529,
+            "char_end": 543,
+            "support_sha256": "76f489967c97a2d8156c1f1d1c98904e4bb4733dfe0c23cbfb237a9614aa9be0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "planned",
+        "context": "",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2258,
+            "char_end": 2290,
+            "support_sha256": "d67671d306a9e8be389eb32870ea274ffe90f24c7feb6f980dc1f121437025b4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PhpStorm",
+        "role": "IDE",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 195,
+            "char_end": 203,
+            "support_sha256": "cede245a16f1e72f9a57683c76baf9ed659ffcbdbdd84646c4a4c73fe59f3e36"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GSuite",
+        "role": "documents / email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 366,
+            "char_end": 372,
+            "support_sha256": "7a9cb05fbc4b81e70b5bb03a80664c7832c76803771ed2d8860e774867389098"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 410,
+            "char_end": 416,
+            "support_sha256": "bd81ba4ee85c292a859d34d4ba3dd864a57cd7932e956d0646c8dd04be42b821"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Harvest",
+        "role": "time tracking / invoicing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 443,
+            "char_end": 450,
+            "support_sha256": "c91ab8b61d373c0cb1cce94713f161e259f77172c8c08467ecacd138169ea364"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zendesk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 486,
+            "char_end": 493,
+            "support_sha256": "12e5f2025ea19bfe8f8eb2f2219e69af38260f1951f516a35e7390cd81e3f1d9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 548,
+            "char_end": 553,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Moqups",
+        "role": "prototyping",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 603,
+            "char_end": 609,
+            "support_sha256": "0f1a3aae948b923f6f4e82d96694bc37b1e4e995fd03b1b243aa8bbc059c1f6a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pantheon",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 651,
+            "char_end": 659,
+            "support_sha256": "089b80999032fae06273b75a428b82002fa352dc181c8bea4fe0813f19f7ca88"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 675,
+            "char_end": 683,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Bonify developed Shopify apps from a web agency, led by Custom Fields for structured store data and an automation app for merchant workflows.",
+  "customer": "Shopify merchants and developers needing additional data structures or automated tasks.",
+  "problem": "Shopify’s default data model and workflows did not cover varied store customization requirements.",
+  "business_model": "App subscriptions alongside a still-active services business; app revenue is reported separately.",
+  "pricing_at_source_date": "Custom Fields launched at $19 monthly; later added free and cheaper plans. Some holiday customers paid $29 monthly. Complete current tier schedule absent.",
+  "acquisition": [
+    {
+      "channel": "Shopify App Store / word of mouth",
+      "status": "used",
+      "tactic": "Most discovery came organically within the marketplace and referrals; early entry preceded much heavier competition.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 3162,
+        "support_sha256": "3c435225de926aad79e1cef6523b068f92795d1e4a2e528379db26ec4dfd1653"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Ads",
+      "status": "used",
+      "tactic": "Earlier campaigns struggled with targeting and messaging, including reported trademark restrictions. More Facebook and YouTube spending was planned, not proven.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 3162,
+        "support_sha256": "3c435225de926aad79e1cef6523b068f92795d1e4a2e528379db26ec4dfd1653"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Onboarding / support / email",
+      "status": "used",
+      "tactic": "Added tutorials, documentation, free tiers and installation/uninstallation emails; founders handled complex support and sometimes shipped fixes the same day.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2775,
+        "support_sha256": "8f4e37462e6a9e51749b09170a2ba11d08b9389f8dfb727151d98659a8e16a0a"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly app revenue",
+      "value": 15000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "At April 2019 source",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 577,
+        "char_end": 608,
+        "support_sha256": "145004a5f819bc1807a85d1014eafb46ea167cf02c7a6028aa07568039edd875"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-04-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Typical early uninstall share",
+      "value": {
+        "min": 30,
+        "max": 40
+      },
+      "unit": "percent",
+      "currency": null,
+      "period": "Within a few days of trying an app",
+      "qualifier": "Founder describes typical problem; not paid monthly churn",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 103,
+        "char_end": 150,
+        "support_sha256": "d6f499940e663646ad3c58c673cc05c617c7e647ee851f5c9f76c8fe215f8f87"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-14T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "High-usage customer file delivery costs",
+      "value": {
+        "min": 200,
+        "max": 1000
+      },
+      "unit": "money per customer per month",
+      "currency": "unspecified_dollar",
+      "period": "Previous Christmas peak",
+      "qualifier": "Some customers paying $29 monthly; delivery only",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 794,
+        "char_end": 834,
+        "support_sha256": "2b799a9116039c31cd7644ea34ac4c87ae015a8468bb82849f4c767a5545c6d8"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-14T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Two experienced developers used client-work downtime to build the first Drupal 8 app in about three months. Subsequent customer feedback drove installation, field types, import/export and documentation improvements. File storage and delivery pricing created loss-making heavy-user accounts.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-we-are-building-profitable-shopify-apps-from-our-consulting-experience#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1899,
+      "support_sha256": "c3f85c7df19742bf40527b710d5399c74c67ddd00fab9f6b31eeb9a657f81fa3"
+    }
+  },
+  "advantages": [
+    "Agency income financed experimentation; technical cofounders and early marketplace entry supported gradual traction."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a narrow ecosystem gap offers distribution but also platform dependence. Cap or price resource-intensive features before scaling; reported recurring revenue can conceal unprofitable accounts."
+  ],
+  "evidence_gaps": [
+    "No overall profit, customer CAC, measured paid retention or channel payback. Earlier 135List only covered operating cost, showing prior products did not all succeed."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,402 @@
+{
+  "id": "story-workee",
+  "business_name": "Workee",
+  "business_domain": "workee.ai",
+  "source_url": "https://www.starterstory.com/stories/workee",
+  "content_sha256": "b656ebde7f1699a93627a27a1936234789f1abfcb433ce74f801eb6f0d190c56",
+  "source_published_at": "2022-10-07T00:00:00+00:00",
+  "source_word_count": 1613,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:06:12.028474+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/workee#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 862,
+      "support_sha256": "9a45ddd8f1ede0be18d617a6a826ed9c75b4ce63d9fdc66dbc4512c2e969122f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/workee",
+    "content_sha256": "b656ebde7f1699a93627a27a1936234789f1abfcb433ce74f801eb6f0d190c56",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Sendgrid",
+        "role": "Email",
+        "status": "used",
+        "context": "Email",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 25,
+            "char_end": 33,
+            "support_sha256": "f66af83f099932ff969bb20e1586f2d1860ed8b697b0fbb4447e12cc0dbb5f7e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Lemlist",
+        "role": "Email warm-up",
+        "status": "used",
+        "context": "Email warm-up",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 67,
+            "char_end": 74,
+            "support_sha256": "a4393b730fd3b3dde847009a6506100dd96134bf7c25938a5a415a7cc7fc497e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Product Fruits",
+        "role": "Product tours",
+        "status": "used",
+        "context": "Product tours",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 108,
+            "char_end": 122,
+            "support_sha256": "32b6fb46968f206c6019ba865a261f368e6ce53d1cd7e2da727e22ecf2dc1877"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gmail",
+        "role": "Email",
+        "status": "used",
+        "context": "Email",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 144,
+            "char_end": 149,
+            "support_sha256": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Github",
+        "role": "Development collaboration",
+        "status": "used",
+        "context": "Development collaboration",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 151,
+            "char_end": 157,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Infrastructure",
+        "status": "used",
+        "context": "Infrastructure",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 159,
+            "char_end": 162,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Databox",
+        "role": "Reporting",
+        "status": "used",
+        "context": "Reporting",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 164,
+            "char_end": 171,
+            "support_sha256": "7618888b8e15ab7b0ba439364eff00e7096d07092bd90960a6ecfa4be0561551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "status": "used",
+        "context": "Communication",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 173,
+            "char_end": 178,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "Project management",
+        "status": "used",
+        "context": "Project management",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/workee#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 185,
+            "char_end": 189,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Miro",
+        "role": "Planning",
+        "status": "used",
+        "context": "Planning",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/workee#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 497,
+            "char_end": 501,
+            "support_sha256": "4eed73354ba95c8807ff56144eb83892c525aefdbc5a9e3b32353170bcc1eb01"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Planning",
+        "status": "used",
+        "context": "Planning",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/workee#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 506,
+            "char_end": 512,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Form",
+        "role": "Early-access signup form",
+        "status": "used",
+        "context": "Early-access signup form",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/workee#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 235,
+            "char_end": 246,
+            "support_sha256": "44f53b978e27a552f3d45ae29cd0c38a2269297fb0384031905e99319ada3b9f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Freelancer business-management software combining a website, bookings, payments and video appointments; tutors were the most active early segment.",
+  "customer": "Independent tutors, coaches, therapists and other appointment-based freelancers",
+  "problem": "Managing multiple tools and marketplace fees while serving existing clients directly.",
+  "business_model": "Moving toward a free core package and a planned paid Pro subscription.",
+  "pricing_at_source_date": "Monthly Pro plan was planned; price absent.",
+  "build": {
+    "summary": "Twenty customer interviews informed the concept. A landing-page early-access campaign preceded a three-month MVP, followed by interviews with the early users.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/workee#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1088,
+      "support_sha256": "d1038dc12f07b3fc23db2810c3b7e5557e485a2deab1b0f22b3886b87e161847"
+    }
+  },
+  "advantages": [
+    "Founders had worked together in software development; the initial problem came from the founder’s therapist mother.",
+    "Established engineering and product collaboration supported remote delivery."
+  ],
+  "replication_notes": [
+    "The $2.51 acquisition figure buys an early-access signup, not a paying customer. It cannot be used as paid-customer CAC.",
+    "At the interview, the team was changing its monetization approach to emphasize free adoption and retention; proposed user and Pro-conversion goals were not achieved results.",
+    "Private tutors provide a narrower initial use case than the broad freelancer market headline."
+  ],
+  "evidence_gaps": [
+    "No realized revenue, subscription pricing, paid conversion or retention cohort.",
+    "Organic acquisition still requires content and labor despite the founder describing it as free.",
+    "No language, database or video-call implementation details."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Facebook Ads",
+      "status": "used",
+      "tactic": "One-week $500 early-access test with 15 banners produced 199 signups before development.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/workee#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1088,
+        "support_sha256": "d1038dc12f07b3fc23db2810c3b7e5557e485a2deab1b0f22b3886b87e161847"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid search",
+      "status": "used",
+      "tactic": "Google, Bing and partner-network keyword searches were the most active channel at interview.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/workee#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1165,
+        "support_sha256": "59897b62e4f355913ce4937257d7551d4e2ce2eabe0597d3999ade7364024695"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid social and influencers",
+      "status": "used",
+      "tactic": "Part of the paid acquisition mix; separate contribution not disclosed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/workee#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1165,
+        "support_sha256": "59897b62e4f355913ce4937257d7551d4e2ce2eabe0597d3999ade7364024695"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Blog content",
+      "status": "used",
+      "tactic": "Useful articles and expert interviews supported organic acquisition, around one-third of signups.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/workee#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1165,
+        "support_sha256": "59897b62e4f355913ce4937257d7551d4e2ce2eabe0597d3999ade7364024695"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Early-access ad spend",
+      "value": 500,
+      "unit": "money",
+      "period": "One-week predevelopment test",
+      "currency": "unspecified_dollar",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/workee#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 350,
+        "char_end": 370,
+        "support_sha256": "e19a27cedce33268061f3598599e4fcaf715a01528980865b8cff07eae1a8008"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early-access signups",
+      "value": 199,
+      "unit": "signups",
+      "period": "One-week predevelopment test",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/workee#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 727,
+        "char_end": 739,
+        "support_sha256": "cd20dcdcccb2286f0ad86a4c605ed86c2d39723b42fd439b17b75b064a2a7094"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Cost per early-access signup",
+      "value": 2.51,
+      "unit": "money",
+      "period": "Predevelopment US signup test",
+      "currency": "unspecified_dollar",
+      "qualifier": "Lead/signup cost, not paid-customer CAC.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/workee#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 802,
+        "char_end": 807,
+        "support_sha256": "6e53b568a4e1a82f7b5a3655f493bddfe6c800055b117d1ce7f95778e767038b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-10-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP development duration",
+      "value": 3,
+      "unit": "months",
+      "period": "Initial development",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/workee#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 854,
+        "char_end": 869,
+        "support_sha256": "868fab61b7e78beb0faf1d2c51b5593dd0f0aa15bf1c421e8eb34f99b2c9a675"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-07T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

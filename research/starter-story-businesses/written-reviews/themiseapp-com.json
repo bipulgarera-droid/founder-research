@@ -1,0 +1,230 @@
+{
+  "id": "story-themiseapp-com",
+  "business_name": "Mise",
+  "business_domain": "themiseapp.com",
+  "source_url": "https://www.starterstory.com/stories/themiseapp-com",
+  "content_sha256": "68ad2e54dc4e61bd3daf77678ee43619bf52dacfdf2fdb996d3ebf9b215444f0",
+  "source_published_at": "2026-09-09T00:00:00+00:00",
+  "source_word_count": 2400,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:21:19.964206+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/themiseapp-com#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 873,
+      "support_sha256": "d3929604018429aed1a37440c1e6b682f7d3a4fb12e80fd0fbae96f4eaf9116f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/themiseapp-com",
+    "content_sha256": "68ad2e54dc4e61bd3daf77678ee43619bf52dacfdf2fdb996d3ebf9b215444f0",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Claude",
+        "role": "AI assistance building backend and app",
+        "status": "used",
+        "context": "AI assistance building backend and app",
+        "evidence": {
+          "section": "How do you come up with the idea for Mise?",
+          "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-do-you-come-up-with-the-idea-for-mise",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1619,
+            "char_end": 1625,
+            "support_sha256": "0615570f9ea136946c5dc08a250010320707646f57f72cedab1dfb73d95eade6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ChatGPT",
+        "role": "AI assistance building backend and app",
+        "status": "used",
+        "context": "AI assistance building backend and app",
+        "evidence": {
+          "section": "How do you come up with the idea for Mise?",
+          "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-do-you-come-up-with-the-idea-for-mise",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1630,
+            "char_end": 1637,
+            "support_sha256": "50a4122943273ad2f00ea92bff9c7cb6235e199f745321cb4272aa1857840463"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Codex",
+        "role": "iOS-to-Android development assistance",
+        "status": "used",
+        "context": "iOS-to-Android development assistance",
+        "evidence": {
+          "section": "How did you launch Mise and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-did-you-launch-mise-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1713,
+            "char_end": 1718,
+            "support_sha256": "616efbe96852d8c957d6be5634ed41e871cf1ecf134c9b9693f614daeb15137c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "RevenueCat",
+        "role": "Subscription sales reporting",
+        "status": "used",
+        "context": "Subscription sales reporting",
+        "evidence": {
+          "section": "How did you launch Mise and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-did-you-launch-mise-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 479,
+            "char_end": 489,
+            "support_sha256": "6ce9c87398a7ca6c1b698d82f7f02fa6211f04cd0596477f464ba3755959ebe7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "AI coding assistants are identified, but native languages, database and hosting are not."
+  },
+  "description": "Mobile meal planner connecting swipe-based recipe discovery, weekly plans, grocery lists and cooking steps.",
+  "customer": "Busy parents, families and professionals",
+  "problem": "Saved recipes do not easily become a practical dinner plan and shopping workflow.",
+  "business_model": "Bootstrapped mobile subscriptions with monthly and annual plans.",
+  "pricing_at_source_date": "Plan prices not disclosed.",
+  "build": {
+    "summary": "Product designer built a web interaction prototype then iOS with AI coding help, iterating with friends and family. Codex helped port Android for a simultaneous launch after months of evening work.",
+    "section": "How do you come up with the idea for Mise?",
+    "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-do-you-come-up-with-the-idea-for-mise",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 3469,
+      "support_sha256": "c19c34ae8f632eff8a38c058c19a9558cb1b8628b5980616b7d6169a0b9ce20d"
+    }
+  },
+  "advantages": [
+    "Fourteen years of product/design experience, including Microsoft work, shaped decisions.",
+    "Experienced marketing cofounder and another product collaborator; familiar users supplied early feedback."
+  ],
+  "replication_notes": [
+    "The connected planning workflow is the product thesis; AI speed did not substitute for design judgment or release checking.",
+    "An annual Android subscription was accidentally configured to bill monthly; founder reports correcting it before double charging. Subscription setup is a material operational detail.",
+    "The launch spike and modest early recurring revenue do not establish retention or paid-ad economics."
+  ],
+  "evidence_gaps": [
+    "Opening says about $1,700 monthly subscription revenue, launch section says $1,954 current MRR; timing not reconciled.",
+    "No retention cohorts, paid-user count, profit, AI costs or acquisition attribution.",
+    "Native languages and backend infrastructure are not identified."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "LinkedIn founder content",
+      "status": "used",
+      "tactic": "Prelaunch narrative and ongoing product updates brought awareness and some direct downloads.",
+      "section": "How did you launch Mise and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-did-you-launch-mise-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2564,
+        "support_sha256": "35b04eddddf62bdf65773ef651d24a7690eb61e9d2268e033ff10ecbad7053fe"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Organic short-form demonstrations",
+      "status": "used",
+      "tactic": "Reused one concrete meal-planning frustration across TikTok, Instagram and Facebook product walkthroughs.",
+      "section": "What was the growth strategy for Mise and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/themiseapp-com#what-was-the-growth-strategy-for-mise-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 4199,
+        "support_sha256": "4f8563ed69f124f4277b62e0c93528b281beab4d41785906dd122c8888a90a1f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "ASO and SEO",
+      "status": "used",
+      "tactic": "Store keywords, indexed website pages and helpful content established discovery foundations.",
+      "section": "What was the growth strategy for Mise and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/themiseapp-com#what-was-the-growth-strategy-for-mise-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 4199,
+        "support_sha256": "4f8563ed69f124f4277b62e0c93528b281beab4d41785906dd122c8888a90a1f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Launch listing generated early feedback; conversion not isolated.",
+      "section": "How did you launch Mise and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-did-you-launch-mise-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2564,
+        "support_sha256": "35b04eddddf62bdf65773ef651d24a7690eb61e9d2268e033ff10ecbad7053fe"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported MRR",
+      "value": 1954,
+      "unit": "money",
+      "period": "Current in launch section; conflicts with rounded opening",
+      "currency": "unspecified_dollar",
+      "qualifier": "Opening gives about $1,700; exact measurement dates unavailable.",
+      "section": "How did you launch Mise and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-did-you-launch-mise-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 323,
+        "char_end": 338,
+        "support_sha256": "751e53ebf6947f824b12ca4414c6e321ab2a214dfedfa6ce5c8e277cfcc6229e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2026-09-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Cumulative revenue",
+      "value": 3993,
+      "unit": "money",
+      "period": "By launch-section account",
+      "currency": "unspecified_dollar",
+      "section": "How did you launch Mise and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/themiseapp-com#how-did-you-launch-mise-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 353,
+        "char_end": 375,
+        "support_sha256": "c4cf198ec4b451b8c0ed33e64a6bbeb3edcc52125d7f2720fda9483a22300507"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-09-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

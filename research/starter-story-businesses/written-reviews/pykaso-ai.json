@@ -1,0 +1,109 @@
+{
+  "id": "story-pykaso-ai",
+  "business_name": "Pykaso AI",
+  "business_domain": "pykaso.ai",
+  "source_url": "https://www.starterstory.com/stories/pykaso-ai",
+  "content_sha256": "608a0b7975015a3070a40eb81ef004f5b0c9c0c450482babde209a2d6281f1d9",
+  "source_published_at": "2025-08-16T00:00:00+00:00",
+  "source_word_count": 453,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:12:08.152580+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/pykaso-ai#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 536,
+      "support_sha256": "e60d1210d4e24488c8210ede11cf8265427a2952b9ac8b6c6760d342b856b2c0"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/pykaso-ai",
+    "content_sha256": "608a0b7975015a3070a40eb81ef004f5b0c9c0c450482babde209a2d6281f1d9",
+    "review_status": "stack_passages_reviewed",
+    "tools": [],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Pykaso AI is a consumer AI-character creation tool from Thibault Paulet’s Rize Ventures team. This short 2025 case describes a combined image workflow and self-reported rapid revenue growth, with limited operational detail.",
+  "customer": "Creators seeking to produce AI-character content, including people hoping to monetize it.",
+  "problem": "Character production involves multiple disconnected tools for training, face replacement and image generation.",
+  "business_model": "B2C SaaS combining LoRA training, face swap, image-to-image and generation capabilities.",
+  "pricing_at_source_date": "No prices, credit limits or plan structure.",
+  "acquisition": [
+    {
+      "channel": "Organic social",
+      "status": "used",
+      "tactic": "Founder describes posting across social platforms and identifies organic social as the main strategy.",
+      "section": "What was the growth strategy for Pykaso AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pykaso-ai#what-was-the-growth-strategy-for-pykaso-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 173,
+        "support_sha256": "83380ff6d59596869c6ba4eb52fa027fc311195415ec16d01343547619ea2a3c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Creator outreach",
+      "status": "used",
+      "tactic": "Contacted creators to discuss the tool if useful; compensation and attributed sales unknown.",
+      "section": "What was the growth strategy for Pykaso AI and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pykaso-ai#what-was-the-growth-strategy-for-pykaso-ai-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 173,
+        "support_sha256": "83380ff6d59596869c6ba4eb52fa027fc311195415ec16d01343547619ea2a3c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 300000,
+      "unit": "money",
+      "currency": null,
+      "period": "at August 2025 interview; body omits currency",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pykaso-ai#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 503,
+        "char_end": 525,
+        "support_sha256": "d0f3da5626afaa337dfa2aab84b92161deac7d843d70e81e7f63ac50fbc2c794"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-08-16T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Started August 2024 and funded by the two co-founders. An editorial summary says first version took several months but names no concrete infrastructure or models. Team hires and trains people directly rather than relying on agencies.",
+    "section": "How did you build the initial version of Pykaso AI?",
+    "source_url": "https://www.starterstory.com/stories/pykaso-ai#how-did-you-build-the-initial-version-of-pykaso-ai",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 578,
+      "support_sha256": "f4234d90c43ae0f85a133b37b187f58a22c94c5b0fb5053841404f6f56ad84f0"
+    }
+  },
+  "advantages": [
+    "Co-founder capital and a team building multiple consumer SaaS products supported development; founder attributes opportunity recognition to seeing a viral AI character."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: test retained creator demand and generation costs before building a broad tool bundle. A trend can create discovery while also attracting competition; claimed first-mover or category leadership is not independent evidence of defensibility."
+  ],
+  "evidence_gaps": [
+    "Body currency, pricing, customers, profit amount, compute costs, churn, paid acquisition economics and engineering stack absent. Founder says profitable from day one without accounting detail. “Advertise on socials” does not establish paid ads because the specific growth description says organic."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,491 @@
+{
+  "id": "story-i-built-an-app-to-help-fight-misinformation",
+  "business_name": "otito",
+  "business_domain": "otito.io",
+  "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation",
+  "content_sha256": "edd96dda07ab8e080faa7f21ddab3d826fe07d52d72852c85d0d46733a02666f",
+  "source_published_at": "2021-09-04T00:00:00+00:00",
+  "source_word_count": 3840,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:11:19.243105+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 450,
+      "support_sha256": "273d1e306c739e4afa7fd21dbfb0b09dc97436093acb18abc2fe2342e3586764"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation",
+    "content_sha256": "edd96dda07ab8e080faa7f21ddab3d826fe07d52d72852c85d0d46733a02666f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Angular.js",
+        "role": "frontend",
+        "status": "used",
+        "context": "MVP implementation.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 441,
+            "char_end": 451,
+            "support_sha256": "f87bc0f2a3e5d6636d97efc50dc7797a06ef33f48e328df03efdd86d6e05bd90"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Slides",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Early low-fidelity prototype.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 159,
+            "char_end": 172,
+            "support_sha256": "6da41d86110241d3633208764b945609cd5b668e1ddf1a9ac100a5f3cd356d92"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Digital Ocean",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 35,
+            "char_end": 48,
+            "support_sha256": "c3ecc6773b5c335703b0bc5c0a5bfbde165a852c72640c9825ec1f19a59448d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 79,
+            "char_end": 95,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OneUp",
+        "role": "social scheduling",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 132,
+            "char_end": 137,
+            "support_sha256": "7a44279ed53601b61d74f194b8836ea6fe0ee23ae565cf6696f610e4c752b3d8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Tag Manager",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 228,
+            "char_end": 246,
+            "support_sha256": "eb8115ec920bd32c356fa04aa185399ad4cb19b85461903b032740994b83438e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 249,
+            "char_end": 265,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Search Console",
+        "role": "SEO",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 288,
+            "char_end": 309,
+            "support_sha256": "035db05dfc2b4405e4ef9897e30331819224103dd1f40353f54d20ef92ae5492"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bing Webmaster Tools",
+        "role": "SEO",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 314,
+            "char_end": 334,
+            "support_sha256": "bdf4f4da1d6d010539081ff7b21b07da538e57dab130650612a83e119cb3e6df"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LucidChart",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 376,
+            "char_end": 386,
+            "support_sha256": "aedd3d8a783c4e1cff64e00c342d10e663e482a837863ec49a9fefe6c68e0fd4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Exploding Topics",
+        "role": "topic research",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 410,
+            "char_end": 426,
+            "support_sha256": "2daa5f943f31454be0338b1a3e0469439c0fb5d108bbcce9f1e4689efba85b4e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "InVision",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 463,
+            "char_end": 471,
+            "support_sha256": "71e33be09738b2b59e9237f12198e72fe7daa5a3699dd74f358070cbd14d997b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 496,
+            "char_end": 505,
+            "support_sha256": "9ddaab184c1403cce202b648f1acabfc37d6f9919aa9ec36734b1415802b4803"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 526,
+            "char_end": 532,
+            "support_sha256": "bd81ba4ee85c292a859d34d4ba3dd864a57cd7932e956d0646c8dd04be42b821"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "FreeAgent",
+        "role": "accounting",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 556,
+            "char_end": 565,
+            "support_sha256": "b24b4b4e5220557d45f407b0fba0e8ab5abec6c6eceee56db62d228dca80ad57"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HotJar",
+        "role": "user feedback",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 581,
+            "char_end": 587,
+            "support_sha256": "cb275cb68088cc1324393f8177d3177b294a84bda4f5a5303b7694eac0055681"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Patreon",
+        "role": "donations",
+        "status": "used",
+        "context": "Explicit tool usage.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 606,
+            "char_end": 613,
+            "support_sha256": "eec736f63bbbd1ec3e25cfa97f8b22687e706d4cc5b39ff29e9ab8261f01309a"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Òtító was a public library of evidence-linked factual claims designed to focus discussion on sources rather than personal identity. The archive says it shut down in 2023.",
+  "customer": "Readers and contributors seeking evidence about contested topics; paying analytics customers were only a future possibility.",
+  "problem": "Founder believed online article/comment formats rewarded identity-based arguments rather than careful assessment of evidence.",
+  "business_model": "User donations supported a free, ad-free product; the founder subsidized development and paid researchers from employment income. Paid analytical features were planned.",
+  "pricing_at_source_date": "No commercial software subscription prices. Donations were voluntary; future paid-feature pricing was absent.",
+  "acquisition": [
+    {
+      "channel": "Search, startup communities and social conversation",
+      "status": "used",
+      "tactic": "SEO, Product Hunt, Beta List, Indie Hackers and relevant social discussions brought visitors/signups; search had better conversion but low volume.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 3628,
+        "support_sha256": "714f100ff98d926fa12d06af64042d1463371fa11cfb5206aa6bacc90eff607d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "stopped",
+      "tactic": "Experimented with ads then preferred PR/search because ongoing ad expenditure was unsuitable for early bootstrapping. No measured ROAS given.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3347,
+        "support_sha256": "591fa8a8d01140cd5f62e96551454d5d3b488a9dcda3f3f3c14e6a400eba9e98"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PR and newsletter",
+      "status": "used",
+      "tactic": "Issued a press release and sent newsletters; trigger-based product notifications were still planned.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3347,
+        "support_sha256": "591fa8a8d01140cd5f62e96551454d5d3b488a9dcda3f3f3c14e6a400eba9e98"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly donations/revenue",
+      "value": 25,
+      "unit": "money per month",
+      "period": "September 2021 interview",
+      "currency": "GBP",
+      "section": "Hello! Who are you, and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 312,
+        "char_end": 325,
+        "support_sha256": "63da3070c395dd12f9d44f8dd8467d4decf703ac794321ca49e9b83952582e96"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Baseline operating cost",
+      "value": 80,
+      "unit": "money per month",
+      "period": "Maintenance mode excluding development",
+      "currency": "GBP",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 730,
+        "char_end": 748,
+        "support_sha256": "2322e35e2868e24c72feeb64bed58f146b58502681dbb4be7473f678d333d02f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Development-heavy monthly spending",
+      "value": 1000,
+      "unit": "money per month",
+      "period": "Year preceding interview",
+      "currency": "GBP",
+      "qualifier": "Approximate founder-funded spending, mostly development; not maintenance-only cost",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 160,
+        "char_end": 184,
+        "support_sha256": "e98ca602afc3ca5ada9882550cd8ed5ae767e1ce827dbf261223069e8effcde8"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Donor lifetime value so far",
+      "value": 29,
+      "unit": "money per donor",
+      "period": "Through source date",
+      "currency": "GBP",
+      "qualifier": "Early observed donor value; incomplete lifetime and tiny donor population",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 2308,
+        "char_end": 2351,
+        "support_sha256": "ddd85ea413a70a0fbb7c26d91fa02ee4e0f8eac3f6ab84afd8fc8ffdc595bd93"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Registered users contributing content",
+      "value": 5,
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Small registered group; not paid retention",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 2255,
+        "char_end": 2304,
+        "support_sha256": "317caf65670433be2ae63fe7dc9da804dd03dd21ba358bcf6bc86f01b123c9d9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Iterated Google Slides/InVision prototypes and an Angular.js MVP through prolonged beta testing. Unpaid equity-based developers delayed work; paid development improved accountability. Founder handled product, marketing and research, using paid researchers when community contributions were sparse.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-built-an-app-to-help-fight-misinformation#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 2324,
+      "support_sha256": "6dcf2ae05cbec8f6ab6730131ada08f30e07ff457dc0823c3e651944ae39af91"
+    }
+  },
+  "advantages": [
+    "Writing, political/legal study and marketing experience informed a distinctive information interface, with employment income extending runway."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this is evidence of a mission-led experiment with weak monetization, not a profitable SaaS model.",
+    "Donation revenue did not cover even baseline operations. Retention and contribution remained unresolved, and later closure limits any ongoing opportunity inference."
+  ],
+  "evidence_gaps": [
+    "No net profit, CAC or paying-software demand.",
+    "Low bounce/return metrics have no independent analytics audit; moderation reliability and source quality are not established."
+  ],
+  "source_status_note": "Archive explicitly records shutdown in 2023.",
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

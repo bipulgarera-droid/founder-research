@@ -1,0 +1,349 @@
+{
+  "id": "story-how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app",
+  "business_name": "Card Curator",
+  "business_domain": "cardcurator.com",
+  "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app",
+  "content_sha256": "eb368ebb984c3f2c6b3cf13419455ca6f0a9c1a47f0bb1539d691743118800b1",
+  "source_published_at": "2021-11-24T00:00:00+00:00",
+  "source_word_count": 2729,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:42.631434+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1223,
+      "support_sha256": "31da420c954c2520570ad9c26b0cee61e484d11a6e155af39b29e9eac75b96d1"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app",
+    "content_sha256": "eb368ebb984c3f2c6b3cf13419455ca6f0a9c1a47f0bb1539d691743118800b1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Flutter 2.0",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 26,
+            "char_end": 48,
+            "support_sha256": "71a352539a39117d1b8c96643b0ab91350fd9845cc6227ee0165acb10534189e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 75,
+            "char_end": 104,
+            "support_sha256": "10362c41bb8ccbaab4860b1034c33ff2ecbb2f96ddbccbf157fd2ac4b1158c5b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Firebase",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 123,
+            "char_end": 160,
+            "support_sha256": "02a94eb52a4bebf84f3eb354512bdfdd341832065108d3cd59f5a3d88591252b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "former",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 273,
+            "char_end": 303,
+            "support_sha256": "221dcd88094eb3a447947a86e8fa99113f77fa73393994780fdd18f337aa8685"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amplitude",
+        "role": "analytics",
+        "status": "planned",
+        "context": "Migration described in progress.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 315,
+            "char_end": 338,
+            "support_sha256": "20d3bb0d33f2c330f3d698a5b67794e216a2c48adf7018f5f0a6cd809468205c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Segment",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 371,
+            "char_end": 385,
+            "support_sha256": "bc2afb5cb623e439233a4d98d8e9060bb58eef283a4450192634ea15c788c052"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AppsFlyer",
+        "role": "marketing attribution",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 503,
+            "char_end": 519,
+            "support_sha256": "8d5b426345278a24dd66211722f828e5b0e38abf8b473ae14fbf30448666417c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "marketing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 530,
+            "char_end": 544,
+            "support_sha256": "d79ddf1ae30daf5b03e80553c241b6b38a98b2f92f747df2b857dcf4f0733a9c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MX",
+        "role": "bank integration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2237,
+            "char_end": 2260,
+            "support_sha256": "9f2f7b40812328fbb4e0182e013d2a9b6ae73bd7d953a9bb7c635cdba82afe8c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Card Curator helps travelers choose cards and rewards strategies around a stated goal. This November 2021 account describes a funded, pre-revenue app preparing paid subscriptions, rather than an established profitable rewards business.",
+  "customer": "Primarily people aged 20–40 who travel internationally at least annually and want to optimize card rewards.",
+  "problem": "Tracking changing rewards rules, choosing cards and coordinating sign-up bonuses requires substantial expertise and manual work.",
+  "business_model": "Planned freemium consumer subscription. The founder explicitly says there is no issuer, referral, application or activation revenue.",
+  "pricing_at_source_date": "Premium subscription planned at $5.99/month; no revenue at interview time. Availability by publication was a stated launch expectation.",
+  "acquisition": [
+    {
+      "channel": "Organic social",
+      "status": "used",
+      "tactic": "Travel photos, personal stories, Instagram Reels and bonus-offer updates outperformed generic user-generated content. Social accounts preceded launch; no paid social ran March–June 2021.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2724,
+        "support_sha256": "0875554c832af9dc4cd537072e80e99c757b14852c4e0bbaa9e083d737fa98d9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid search and influencers",
+      "status": "used",
+      "tactic": "July combined influencer, social, Apple and Google advertising increased users, but the stated 200% increase versus 300% growth wording is inconsistent. Google Ads, organic content and influencers were retained as the preferred mix; no channel-level paid conversion economics.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2724,
+        "support_sha256": "0875554c832af9dc4cd537072e80e99c757b14852c4e0bbaa9e083d737fa98d9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Public relations",
+      "status": "used",
+      "tactic": "Founder finance expertise secured CNET and industry-blog exposure.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2724,
+        "support_sha256": "0875554c832af9dc4cd537072e80e99c757b14852c4e0bbaa9e083d737fa98d9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Category first place despite weak launch preparation; no subscriber result reported.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2598,
+        "support_sha256": "24bf0ced33249bd53c55023a44e09680bb6fa58187735415dfd35491e1801c50"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Revenue at interview",
+      "value": 0,
+      "unit": "money",
+      "currency": null,
+      "period": "at November 2021 interview",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 665,
+        "char_end": 694,
+        "support_sha256": "aebf73f7306b20d770bd34b6e25be5b8d755ef1fc1fcabd2b1abb95baae35763"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-11-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Founder capital invested",
+      "value": 200000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "before December 2020 pre-seed",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1325,
+        "char_end": 1342,
+        "support_sha256": "89eabcfdbce3ccae73ac664ea6051e0b92e62ad86d61d0074ee8d379acab1c74"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-11-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Pre-seed funding",
+      "value": 475000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "December 2020 round",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1479,
+        "char_end": 1497,
+        "support_sha256": "b7ad10ac147bae68d1387c9a30a4d33ea3469502c4b6ebfedf95dac76bd3ba8c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-11-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "App users surpassed",
+      "value": 5000,
+      "unit": "users",
+      "currency": null,
+      "period": "August 2021",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 59,
+        "char_end": 91,
+        "support_sha256": "f4cc2f0098117be2d71dc48d8b30f7f045d2fc93f6e473ad6504f16ac81b294f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-11-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A 2018 web prototype with a friend became mobile after feedback. Family-and-friend alpha testing began November 2019; three beta versions culminated in a March 2021 public launch. Offshore developers received cash and equity. MX integration replaced manual transactions; onboarding and Flutter frontend were subsequently rebuilt.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/how-a-credit-card-funded-trip-inspired-me-to-start-a-credit-card-reward-app#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2751,
+      "support_sha256": "af159c1af819cf8233efd1a2f2398e836301dce8e5b5c91703076c699f149b9a"
+    }
+  },
+  "advantages": [
+    "Founder had deep rewards expertise, Wall Street experience and Wharton MBA contacts; family, friends and angels supplied testing access and capital."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this case supports testing rewards demand and onboarding, but substantial pre-revenue financing and a specialized algorithm make it a poor low-cost paid-ad profitability benchmark."
+  ],
+  "evidence_gaps": [
+    "Subscription conversion, CAC, retention and profit unknown; user growth does not establish paid success.",
+    "Reward earnings and risk-free descriptions are founder promotional claims, not validated financial outcomes."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

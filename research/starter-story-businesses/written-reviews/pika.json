@@ -1,0 +1,328 @@
+{
+  "id": "story-pika",
+  "business_name": "Pika",
+  "business_domain": "pika.style",
+  "source_url": "https://www.starterstory.com/stories/pika",
+  "content_sha256": "04231211dbef6210a68d4cfa083380f0b1af8181c577553fee03e21ffee42119",
+  "source_published_at": "2024-04-21T00:00:00+00:00",
+  "source_word_count": 1802,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:10:52.301620+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/pika#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1126,
+      "support_sha256": "a0bde4901d674f34cffaf9ae30329a7149e8b92f153d7b1f3945e2483417765a"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/pika",
+    "content_sha256": "04231211dbef6210a68d4cfa083380f0b1af8181c577553fee03e21ffee42119",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "framework",
+        "context": "Initial application framework.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pika#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 699,
+            "char_end": 706,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "TailwindCSS",
+        "role": "styling",
+        "context": "Initial UI styling.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pika#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 711,
+            "char_end": 722,
+            "support_sha256": "dd474236f82c960290f73366a3adc6b8918513ad9d1fe836b402c959d05e433b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payments and MRR reporting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pika#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 15,
+            "char_end": 21,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Collaborator and user communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pika#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 102,
+            "char_end": 107,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Crisp",
+        "role": "support",
+        "context": "Customer chat.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pika#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 187,
+            "char_end": 192,
+            "support_sha256": "36cda857e1b12f136b222a8996272daa9b66515888843958a272bc3bbfa97c56"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Supabase",
+        "role": "database and authentication",
+        "context": "Database and auth.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pika#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 260,
+            "char_end": 268,
+            "support_sha256": "fe7ceb7816ed0e35c7a7378211f1c99e95aaa12536e8bc50be9ae22aaaf95845"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "context": "App deployment and hosting.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pika#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 304,
+            "char_end": 310,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pirsch",
+        "role": "analytics",
+        "context": "Analytics and event tracking.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pika#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 356,
+            "char_end": 362,
+            "support_sha256": "192f9aba8c0e52ed6c8c185cae957ce18c29119a204e4de53cb989e1b0612f77"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Pika offers a screenshot editor, template-based image generation API and an embeddable editor for other applications.",
+  "customer": "Creators, designers, writers, startups and agencies producing visual marketing assets.",
+  "problem": "Manually styling screenshots and repeating template-based image work consumes design time.",
+  "business_model": "Freemium SaaS with paid subscriptions, API/embed offerings and additional advertising monetization shown to free users.",
+  "pricing_at_source_date": "No plan prices disclosed. Free editor features can be used without registration.",
+  "acquisition": [
+    {
+      "channel": "Twitter and building in public",
+      "tactic": "Existing maker network supplied early feedback and ongoing discovery.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pika#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1193,
+        "support_sha256": "5fe92050e0a0eb13e8bccf177e0c1dc321f033ad25a9c86a6d500f6105e14710"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "tactic": "Launch received strong attention; a later feature request with willingness to pay helped validate subscriptions.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pika#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1193,
+        "support_sha256": "5fe92050e0a0eb13e8bccf177e0c1dc321f033ad25a9c86a6d500f6105e14710"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "referrals and SEO",
+      "tactic": "Free usage and sharing brought new users; Google supplied most reported pageviews, though conversion performance was only described qualitatively.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pika#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1326,
+        "support_sha256": "1c9879733abe7e13a1af8bc35d1692213ee2a57214b790299ff9d8eb853fa0de"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 3500,
+      "unit": "MRR",
+      "currency": "unspecified_dollar",
+      "period": "at April 2024 interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pika#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 711,
+        "char_end": 746,
+        "support_sha256": "739bf6e50b5beaf6b0b7a86c46ac8c14c52986e3b003b5d6da2fa98a063f47a3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-04-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Operating cost",
+      "value": {
+        "min": 200,
+        "max": 300
+      },
+      "unit": "running_cost",
+      "currency": "unspecified_dollar",
+      "period": "current running cost; cadence implied by monthly comparison",
+      "qualifier": "Expense scope and founder labor treatment unclear",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/pika#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 357,
+        "char_end": 410,
+        "support_sha256": "73c91e9be4505808c0b6bbcf127065ec89d8d34f49450334b10fbff972432e59"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-04-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customers",
+      "value": 250,
+      "unit": "customers",
+      "currency": null,
+      "period": "at interview",
+      "qualifier": "Over 250; precise active-paying definition not supplied",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pika#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 236,
+        "char_end": 263,
+        "support_sha256": "6084908c567acc7705668d2d1e192414b84f5c29f4cf081bd11a02b1dd257dcc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-04-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly pageviews",
+      "value": {
+        "min": 30000,
+        "max": 50000
+      },
+      "unit": "pageviews",
+      "currency": null,
+      "period": "monthly at interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/pika#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 530,
+        "char_end": 562,
+        "support_sha256": "2f65e19a66b0961c40be6f09a86020d8a0f1e3a39f105b46b8f7679b8499c980"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-04-21T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A design engineer built the first simple editor in three days with Next.js and TailwindCSS, deployed on Vercel under a personal subdomain and spent no initial cash. It omitted login and billing. Paid features and API capabilities developed later, with backend help eventually added.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/pika#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1387,
+      "support_sha256": "6b79fecc9d5ed40d8f8caacdd080272f35a540b574e73084e2915e15ba3afdab"
+    }
+  },
+  "advantages": [
+    "Founder combined design and coding skills and kept a full-time job.",
+    "An existing maker audience and personal use case enabled fast feedback."
+  ],
+  "replication_notes": [
+    "Separate the three-day free editor from the later subscription/API product and its maintenance.",
+    "Treat ads displayed inside the app as revenue, not paid customer acquisition.",
+    "Manual communication kept cash expenses low but still consumed founder time."
+  ],
+  "evidence_gaps": [
+    "Net profit and founder compensation are not quantified despite a profitability claim.",
+    "No CAC, churn, LTV or channel attribution.",
+    "Headline/profile revenue is slightly higher than interview MRR; source says total revenue is usually higher, so these measures need not conflict."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

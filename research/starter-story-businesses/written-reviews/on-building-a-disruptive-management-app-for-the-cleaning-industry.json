@@ -1,0 +1,265 @@
+{
+  "id": "story-on-building-a-disruptive-management-app-for-the-cleaning-industry",
+  "business_name": "Booking Bucket",
+  "business_domain": "bookingbucket.com",
+  "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry",
+  "content_sha256": "28611688aff5707a4df0a620a4142247c33e24999de33e61825c02227d98437f",
+  "source_published_at": "2022-05-30T00:00:00+00:00",
+  "source_word_count": 2451,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:41:59.775241+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1306,
+      "support_sha256": "213ed36dde826ef4ea4ffdacec4b29c8e1ada36efd789aecf1274759ee3eb465"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry",
+    "content_sha256": "28611688aff5707a4df0a620a4142247c33e24999de33e61825c02227d98437f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Microsoft Excel",
+        "role": "prototype",
+        "status": "used",
+        "context": "Automated spreadsheet used for customer observation.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 889,
+            "char_end": 903,
+            "support_sha256": "c7e8b6a68c22449e8f52ad137b75ba1cbfeaf6edb75b3e72b085e3a6f3b84cd8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website traffic.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 43,
+            "support_sha256": "340bcbe4787b181e23ef8ed4a824fd4667eb1cde55064efc3804f3f560d28d61"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Marketing and sales management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 44,
+            "char_end": 86,
+            "support_sha256": "082270df527555c4e888198772d8dbb7dfa140e67515f840df03d43cda1dbfd9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailgun",
+        "role": "email",
+        "status": "used",
+        "context": "Signup auto-responses.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 87,
+            "char_end": 121,
+            "support_sha256": "220a0abbde6dba3790b62f0369610e058783654c1af950b871d3c3daf7943879"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apify",
+        "role": "prospect research",
+        "status": "used",
+        "context": "Web scraping tool reported by founders.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 146,
+            "char_end": 169,
+            "support_sha256": "f41e7092c4bd7c98228b2534bb1d68d71f9a3f51941585d975673233d20bdf5d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Booking Bucket was building mobile-first quoting and job management for cleaners. Its proposed workflow combined locally informed pricing with billing, follow-ups, account management and marketing automation; it remained a free beta.",
+  "customer": "Individual cleaners and midsize residential cleaning companies, initially around Toronto. Commercial cleaning and other service industries were later expansion ideas.",
+  "problem": "Cleaners lack a consistent quoting process and lose time to repetitive administration. The founders built a pricing formula using operating costs, experience, reviews and location.",
+  "business_model": "Bootstrapped by three founders, with tiered freemium pricing under development. There were no paying customers or product revenue established in this interview.",
+  "pricing_at_source_date": "Beta was free; paid-tier amounts were not finalized. User statements that they would pay are not completed purchases.",
+  "acquisition": [
+    {
+      "channel": "Industry contacts and observed trials",
+      "status": "used",
+      "tactic": "Shared an automated spreadsheet with cleaners and watched prospective users create quotes on a phone, using questions and confusion to guide features.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3290,
+        "support_sha256": "ab300de7422246d405e1dc816f46a9b753212287860fb7113b185b78d9f4c6c9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Outbound email",
+      "status": "used",
+      "tactic": "Built a prospect list from public business directories and map data, then used email for product updates. Reported success is not quantified as paid conversion.",
+      "section": "What steps have you taken to get your product on the market?",
+      "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#what-steps-have-you-taken-to-get-your-product-on-the-market",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1378,
+        "support_sha256": "0440bb22fb850c038838e790ad2b84f76260ad05d9ea060886867499bf0d27c5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community expansion",
+      "status": "planned",
+      "tactic": "Wanted a Facebook community and broader geographic rollout after local validation; had deliberately limited public promotion during beta.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1154,
+        "support_sha256": "38ff97565162da410cee7fc66bf291a33ece9cd146b2d4e2aeba497ca33fae38"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Product revenue",
+      "value": 0,
+      "unit": "money",
+      "period": "Free beta at May 2022 source date",
+      "qualifier": "Explicitly pre-revenue, not a profitable SaaS example",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 880,
+        "char_end": 910,
+        "support_sha256": "363dd0056e25543dce050c343dbb22dabd781d5973bc5ff9cb2d1b936526b070"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Lost frontend contractor payment",
+      "value": 5000,
+      "unit": "money",
+      "period": "Initial MVP development",
+      "currency": "unspecified_dollar",
+      "qualifier": "Reported payment lost after the relationship ended; not total startup cost",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1272,
+        "char_end": 1284,
+        "support_sha256": "25a0388545a76b9e4158a580aeb9c0f968833f22febb96e04ba561ee14c6c49b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP build time",
+      "value": 6,
+      "unit": "months",
+      "period": "Initial development",
+      "qualifier": "Approximate elapsed time",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1555,
+        "char_end": 1586,
+        "support_sha256": "e3a1ff592f173e412fc6d348019883a149776552e70dedfec22b2be1c312193c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Prospect emails collected",
+      "value": 600,
+      "unit": "email addresses",
+      "period": "Before launch",
+      "qualifier": "More than 600 prospects, not users or customers",
+      "section": "What steps have you taken to get your product on the market?",
+      "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#what-steps-have-you-taken-to-get-your-product-on-the-market",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 156,
+        "char_end": 181,
+        "support_sha256": "77129a6e98866dacc49f1ef35df9067d8f5af80777f7f957bf5c7bbbddcdf4bd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-05-30T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Spreadsheet validation preceded a mobile-friendly MVP. Outsourced design became internal after a cofounder learned UI/UX, and a frontend contractor departed after a paid engagement. In-person usability observations shaped additional features. No production framework or hosting provider is named.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/on-building-a-disruptive-management-app-for-the-cleaning-industry#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1974,
+      "support_sha256": "17c104edbf12c6ed60a620335ca066aa3abdcfddb3e2ad5727b99c26b87190a2"
+    }
+  },
+  "advantages": [
+    "Direct involvement in a family cleaning business exposed the problem and provided contacts for early tests."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: first validate that cleaners accept the pricing logic and pay for the workflow; enthusiasm for a free prototype is insufficient.",
+    "The source describes an unfinished experiment with limited runway, not evidence that paid advertising or subscriptions will work."
+  ],
+  "evidence_gaps": [
+    "No finalized pricing, paid conversion, CAC, LTV, churn, ad campaign result or total build cost.",
+    "Launch timing and first-year paying-user targets were plans, not achieved milestones."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

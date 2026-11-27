@@ -1,0 +1,195 @@
+{
+  "id": "story-nomad-list-breakdown",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown",
+  "content_sha256": "fcc711a4711fc3414d44ae5ac8e98c7d7b7152c0c8f6d962d18552cecd0130a4",
+  "source_published_at": "2024-03-06T00:00:00+00:00",
+  "source_word_count": 1737,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:57:23.790542+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 159,
+      "support_sha256": "b5af1c36f0cdedc21065733aef7f05e62afa46fb039ae2ed76a7514137e8b210"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown",
+    "content_sha256": "fcc711a4711fc3414d44ae5ac8e98c7d7b7152c0c8f6d962d18552cecd0130a4",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "PHP",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly attributed in profile stack section.",
+        "evidence": {
+          "section": "How did Pieter Levels build the initial version of Nomad List?",
+          "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#how-did-pieter-levels-build-the-initial-version-of-nomad-list",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 13,
+            "char_end": 43,
+            "support_sha256": "e5305508f0d7db8fbe9794e5e0a207f9bc3203ae806e655150725282ff3a5499"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicitly attributed in profile stack section.",
+        "evidence": {
+          "section": "How did Pieter Levels build the initial version of Nomad List?",
+          "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#how-did-pieter-levels-build-the-initial-version-of-nomad-list",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 79,
+            "char_end": 121,
+            "support_sha256": "7004634326dc448adcb83aade8267eb25327758c360969252e13bc68aacee59e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "jQuery",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicitly attributed in profile stack section.",
+        "evidence": {
+          "section": "How did Pieter Levels build the initial version of Nomad List?",
+          "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#how-did-pieter-levels-build-the-initial-version-of-nomad-list",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 166,
+            "char_end": 194,
+            "support_sha256": "f0e8af99d4daba89bf420c1f63da1090c25c7716a701c5a06849c6c53701a123"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "community",
+        "status": "used",
+        "context": "Profile describes a community channel, not necessarily current usage.",
+        "evidence": {
+          "section": "How did Pieter launch Nomad List and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#how-did-pieter-launch-nomad-list-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1882,
+            "char_end": 1908,
+            "support_sha256": "fd411c751c5c720d83b7badbef4878a265f1cb35708af0341c0697db3c71bba9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Hypothetical budget examples such as SQLite, MySQL, SendGrid and editors excluded from actual-use tools."
+  },
+  "business_type": "software_product",
+  "description": "Nomad List combines destination information and community features for people living and working remotely. This researched profile mixes a general Nomad List account with later figures for the founder’s wider product portfolio.",
+  "customer": "Digital nomads and remote workers comparing cities and seeking relevant communities.",
+  "problem": "Planning remote living requires information about costs, internet access, climate and social connections that is scattered across sources.",
+  "business_model": "Membership-oriented information and community product. Other portfolio businesses have different models and must remain separate.",
+  "pricing_at_source_date": "No specific membership price. The article’s startup budget is openly an editorial estimate using example tools, not an actual spending record.",
+  "acquisition": [
+    {
+      "channel": "Public building and launch communities",
+      "status": "used",
+      "tactic": "Profile attributes early attention to Twitter, Hacker News and relevant communities; detailed causal claims are editorial, not supported by conversion data.",
+      "section": "How did Pieter launch Nomad List and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#how-did-pieter-launch-nomad-list-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 2465,
+        "support_sha256": "8ea35da6ecee72fc00f3c0e3324fa3b27d8e2239ab945437e5bb215f24d8de38"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Search, content and community contributions",
+      "status": "used",
+      "tactic": "Destination information, shared experiences and content updates supported discovery and repeat visits.",
+      "section": "What was the growth strategy for Nomad List and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#what-was-the-growth-strategy-for-nomad-list-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 8,
+        "char_start": 0,
+        "char_end": 1419,
+        "support_sha256": "ee4e6ea8082a467cf0c082af2a2e2ee6b00af90ada45f85b19eb6acd249ae432"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email and promotions",
+      "status": "used",
+      "tactic": "The profile describes newsletters and occasional membership promotions without performance figures.",
+      "section": "How did Pieter launch Nomad List and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#how-did-pieter-launch-nomad-list-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 2465,
+        "support_sha256": "8ea35da6ecee72fc00f3c0e3324fa3b27d8e2239ab945437e5bb215f24d8de38"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Nomads.com monthly revenue listed in portfolio update",
+      "value": 22000,
+      "unit": "money per month",
+      "period": "Explicit May 2025 update within page originally published March 2024",
+      "currency": "unspecified_dollar",
+      "as_of": "May 2025, explicitly stated in body; later than page publication",
+      "qualifier": "Editorial portfolio figure for Nomads.com; not independently audited, not summed with other products",
+      "section": "Who is Pieter Levels?",
+      "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#who-is-pieter-levels",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 714,
+        "char_end": 731,
+        "support_sha256": "b2138e572b8a0cc0c0fc1da3a848d9134246d210ff8d750ae69ca551016d039e"
+      },
+      "source_published_at": "2024-03-06T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The profile attributes the initial site to PHP, JavaScript and jQuery, with compiled city data, community contributions and automated upkeep. Its separate cost section lists hypothetical hosting, databases, editors and services; these are examples and do not establish actual use.",
+    "section": "How did Pieter Levels build the initial version of Nomad List?",
+    "source_url": "https://www.starterstory.com/stories/nomad-list-breakdown#how-did-pieter-levels-build-the-initial-version-of-nomad-list",
+    "evidence_location": {
+      "section_index": 5,
+      "char_start": 0,
+      "char_end": 1671,
+      "support_sha256": "1017d2f3407012e49563f92438e95ec70a13180baf398ceaae411ca4102b7a18"
+    }
+  },
+  "advantages": [
+    "Firsthand remote-living needs, software skills and public community participation are the principal advantages described."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: useful destination data and an engaged community are assets beyond the website interface.",
+    "This narrative does not establish how cheaply a comparable business can be built or whether paid ads would work. Portfolio success cannot substitute for product-specific operating economics."
+  ],
+  "evidence_gaps": [
+    "Researched third-person profile with generalized or estimated details; no independently verified launch expenses, CAC, LTV, churn or margin.",
+    "Body contains a later May 2025 update despite March 2024 metadata; portfolio figures must retain their own dates and product scope."
+  ],
+  "source_interpretation_note": "Third-person researched profile with explicit editorial budget estimates and later portfolio update.",
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

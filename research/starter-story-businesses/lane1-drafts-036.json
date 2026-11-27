@@ -1,0 +1,505 @@
+[
+  {
+    "slug": "knoddo",
+    "business_type": "software_product",
+    "description": "Knoddo was developing a social portfolio and networking application for creators, creative businesses and supporters. At the interview date it remained in product development and fundraising.",
+    "customer": "Independent creators, creative companies, individual supporters and organizations seeking creative collaborators.",
+    "problem": "Creators lost offline opportunities during the pandemic and needed ways to present their work, discover peers and connect with potential supporters.",
+    "business_model": "A proposed creator network; no launched monetization or paying customer base is established. Both founders continued full-time employment while building.",
+    "pricing_at_source_date": "No actual subscription prices or other fees disclosed.",
+    "acquisition": [
+      {
+        "channel": "Creator research and professional networks",
+        "status": "used",
+        "tactic": "Surveyed creators across countries and sought community feedback; this is validation activity, not evidence of paying acquisition.",
+        "section_index": 1
+      },
+      {
+        "channel": "Community events",
+        "status": "planned",
+        "tactic": "Planned events and continued outreach while developing the platform.",
+        "section_index": 0
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid acquisition campaign or ad economics reported.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "AWS credits received",
+        "value": 1000,
+        "unit": "money in service credits",
+        "period": "Early development",
+        "section_index": 3,
+        "support": "first $1000 in credits",
+        "currency": "unspecified_dollar",
+        "qualifier": "In-kind cloud credits used for website/email domain; not revenue or cash funding"
+      }
+    ],
+    "build": {
+      "summary": "Founders mapped user personas, competing workflows and MVP scope, then created selected flows in Figma. A website was built while the application still required development resources. They sought pre-seed financing to hire engineers and prepared extensive financial and business plans.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Complementary e-commerce and UX/UI experience, creative-industry familiarity and a professional network supplied early guidance."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a prototype and positive survey feedback establish a problem hypothesis, not a working marketplace or repeatable acquisition system.",
+      "The broad set of creators, companies and supporters introduces matching and community participation requirements beyond building portfolio pages. Validate a narrower group and a payment mechanism before extrapolating commercial potential."
+    ],
+    "evidence_gaps": [
+      "No revenue, active-user retention, conversion, CAC, LTV or ad results.",
+      "Pre-seed financing and an engineering team were objectives, not completed milestones; labor and total startup costs are absent."
+    ],
+    "tools": [
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Public website builder.",
+        "section_index": 5,
+        "support": "webflow"
+      },
+      {
+        "name": "Asana",
+        "role": "task management",
+        "status": "used",
+        "context": "Team task tracking.",
+        "section_index": 5,
+        "support": "Asana"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Everyday collaboration.",
+        "section_index": 5,
+        "support": "Google Workspace"
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud provider and credits used in early web operations.",
+        "section_index": 5,
+        "support": "AWS"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Prototype and presentation workflows.",
+        "section_index": 5,
+        "support": "Figma"
+      }
+    ],
+    "stack_note": "No deployed application stack established."
+  },
+  {
+    "slug": "kyc-hub",
+    "business_type": "software_product",
+    "description": "KYC Hub provides customer onboarding, risk monitoring and financial-crime compliance software. Its modular platform combines customer due diligence, verification, case management and data about high-risk entities.",
+    "customer": "Organizations with customer due-diligence and financial-crime risk-management needs across several regions.",
+    "problem": "Manual compliance workflows and disconnected point solutions create operating costs, fragmented data and missed risks.",
+    "business_model": "B2B compliance software, initially founder-funded and later externally financed. Contract and billing arrangements are not disclosed.",
+    "pricing_at_source_date": "No prices, contract values or usage rates supplied.",
+    "acquisition": [
+      {
+        "channel": "Professional networks and referrals",
+        "status": "used",
+        "tactic": "Initial customers came from founders’ personal and industry relationships; referrals later generated leads and customers.",
+        "section_index": 3
+      },
+      {
+        "channel": "Industry events and educational content",
+        "status": "used",
+        "tactic": "Used conferences, blogs, case studies, PR and SEO to explain benefits and establish relationships.",
+        "section_index": 4
+      },
+      {
+        "channel": "Social media advertising",
+        "status": "used",
+        "tactic": "Targeted social advertising formed part of digital marketing; no spend, attributed sales or profitability is supplied.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Institutional/government funding",
+        "value": 1100000,
+        "unit": "money",
+        "period": "After functioning product and initial customers",
+        "section_index": 3,
+        "support": "slightly over £1.1 million in funding",
+        "currency": "GBP",
+        "qualifier": "Slightly over 1.1m; financing, not revenue"
+      },
+      {
+        "metric": "Additional seed capital",
+        "value": 231000,
+        "unit": "money",
+        "period": "Early seed-investor stage",
+        "section_index": 3,
+        "support": "additional capital of $231K",
+        "currency": "unspecified_dollar",
+        "qualifier": "Presented as additional capital; exact relationship to the GBP funding total unclear, so not summed"
+      }
+    ],
+    "build": {
+      "summary": "Two founders with banking experience built a broad platform around automated checks and monitoring. The source names Java/Spring Boot, Angular, OCR, Elasticsearch and PostgreSQL. Development initially exceeded time and budget estimates, and managing an international team added coordination work.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Domain expertise, existing financial-industry relationships and customer feedback supported product design and credibility."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a comprehensive compliance platform requires reliable data, ongoing maintenance and buyer trust; the founder story does not establish regulatory adequacy or detection accuracy.",
+      "A working product and initial customers preceded external funding, but the missing cost and sales-cycle data prevent estimating a comparable bootstrapped path."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, contract price, customer count, CAC, LTV or retention.",
+      "Claims of cost reduction and compliance benefits have no measured results in this article."
+    ],
+    "tools": [
+      {
+        "name": "Spring Boot",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "section_index": 2,
+        "support": "Spring Boot"
+      },
+      {
+        "name": "Java",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "section_index": 2,
+        "support": "Spring Boot and Java"
+      },
+      {
+        "name": "Angular",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "section_index": 2,
+        "support": "Angular"
+      },
+      {
+        "name": "OCR",
+        "role": "document extraction",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "section_index": 2,
+        "support": "OCR"
+      },
+      {
+        "name": "Elasticsearch",
+        "role": "search and indexing",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "section_index": 2,
+        "support": "Elastic Search"
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "database",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "section_index": 2,
+        "support": "PostgreSQL"
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Public website implementation.",
+        "section_index": 3,
+        "support": "WordPress"
+      },
+      {
+        "name": "GoDaddy",
+        "role": "website hosting",
+        "status": "used",
+        "context": "Public website implementation.",
+        "section_index": 3,
+        "support": "GoDaddy"
+      },
+      {
+        "name": "Asana",
+        "role": "task management",
+        "status": "used",
+        "context": "Explicitly used operational tool.",
+        "section_index": 6,
+        "support": "Asana"
+      },
+      {
+        "name": "Google Meet",
+        "role": "meetings",
+        "status": "used",
+        "context": "Explicitly used operational tool.",
+        "section_index": 6,
+        "support": "Google Meet"
+      },
+      {
+        "name": "zoom",
+        "role": "meetings",
+        "status": "used",
+        "context": "Explicitly used operational tool.",
+        "section_index": 6,
+        "support": "zoom"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "SEMrush",
+        "role": "marketing",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "SEMrush"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "ClickUp",
+        "role": "project management",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "ClickUp"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Postman",
+        "role": "API development",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "Postman"
+      },
+      {
+        "name": "BrowserStack",
+        "role": "testing",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "Browser Stack"
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "section_index": 7,
+        "support": "GitHub"
+      }
+    ],
+    "stack_note": "Python and Flowable occur in hiring requirements, not established current implementation."
+  },
+  {
+    "slug": "how-i-launched-an-app-that-charges-people-if-they-don-t-exercise",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Lazy Jar was a fitness-accountability application that charged users when wearable-tracked exercise fell short of their chosen weekly targets. The archive subsequently states that it shut down in 2023.",
+    "customer": "People with compatible fitness wearables seeking a financial commitment mechanism for exercise consistency.",
+    "problem": "Gym memberships alone did not motivate the founder to exercise regularly; the app applied a direct consequence to missed goals.",
+    "business_model": "Users chose commitment periods and penalties; the business retained failed-goal payments. This was not a conventional fixed subscription.",
+    "pricing_at_source_date": "Users selected their own weekly penalty. A historical $30 refundable security deposit was removed as an adoption obstacle; the revised version charged that amount only for quitting early.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt and press outreach",
+        "status": "used",
+        "tactic": "Launch exposure led to press and podcast coverage. Founder paused promotion while rebuilding the initial product and planned renewed outreach.",
+        "section_index": 4
+      },
+      {
+        "channel": "Facebook ads",
+        "status": "stopped",
+        "tactic": "A $50 test was less fruitful than free outreach; founder stopped further ad spending until ROI could be judged. Actual profit or loss on the test is not quantified.",
+        "section_index": 2
+      },
+      {
+        "channel": "App-store discovery",
+        "status": "used",
+        "tactic": "Users arrived through keyword searches; founder was learning ASO, with no conversion data.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported average revenue",
+        "value": 250,
+        "unit": "money per month",
+        "period": "At May 2019 interview",
+        "section_index": 6,
+        "support": "roughly $250/month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate penalty-payment revenue, not MRR or profit"
+      },
+      {
+        "metric": "Prototype and second-version development cost",
+        "value": 20000,
+        "unit": "money",
+        "period": "Cumulative initial two versions",
+        "section_index": 3,
+        "support": "total cost to develop both the prototype and the second version of the app was $20k",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Peak version-one active users",
+        "value": 500,
+        "unit": "users",
+        "period": "Historical first version",
+        "section_index": 5,
+        "support": "500 active users",
+        "qualifier": "Activity definition absent; not current paid subscribers"
+      },
+      {
+        "metric": "Explainer animation cost",
+        "value": 3000,
+        "unit": "money",
+        "period": "Launch",
+        "section_index": 4,
+        "support": "paid $3k for a short animation",
+        "currency": "unspecified_dollar"
+      }
+    ],
+    "build": {
+      "summary": "Founder drew screens, used Balsamiq and hired design/development freelancers through Fiverr. React Native reduced duplicated mobile development. Wearable integrations tracked goals; credit cards financed development. Version two broadened device support and still required bug fixes at publication.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Technical literacy helped select contractors, while a provocative accountability mechanism attracted editorial attention."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: product controversy may attract press while also creating trust and support challenges. Founder-funded development and remaining debt should not be mistaken for a proven high-margin business.",
+      "The later shutdown changes its usefulness from an ongoing opportunity example to a historical experiment."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, retention, net profit or quantified paid-ad return.",
+      "Boomslank clothing revenue is a separate business and excluded; Stripe is an illustrative processor choice, not confirmed usage."
+    ],
+    "source_status_note": "Archive opening annotation explicitly says shut down in 2023. Historical interview metrics are retained at their 2019 date.",
+    "tools": [
+      {
+        "name": "Balsamiq",
+        "role": "design",
+        "status": "used",
+        "context": "Wireframes for contractors.",
+        "section_index": 3,
+        "support": "Balsamiq"
+      },
+      {
+        "name": "Fiverr",
+        "role": "contracting",
+        "status": "used",
+        "context": "Design and development hiring.",
+        "section_index": 3,
+        "support": "Fiverr"
+      },
+      {
+        "name": "React Native",
+        "role": "mobile development",
+        "status": "used",
+        "context": "Specified for the mobile developer.",
+        "section_index": 3,
+        "support": "React Native"
+      },
+      {
+        "name": "Fitbit",
+        "role": "wearable integration",
+        "status": "used",
+        "context": "Exercise tracking integration.",
+        "section_index": 2,
+        "support": "Fitbit"
+      },
+      {
+        "name": "Apple HealthKit",
+        "role": "wearable integration",
+        "status": "used",
+        "context": "Apple Watch tracking integration.",
+        "section_index": 2,
+        "support": "Health Kit"
+      },
+      {
+        "name": "Gmail",
+        "role": "PR outreach",
+        "status": "used",
+        "context": "Personalized writer emails.",
+        "section_index": 8,
+        "support": "Gmail"
+      },
+      {
+        "name": "Mail Merge",
+        "role": "PR outreach",
+        "status": "used",
+        "context": "Batch customized emails.",
+        "section_index": 8,
+        "support": "Mail Merge"
+      },
+      {
+        "name": "Heroku",
+        "role": "hosting",
+        "status": "used",
+        "context": "Current app hosting.",
+        "section_index": 8,
+        "support": "Heroku"
+      },
+      {
+        "name": "Azure",
+        "role": "hosting",
+        "status": "former",
+        "context": "Former hosting replaced by Heroku.",
+        "section_index": 8,
+        "support": "we used Azure"
+      },
+      {
+        "name": "SendGrid",
+        "role": "email",
+        "status": "used",
+        "context": "Automated app emails.",
+        "section_index": 8,
+        "support": "SendGrid"
+      },
+      {
+        "name": "Evernote",
+        "role": "documentation",
+        "status": "used",
+        "context": "Notes and documents.",
+        "section_index": 8,
+        "support": "Evernote"
+      },
+      {
+        "name": "Photoshop",
+        "role": "design",
+        "status": "used",
+        "context": "Simple graphic work.",
+        "section_index": 8,
+        "support": "Photoshop"
+      }
+    ]
+  }
+]

@@ -1,0 +1,573 @@
+[
+  {
+    "slug": "how-we-bootstrapped-a-1-2m-year-white-label-payment-saas",
+    "business_type": "software_product",
+    "description": "Akurateco supplies white-label payment gateways and orchestration software to payment businesses and online merchants. It replaces building and maintaining a processing platform internally.",
+    "customer": "Payment service providers and merchants with complex payment routing or acceptance requirements.",
+    "problem": "Payment infrastructure is costly to build, integrate, secure and adapt across markets.",
+    "business_model": "Recurring platform fees plus customer-specific development and configuration. Payment transaction volume is not business revenue.",
+    "pricing_at_source_date": "Average recurring revenue per client approximately €5,000 monthly; this is observed account revenue, not a published entry plan.",
+    "acquisition": [
+      {
+        "channel": "Paid advertising",
+        "status": "used",
+        "tactic": "Reported forty percent of new leads, but qualified-lead cost and conversion figures are not assigned exclusively to paid channels.",
+        "section_index": 3
+      },
+      {
+        "channel": "Mailing lists / LinkedIn",
+        "status": "used",
+        "tactic": "Reported lead contributions of twenty and fifteen percent respectively; no closed-won attribution.",
+        "section_index": 3
+      },
+      {
+        "channel": "Founder network",
+        "status": "used",
+        "tactic": "Trusted existing contacts became early adopters and tolerated initial-platform risk; network later supplied fifteen percent of leads.",
+        "section_index": 3
+      },
+      {
+        "channel": "Educational PR / organic search",
+        "status": "used",
+        "tactic": "Explained white-label versus internal development economics. Website migration hurt search traffic, prompting restoration work.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly recurring revenue per client",
+        "value": 5000,
+        "unit": "money per client",
+        "currency": "EUR",
+        "period": "At January 2022 source",
+        "section_index": 0,
+        "support": "Average recurring revenue from one client is about 5000 euros",
+        "qualifier": "Approximate"
+      },
+      {
+        "metric": "Recurring clients",
+        "value": 20,
+        "unit": "clients",
+        "currency": null,
+        "period": "Monthly at source",
+        "section_index": 0,
+        "support": "20+ clients every month",
+        "qualifier": "More than 20"
+      },
+      {
+        "metric": "Qualified lead cost",
+        "value": 120,
+        "unit": "money per qualified lead",
+        "currency": "unspecified_dollar",
+        "period": "At source; channel unspecified",
+        "section_index": 5,
+        "support": "Cost per qualified lead, currently $120"
+      },
+      {
+        "metric": "Sales cycle",
+        "value": 80,
+        "unit": "days",
+        "currency": null,
+        "period": "Average at source",
+        "section_index": 5,
+        "support": "now averaging at 80 days"
+      },
+      {
+        "metric": "Prospect to qualified lead conversion",
+        "value": 8,
+        "unit": "percent",
+        "currency": null,
+        "period": "At source; not buyer conversion",
+        "section_index": 5,
+        "support": "qualified lead conversion rate, currently 8%"
+      }
+    ],
+    "build": {
+      "summary": "Team developed infrastructure from 2018 to 2020 with product, architecture, DevOps and security roles. Used containerized microservices and ongoing security audits. More than fifty employees, mostly technical, supported operation; founders financed development.",
+      "section_index": 5
+    },
+    "advantages": [
+      "Founders had fifteen-plus years of payment-processing experience and trusted customers; specialized regulatory and banking knowledge supported consultative selling."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is a specialist infrastructure venture, not a lightweight app clone. Budget security, compliance, long sales cycles and ongoing customization before comparing recurring revenue."
+    ],
+    "evidence_gaps": [
+      "Break-even by Q2 2022 was a goal, not achieved profitability. No churn, margin, customer CAC, complete pricing or total build spend.",
+      "The $1.2M title must not be reconstructed by mixing euro account revenue with dollar denomination. Listed lead shares do not sum to one hundred percent."
+    ],
+    "tools": [
+      {
+        "name": "Docker",
+        "role": "containers",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Docker"
+      },
+      {
+        "name": "Kubernetes",
+        "role": "orchestration",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Kubernetes"
+      },
+      {
+        "name": "ELK",
+        "role": "observability",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "ELK"
+      },
+      {
+        "name": "Symfony",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Symfony"
+      },
+      {
+        "name": "Vue.js",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Vue.js"
+      },
+      {
+        "name": "TypeScript",
+        "role": "development language",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "TypeScript"
+      },
+      {
+        "name": "git",
+        "role": "version control",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "git"
+      },
+      {
+        "name": "phpmd",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "phpmd"
+      },
+      {
+        "name": "phpcpd",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "phpcpd"
+      },
+      {
+        "name": "phpcs",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "phpcs"
+      },
+      {
+        "name": "phpstan",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "phpstan"
+      },
+      {
+        "name": "eslint",
+        "role": "code quality",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "eslint"
+      },
+      {
+        "name": "Behat",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Behat"
+      },
+      {
+        "name": "Selenium",
+        "role": "testing",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Selenium"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Jira Support Desk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Jira Support Desk"
+      },
+      {
+        "name": "Bitrix24",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Bitrix24"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      }
+    ]
+  },
+  {
+    "slug": "akurateco",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Akurateco’s 2024 update describes shifting its payment-software revenue mix toward recurring fees while continuing development work for existing clients.",
+    "customer": "Fintech payment operators and merchants needing white-label gateways or payment orchestration.",
+    "problem": "Manage complex payment operations through an adaptable existing platform.",
+    "business_model": "Recurring software fees plus development fees; not all company revenue is subscription revenue.",
+    "pricing_at_source_date": "No current pricing. The stated $10,000 yearly engagement belongs to a future target, not current average account value.",
+    "acquisition": [
+      {
+        "channel": "Industry events",
+        "status": "used",
+        "tactic": "Learned to select relevant events, prepare in advance and sometimes buy a booth. Founder reports returns, but gives no cost or sales attribution.",
+        "section_index": 4
+      },
+      {
+        "channel": "Advertising",
+        "status": "used",
+        "tactic": "Adapted to changing ad platforms and acquisition methods; specific channels and results omitted.",
+        "section_index": 3
+      },
+      {
+        "channel": "Account-based outbound",
+        "status": "planned",
+        "tactic": "Piloting a structured unit with lead generation, SDRs, sales executives and sales leadership; full rollout not established.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Recurring-fee share of revenue",
+        "value": 33,
+        "unit": "percent",
+        "currency": null,
+        "period": "2022",
+        "section_index": 2,
+        "support": "from 33% in 2022 to 75% in 2024"
+      },
+      {
+        "metric": "Recurring-fee share of revenue",
+        "value": 75,
+        "unit": "percent",
+        "currency": null,
+        "period": "2024 at April update",
+        "section_index": 2,
+        "support": "from 33% in 2022 to 75% in 2024"
+      }
+    ],
+    "build": {
+      "summary": "Expanded remote infrastructure to support a team affected by war, changed management responsibilities and sought more specialist hires. No product technology changes or languages are named.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Existing fintech experience and clients supported further recurring adoption and tailored development revenue."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: repeat fees and services must be modeled separately when evaluating scalability. Event attendance can fit high-value B2B sales, but should be assessed with qualified pipeline and closed deals.",
+      "An outbound pilot is an experiment; do not budget on the assumption it will reach the proposed client count."
+    ],
+    "evidence_gaps": [
+      "No absolute revenue, operating profit, prices, customer count, CAC, retention or event ROI figures. Annual doubling lacks a full measured series.",
+      "$100M valuation and 500 clients are future ambitions. Funding discussions are not proof of a completed investment."
+    ],
+    "tools": []
+  },
+  {
+    "slug": "how-we-are-building-profitable-shopify-apps-from-our-consulting-experience",
+    "business_type": "software_product",
+    "description": "Bonify developed Shopify apps from a web agency, led by Custom Fields for structured store data and an automation app for merchant workflows.",
+    "customer": "Shopify merchants and developers needing additional data structures or automated tasks.",
+    "problem": "Shopify’s default data model and workflows did not cover varied store customization requirements.",
+    "business_model": "App subscriptions alongside a still-active services business; app revenue is reported separately.",
+    "pricing_at_source_date": "Custom Fields launched at $19 monthly; later added free and cheaper plans. Some holiday customers paid $29 monthly. Complete current tier schedule absent.",
+    "acquisition": [
+      {
+        "channel": "Shopify App Store / word of mouth",
+        "status": "used",
+        "tactic": "Most discovery came organically within the marketplace and referrals; early entry preceded much heavier competition.",
+        "section_index": 1
+      },
+      {
+        "channel": "Ads",
+        "status": "used",
+        "tactic": "Earlier campaigns struggled with targeting and messaging, including reported trademark restrictions. More Facebook and YouTube spending was planned, not proven.",
+        "section_index": 1
+      },
+      {
+        "channel": "Onboarding / support / email",
+        "status": "used",
+        "tactic": "Added tutorials, documentation, free tiers and installation/uninstallation emails; founders handled complex support and sometimes shipped fixes the same day.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly app revenue",
+        "value": 15000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "At April 2019 source",
+        "section_index": 0,
+        "support": "apps are bringing in $15,000/mo"
+      },
+      {
+        "metric": "Typical early uninstall share",
+        "value": {
+          "min": 30,
+          "max": 40
+        },
+        "unit": "percent",
+        "currency": null,
+        "period": "Within a few days of trying an app",
+        "section_index": 3,
+        "support": "30-40% of customers uninstall within a few days",
+        "qualifier": "Founder describes typical problem; not paid monthly churn"
+      },
+      {
+        "metric": "High-usage customer file delivery costs",
+        "value": {
+          "min": 200,
+          "max": 1000
+        },
+        "unit": "money per customer per month",
+        "currency": "unspecified_dollar",
+        "period": "Previous Christmas peak",
+        "section_index": 4,
+        "support": "between $200 to $1,000 dollars per month",
+        "qualifier": "Some customers paying $29 monthly; delivery only"
+      }
+    ],
+    "build": {
+      "summary": "Two experienced developers used client-work downtime to build the first Drupal 8 app in about three months. Subsequent customer feedback drove installation, field types, import/export and documentation improvements. File storage and delivery pricing created loss-making heavy-user accounts.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Agency income financed experimentation; technical cofounders and early marketplace entry supported gradual traction."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a narrow ecosystem gap offers distribution but also platform dependence. Cap or price resource-intensive features before scaling; reported recurring revenue can conceal unprofitable accounts."
+    ],
+    "evidence_gaps": [
+      "No overall profit, customer CAC, measured paid retention or channel payback. Earlier 135List only covered operating cost, showing prior products did not all succeed."
+    ],
+    "tools": [
+      {
+        "name": "Drupal 8",
+        "role": "framework",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Drupal 8"
+      },
+      {
+        "name": "Amazon S3",
+        "role": "file storage",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Amazon S3"
+      },
+      {
+        "name": "Cloudfront CDN",
+        "role": "content delivery",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Cloudfront CDN"
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "planned",
+        "context": "",
+        "section_index": 3,
+        "support": "considering integrating Intercom"
+      },
+      {
+        "name": "PhpStorm",
+        "role": "IDE",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "PhpStorm"
+      },
+      {
+        "name": "GSuite",
+        "role": "documents / email",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "GSuite"
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Trello"
+      },
+      {
+        "name": "Harvest",
+        "role": "time tracking / invoicing",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Harvest"
+      },
+      {
+        "name": "Zendesk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Zendesk"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Slack"
+      },
+      {
+        "name": "Moqups",
+        "role": "prototyping",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Moqups"
+      },
+      {
+        "name": "Pantheon",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Pantheon"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 6,
+        "support": "Mixpanel"
+      }
+    ]
+  },
+  {
+    "slug": "how-we-bootstrapped-our-app-and-increased-revenue",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Bonify had transitioned to running Shopify apps full-time, with Custom Fields, Arigato Automation and Customer Account Fields; InstaSheets remained near launch.",
+    "customer": "Shopify merchants needing custom data and automation, including technically complex stores.",
+    "problem": "Stores require specialized workflows that generic platform features do not support, but broad automation can be hard for less technical users to configure.",
+    "business_model": "Recurring app subscriptions; legacy service clients remained but no longer funded the core business.",
+    "pricing_at_source_date": "No exact tiers. Founders repeatedly adjusted pricing and favored customers paying more for strong support.",
+    "acquisition": [
+      {
+        "channel": "Cross-selling / email",
+        "status": "used",
+        "tactic": "Promoted related products inside existing apps and to the mailing list; users sometimes installed multiple Bonify apps.",
+        "section_index": 3
+      },
+      {
+        "channel": "In-app support / reviews",
+        "status": "used",
+        "tactic": "Helped merchants implement real workflows and requested reviews after resolving problems. High-touch support supported retention but did not scale easily.",
+        "section_index": 3
+      },
+      {
+        "channel": "Advertising",
+        "status": "used",
+        "tactic": "Dabbled in campaigns but struggled to reach users outside Shopify and to market a general-purpose automation tool; no profitable ad result established.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly Shopify app revenue",
+        "value": 40000,
+        "unit": "money",
+        "currency": null,
+        "period": "At May 2020 source",
+        "section_index": 2,
+        "support": "averaging 40k+ per month from our Shopify apps",
+        "qualifier": "More than; sentence omits currency, surrounding growth uses dollars"
+      },
+      {
+        "metric": "Monthly increase in MRR",
+        "value": 2000,
+        "unit": "money increase per month",
+        "currency": "unspecified_dollar",
+        "period": "Observed preceding twelve months",
+        "section_index": 2,
+        "support": "about a $2,000 increase in MRR every month",
+        "qualifier": "Approximate; increase, not total MRR"
+      },
+      {
+        "metric": "Founder support workload",
+        "value": 20,
+        "unit": "hours per week",
+        "currency": null,
+        "period": "At source, combined versus each not explicit",
+        "section_index": 4,
+        "support": "around 20 hours per week doing support"
+      }
+    ],
+    "build": {
+      "summary": "Created a reusable app platform from Arigato’s backend and iterated infrastructure as automation grew from thousands to millions of monthly actions. Added contractors or staff for infrastructure, design, development and support after founders had handled the initial work.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing app audiences enabled cross-promotion; technical founders accumulated detailed merchant workflow knowledge through support."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: build a focused first product before relying on portfolio cross-selling. Price support-intensive automation to cover onboarding and edge cases; reusable infrastructure helps only after genuine shared needs emerge."
+    ],
+    "evidence_gaps": [
+      "No exact margins, paid CAC, churn or price schedule. Revenue growth cannot be assigned solely to cross-selling or pandemic demand.",
+      "Potential marketing partnership and InstaSheets release were future plans. No named core stack in this update; Shopify Flow is a comparator, not adopted internal tooling."
+    ],
+    "tools": []
+  }
+]

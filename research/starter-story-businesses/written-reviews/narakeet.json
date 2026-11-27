@@ -1,0 +1,196 @@
+{
+  "id": "story-narakeet",
+  "business_name": "Narakeet",
+  "business_domain": "narakeet.com",
+  "source_url": "https://www.starterstory.com/stories/narakeet",
+  "content_sha256": "ec6cd515c64dc9c2da300d61e3ce388fdfbda03b83b9400f34b656027d527ddc",
+  "source_published_at": "2022-04-16T00:00:00+00:00",
+  "source_word_count": 2526,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:07:46.981549+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/narakeet",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1688,
+      "support_sha256": "0eccc23bb19aa759147ed942ebc9b9b25a115b9e357569b62f471f8a5d5c13dd"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/narakeet",
+    "content_sha256": "ec6cd515c64dc9c2da300d61e3ce388fdfbda03b83b9400f34b656027d527ddc",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AWS Lambda",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/narakeet#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 17,
+            "char_end": 55,
+            "support_sha256": "e84596c455216527e3d748ed0bcda646f4cf4353915d4ef5702dd9b13d469c3e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Search Console",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/narakeet#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1757,
+            "char_end": 1778,
+            "support_sha256": "f3321fa53d37f7d0a4d125f5147d2c81e9b131744b265c860eff2f0333f036b8"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Narakeet is Gojko Adzic’s text-to-speech video service, converting slides or scripts into narrated videos. The 2022 account reports profitability and adoption but no revenue amount.",
+  "customer": "Teachers, online educators, developers and marketers without professional video-production skills.",
+  "problem": "Recording consistent narration and repeatedly aligning visuals, audio and subtitles makes updates laborious.",
+  "business_model": "Freemium usage-based capacity: visitors can try restricted video creation without registration and pay for larger or longer outputs.",
+  "pricing_at_source_date": "No monetary rates; pricing was designed to cover usage-proportional infrastructure costs.",
+  "acquisition": [
+    {
+      "channel": "Recommendations",
+      "status": "used",
+      "tactic": "Education sites and satisfied users recommended the service. One education YouTube recommendation brought over ten thousand people in a short period.",
+      "section": "What platform/tools do you use for your business?",
+      "source_url": "https://www.starterstory.com/stories/narakeet#what-platform-tools-do-you-use-for-your-business",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1014,
+        "support_sha256": "f9f185a6c8594c4cc6c859c7cd8ea56fe7c1167c6af71a259943ddcd7f2bd5d9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "User-led product adaptation",
+      "status": "used",
+      "tactic": "Teacher feedback prompted PowerPoint conversion; more than ninety percent of videos were subsequently produced from slides.",
+      "section": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "source_url": "https://www.starterstory.com/stories/narakeet#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 701,
+        "support_sha256": "2a400e10c43a4fafb05ca98a7ae3f57f6d71524f9335816e0f239313c872e498"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Search and rebranding",
+      "status": "used",
+      "tactic": "A forced name change damaged search discovery; founder reports only about forty percent of old-name searchers clicked through to the new site.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/narakeet#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2121,
+        "support_sha256": "44732814167534ee3529f52726999efc2e7e8dc2fbffd42a0a9f6f28c5356a94"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Users",
+      "value": 80000,
+      "unit": "users",
+      "currency": null,
+      "period": "roughly, cumulative since 2020 launch at April 2022 interview",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/narakeet",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1064,
+        "char_end": 1081,
+        "support_sha256": "2ac5a309b40dca72bc5f3daba1fdb949006e8984fec3427e378114079492158d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-04-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Videos created",
+      "value": 220000,
+      "unit": "videos",
+      "currency": null,
+      "period": "cumulative since launch",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/narakeet",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1090,
+        "char_end": 1121,
+        "support_sha256": "124b26f0fa0e65c2636fab949c96f2e41943e28c8add85b47bd8cffe2f8c000b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-04-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Free-to-paid conversion",
+      "value": 2,
+      "unit": "percent",
+      "currency": null,
+      "period": "approximately at interview; cohort unspecified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/narakeet#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 375,
+        "char_end": 390,
+        "support_sha256": "8f9cc1bac7049a32ff8155c130f2f3577dee512838c1df6b2b978b231d4fbc4c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-04-16T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An experienced programmer, author and consultant first automated his own tutorial production with shell scripts, then joined Startup School to productize it. Public beta launched April 2020 and commercial launch October 2020. Early technical workflow broadened after teacher research; prior consulting and other products supported bootstrapping.",
+    "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+    "source_url": "https://www.starterstory.com/stories/narakeet#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 4610,
+      "support_sha256": "92ce04d4f0bf9d213773cb8efa8a454d3e710b1853771947fc4ef5f10791eecb"
+    }
+  },
+  "advantages": [
+    "Established software expertise, previous products and consulting income reduced development and funding barriers; pandemic remote teaching expanded demand."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a narrower creator workflow can differentiate a rendering service, but validate usage cost and paid conversion. Existing distribution and technical depth matter; reproducing the feature list does not reproduce these advantages."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit amount, customer acquisition cost, retention or unit rendering cost. Voice providers and full stack unnamed. Founder’s explanation of search-domain penalties is interpretation, not established platform behavior."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

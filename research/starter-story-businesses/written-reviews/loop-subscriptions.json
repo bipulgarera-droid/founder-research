@@ -1,0 +1,416 @@
+{
+  "id": "story-loop-subscriptions",
+  "business_name": "Loop Subscriptions",
+  "business_domain": "loopwork.co",
+  "source_url": "https://www.starterstory.com/stories/loop-subscriptions",
+  "content_sha256": "50c90cbbec9d9b7d5a3801f712c2d7a391ca2f83fd4e9bf0cf8fc44ee6d8d6b8",
+  "source_published_at": "2022-12-11T00:00:00+00:00",
+  "source_word_count": 2665,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:02:31.000144+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/loop-subscriptions",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1345,
+      "support_sha256": "9c0f9a6f474a0a4843f790eb53bbfd08cb516bc8259ce621851d90f39909fe70"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/loop-subscriptions",
+    "content_sha256": "50c90cbbec9d9b7d5a3801f712c2d7a391ca2f83fd4e9bf0cf8fc44ee6d8d6b8",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 148,
+            "char_end": 197,
+            "support_sha256": "b22266fddcc1c8a632cd5729bf38bb4565c61bde7146a929d65c4622458767a4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Next.js",
+        "role": "web framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 164,
+            "char_end": 171,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Nest.js",
+        "role": "backend framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 173,
+            "char_end": 180,
+            "support_sha256": "9ade38791fe4fdec8f314d9e937feb7a13bef5bf71f07f17590d53b6e20ff75d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Edge Functions",
+        "role": "execution infrastructure",
+        "status": "used",
+        "context": "Provider unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 183,
+            "char_end": 197,
+            "support_sha256": "127c16f74a2410a5dc55fcb06f05b11fc98a1b287637a31a4a4e9f7569ffee1d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JIRA",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 93,
+            "char_end": 106,
+            "support_sha256": "238dfd77452b1f9dcf8e8052c0419ed0bf9afc30b95d02f221ce7014c4b43e05"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 93,
+            "char_end": 106,
+            "support_sha256": "238dfd77452b1f9dcf8e8052c0419ed0bf9afc30b95d02f221ce7014c4b43e05"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Outplay",
+        "role": "outbound email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 320,
+            "char_end": 349,
+            "support_sha256": "96110c04bf373ef7d38769d9810f67ac99d2d14ea441e713168fd09c538d3d22"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apollo",
+        "role": "contact research",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 417,
+            "char_end": 431,
+            "support_sha256": "6654ca27889f381738f156331fa7879ed5af45ebc568ac804299f4ef068544ef"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Seamless",
+        "role": "contact research",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 434,
+            "char_end": 442,
+            "support_sha256": "b1e45c3cdfb23b4fd440a0e9416aaf1e70a2365fd2240db5f7ed72f6f40bda68"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM and lead capture",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 541,
+            "char_end": 552,
+            "support_sha256": "a16fc87d9680f8e52bbd60c1c96692dd1422f03147962ec793d2bd5149060bad"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hotjar",
+        "role": "behavior analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1123,
+            "char_end": 1142,
+            "support_sha256": "bc7e0e659031eb246f2cbb6a586bad16e8a2e6fc346a90139a7183b5b5d1a831"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Leadfeeder",
+        "role": "account identification",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1216,
+            "char_end": 1240,
+            "support_sha256": "f08381dc57befbb478dd00c1fc024ac9ce3333c278becffb204590078aeab8c7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1323,
+            "char_end": 1343,
+            "support_sha256": "b55566416686ff1dca0d0360faf44cdff64939786917f98c898593bed536dc5d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/loop-subscriptions#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1478,
+            "char_end": 1490,
+            "support_sha256": "465d4928606488f486792b3b0d6e9fc4c2831fc810f483dfd15eb103d3c5ba9d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Loop Subscriptions is Piyush Jain’s Shopify-native subscription-management platform for DTC brands. Early growth relied on app-store discovery, outbound and referrals, with founder-led support and frequent product changes.",
+  "customer": "Shopify merchants selling replenishment products, supplements and later coffee, beauty/fashion, plus other subscription forms.",
+  "problem": "Merchants reported clunky incumbent software, bugs, pricing issues and weak support while needing flexible subscription management and lower cancellations.",
+  "business_model": "Subscription-management SaaS within Shopify, with transaction fees mentioned but not quantified.",
+  "pricing_at_source_date": "No actual plans or fee rates. Stripe/Twilio and consumer subscription examples explain the category and are not Loop pricing.",
+  "acquisition": [
+    {
+      "channel": "Shopify App Store",
+      "status": "used",
+      "tactic": "Listing copy, positioning and creative A/B tests generated demo requests and installs; visual tests reportedly helped without numeric lifts.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loop-subscriptions#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2610,
+        "support_sha256": "9ee7407a3256f34753405bc71bf65019a71ce3fd3cba7e256b381d073fdfc1a7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Outbound and communities",
+      "status": "used",
+      "tactic": "Initial Slack, cold email and LinkedIn outreach combined with founder demos/onboarding.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/loop-subscriptions#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1869,
+        "support_sha256": "943d22f4ac6912932c23fe71ff1a7ca999c58f2ec93af4a92dda0dc919d35116"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer and partner referrals",
+      "status": "used",
+      "tactic": "Satisfied brands and agencies introduced merchants, reinforcing word-of-mouth growth.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loop-subscriptions#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2610,
+        "support_sha256": "9ee7407a3256f34753405bc71bf65019a71ce3fd3cba7e256b381d073fdfc1a7"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and social",
+      "status": "used",
+      "tactic": "Migration stories and educational posts supported exposure; Quora/Reddit contributed only about ten to fifty monthly visits.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loop-subscriptions#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2610,
+        "support_sha256": "9ee7407a3256f34753405bc71bf65019a71ce3fd3cba7e256b381d073fdfc1a7"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Stores using app",
+      "value": 1500,
+      "unit": "stores",
+      "currency": null,
+      "period": "more than stated value by September 2022",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/loop-subscriptions",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1289,
+        "char_end": 1309,
+        "support_sha256": "69f27f61fd83d7f2b4715518fc2bfded31cf9ce384581518308bb862804dc042"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-12-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Earlier stores using app",
+      "value": 200,
+      "unit": "stores",
+      "currency": null,
+      "period": "November 2021",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/loop-subscriptions",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1260,
+        "char_end": 1280,
+        "support_sha256": "996d47d8a61c0a4f5da577a7dc06dd8960cd6bbe32c2d9939d53aeb042409142"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-12-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Seed funding",
+      "value": 2000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "early postlaunch financing",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/loop-subscriptions#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 173,
+        "char_end": 190,
+        "support_sha256": "d6fa96657d919b6c81663dd582edfb44ea2ae5a515531b8c52b0dcca15f169e1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-12-11T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder previously built restaurant platform LimeTray and began Loop with a lead engineer. Review research shaped a simpler portal; sprints and refactoring addressed selling-plan and portal bugs. The article labels a May 2021 beta and October 2021 alpha, leaving launch terminology inconsistent. Frequent customer feedback drove postlaunch shipping.",
+    "section": "Take us through designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/loop-subscriptions#take-us-through-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1277,
+      "support_sha256": "60af5eb524849dd1b9b5718a3ad8e23410d424edecf81ff6ce079542e23c6cb0"
+    }
+  },
+  "advantages": [
+    "Prior ecommerce software company with substantial scale, lead-engineer access, domain relationships and angel capital preceded Loop."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: identify dissatisfaction inside a defined platform niche and combine migration support with useful differentiation. App-store growth is platform-dependent, and merchant failures still count when modeling churn."
+  ],
+  "evidence_gaps": [
+    "No revenue, price, margin, CAC or paid-ad return; profitability asserted without financials.",
+    "Claims of no churn exclude store closures and conflict with acknowledgement of departures.",
+    "The cited November–September interval is longer than the stated seven to eight months; prior $5m ARR belongs to LimeTray."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

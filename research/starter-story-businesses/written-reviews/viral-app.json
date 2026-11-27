@@ -1,0 +1,193 @@
+{
+  "id": "story-viral-app",
+  "business_name": "viral.app",
+  "business_domain": "viral.app",
+  "source_url": "https://www.starterstory.com/stories/viral-app",
+  "content_sha256": "ff219976678c6d1fb73ad939f3cb951a3fddceb34b0aed61157f236a61e47d4f",
+  "source_published_at": "2025-07-18T00:00:00+00:00",
+  "source_word_count": 1109,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:16:16.547088+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/viral-app#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 705,
+      "support_sha256": "2366adced52437597c4765f622cc454f209568ddb9a6a366f6e4dfab5fc1e640"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/viral-app",
+    "content_sha256": "ff219976678c6d1fb73ad939f3cb951a3fddceb34b0aed61157f236a61e47d4f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Polar",
+        "role": "Subscription payments; no native trial support at reported launch",
+        "status": "used",
+        "context": "Subscription payments; no native trial support at reported launch",
+        "evidence": {
+          "section": "How did you launch viral.app and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/viral-app#how-did-you-launch-viral-app-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 466,
+            "char_end": 471,
+            "support_sha256": "071f6a23c5b1b0192f0029af31d57c0cf7635fe8f614acb9c96d9615c67d6567"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "TikTok, YouTube and Instagram are monitored platforms; the collection/analytics implementation stack is not disclosed."
+  },
+  "description": "Short-form content analytics SaaS tracking many internal and external creator accounts across TikTok, YouTube and Instagram.",
+  "customer": "Consumer-app builders, UGC marketers and teams managing short-form distribution",
+  "problem": "Manually tracking many accounts and creators made campaign oversight expensive and confusing.",
+  "business_model": "Subscription analytics, initially a hard paywall with manually granted trials, later a cheaper entry tier.",
+  "pricing_at_source_date": "Initial subscription discussed at $80 monthly; subsequent low-priced entry tier amount absent.",
+  "build": {
+    "summary": "Three cofounders stopped other consumer projects to build a tool for their own tracking problem, launching about a month after development began. Polar payment limitations shaped trial handling.",
+    "section": "How did you build the initial version of viral.app?",
+    "source_url": "https://www.starterstory.com/stories/viral-app#how-did-you-build-the-initial-version-of-viral-app",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 710,
+      "support_sha256": "d43b021f9cd3e41be2cce955af33c53f25e92c44267db04e80943431cc84bbbd"
+    }
+  },
+  "advantages": [
+    "Direct experience coordinating many TikTok accounts and creators.",
+    "Cofounder’s existing consumer-app audience on X supported launch."
+  ],
+  "replication_notes": [
+    "The paying-user signal is stronger than social impressions, but seven weeks of MRR does not establish retention.",
+    "Manual one-month discounts gathered feedback when payment tooling lacked trials. Later low-priced access functioned as a paid evaluation route.",
+    "SEO had not yet produced traffic and affiliates were still being prepared; these must not be counted as established growth drivers."
+  ],
+  "evidence_gaps": [
+    "No paid-customer count, gross margin, data/API costs, CAC or churn.",
+    "No underlying data-collection architecture, framework or hosting.",
+    "Founder speculation about AI content ranking penalties is not established causality."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "X founder content",
+      "status": "used",
+      "tactic": "Launch and case-study posts generated signups and subscribers; main current channel.",
+      "section": "How did you launch viral.app and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/viral-app#how-did-you-launch-viral-app-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 876,
+        "support_sha256": "89c19db0944aaa0b2e471ded4362239e79dc37dd8a520f69a67bd3464e469c64"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Backlinks and articles tried but no traffic yet; separate AI-content blog also not ranking well.",
+      "section": "What was the growth strategy for viral.app and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/viral-app#what-was-the-growth-strategy-for-viral-app-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1832,
+        "support_sha256": "5e6975c1ac9ebda4e49cbbb33281a872cb3c5494a459d622e28948d3661a166c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliates",
+      "status": "planned",
+      "tactic": "Wider outreach in preparation.",
+      "section": "What was the growth strategy for viral.app and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/viral-app#what-was-the-growth-strategy-for-viral-app-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1832,
+        "support_sha256": "5e6975c1ac9ebda4e49cbbb33281a872cb3c5494a459d622e28948d3661a166c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn and Reddit",
+      "status": "used",
+      "tactic": "Professional connections, cross-posted content and helpful replies.",
+      "section": "What was the growth strategy for viral.app and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/viral-app#what-was-the-growth-strategy-for-viral-app-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1832,
+        "support_sha256": "5e6975c1ac9ebda4e49cbbb33281a872cb3c5494a459d622e28948d3661a166c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free tools and sharing",
+      "status": "used",
+      "tactic": "Audience checker and MCP server serve as lead magnets; screenshot prompts encourage product sharing.",
+      "section": "What was the growth strategy for viral.app and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/viral-app#what-was-the-growth-strategy-for-viral-app-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1832,
+        "support_sha256": "5e6975c1ac9ebda4e49cbbb33281a872cb3c5494a459d622e28948d3661a166c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 5000,
+      "unit": "money",
+      "period": "Seven weeks after launch",
+      "currency": "unspecified_dollar",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/viral-app#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 508,
+        "char_end": 518,
+        "support_sha256": "61ec561390281871afc23425ca0550721a4d6859ac7f3a35af9a43b5a5f5ae49"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-07-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial monthly subscription price",
+      "value": 80,
+      "unit": "money",
+      "period": "Launch hard-paywall offer",
+      "currency": "unspecified_dollar",
+      "section": "How did you launch viral.app and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/viral-app#how-did-you-launch-viral-app-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 709,
+        "char_end": 727,
+        "support_sha256": "fc2afbd0ec233d63ed50606a8a05ab48cb756e3e45023029d0e35c146a3d1de8"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-07-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

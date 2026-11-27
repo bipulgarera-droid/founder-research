@@ -1,0 +1,194 @@
+{
+  "id": "story-speedy-squirrel-meticulously-engineered-shopify-apps",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps",
+  "content_sha256": "281b6a2a7f3cb218576134e6e94aee4f4572abf20bef617860c513d04f214625",
+  "source_published_at": "2024-12-13T00:00:00+00:00",
+  "source_word_count": 1208,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:58:26.536271+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 689,
+      "support_sha256": "1570e822ae895c5ff3cca45b8b35cc91f4988e9677d71fcd1b881076fba2e42b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps",
+    "content_sha256": "281b6a2a7f3cb218576134e6e94aee4f4572abf20bef617860c513d04f214625",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Shopify",
+        "role": "platform",
+        "status": "used",
+        "context": "Host application marketplace and commerce platform.",
+        "evidence": {
+          "section": "Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 119,
+            "char_end": 138,
+            "support_sha256": "fe8ca9281ad32db6e0bab1b5d0404ec61be55e4a13c2d9263148a52c020e2ce7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "No implementation stack supplied; carriers are integration endpoints rather than infrastructure."
+  },
+  "business_type": "software_product",
+  "description": "Speedy Squirrel operates Shopify apps led by ShipMagic, a shipping-rate calculator with configurable rules and carrier connections. It helps merchants charge more appropriate shipping at checkout.",
+  "customer": "Shopify merchants with shipping requirements that standard settings do not cover well.",
+  "problem": "Merchants need rates reflecting their business rules and available carriers rather than inaccurate flat assumptions.",
+  "business_model": "Flat monthly subscriptions with feature-based tiers. The company has several apps, and the reported business revenue is not explicitly isolated to ShipMagic.",
+  "pricing_at_source_date": "No tier prices supplied. The app was free during its first three months, then charged subscriptions; prices subsequently increased.",
+  "acquisition": [
+    {
+      "channel": "Research through a free app",
+      "status": "used",
+      "tactic": "Offered a separate free tool in exchange for merchant conversations, uncovering shipping pain and potential early users.",
+      "section": "How did you build the initial version of Speedy Squirrel?",
+      "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#how-did-you-build-the-initial-version-of-speedy-squirrel",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2267,
+        "support_sha256": "f122539a75836efc0b1dc2d3bfb5062ccd215b9e39ca4a1f18d3defa65f16cb2"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Shopify marketplace discovery",
+      "status": "used",
+      "tactic": "Optimized listing text and keywords; the founder attributes early visibility partly to installs and reviews during the free period.",
+      "section": "How did you launch Speedy Squirrel and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#how-did-you-launch-speedy-squirrel-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1064,
+        "support_sha256": "fe9c109edcc1bb0f936f04721494f326deb83051364edb23ff329dc5c5176e84"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Relevant search results and forums",
+      "status": "used",
+      "tactic": "Contributed to pages and discussions around shipping problems and participated in Shopify forums.",
+      "section": "What was the growth strategy for Speedy Squirrel and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#what-was-the-growth-strategy-for-speedy-squirrel-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1584,
+        "support_sha256": "25276c77351baa58fd23910e5a8fafd958479d12bb6e7623cc81ac710e0a9fda"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "Founder favors organic channels; no actual paid test or measured outcome is supplied.",
+      "section": "What was the growth strategy for Speedy Squirrel and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#what-was-the-growth-strategy-for-speedy-squirrel-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1584,
+        "support_sha256": "25276c77351baa58fd23910e5a8fafd958479d12bb6e7623cc81ac710e0a9fda"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly business revenue",
+      "value": 11000,
+      "unit": "money per month",
+      "period": "At December 2024 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate company revenue across app portfolio, not explicitly ShipMagic-only MRR",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 665,
+        "char_end": 688,
+        "support_sha256": "d0d0a850768cd5802cb7e2abaf09712e6b2940e2975cd05cd946fadc8e30fd5c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial launch cost",
+      "value": 200,
+      "unit": "money",
+      "period": "Initial ShipMagic launch",
+      "currency": "unspecified_dollar",
+      "qualifier": "Reported developer-account and design/asset costs, excluding founder labor and ongoing infrastructure",
+      "section": "How did you build the initial version of Speedy Squirrel?",
+      "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#how-did-you-build-the-initial-version-of-speedy-squirrel",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1121,
+        "char_end": 1139,
+        "support_sha256": "97c1ebc1f0a5a7decc4d63f88ecca998272c45b569a2bce9b5304b5b91c2623b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported new daily installs",
+      "value": 15,
+      "unit": "installs per day",
+      "period": "At source date",
+      "qualifier": "Greater than 15; not paid conversion or retained customers",
+      "section": "How did you launch Speedy Squirrel and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#how-did-you-launch-speedy-squirrel-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 813,
+        "char_end": 839,
+        "support_sha256": "517ac66912bfa2f64534f2e33604f7fb3446837e3a3f816575428fa3dfd93531"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An experienced developer/product manager identified requirements through merchant interviews, then time-boxed a small first version. Carrier integrations and subsequent user-requested features extended the app. The source does not name languages, frameworks, hosting or database.",
+    "section": "How did you build the initial version of Speedy Squirrel?",
+    "source_url": "https://www.starterstory.com/stories/speedy-squirrel-meticulously-engineered-shopify-apps#how-did-you-build-the-initial-version-of-speedy-squirrel",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2267,
+      "support_sha256": "f122539a75836efc0b1dc2d3bfb5062ccd215b9e39ca4a1f18d3defa65f16cb2"
+    }
+  },
+  "advantages": [
+    "Relevant development experience and a marketplace containing buyers with explicit shipping problems supported a narrow product scope."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: an app-store niche can concentrate demand, but visibility depends on the platform and competition; historical launch tactics are not a durable ranking guarantee.",
+    "The rapid MVP relied on prior skills and intense work. Validate carrier coverage, support burden and paid retention rather than assuming low launch cash implies low full cost."
+  ],
+  "evidence_gaps": [
+    "No plan prices, profit, CAC, LTV, churn or paid-ad result.",
+    "Ranking explanations are founder interpretations; free installs and reviews do not establish unit economics."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

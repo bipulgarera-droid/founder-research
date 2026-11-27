@@ -1,0 +1,363 @@
+{
+  "id": "story-i-launched-an-app-to-help-people-find-financial-freedom",
+  "business_name": "Exirio",
+  "business_domain": "exirio.com",
+  "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom",
+  "content_sha256": "250cb87f7e109ca2714e889b7b63aa55c1969ed34970c6b3dcde5053cb9c9647",
+  "source_published_at": "2021-09-09T00:00:00+00:00",
+  "source_word_count": 1244,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:48:10.411519+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you, and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 845,
+      "support_sha256": "fe7d8358ea4c321380394bfaf4ef6a3d5c9110866d2ab41d778987e9f5c800ad"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom",
+    "content_sha256": "250cb87f7e109ca2714e889b7b63aa55c1969ed34970c6b3dcde5053cb9c9647",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 76,
+            "char_end": 92,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "Communication",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 97,
+            "char_end": 104,
+            "support_sha256": "053bc65874ad6098e58c41c57b378a2f36b0220e5e0b46722245e6c2f796818c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 357,
+            "char_end": 363,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Cloud",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 364,
+            "char_end": 367,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "Database",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 368,
+            "char_end": 378,
+            "support_sha256": "cc52d03280b7034c8e3653d2748ebd489a873ef4bbc89cb187fbfcabfbbf6873"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Redis",
+        "role": "Data/cache",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 379,
+            "char_end": 384,
+            "support_sha256": "cbdf2d0c758b2c72f75f6317404a7281d11e45a134e8d595e7c38e5f91caabcc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "InfluxDB",
+        "role": "Database",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 385,
+            "char_end": 393,
+            "support_sha256": "951fea4de68e13c5b22cbf6acc26792ddf82c53db4a35f6f67f1e6347b5842b2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Python",
+        "role": "Backend",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 394,
+            "char_end": 400,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flask",
+        "role": "Backend framework",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 401,
+            "char_end": 406,
+            "support_sha256": "c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "Frontend",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 407,
+            "char_end": 412,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WordPress",
+        "role": "Website",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 413,
+            "char_end": 422,
+            "support_sha256": "712297890c221ff0492423f14d5df9faf5f9171813c32428c07c196b335d6fc9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM/marketing",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 474,
+            "char_end": 481,
+            "support_sha256": "5f5f6ddd5dbf171077a052fe33f2d349f2b3ee91a732c461fb380d801a482d3e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Buffer",
+        "role": "Social marketing",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 482,
+            "char_end": 488,
+            "support_sha256": "e44193fd2d21722a46c8fcab041508d4c5be95a34828b72c631df53e8d7e20a6"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Exirio aggregates wealth and investment information to help users monitor their portfolios.",
+  "customer": "Individuals tracking multiple assets, including people maintaining manual wealth spreadsheets.",
+  "problem": "Updating spreadsheets is time-consuming and may provide limited insight into overall performance.",
+  "business_model": "Consumer financial app; monetization, subscription terms and paid uptake are not established in this early account.",
+  "pricing_at_source_date": "No pricing, free/paid split or billing cadence stated.",
+  "acquisition": [
+    {
+      "channel": "Recommendations",
+      "tactic": "Personal recommendations were the primary channel during early growth.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 831,
+        "support_sha256": "94b9ef3d9f78e46297b3d7c44ca2b8a94df791bde71049b1c16d286b40f54258"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Communities/social",
+      "tactic": "Product Hunt, Crunchbase, social accounts, Quora and Reddit generated discovery and feedback.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 874,
+        "support_sha256": "938bb5c78d49f8655ea06e6d8aab253e957bfda7c096fe2a13e28e183a072c70"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "tactic": "Testing basic Google, Facebook and LinkedIn ads; effectiveness still under evaluation.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 831,
+        "support_sha256": "94b9ef3d9f78e46297b3d7c44ca2b8a94df791bde71049b1c16d286b40f54258"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer research",
+      "tactic": "Weekly user conversations guided prioritized features and iteration.",
+      "status": "used",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 683,
+        "support_sha256": "9004a47d899047eb6cf54edfe32c5a41eaa167c4130dfedd4be0accee014f4ed"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported weekly organic growth",
+      "value": 10,
+      "unit": "percent/week",
+      "currency": null,
+      "period": "At September 2021 interview",
+      "qualifier": "Approximate early growth, with no baseline, observation window or precise measure; not revenue growth",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 99,
+        "support_sha256": "ee3999aef82b174114e8f9a0438eeaaa43bed0794cb6bd8fbcfbbdb0fef9035c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-09-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder assembled an international development, design, marketing and investment team, with some intended to become shareholders. Launched a basic spreadsheet-like product and iterated rather than awaiting completeness. A long future feature roadmap remained.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-launched-an-app-to-help-people-find-financial-freedom#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 683,
+      "support_sha256": "9004a47d899047eb6cf54edfe32c5a41eaa167c4130dfedd4be0accee014f4ed"
+    }
+  },
+  "advantages": [
+    "Founder combined computer science, economics, banking consulting and fintech/AI experience.",
+    "Access to a distributed professional team and early user feedback."
+  ],
+  "replication_notes": [
+    "Useful discovery and stack evidence, but financial viability is unproven in this source.",
+    "The promise of better investment decisions is a product proposition, not measured investment performance.",
+    "The app requires ongoing data/security work; an early growth percentage without a base is insufficient for sizing demand."
+  ],
+  "evidence_gaps": [
+    "No revenue, customers, paid conversion, costs, build duration, CAC or churn.",
+    "No results from the paid tests or substantiation of security/performance claims."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

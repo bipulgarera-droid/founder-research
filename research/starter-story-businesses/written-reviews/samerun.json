@@ -1,0 +1,130 @@
+{
+  "id": "story-samerun",
+  "business_name": "SameRun",
+  "business_domain": "same.run",
+  "source_url": "https://www.starterstory.com/stories/samerun",
+  "content_sha256": "c34fafb1a5a4e6afe4707baa43468cc629209aef05b324b541a452b3c1626d21",
+  "source_published_at": "2022-04-17T00:00:00+00:00",
+  "source_word_count": 1659,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:16:19.508299+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/samerun",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1399,
+      "support_sha256": "8b217b4e1a7f3f251267c7dc1f14e3f3fc29d890bac1f32c969cc3160e67ab8e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/samerun",
+    "content_sha256": "c34fafb1a5a4e6afe4707baa43468cc629209aef05b324b541a452b3c1626d21",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Flutter",
+        "role": "app framework",
+        "context": "SameRun application implementation.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/samerun#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 66,
+            "char_end": 73,
+            "support_sha256": "c903759742b75021c0daffedc7592cbc303fce8d37909a875f7eac996ae266d2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase",
+        "role": "backend",
+        "context": "Application backend.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/samerun#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 95,
+            "char_end": 103,
+            "support_sha256": "4f3a3e91015ed845f6eb5550bc3334001c9501620b1d75299234903fe95f527e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "SameRun is a social running app that lets friends join shared audio runs from different locations.",
+  "customer": "Runners, and some cyclists, seeking companionship and motivation at a distance.",
+  "problem": "Running alone is less enjoyable for the founder and initial users; phone-based group runs suggested a lightweight app.",
+  "business_model": "Early community product with monetization unresolved. Founder explicitly does not yet know how to make it profitable.",
+  "pricing_at_source_date": "No paid plan, revenue or commercial pricing established.",
+  "acquisition": [
+    {
+      "channel": "running communities",
+      "tactic": "Talked with clubs and shoe stores, tested with runners and obtained user-led invitations.",
+      "status": "used",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/samerun#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2499,
+        "support_sha256": "33a6369895fbc3ad2531eb0cd5192f22776f76c026c36b24fb5cf1a82aaf8c8e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "friend sharing",
+      "tactic": "Profile/run links could be viewed before login, with phone confirmation creating an account when joining.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/samerun#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 770,
+        "support_sha256": "fc238a1ca46131d1d7510a8015e895b0fb4f19d0cee84542cbe9457220b5f292"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "An experienced startup operator built a basic shared audio channel over several evenings, tested it immediately and reached a first MVP roughly a week later. Added social features after observing reluctance to join public runs. Flutter and Firebase supported the implementation.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/samerun#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2499,
+      "support_sha256": "33a6369895fbc3ad2531eb0cd5192f22776f76c026c36b24fb5cf1a82aaf8c8e"
+    }
+  },
+  "advantages": [
+    "Founder had helped launch more than fifty products through a separate startup studio.",
+    "Existing reusable development and business processes reduced setup effort."
+  ],
+  "replication_notes": [
+    "Rapid development demonstrates technical execution, not validated monetization.",
+    "Test the social dependency: users may need friends present before the app provides continuing value.",
+    "Low cash spending omits founder expertise and labor accumulated through prior ventures."
+  ],
+  "evidence_gaps": [
+    "No revenue, paid customers, active-user count, CAC or retention measurement.",
+    "The proposed link between friend connections and reduced churn is a hypothesis, not established cohort evidence.",
+    "Narrative says the idea arose in July this year despite April 2022 publication; chronology is uncertain.",
+    "FounderBlocks output and venture-building history are separate from SameRun performance."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

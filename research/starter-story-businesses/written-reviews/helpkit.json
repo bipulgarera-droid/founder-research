@@ -1,0 +1,367 @@
+{
+  "id": "story-helpkit",
+  "business_name": "Helpkit",
+  "business_domain": "helpkit.so",
+  "source_url": "https://www.starterstory.com/stories/helpkit",
+  "content_sha256": "573ccb616f1ec14143051a0bc9b5db8885c8ed86e56d6148f0d4fb038160655d",
+  "source_published_at": "2022-11-13T00:00:00+00:00",
+  "source_word_count": 2482,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:54:05.937804+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/helpkit#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1200,
+      "support_sha256": "0791aa811d9f1b4f8b3b730b9a18b3a00ef60104882d726f37679a59ff6ab858"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/helpkit",
+    "content_sha256": "573ccb616f1ec14143051a0bc9b5db8885c8ed86e56d6148f0d4fb038160655d",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Nuxt.js",
+        "role": "Frontend",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 56,
+            "char_end": 63,
+            "support_sha256": "d9b553071b1e8e70faa872351dcd7faa4aee09d48ee8362a7eda7a7b10670749"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "Frontend styling",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 76,
+            "char_end": 88,
+            "support_sha256": "6fec5b215920e00b36398666c76ba0e438cea0a05c04e8e2b269caa66d174e2a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Strapi",
+        "role": "Backend",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 101,
+            "char_end": 107,
+            "support_sha256": "ff24b290780646a910e6d558c02b3d15ae5ce093df027c5ecdfeb59f87da0463"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 119,
+            "char_end": 124,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "VS Code",
+        "role": "Development",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 135,
+            "char_end": 142,
+            "support_sha256": "af437cf8caed3e5176af028c40a62af1291c7969025a1c14b064c6730e162c1d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Fig",
+        "role": "Development",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 119,
+            "char_end": 122,
+            "support_sha256": "80c5f7f3bb0ba9e9a5da803bfee916a2328243d9cbf4b936a8ce4acb0dd09a84"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Content/productivity",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 171,
+            "char_end": 177,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Alfred",
+        "role": "Productivity",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 194,
+            "char_end": 200,
+            "support_sha256": "e88cfa8fbf9a4fa868946bbfbb4c9e2f34548a6285e54dea603a90931992eeac"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Texts",
+        "role": "Productivity",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 217,
+            "char_end": 222,
+            "support_sha256": "48e0ef1e260d7b6d7eb115391cbb79309bf27e95b91464527e735f00ee892e4f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Spark",
+        "role": "Email/productivity",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 239,
+            "char_end": 244,
+            "support_sha256": "529bc3b07127ecb7e53a4dcf1991d9152c24537d919178022b2c42657f79a26b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Setapp",
+        "role": "Software bundle",
+        "context": "Explicitly named founder/product tool.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helpkit#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 261,
+            "char_end": 267,
+            "support_sha256": "bc031f81734b4d0224e67e40c52fa3c792c4139eea23efa316c79e5ee9af9c97"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "HelpKit publishes Notion pages as customizable knowledge bases, help centers and documentation sites with embedded support widgets.",
+  "customer": "Companies already using Notion that need professional external documentation.",
+  "problem": "Standalone Notion pages lack desired branding, customization and support-oriented presentation.",
+  "business_model": "Bootstrapped B2B SaaS; original discounted annual preorder preceded regular paid accounts.",
+  "pricing_at_source_date": "One-year discounted preorders offered; exact price and current plans undisclosed.",
+  "acquisition": [
+    {
+      "channel": "Build in public",
+      "tactic": "Shared mockups, development and launch on Twitter; early Notion-community interest and two preorders despite missing a ten-preorder goal.",
+      "status": "used",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/helpkit#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2357,
+        "support_sha256": "4f347656df8707ecf179994509bf34fe12cb750671a8900d82cbedc295ab6c4a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Founder communities",
+      "tactic": "Reddit and Indie Hackers posts gained newsletter/homepage exposure.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helpkit#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2423,
+        "support_sha256": "c7a67d6dac539a40061deb2bcb25d90126c51a13daefd019e635b90b30b3493b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free tool/SEO",
+      "tactic": "Notion Simple Table solved a specific ecosystem gap and drew community attention and search demand.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helpkit#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2423,
+        "support_sha256": "c7a67d6dac539a40061deb2bcb25d90126c51a13daefd019e635b90b30b3493b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "tactic": "Early launch customers came without paid advertising; later paid-channel use is not established.",
+      "status": "not_used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/helpkit#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 659,
+        "support_sha256": "4afe5b7799379b940b9f20ea158bec5f3141064418dc37dd0a78d1cb3d68f600"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Companies served",
+      "value": 150,
+      "unit": "companies",
+      "currency": null,
+      "period": "November 2022",
+      "qualifier": "Lower bound; no independent paid/active reconciliation",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/helpkit#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 303,
+        "char_end": 329,
+        "support_sha256": "76dfd9001cd382f4a5583745d22fb33da7f796a704fe981eb62c761aaa052ac6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial preorders",
+      "value": 2,
+      "unit": "orders",
+      "currency": null,
+      "period": "July 2021 validation period",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/helpkit#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1779,
+        "char_end": 1811,
+        "support_sha256": "0b911afe7a6846c862bacd7eb5c0a8be6572e7ca58e8c8307d625a97068905a9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP build",
+      "value": 30,
+      "unit": "days",
+      "currency": null,
+      "period": "Initial build decision/plan",
+      "qualifier": "Founder describes committed MVP schedule; no separately timestamped completion verification",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/helpkit#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2326,
+        "char_end": 2356,
+        "support_sha256": "9ea34a564b673aceb352680602f7dfd3e4df411715e9d61b6a0791b668f0ecab"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Developer mocked up the idea in Figma and offered preorders before implementation. Built despite weak initial preorder numbers, then shared the MVP and iterated with customers. Notion supplies source content; frontend uses Nuxt/Tailwind and backend Strapi.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/helpkit#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2357,
+      "support_sha256": "4f347656df8707ecf179994509bf34fe12cb750671a8900d82cbedc295ab6c4a"
+    }
+  },
+  "advantages": [
+    "Founder had other software experience, a small existing Twitter audience and direct support-documentation needs.",
+    "Growing Notion ecosystem supplied a concentrated audience and integration opportunity."
+  ],
+  "replication_notes": [
+    "Narrative says the original $3K MRR goal was exceeded by $2K; this is reported approximate scale, not separately verified accounting.",
+    "Platform dependence is explicit: Notion eventually added the table feature that motivated the free acquisition tool.",
+    "Revenue belongs to HelpKit rather than all products under Seven Degrees Labs."
+  ],
+  "evidence_gaps": [
+    "No net margin, CAC, churn, current pricing, development cash cost or channel attribution.",
+    "Founder examples of customer calls are partly advice; not all recommended tools are confirmed used."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

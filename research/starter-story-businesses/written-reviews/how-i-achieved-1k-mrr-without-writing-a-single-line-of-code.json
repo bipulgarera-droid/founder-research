@@ -1,0 +1,318 @@
+{
+  "id": "story-how-i-achieved-1k-mrr-without-writing-a-single-line-of-code",
+  "business_name": "Bluetick.io",
+  "business_domain": "bluetick.io",
+  "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code",
+  "content_sha256": "8e1551d4384705e7e8445aced76ee442631823edf297f62c2f03b0a9ef907de2",
+  "source_published_at": "2019-06-07T00:00:00+00:00",
+  "source_word_count": 3129,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:41:00.548335+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1890,
+      "support_sha256": "eb34a5a6598f039f4352374b73d68f95e7ceeca23fea54c1810f1bc8b56aa112"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code",
+    "content_sha256": "8e1551d4384705e7e8445aced76ee442631823edf297f62c2f03b0a9ef907de2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Microsoft Azure",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2430,
+            "char_end": 2445,
+            "support_sha256": "9b480cc1f9f0e31cac4beacd9d80903745386ae0ad03dd4852cba02615e1295f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Azure Table / Blob / Queue",
+        "role": "storage and queues",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2652,
+            "char_end": 2690,
+            "support_sha256": "76b4c93ebef6e85cf0b7b1f2648735062fb06a67d97c49229da927f42198fdc2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 20,
+            "char_end": 26,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Drip",
+        "role": "email marketing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 168,
+            "char_end": 172,
+            "support_sha256": "4b841ee399ae9ddd270d184f925054bc95610c149c8e9ca646109fb4c3e92ca9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bluetick.io",
+        "role": "individual follow-ups",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 341,
+            "char_end": 352,
+            "support_sha256": "f90f3fa603c39083d23f9b29a354e1ab8200616b3cd35e1629f3deb7d68e65be"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Teamwork",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 420,
+            "char_end": 428,
+            "support_sha256": "4a84556e7fd02081e0e92242b82822cce9eb6bae14aec2590bbf14c24e74930e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Teamwork Desk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 515,
+            "char_end": 528,
+            "support_sha256": "4e23162debfeb7f6d52e33d58f45ed434ec5f0308e3ec7027945f82694ccd1e0"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Bluetick automates email follow-ups until recipients reply or complete an action, for sales, support and other customer-facing workflows.",
+  "customer": "Salespeople, customer-success teams, founders and agencies managing follow-up communication.",
+  "problem": "Important requests are forgotten, while manually tracking replies and actions consumes time and attention.",
+  "business_model": "Self-funded subscription SaaS; initial prepayments represented commitments rather than active recurring usage.",
+  "pricing_at_source_date": "Plan prices absent.",
+  "acquisition": [
+    {
+      "channel": "Network / prepaid validation",
+      "status": "used",
+      "tactic": "Interviewed contacts, asked for introductions, demoed wireframes and requested payment; some verbal supporters declined to pay.",
+      "section": "Take us through the process of building the product.",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#take-us-through-the-process-of-building-the-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3310,
+        "support_sha256": "1066da3fa5dcbcbac92fb4c1865a2ed15f6c8c7c9f837d13d1af4f50ba4e2a03"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free utility / partner campaign",
+      "status": "used",
+      "tactic": "An email subject-line tester collected addresses; a campaign on an existing partner tool generated new leads, not proven customers.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3003,
+        "support_sha256": "70497e1055a669fd738c04757d95eb8ac56f1f87ce93df937cd6603fa3cdee16"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Podcast / webinars",
+      "status": "used",
+      "tactic": "Founder’s own audience and guest appearances built awareness; partner webinars supplied qualified contacts.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3003,
+        "support_sha256": "70497e1055a669fd738c04757d95eb8ac56f1f87ce93df937cd6603fa3cdee16"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Agencies / founder onboarding",
+      "status": "used",
+      "tactic": "Agency customers expanded usage with their own clients. Personal onboarding calls correlated with longer retention but were not randomized evidence.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3003,
+        "support_sha256": "70497e1055a669fd738c04757d95eb8ac56f1f87ce93df937cd6603fa3cdee16"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Prepayment-derived nominal MRR",
+      "value": 1000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Before coding during validation",
+      "qualifier": "Over; prepayments, not active subscription run rate",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1813,
+        "char_end": 1844,
+        "support_sha256": "8aeb9c1bf5178e50d8c24a1a088c1f2a835a049c0d5f33dfaec53646392bc9af"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-06-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Contractor expenditure",
+      "value": 15000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "Early build",
+      "section": "Take us through the process of building the product.",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#take-us-through-the-process-of-building-the-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2158,
+        "char_end": 2185,
+        "support_sha256": "13d04be6afcc1a59b85c34b6c4491986a4e6436f498399ce70eaeb7beb3f8cde"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-06-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Partner-campaign email leads",
+      "value": {
+        "min": 400,
+        "max": 500
+      },
+      "unit": "email addresses per month",
+      "currency": null,
+      "period": "While joint campaign ran",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 779,
+        "char_end": 812,
+        "support_sha256": "4c85824732be6031fa6aaaea02a7333c06db47078e5c0b9357807f69dfc6a253"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-06-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Onboarding-call retention association",
+      "value": 5,
+      "unit": "times longer",
+      "currency": null,
+      "period": "At source; cohorts unspecified",
+      "qualifier": "At least; association, not causal effect",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 2728,
+        "char_end": 2746,
+        "support_sha256": "80d5ea06f4cee6e321c7db4ddda98ffa3e8973020b2474888928c8d19d49ec3b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-06-07T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Three contractors targeted three months; minimally functional product took four-to-five months, then another six-to-eight to become usable. Founder also coded and repeatedly rewrote mailbox storage. Azure infrastructure grew from one to four servers as mailbox synchronization loads varied widely.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-i-achieved-1k-mrr-without-writing-a-single-line-of-code#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3310,
+      "support_sha256": "1066da3fa5dcbcbac92fb4c1865a2ed15f6c8c7c9f837d13d1af4f50ba4e2a03"
+    }
+  },
+  "advantages": [
+    "Developer experience, consulting cash, a startup podcast/conference audience and personal network enabled validation and first customers."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: paid interest is stronger than compliments but still requires actual activation and renewals. Model synchronization, support and founder time; headline no-code wording describes pre-sales, not implementation."
+  ],
+  "evidence_gaps": [
+    "Founder explicitly says profitable only before valuing his time. No current MRR, plan prices, numeric churn, CAC or payback.",
+    "$5K and $10K MRR were future milestones. Unlimited beta delayed adoption despite prepayments."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

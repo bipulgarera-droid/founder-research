@@ -1,0 +1,193 @@
+{
+  "id": "story-greenpal",
+  "business_name": "GreenPal",
+  "business_domain": "yourgreenpal.com",
+  "source_url": "https://www.starterstory.com/stories/greenpal",
+  "content_sha256": "558514995e2cbd607f9d93987e45fc6a952c3b66139d4d4bf9d2ca5c6d53f1d5",
+  "source_published_at": "2022-07-01T00:00:00+00:00",
+  "source_word_count": 1683,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:13:06.509222+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/greenpal#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1016,
+      "support_sha256": "819ea4fcbff271a98f836858654291efba5108a3c1b561a866d257561f505e9d"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/greenpal",
+    "content_sha256": "558514995e2cbd607f9d93987e45fc6a952c3b66139d4d4bf9d2ca5c6d53f1d5",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Fiverr",
+        "role": "Outsourced small operational and design tasks",
+        "status": "used",
+        "context": "Outsourced small operational and design tasks",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/greenpal#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 69,
+            "char_end": 75,
+            "support_sha256": "bbfb5f409c7b349e05662659bc5b8224b69e8f673fe89de0b625143442efcb53"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "HubSpot text at the end is a publisher promotion, not founder-reported usage."
+  },
+  "description": "Lawn-care marketplace connecting homeowners with local providers, with operating tools for small lawn businesses.",
+  "customer": "Homeowners and independent lawn-care providers",
+  "problem": "Difficulty finding dependable local mowing services and coordinating recurring work.",
+  "business_model": "Marketplace; commission, take rate and revenue-recognition method not disclosed.",
+  "pricing_at_source_date": "Customer pricing and platform fees absent.",
+  "build": {
+    "summary": "First desktop-only outsourced version failed after about $95,000 in spending; rebuilt as responsive web and native mobile apps. Early local users were interviewed to direct changes.",
+    "section": "Take us through the process of designing and prototyping the original version of GreenPal.",
+    "source_url": "https://www.starterstory.com/stories/greenpal#take-us-through-the-process-of-designing-and-prototyping-the-original-version-of-greenpal",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 807,
+      "support_sha256": "77195976e9d7bf2491ca427e298dca73d807ff65b8b388cc2ba5a3331d043d63"
+    }
+  },
+  "advantages": [
+    "Founder ran and sold a substantial landscaping company after fifteen years in the industry.",
+    "Personal credit enabled an $85,000 unsecured line; founder had operational and local market knowledge."
+  ],
+  "replication_notes": [
+    "This is a two-sided local service business, not a simple subscription app. Local supply, repeat fulfillment and hands-on retention work are central.",
+    "Early ads burned money; Facebook groups and local SEO proved more useful in the founder’s account.",
+    "Bootstrapped here means no equity investor, not no debt or financial resources. Annual transaction/revenue terminology needs clarification before comparing against SaaS MRR."
+  ],
+  "evidence_gaps": [
+    "Opening alternates between over $30m annual revenue and an expectation to surpass it; gross transaction volume versus net platform revenue is not defined.",
+    "No take rate, margin, churn, CAC or quantified paid-ad returns.",
+    "Native frameworks and infrastructure not disclosed."
+  ],
+  "business_type": "marketplace",
+  "acquisition": [
+    {
+      "channel": "Door hangers",
+      "status": "used",
+      "tactic": "Distributed over 300,000 locally across three months for over 400 early users.",
+      "section": "Describe the process of launching the business and getting your first customers.",
+      "source_url": "https://www.starterstory.com/stories/greenpal#describe-the-process-of-launching-the-business-and-getting-your-first-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1787,
+        "support_sha256": "258e88ab406f4160747917e28aee5a93d4f92b2439f276987bfff264c8a3c0b4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "used_unprofitable",
+      "tactic": "Twitter, Facebook and Google ad experiments described as burning money.",
+      "section": "Describe the process of launching the business and getting your first customers.",
+      "source_url": "https://www.starterstory.com/stories/greenpal#describe-the-process-of-launching-the-business-and-getting-your-first-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1787,
+        "support_sha256": "258e88ab406f4160747917e28aee5a93d4f92b2439f276987bfff264c8a3c0b4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook groups",
+      "status": "used",
+      "tactic": "Individual engagement and help reportedly produced the first 10,000 customers.",
+      "section": "Describe the process of launching the business and getting your first customers.",
+      "source_url": "https://www.starterstory.com/stories/greenpal#describe-the-process-of-launching-the-business-and-getting-your-first-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1787,
+        "support_sha256": "258e88ab406f4160747917e28aee5a93d4f92b2439f276987bfff264c8a3c0b4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Local SEO",
+      "status": "used",
+      "tactic": "Developed local search as an ongoing acquisition capability.",
+      "section": "Describe the process of launching the business and getting your first customers.",
+      "source_url": "https://www.starterstory.com/stories/greenpal#describe-the-process-of-launching-the-business-and-getting-your-first-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1787,
+        "support_sha256": "258e88ab406f4160747917e28aee5a93d4f92b2439f276987bfff264c8a3c0b4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personal retention calls",
+      "status": "used",
+      "tactic": "Called users showing inactivity, missed repeat bookings or negative feedback.",
+      "section": "Describe the process of launching the business and getting your first customers.",
+      "source_url": "https://www.starterstory.com/stories/greenpal#describe-the-process-of-launching-the-business-and-getting-your-first-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1787,
+        "support_sha256": "258e88ab406f4160747917e28aee5a93d4f92b2439f276987bfff264c8a3c0b4"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Initial credit line",
+      "value": 85000,
+      "unit": "money",
+      "period": "Startup financing",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/greenpal#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 680,
+        "char_end": 706,
+        "support_sha256": "7d23e5472f9923d6fe0a138ba20c4d070028e77787e5bec16afebce6af3b63f5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-07-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Failed first-version spending",
+      "value": 95000,
+      "unit": "money",
+      "period": "Initial desktop product",
+      "currency": "unspecified_dollar",
+      "section": "Take us through the process of designing and prototyping the original version of GreenPal.",
+      "source_url": "https://www.starterstory.com/stories/greenpal#take-us-through-the-process-of-designing-and-prototyping-the-original-version-of-greenpal",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 548,
+        "char_end": 561,
+        "support_sha256": "3801cabf8e748549c41ebab9526bb7d4015af415a0ca622ff6fe5863e286da4e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-07-01T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,263 @@
+{
+  "id": "story-badger-maps-building-a-sales-route-planning-app-to-3-3m-arr",
+  "business_name": "Badger Maps",
+  "business_domain": "badgermapping.com",
+  "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr",
+  "content_sha256": "21b042ed9434a62046e360a5a4358f8d5a8461933f42c613a8d9c58e1e7c249f",
+  "source_published_at": "2019-03-24T00:00:00+00:00",
+  "source_word_count": 2636,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.643384+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 582,
+      "support_sha256": "db36db6a21dbafa795f3251d6b97531661adda287a5c9010104b405e04bc28bf"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr",
+    "content_sha256": "21b042ed9434a62046e360a5a4358f8d5a8461933f42c613a8d9c58e1e7c249f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Maps API",
+        "role": "mapping",
+        "status": "used",
+        "context": "Core application platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 396,
+            "char_end": 491,
+            "support_sha256": "fc66573e033e8306ef54513e0af62fd99941a2a285578a5a83ce06ace6626b84"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "hosting/infrastructure",
+        "status": "used",
+        "context": "Core application infrastructure.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 396,
+            "char_end": 491,
+            "support_sha256": "fc66573e033e8306ef54513e0af62fd99941a2a285578a5a83ce06ace6626b84"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "collaboration",
+        "status": "used",
+        "context": "Source calls it Google Apps; documents and slides.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 35,
+            "char_end": 78,
+            "support_sha256": "f4fc7408a0cab1a278af69a3e49220a29ac064b17e289032d3b50263ca772213"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "Internal and cross-office messaging.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 289,
+            "char_end": 329,
+            "support_sha256": "defad66d79040034d31f2afc5114449362ac8f0ac8e057aa2ed7890ffbd7c871"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Badger Maps",
+        "role": "sales operations",
+        "status": "used",
+        "context": "Uses own product for field sales.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 503,
+            "char_end": 550,
+            "support_sha256": "606009b3a57c23841de8c3e418ada4ce63bc952192adc993dd58125a6cc1b18c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Badger Maps combines customer records, maps, route planning and schedules for field salespeople. The mobile and web product helps representatives organize territories and spend more time selling.",
+  "customer": "Outside sales representatives and teams; sales managers and sales-operations staff often make purchasing decisions.",
+  "problem": "Customer data, maps and calendars were disconnected, making it hard to decide whom to visit and plan efficient routes.",
+  "business_model": "Monthly SaaS subscriptions. The founder’s sales experience helped monetize early while an engineering cofounder built the product.",
+  "pricing_at_source_date": "The founder reports a $35 monthly price, unchanged from the initial offer through the March 2019 interview. Seat/package details are not specified.",
+  "acquisition": [
+    {
+      "channel": "Customer referrals and success",
+      "status": "used",
+      "tactic": "Founder says most deals come from satisfied customers recommending the app. Product training, phone, email and chat support are treated as acquisition and retention investments.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2795,
+        "support_sha256": "fe87cb99a2e501aa29e9c4639889792be25df67391814262a534b470dd681789"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Direct sales",
+      "status": "used",
+      "tactic": "Approaches industries and companies judged suitable; founder had professional field/software sales experience.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2795,
+        "support_sha256": "fe87cb99a2e501aa29e9c4639889792be25df67391814262a534b470dd681789"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "used",
+      "tactic": "Limited use because clicks are expensive and few clickers sign up. This is a concern about acquisition economics, not a quantified proof of campaign losses.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1160,
+        "support_sha256": "21c95ded061db3b8092871aec59340d402f1f99c4d0d1469b5b917459b867b28"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Industry podcast",
+      "status": "used",
+      "tactic": "Hosts Outside Sales Talk and appears on other sales shows; no attributable revenue supplied.",
+      "section": "What have been the most influential books, podcasts, or other resources?",
+      "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 1697,
+        "support_sha256": "0059e551df194f284e1cf9ad81e13aaeea42ee9be6c3b44a3fb5577aca328d03"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual revenue",
+      "value": 3300000,
+      "unit": "money",
+      "period": "At March 2019 source",
+      "currency": "unspecified_dollar",
+      "qualifier": "Annual revenue wording; no profit disclosed",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 527,
+        "char_end": 559,
+        "support_sha256": "0757e0377bd43c7001b1340cd1836295c22b59b3baaa17f3d38ad9926f9baf43"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-03-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly price",
+      "value": 35,
+      "unit": "money",
+      "period": "At source date and initial offer",
+      "currency": "unspecified_dollar",
+      "section": "Take us through the process of building the product and launching the business.",
+      "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#take-us-through-the-process-of-building-the-product-and-launching-the-business",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1325,
+        "char_end": 1354,
+        "support_sha256": "7fcbf489c40a33ccd4081b3ecc769ca47e94e40981338eac68dd53e858d19754"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-03-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team",
+      "value": 60,
+      "unit": "people",
+      "period": "At source date",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 564,
+        "char_end": 581,
+        "support_sha256": "2e8baca77f75656f428963a6572a2f943b7dee202061d8d281b3ffdc53221ad6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-03-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A technical cofounder built a web MVP and basic app. Initial value was simply visualizing customer locations; routing, filters, scheduling and lead data followed customer conversations. Google Maps API and AWS are explicit application infrastructure.",
+    "section": "Take us through the process of building the product and launching the business.",
+    "source_url": "https://www.starterstory.com/stories/badger-maps-building-a-sales-route-planning-app-to-3-3m-arr#take-us-through-the-process-of-building-the-product-and-launching-the-business",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3893,
+      "support_sha256": "798fddaac44bd55f830f9891a720bf869539008a40999674e9a323093a78c231"
+    }
+  },
+  "advantages": [
+    "Firsthand field-sales knowledge made customer discovery and selling easier.",
+    "Customers are themselves communicators, potentially strengthening referral distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: test a narrow workflow integration with a clear buyer before copying a mature feature suite.",
+    "Account for training and support costs, mapping dependencies and mobile reliability when evaluating margins."
+  ],
+  "evidence_gaps": [
+    "No actual CAC, LTV, churn, net margin, ad spend or startup budget.",
+    "Qualitative referral strength and growth do not establish profitable paid scaling."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

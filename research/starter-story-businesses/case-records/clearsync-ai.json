@@ -1,0 +1,128 @@
+{
+  "id": "story-clearsync-ai",
+  "source_url": "https://www.starterstory.com/stories/clearsync-ai",
+  "retrieved_at": "2026-11-16T21:26:14.972092+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "How We Built a Profitable SaaS That Connects Stripe Revenue Data to HubSpot",
+  "business_name": "clearsync.ai",
+  "business_url": "https://clearsync.ai",
+  "business_domain": "clearsync.ai",
+  "founder": "Rachel Decker",
+  "published_at": "2026-10-30T00:00:00+00:00",
+  "modified_at": "2026-10-31T09:01:36+00:00",
+  "displayed_date": "October 30th, 2026",
+  "location": "Boston",
+  "started": "",
+  "current_profile_revenue_usd_month": null,
+  "current_profile_revenue_raw": null,
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": null,
+  "category": "technology",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about clearsync.ai.",
+  "sections": [
+    {
+      "heading": "Who are you and what business did you start?",
+      "anchor": "who-are-you-and-what-business-did-you-start",
+      "text": "We're Rachel Decker and Joss Poulton, cofounders of ClearSync . We help GTM teams take action on their Stripe revenue data in HubSpot. We're former HubSpotters who have been supporting, building, and using HubSpot since 2011, so we know HubSpot customers and their problems really well.\n\nOur customers are B2B SaaS companies that bill in Stripe and run their go-to-market in HubSpot, usually PLG or a mix of self-serve and sales-assisted. Their founders, RevOps, finance, and CS teams want to know who upgraded, who downgraded, who's about to churn, and what MRR actually did last month, without exporting spreadsheets or hiring a data team. That's what ClearSync does for them.\n\nMost Stripe and HubSpot integrations treat the systems they build on as ancillary and just copy over a snapshot of a few current fields onto the wrong HubSpot objects. We deeply understand the needs of our customers, how they want to use the data, and how Stripe and HubSpot's data models work. We rebuild a full MRR history, so every new subscription, upgrade, downgrade, and cancellation shows up in HubSpot next to the customer it belongs to. Marrying revenue data with customer data gets the right numbers to the right people, and they can report on it and build workflows from it. There are tons of edge cases and data integrity decisions you need to make when building something like this and we've accounted for them.\n\nWe're profitable and fully bootstrapped.",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "How do you come up with the idea for clearsync.ai?",
+      "anchor": "how-do-you-come-up-with-the-idea-for-clearsync-ai",
+      "text": "When Joss and I started talking about bootstrapping a company together, we researched a few ideas and kept coming back to one Joss had been living with for 15 years.\n\nJoss has run RevOps at multiple PLG companies and kept hitting the same issues trying to see revenue data in the CRM. He kept seeing the product team pick Stripe for billing and GTM teams pick HubSpot, but nobody could get the subscription data into the CRM easily. There was no revenue context alongside the customer context that the GTM teams needed. We always say: \"How can you do RevOps if there is no revenue source of truth in your CRM?\" And there was no good solution on the market.\n\nSince we're former HubSpotters who know the platform, its partners, and its customers, we decided to play where we have an unfair advantage. Joss is an archetype of our ideal customer and knows the pains and the market inside and out. My background is product and UX research, so I know how to turn a problem into a product. With all of this together, we knew this idea was a good fit for us.\n\nWe validated it the scrappy way: vibe coding a prototype and trying to sell it before it was really production-ready. We had a ton of great, actionable conversations getting feedback on our idea and building a prototype before it was ready for prime time.",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#how-do-you-come-up-with-the-idea-for-clearsync-ai"
+    },
+    {
+      "heading": "How did you build the initial version of clearsync.ai?",
+      "anchor": "how-did-you-build-the-initial-version-of-clearsync-ai",
+      "text": "Rachel built the early product herself using AI coding tools, starting with a \"vibe coded\" prototype that she used to get feedback and sell before it was production-ready. She describes vibe coding as getting the product about 80% of the way there, but the final 20% was much harder, and she held on too long before bringing in a real engineer. The core technical challenge was rebuilding a full MRR history from Stripe and mapping it onto the right HubSpot objects, which meant handling edge cases like discounts, proration, and mid-cycle upgrades. The sources don't specify the exact tech stack or how long the first version took to build.",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#how-did-you-build-the-initial-version-of-clearsync-ai"
+    },
+    {
+      "heading": "How did you launch clearsync.ai and get initial traction?",
+      "anchor": "how-did-you-launch-clearsync-ai-and-get-initial-traction",
+      "text": "Our launch was getting approved on the HubSpot App Marketplace in September 2025 and announcing it on LinkedIn. Joss and I shared it with our networks, and because a lot of our former HubSpot colleagues and RevOps friends knew exactly how annoying this problem is, the response was really warm.\n\nWe got some decent traction on our launch on the HubSpot marketplace, but the first dollar came from AI search. HubSpot's AEO tool recommended a content gap around a question people were asking LLMs about Stripe and HubSpot, so I wrote a piece to answer it properly. About three months later, someone asked ChatGPT about Stripe revenue data in HubSpot, ChatGPT pointed them to our blog, and they signed up. It was amazing. From then on, I decided to focus on AEO as a cornerstone of our strategy, and it has worked.\n\nThe launch taught me a couple of things:\n\nA marketplace listing gives you credibility and a place to send people, but it's not a distribution plan on its own. We expected more from it than it gave us, and I'd plan for that up front next time.\n\nContent, on the other hand, compounds slowly and then all at once. Three months felt like a long time, but our content is still a cornerstone strategy. It also brings in better leads. People who find us through an LLM are already prequalified, because their search was so specific and personalized to their needs that they show up ready to use what was recommended to them.",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#how-did-you-launch-clearsync-ai-and-get-initial-traction"
+    },
+    {
+      "heading": "What was the growth strategy for clearsync.ai and how did you scale?",
+      "anchor": "what-was-the-growth-strategy-for-clearsync-ai-and-how-did-you-scale",
+      "text": "Over the last year, about half of our customers came from organic search, LLMs, and YouTube. The rest came from our HubSpot network, partner referrals, the HubSpot Marketplace, and LinkedIn.\n\nOur biggest channels are organic and AEO. We use HubSpot's AEO tools to see which buyer questions we're invisible for in AI answers, then write content that answers those questions directly.\n\nComparison content has been important. Our most-cited pages compare the different ways to connect Stripe and HubSpot, including the options that aren't us. We say plainly that HubSpot's free Stripe app is a great fit if you mostly sell one-time products. Buyers trust the truth, and so do LLMs.\n\nYouTube content also works well for us. We made a video about HubSpot's free Stripe app because there was no information about it online, and we didn't even know much about it. We created that content, and it has genuinely helped people and generated leads for us. People find us through videos like that and they come away seeing us as a trusted source of expertise.\n\nThe people who buy ClearSync are RevOps and GTM folks who research carefully before they commit to anything that touches revenue data. They ask Google and ChatGPT detailed questions, so our job is to have the most honest, specific answer out there.\n\nMy advice for other founders is to track the source on every deal because you can't double down on what you can't see. Ask every new customer how they found you. AI referrals don't always show up in click data, but when we started asking, more people said an LLM pointed them to us than our analytics suggested.",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#what-was-the-growth-strategy-for-clearsync-ai-and-how-did-you-scale"
+    },
+    {
+      "heading": "What were the biggest lessons learned from building clearsync.ai?",
+      "anchor": "what-were-the-biggest-lessons-learned-from-building-clearsync-ai",
+      "text": "First, we expected more good-fit distribution from the marketplaces than we got. We assumed being listed on the Stripe and HubSpot marketplaces would bring a steady stream of good-fit customers. It brought installs, but many of them weren't the PLG or hybrid SaaS companies ClearSync is built for. The listings give us credibility and are a consistent channel for discovery, but not conversion.\n\nBuilding on an ecosystem also means you're always catching up. HubSpot and Stripe ship constantly, and every time they release something new on the revenue side, we have to figure out what it means for our customers and our product. You don't control the roadmap you're building on, so we treat each release as a reason to update our content and talk to customers about what changed.\n\nWe should have hired a real engineer earlier. I built a lot of the early product myself with AI coding tools. Vibe coding gets you about 80% of the way, but that last 20% is tough, and I held on too long because I wanted to figure it out myself. I should have spent more of my early time focused on marketing and sales.\n\nFinally, cofounder fit is key. Joss has lived the customer's problem for 15 years, and I've spent my career figuring out how to turn problems into products. We are close friends who trust each other completely, which makes decision-making fast and easy.\n\nThe mistake I see most often is founders building a product before they deeply understand the problem underneath it. \"Just sync Stripe to HubSpot\" sounds simple and isn't, thanks to discounts, proration, upgrades mid-cycle, and every other real-world edge case. Find a problem that looks easy from the outside and is hard on the inside, especially one you or your cofounder have personally lived.",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#what-were-the-biggest-lessons-learned-from-building-clearsync-ai"
+    }
+  ],
+  "word_count": 1477,
+  "content_sha256": "665ab3c824c48ca3f4c38a424929022839d4beae6310911bdca64c23f420f00b",
+  "raw_text_path": "articles/clearsync-ai.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "organic search",
+      "excerpt": "ver the last year, about half of our customers came from organic search, LLMs, and YouTube.",
+      "section": "What was the growth strategy for clearsync.ai and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#what-was-the-growth-strategy-for-clearsync-ai-and-how-did-you-scale",
+      "match_start": 58,
+      "match_end": 72
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "LinkedIn",
+      "excerpt": "ur launch was getting approved on the HubSpot App Marketplace in September 2025 and announcing it on LinkedIn.",
+      "section": "How did you launch clearsync.ai and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#how-did-you-launch-clearsync-ai-and-get-initial-traction",
+      "match_start": 102,
+      "match_end": 110
+    },
+    {
+      "channel": "Word of mouth",
+      "classification": "mention_only",
+      "matched_text": "referrals",
+      "excerpt": "The rest came from our HubSpot network, partner referrals, the HubSpot Marketplace, and LinkedIn.\n\nOur biggest channels are organic and AEO.",
+      "section": "What was the growth strategy for clearsync.ai and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#what-was-the-growth-strategy-for-clearsync-ai-and-how-did-you-scale",
+      "match_start": 141,
+      "match_end": 150
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "Our launch was getting approved on the HubSpot App Marketplace in September 2025 and announcing it on LinkedIn. Joss and I shared it with",
+    "source_url": "https://www.starterstory.com/stories/clearsync-ai#how-did-you-launch-clearsync-ai-and-get-initial-traction",
+    "section": "How did you launch clearsync.ai and get initial traction?",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "How did you launch clearsync.ai and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#how-did-you-launch-clearsync-ai-and-get-initial-traction"
+    },
+    {
+      "heading": "What was the growth strategy for clearsync.ai and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/clearsync-ai#what-was-the-growth-strategy-for-clearsync-ai-and-how-did-you-scale"
+    }
+  ],
+  "case_study_format": "narrated_or_mixed",
+  "original_interview_origin_verified": false,
+  "business_url_raw": "https://clearsync.ai",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

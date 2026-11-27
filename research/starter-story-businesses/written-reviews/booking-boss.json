@@ -1,0 +1,213 @@
+{
+  "id": "story-booking-boss",
+  "business_name": "Booking Boss",
+  "business_domain": "bookingboss.com",
+  "source_url": "https://www.starterstory.com/stories/booking-boss",
+  "content_sha256": "6c5e7bcb9aa8990fad9c86285f7525b9586d36251abd8c7bdf3835540408f0c8",
+  "source_published_at": "2022-04-13T00:00:00+00:00",
+  "source_word_count": 1465,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:40:31.422491+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/booking-boss",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1844,
+      "support_sha256": "94a9caa4091cfb31cec42e86903eb7427afd1eb7fa7376bd565c6191a6a09b55"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/booking-boss",
+    "content_sha256": "6c5e7bcb9aa8990fad9c86285f7525b9586d36251abd8c7bdf3835540408f0c8",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Zendesk",
+        "role": "customer support",
+        "status": "used",
+        "context": "Booking Boss knowledge base.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/booking-boss#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 412,
+            "char_end": 445,
+            "support_sha256": "20162745576c7c542be0d3562af103de65eb58361c77827ff4c8828ea5ee103b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Group SaaS solutions; precise product-level deployment not separated.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/booking-boss#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 28,
+            "char_end": 60,
+            "support_sha256": "e53f3ac51ac4cfbf568e5739271157f81f01dde4acc1e08f3860c13bad3e4150"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apple Wallet",
+        "role": "payments integration",
+        "status": "used",
+        "context": "Mobile Wallet integration belongs to sister company Embed.",
+        "scope": "other_product",
+        "evidence": {
+          "section": "Introduction",
+          "source_url": "https://www.starterstory.com/stories/booking-boss",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 1366,
+            "char_end": 1403,
+            "support_sha256": "703e623955c363e70780faedeab3f4e23e42c8c43dd73dc70936591a172ce796"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Pay",
+        "role": "payments integration",
+        "status": "used",
+        "context": "Mobile Wallet integration belongs to sister company Embed.",
+        "scope": "other_product",
+        "evidence": {
+          "section": "Introduction",
+          "source_url": "https://www.starterstory.com/stories/booking-boss",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 1366,
+            "char_end": 1403,
+            "support_sha256": "703e623955c363e70780faedeab3f4e23e42c8c43dd73dc70936591a172ce796"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Booking Boss centralizes reservations, ticketing, capacity and distribution for tour operators, attractions and activity providers. Its channel manager connects operators to online travel agents and reseller portals.",
+  "customer": "Tourism and activity businesses moving from manual records to coordinated online bookings.",
+  "problem": "Diaries and spreadsheets struggle to coordinate capacity, payments and availability across direct sales and distribution partners.",
+  "business_model": "Cloud reservation software sold to operators; the article does not specify subscription or transaction-fee terms. Bootstrapped first, it raised funds after finding customers and was later acquired by Helix Leisure.",
+  "pricing_at_source_date": "No prices, booking commissions, implementation fees or acquisition valuation disclosed.",
+  "acquisition": [
+    {
+      "channel": "Distribution integrations",
+      "status": "used",
+      "tactic": "Connections to travel-agent marketplaces improve customers’ sales distribution. The article does not demonstrate that these integrations were Booking Boss’s own acquisition channel.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/booking-boss#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1703,
+        "support_sha256": "69ce3284c068201007b6968e05b143b575d511f2b298d5e5ed7ca8ecc85b86fb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer support and education",
+      "status": "used",
+      "tactic": "A Zendesk-powered knowledge base helps customers troubleshoot and configure the system independently.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/booking-boss#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 607,
+        "support_sha256": "b653c649fb87f958f418692d9eea388d99ed3f85437e3a97de34d0c8614049d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "No paid-ad acquisition campaign or outcome is established by this interview.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/booking-boss#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 607,
+        "support_sha256": "b653c649fb87f958f418692d9eea388d99ed3f85437e3a97de34d0c8614049d0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported team size",
+      "value": 20,
+      "unit": "people",
+      "period": "Growth stage described retrospectively in April 2022",
+      "qualifier": "More than 20 staff; not a precisely dated current payroll count",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/booking-boss#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1426,
+        "char_end": 1439,
+        "support_sha256": "f43cc1014f0c86eb13512c5ed4c02191a66df3f104494498b4cb34f517f0269a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Help-center content",
+      "value": 400,
+      "unit": "resources",
+      "period": "At source date",
+      "qualifier": "Approximate help-resource count, not customer or revenue metric",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/booking-boss#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 459,
+        "char_end": 505,
+        "support_sha256": "d677d24ad7af9505a9323dfe1905e041ac72399d8c4d9abe351e253406ac8a10"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founder’s enterprise-software-engineer husband coded full time while she worked two jobs to finance additional developers. Repeated prototype walkthroughs refined usability. Tourism specialists joined the team to understand operator workflows. The source also discusses sister company Embed; its mobile-wallet and arcade hardware capabilities must remain separate from Booking Boss.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/booking-boss#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 420,
+      "support_sha256": "abfa0dd0a4a1ec841228d3313aa6b6ffceb74b7bacde75a52d4c2615656d09f6"
+    }
+  },
+  "advantages": [
+    "Tourism distribution experience, a technical cofounder and industry-informed staff supported a specialized operational product."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: competing requires dependable booking operations and distribution integrations, not merely an attractive reservation interface.",
+    "The founders’ work funded early development, so self-financing is not evidence that the build was inexpensive. Sector exposure to travel restrictions is an explicit operating risk."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, exact customer count, retention, CAC, LTV or successful paid-ad economics.",
+    "AWS is stated for the group’s SaaS solutions; Booking Boss-specific implementation details are not separately identified."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

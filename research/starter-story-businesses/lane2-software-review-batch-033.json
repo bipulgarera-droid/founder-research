@@ -1,0 +1,367 @@
+[
+  {
+    "slug": "headshotpro-breakdown",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "HeadshotPro generates professional headshots from AI models. This publisher breakdown links Danny Postma’s prior image-product experiments, launch audience and search distribution to the business, while supplying limited financial evidence.",
+    "customer": "Busy professionals seeking headshots without booking a conventional photography session.",
+    "problem": "Professional photos can require substantial time, scheduling and expense.",
+    "business_model": "Transactional AI photo generation sold by session or multi-session bundle, rather than an established subscription model.",
+    "pricing_at_source_date": "The December 2024 breakdown lists $29 per session or $69 for three sessions; this is the archived source price, not a current offer.",
+    "acquisition": [
+      {
+        "channel": "Programmatic SEO",
+        "status": "used",
+        "tactic": "Over two hundred location/use-case pages targeted long-tail headshot searches alongside broader educational content.",
+        "section_index": 5
+      },
+      {
+        "channel": "Social and Product Hunt launches",
+        "status": "used",
+        "tactic": "Existing followers, shareable outputs and launches of related image tools supplied attention and backlinks. Attribution between HeadshotPro and predecessor products is incomplete.",
+        "section_index": 6
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Publisher describes an initial version within thirty hours, followed by a year of model-quality improvements and early server failures. Stable Diffusion and custom models generated output, with LLaVa and Codeformer supporting quality checks and artifact removal. The narrative also discusses predecessor products, so precise attribution of the earliest build milestone is uncertain.",
+      "section_index": 4
+    },
+    "tools": [
+      {
+        "name": "Stable Diffusion",
+        "role": "AI image generation",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "models like Stable Diffusion"
+      },
+      {
+        "name": "LLaVa",
+        "role": "image quality evaluation",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "LLaVa for image quality checks"
+      },
+      {
+        "name": "Codeformer",
+        "role": "image artifact correction",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Codeformer to remove AI artifacts"
+      }
+    ],
+    "advantages": [
+      "Web-marketing and software skills, an existing social audience, prior AI-image experiments and a developer collaborator preceded the headshot specialization."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a specific paid outcome and high-intent search pages may be more useful than a broad image-generation tool. Model quality, infrastructure reliability and existing distribution materially affect replication costs."
+    ],
+    "evidence_gaps": [
+      "The $300k/month headline has no dated supporting body financial statement.",
+      "No margin, GPU/inference cost, refund rate, CAC or paid-ad performance.",
+      "Rapid launch time excludes continued model work and may blend predecessor history; publisher explanations of channel causality are not controlled evidence."
+    ]
+  },
+  {
+    "slug": "i-made-web-scraping-software-for-companies-india",
+    "business_type": "software_product",
+    "description": "WebHarvy is Sreejith Sreekumar’s visual web-scraping desktop software, built for nonprogrammers who need flexible website data extraction. It supports a lean independent software business with search-driven discovery and hands-on support.",
+    "customer": "Businesses, individual users and researchers collecting web data for sales, marketing, pricing, real estate, research or machine learning.",
+    "problem": "Founder saw a gap between weak simple tools and complicated enterprise tools, while freelance job boards showed ongoing demand for scraping tasks.",
+    "business_model": "Software licenses sold directly with limited reseller/affiliate distribution; free or discounted educational licenses also offered.",
+    "pricing_at_source_date": "Exact license prices absent. Fifteen-day trial and fifteen-day no-questions refund policy; low refunds are claimed without a measured rate.",
+    "acquisition": [
+      {
+        "channel": "Organic search",
+        "status": "used",
+        "tactic": "Relevant search rankings became the main source after content and SEO investment; first buyer arrived a few months after launch.",
+        "section_index": 3
+      },
+      {
+        "channel": "YouTube demonstrations",
+        "status": "used",
+        "tactic": "Published website-specific scraping tutorials and support recordings alongside long-form articles.",
+        "section_index": 3
+      },
+      {
+        "channel": "Support and product improvement",
+        "status": "used",
+        "tactic": "Fast replies and rapid fixes for practical requests encouraged satisfaction and word of mouth.",
+        "section_index": 4
+      },
+      {
+        "channel": "Educational licensing",
+        "status": "used",
+        "tactic": "Free/discounted research licenses supported institutions and awareness.",
+        "section_index": 4
+      },
+      {
+        "channel": "Affiliates and resellers",
+        "status": "used",
+        "tactic": "Around a dozen partners existed but direct sales remained dominant.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Experienced computer-science graduate and Windows driver developer had already launched USBTrace successfully and a less successful USBShare. After competitor research, he spent about five months designing, coding and testing WebHarvy in 2010, prioritizing fewer clicks and strong specifications. Built its website himself over a couple of weeks and improved from customer feedback.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "C#",
+        "role": "application language",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "built using C#"
+      },
+      {
+        "name": "Microsoft .NET",
+        "role": "application framework",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Microsoft .NET"
+      },
+      {
+        "name": "Microsoft Visual Studio",
+        "role": "development",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Microsoft Visual Studio"
+      },
+      {
+        "name": "Digital River MyCommerce",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Digital River MyCommerce"
+      },
+      {
+        "name": "MailChimp",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "We use MailChimp"
+      },
+      {
+        "name": "Amazon AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "hosted on Amazon AWS"
+      },
+      {
+        "name": "Zoho",
+        "role": "email hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "emails on Zoho"
+      },
+      {
+        "name": "Freshdesk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Freshdesk is our support/ticketing platform"
+      },
+      {
+        "name": "Aiveo",
+        "role": "bug tracking",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Aiveo is used for bug tracking"
+      },
+      {
+        "name": "GitHub",
+        "role": "source control",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "GitHub for version control"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Analytics by Google Analytics"
+      },
+      {
+        "name": "Snagit",
+        "role": "screen recording",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Snagit & BandiCam"
+      },
+      {
+        "name": "BandiCam",
+        "role": "screen recording",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Snagit & BandiCam"
+      },
+      {
+        "name": "Notion",
+        "role": "documentation",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Notion , Trello , OneNote"
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Notion , Trello , OneNote"
+      },
+      {
+        "name": "OneNote",
+        "role": "notes",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Notion , Trello , OneNote"
+      },
+      {
+        "name": "Ubersuggest",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Ubersuggest for SEO monitoring"
+      }
+    ],
+    "advantages": [
+      "Prior software sales, deep Windows development skill and entry before the category became highly competitive supported a durable niche."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: use concrete customer tasks to choose an ease-of-use improvement, while budgeting for website changes, compatibility and support. Prior-product enterprise clients do not establish WebHarvy’s customer list."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, CAC, renewal model, paid-ad results or numeric retention.",
+      "Market forecasts are external claims, not company financials; solo operation still requires ongoing engineering and occasional contractors are not discussed here."
+    ]
+  },
+  {
+    "slug": "neurofit-app-nervous-system-reset-somatic-exercises-app",
+    "business_type": "software_product",
+    "description": "NEUROFIT is Andrew Hogue and Loren’s stress-management app and professional training business. Consumer software grew alongside coach/therapist certification, creating a referral route whose paid marketing economics belong primarily to training.",
+    "customer": "Busy professionals and consumers seeking short stress-management exercises, plus health professionals using the tools with clients.",
+    "problem": "Founders experienced burnout and wanted accessible exercises and feedback that fit into daily life without separate wearables.",
+    "business_model": "B2C app subscriptions combined with paid professional training and a professional platform; practitioners refer clients to the consumer app.",
+    "pricing_at_source_date": "Exact app or training prices absent. Initial workshop buyers received a complimentary year of app access.",
+    "acquisition": [
+      {
+        "channel": "Existing professional community",
+        "status": "used",
+        "tactic": "Pre-sold a virtual workshop to about twenty to thirty members of Loren’s community, gathering feedback and starting practitioner referrals.",
+        "section_index": 3
+      },
+      {
+        "channel": "Facebook and Instagram ads",
+        "status": "used",
+        "tactic": "Founder explicitly reports selling the professional certification program profitably with cold ads; campaign margin, spend and CAC are not supplied.",
+        "section_index": 4
+      },
+      {
+        "channel": "Practitioner referrals",
+        "status": "used",
+        "tactic": "Therapists/coaches recommended the app to clients, allowing consumer growth without significant paid app acquisition.",
+        "section_index": 4
+      },
+      {
+        "channel": "Newsletter and educational content",
+        "status": "used",
+        "tactic": "Newsletter supported reactivation and product validation; in-app shareable education, SEO and translated content expanded reach.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 70000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "approximately at January 2025 interview; app/training split unstated",
+        "section_index": 0,
+        "support": "around $70K/month"
+      },
+      {
+        "metric": "Users helped",
+        "value": 60000,
+        "unit": "users",
+        "currency": null,
+        "period": "cumulative, exceeds stated number",
+        "section_index": 0,
+        "support": "60,000+ users"
+      },
+      {
+        "metric": "Professionals trained",
+        "value": 500,
+        "unit": "people",
+        "currency": null,
+        "period": "cumulative, exceeds stated number",
+        "section_index": 0,
+        "support": "500+ health professionals"
+      },
+      {
+        "metric": "Newsletter subscribers",
+        "value": 50000,
+        "unit": "subscribers",
+        "currency": null,
+        "period": "approximately at interview",
+        "section_index": 4,
+        "support": "around 50K subscribers"
+      }
+    ],
+    "build": {
+      "summary": "Founders designed the app and Andrew coded it end-to-end over about three months, using CapacitorJS and Golang with lightweight machine learning/statistics. Savings, credit cards and a family/friends round financed the work. Training was added after practitioner demand emerged rather than being the initial consumer-subscription plan.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "CapacitorJS",
+        "role": "cross-platform app",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "using CapacitorJS"
+      },
+      {
+        "name": "Golang",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Golang for the backend"
+      }
+    ],
+    "advantages": [
+      "Founder had computer-science training and prior technology/startup experience; co-founder’s somatic-coaching work and existing professional community provided expertise and initial distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: selling professional education can subsidize distribution of a consumer tool, but model the two products separately. Domain expertise and trusted practitioner access are significant starting advantages."
+    ],
+    "evidence_gaps": [
+      "No app-versus-training revenue split, churn, CAC, ad margin or cost of delivery; monthly revenue is not necessarily all MRR.",
+      "Stress reduction and physiological claims are founder-reported health outcomes without study design or independent validation in this source; they are not treated as proven efficacy."
+    ]
+  }
+]

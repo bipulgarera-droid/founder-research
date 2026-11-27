@@ -1,0 +1,349 @@
+[
+  {
+    "slug": "on-creating-an-email-marketing-tool-with-10k-customers",
+    "business_type": "software_product",
+    "description": "EmailOctopus is Jonathan and Gareth Bull’s bootstrapped email marketing platform, positioned around affordability and ease of use. Its customer base was rebuilt after a difficult free-to-paid transition, rather than simply converting a large free audience into subscription revenue.",
+    "customer": "A broad range of email senders, from artists and nonprofits to large companies, seeking lower-cost email marketing.",
+    "problem": "Founders considered incumbent email platforms expensive relative to sending costs and wanted a simpler affordable alternative.",
+    "business_model": "Paid email marketing software; initially entirely free for its first year before paid service began in 2015.",
+    "pricing_at_source_date": "Exact plans absent. Founder says introducing payment lost almost all existing free users; subsequent customers were recruited with willingness to pay.",
+    "acquisition": [
+      {
+        "channel": "Prelaunch demand capture",
+        "status": "used",
+        "tactic": "Gareth targeted Twitter complaints about competing prices and Google searches for affordable alternatives, building roughly 2,000 interested leads before launch.",
+        "section_index": 2
+      },
+      {
+        "channel": "Communities and social",
+        "status": "used",
+        "tactic": "Free launch announcement on Reddit attracted signups; later Reddit, Quora and personalized Twitter outreach continued acquisition.",
+        "section_index": 4
+      },
+      {
+        "channel": "SEO and Google Ads",
+        "status": "used",
+        "tactic": "Co-founder’s marketing expertise contributed to early acquisition, alongside word of mouth and a near-zero overall advertising budget; no paid economics reported.",
+        "section_index": 4
+      },
+      {
+        "channel": "Free resources and PR",
+        "status": "used",
+        "tactic": "Email template packs, a regulations guide and an April Fools press-release stunt generated leads and awareness.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Customers",
+        "value": 10000,
+        "unit": "customers",
+        "currency": null,
+        "period": "approximately at March 2021 interview",
+        "section_index": 0,
+        "support": "around 10,000 customers"
+      },
+      {
+        "metric": "Emails sent",
+        "value": 12000000000,
+        "unit": "emails",
+        "currency": null,
+        "period": "cumulative, more than stated amount at interview",
+        "section_index": 0,
+        "support": "more than 12 billion emails"
+      },
+      {
+        "metric": "Team size",
+        "value": 8,
+        "unit": "people",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 0,
+        "support": "team of eight"
+      }
+    ],
+    "build": {
+      "summary": "Software-engineer Jonathan built the backend and website for about a year alongside his full-time job while agency-owner Gareth built demand. The late-2014 MVP lacked mass subscriber import, templates and segmentation. Revenue eventually allowed Jonathan to leave employment; handling and reporting tens of millions of weekly emails became a major engineering challenge.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack is definitely our most used tool"
+      },
+      {
+        "name": "Geekbot",
+        "role": "standups",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Geekbot manages our daily standups"
+      },
+      {
+        "name": "GitHub",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "GitHub project boards"
+      },
+      {
+        "name": "Notion",
+        "role": "knowledge management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Notion is super helpful"
+      },
+      {
+        "name": "Help Scout",
+        "role": "customer support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "We use Help Scout"
+      },
+      {
+        "name": "Charlie HR",
+        "role": "HR",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Charlie HR. We use it"
+      },
+      {
+        "name": "Zapier",
+        "role": "operations automation",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Zapier’s been great"
+      }
+    ],
+    "advantages": [
+      "Complementary programming and agency marketing skills, full-time job income and patient bootstrapping supplied capabilities and runway without outside capital."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate willingness to pay early and budget for deliverability/support complexity. An inexpensive category alternative can work without novelty, but free signups were weak evidence of paid demand here."
+    ],
+    "evidence_gaps": [
+      "Profit described as reliable but not quantified; no revenue, CAC, churn, current plans or sender-cost breakdown.",
+      "Claimed 5% monthly growth does not specify the measure or cohort; no stable paid-ad return can be inferred."
+    ]
+  },
+  {
+    "slug": "estii",
+    "business_type": "software_product",
+    "description": "Estii is David Peek and Dom De Lorenzo’s estimation and pricing software for service businesses. It coordinates scope, rate cards, roles and proposals across sales and delivery; reported customer contract wins are distinct from Estii’s own subscription revenue.",
+    "customer": "Tech services companies and other service providers with complex commercial estimates and multiple sales/delivery stakeholders.",
+    "problem": "Spreadsheets disconnect scope, pricing and proposal workflows, creating slow manual transfers and weak visibility into profitability.",
+    "business_model": "Bootstrapped B2B software platform, selling to organizations through prolonged relationship-led adoption; exact seat/workspace billing scheme absent.",
+    "pricing_at_source_date": "No public plan prices in the interview. Example developer daily rates illustrate customers’ estimates and are not Estii subscription prices.",
+    "acquisition": [
+      {
+        "channel": "Professional network and LinkedIn outreach",
+        "status": "used",
+        "tactic": "Launched through prior contacts and pain-point content, with nearly a thousand personalized LinkedIn messages. First customer took six months to close.",
+        "section_index": 3
+      },
+      {
+        "channel": "Google and LinkedIn campaigns",
+        "status": "used",
+        "tactic": "Targeted marketing combined with SEO; founders cautiously increased ad spend with revenue, but reported no CAC or payback.",
+        "section_index": 4
+      },
+      {
+        "channel": "Trade shows",
+        "status": "used",
+        "tactic": "Approached tech-service vendors at their booths with an iPad demonstration, reaching decision makers directly.",
+        "section_index": 4
+      },
+      {
+        "channel": "Product-assisted enterprise adoption",
+        "status": "used",
+        "tactic": "Trials, guides, importers and sample deals helped internal champions make the case to buyers; guest access expanded stakeholder visibility.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 20000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "at February 2024 interview",
+        "section_index": 0,
+        "support": "$20K USD / month in revenue"
+      },
+      {
+        "metric": "Active workspaces",
+        "value": 50,
+        "unit": "workspaces",
+        "currency": null,
+        "period": "just over stated value at interview",
+        "section_index": 0,
+        "support": "just over 50 active workspaces"
+      },
+      {
+        "metric": "Customer new business won",
+        "value": 8000000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "preceding twelve months; customer outcomes, not Estii revenue",
+        "section_index": 0,
+        "support": "USD 8 million in new business"
+      },
+      {
+        "metric": "Initial product cash cost",
+        "value": 10000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "ten-month version-one build; excludes founders’ salaries",
+        "section_index": 2,
+        "support": "cost of about $10K"
+      }
+    ],
+    "build": {
+      "summary": "Founders had worked together for twelve years in complex video products/services and tested early ideas at their employer. A failed attempt at a flexible spreadsheet replacement gave way to a structured business/project taxonomy. The two built version one over ten months, including real-time collaboration; three months of early access preceded the April 2022 launch.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Cloudflare",
+        "role": "serverless hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "serverless technologies from Cloudflare"
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "sales prospecting",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "using LinkedIn Sales Navigator"
+      },
+      {
+        "name": "Figma",
+        "role": "UX and design",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "For UX and design we use Figma"
+      },
+      {
+        "name": "Google Workspaces",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Workspaces, Notion, and Slack"
+      },
+      {
+        "name": "Notion",
+        "role": "knowledge management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Workspaces, Notion, and Slack"
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Workspaces, Notion, and Slack"
+      }
+    ],
+    "advantages": [
+      "Deep first-hand enterprise workflow experience, a long-standing co-founder relationship and proceeds from prior employer transactions supported full-time development and long sales cycles."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: target workflow handoffs that existing generic tools handle poorly, but allow significant runway for decision-maker trust and migration friction. Customer wins cannot be treated as proof of vendor profitability or causal product impact."
+    ],
+    "evidence_gaps": [
+      "No churn, CAC, gross margin, pricing or verified ROI; $10k build excludes ten months of missing founder salaries.",
+      "The original no-code website vendor is unnamed; Webflow is a considered example, not confirmed usage."
+    ]
+  },
+  {
+    "slug": "how-we-created-our-own-video-fitness-app",
+    "business_type": "software_product",
+    "description": "Exercise Simple is Stephen and Mary Bilko’s free bodyweight-workout app and coaching community, filmed in their home with everyday participants. The August 2019 account reports audience reach but explicitly zero revenue and limited remaining funding.",
+    "customer": "People wanting accessible home exercise without gym fees, equipment or idealized fitness-model presentation; corporate wellness buyers were a planned expansion.",
+    "problem": "The founders believed conventional gyms and complex fitness apps did not fit people’s time, budgets or confidence.",
+    "business_model": "Free app at interview. In-app purchases, tiered memberships and corporate wellness were planned for a later version, not demonstrated paid business lines.",
+    "pricing_at_source_date": "Entirely free; future memberships and in-app add-ons had no stated prices.",
+    "acquisition": [
+      {
+        "channel": "Personal networks and social sharing",
+        "status": "used",
+        "tactic": "Launch relied on founders’ networks and a volunteer share group; family-centered videos and candid posts generated organic reach.",
+        "section_index": 3
+      },
+      {
+        "channel": "Word of mouth and press",
+        "status": "used",
+        "tactic": "Users shared workout experiences and introduced family members; unsolicited coverage and corporate enquiries followed.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "not_used",
+        "tactic": "Founder reports zero promotion/boost spending on the launch video and a zero marketing budget in the current update. This does not mean the app cost nothing to build.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Company revenue",
+        "value": 0,
+        "unit": "money",
+        "currency": null,
+        "period": "at August 2019 interview",
+        "section_index": 5,
+        "support": "a $0 revenue company"
+      },
+      {
+        "metric": "Countries with downloads",
+        "value": 45,
+        "unit": "countries",
+        "currency": null,
+        "period": "more than stated number at interview",
+        "section_index": 0,
+        "support": "more than 45 countries"
+      },
+      {
+        "metric": "Initial social video reach",
+        "value": 30000,
+        "unit": "people",
+        "currency": null,
+        "period": "more than stated value, launch period",
+        "section_index": 3,
+        "support": "over thirty thousand people"
+      }
+    ],
+    "build": {
+      "summary": "The idea and first filmed pilot dated to 2012. After finding a childhood contact’s app agency in 2017, founders banked home-workout video throughout 2018; a video partner took equity. Seed investors joined August 2018, development began that fall, and internal beta testing preceded the February 2019 launch. The founder was nontechnical and later added in-house expertise.",
+      "section_index": 2
+    },
+    "tools": [],
+    "advantages": [
+      "Longstanding teaching/training experience, personal app-development connection, family-led content, seed investors and teammates willing to defer pay enabled launch."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: authentic niche content and community can establish usage, but this is a pre-monetization example requiring paid-demand validation before it serves as a business template. Deferred labor and seed funding are real dependencies despite zero advertising spend."
+    ],
+    "evidence_gaps": [
+      "Retention is called more than twice the industry average without denominator, time window or benchmark source.",
+      "No paid conversion, revenue model proof, funding amount, build cost or unit economics.",
+      "Country reach and testimonials do not establish active-user scale, profit or clinical outcomes; app implementation stack is unspecified."
+    ]
+  }
+]

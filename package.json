@@ -1,0 +1,9 @@
+{
+  "name": "founder-research",
+  "private": true,
+  "scripts": {
+    "preview": "npm --prefix sites/founder-atlas run preview",
+    "test": "npm --prefix sites/founder-atlas test && python3 -m unittest discover -s sites/founder-atlas/tests -p \"test_*.py\"",
+    "build": "python3 sites/founder-atlas/build_data.py"
+  }
+}

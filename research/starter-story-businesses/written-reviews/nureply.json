@@ -1,0 +1,235 @@
+{
+  "id": "story-nureply",
+  "business_name": "Nureply",
+  "business_domain": "nureply.com",
+  "source_url": "https://www.starterstory.com/stories/nureply",
+  "content_sha256": "aca91c1bcdda3f5038e61c08c56ae95083d42ebe429ceca40a7156d589926136",
+  "source_published_at": "2022-09-12T00:00:00+00:00",
+  "source_word_count": 1473,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:08:33.052608+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/nureply#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 555,
+      "support_sha256": "c6b1cf464f11e75c17cf611038de819f8187f3fab29891c8ff229e8947f0f40b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/nureply",
+    "content_sha256": "aca91c1bcdda3f5038e61c08c56ae95083d42ebe429ceca40a7156d589926136",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "OpenAI GPT-3",
+        "role": "AI model experimentation",
+        "context": "Initial personalized writing experiments.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/nureply#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 512,
+            "char_end": 540,
+            "support_sha256": "f15e8c60e2b57a437a008cdc017aec3859c0efc67c896683e3313efc3658a12f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Upwork",
+        "role": "hiring",
+        "context": "Recruited assistants for seed writing examples.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/nureply#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 6,
+            "support_sha256": "a4f19bc574254b85fad7db2154a6d891a1b675ad1cf1809437f4df6388b32306"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Buttondown",
+        "role": "email",
+        "context": "Email campaigns.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/nureply#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 97,
+            "char_end": 107,
+            "support_sha256": "76dbc748e488c432c78d44388022ff414e8fc5e2656a1f6143e6485d645a65bf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/nureply#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 180,
+            "char_end": 186,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Nureply generates personalized email-opening lines and automates supporting prospect research for outbound sellers.",
+  "customer": "SaaS founders and agency owners running email outreach.",
+  "problem": "Manually researching leads and writing personalized openings consumed the founder’s working day.",
+  "business_model": "Bootstrapped SaaS built from a workflow first used in a separate development agency.",
+  "pricing_at_source_date": "No subscription tiers disclosed. Average customer spend is described as about $300 without a time period, so it cannot be treated as monthly ARPU or LTV.",
+  "acquisition": [
+    {
+      "channel": "outreach and social discovery",
+      "tactic": "Collected a waitlist through Facebook, Twitter and direct emails to email marketing agencies, then invited a small beta cohort.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/nureply#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 933,
+        "support_sha256": "ff4a17912d174422d3568944e1401f23c49cdd5c23a87813e189c5e93552ff0f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "word of mouth and SEO",
+      "tactic": "Founder attributes sales to referrals and online discovery; search had only recently begun producing results.",
+      "status": "used",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/nureply#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 892,
+        "support_sha256": "bda9de13cfaf9787c8010f3eb6eb6df0b4f746f1315f109164b173f836ea4afe"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "paid advertising",
+      "tactic": "Explicitly had not run paid campaigns for Nureply; the prior agency’s ad experiments are separate.",
+      "status": "not_used",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/nureply#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 892,
+        "support_sha256": "bda9de13cfaf9787c8010f3eb6eb6df0b4f746f1315f109164b173f836ea4afe"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly product revenue",
+      "value": 4000,
+      "unit": "monthly_revenue",
+      "currency": "unspecified_dollar",
+      "period": "fourth month, September 2022 interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/nureply#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 491,
+        "char_end": 530,
+        "support_sha256": "0843a93987da10c7ac384961d1d776aec0fc3b38b4c11c2a95a670199ee6c169"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Waitlist size",
+      "value": 750,
+      "unit": "email_subscribers",
+      "currency": null,
+      "period": "first 35 days",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/nureply#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 253,
+        "char_end": 274,
+        "support_sha256": "787ae90aa7b8b9a70d52793472881dedb2f3d78959f4fcda7400ddffa3ac2505"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-12T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Beta users converting on first paid day",
+      "value": 20,
+      "unit": "paying_customers",
+      "currency": null,
+      "period": "paid beta conversion",
+      "qualifier": "Selected beta cohort; not site-wide conversion",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/nureply#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 827,
+        "char_end": 881,
+        "support_sha256": "4c5c25c8131485cbbd96962f5c3ff7521eb88875d2806fe93adc11cfc39a4904"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-12T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An experienced software agency founder experimented with GPT-3 models, hired five assistants to write seed examples and automated research collection. Added a UI, payments and user management, then ran about twenty days of beta testing before charging.",
+    "section": "Since launch, what has worked to attract and retain customers?",
+    "source_url": "https://www.starterstory.com/stories/nureply#since-launch-what-has-worked-to-attract-and-retain-customers",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 2040,
+      "support_sha256": "d07a70b7307c52003a31582204f1b6a1d65cff14a92da2f8722c0e72c2133839"
+    }
+  },
+  "advantages": [
+    "Existing machine-learning knowledge and agency workflow experience exposed the problem.",
+    "Service-business income and coding ability supported early experimentation."
+  ],
+  "replication_notes": [
+    "Validate whether outputs meet a specific outreach need before expanding into a full sequence platform.",
+    "Account for data collection, model and human-training costs despite a solo-founder narrative.",
+    "Historical reply-rate changes concern the founder’s agency outreach, not audited Nureply customer revenue effects."
+  ],
+  "evidence_gaps": [
+    "Ramen profitability is asserted without cost breakdown, CAC or churn.",
+    "Planned email sequencing is an intended retention improvement, not a measured outcome.",
+    "Earlier Product Hunt success without revenue belonged to a different product."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

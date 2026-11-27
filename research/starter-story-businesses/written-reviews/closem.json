@@ -1,0 +1,206 @@
+{
+  "id": "story-closem",
+  "business_name": "CLOSEM",
+  "business_domain": "closem.ai",
+  "source_url": "https://www.starterstory.com/stories/closem",
+  "content_sha256": "4dd221db4b5ecf68def387bbab6aec0e5952a96da76ea87c4df9f6a5ff8d440b",
+  "source_published_at": "2022-12-17T00:00:00+00:00",
+  "source_word_count": 1057,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.653159+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/closem#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1559,
+      "support_sha256": "8d6b9961f833a298c6771959b633e4877bb20e786d0e2bb4cb2c21e800df8a42"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/closem",
+    "content_sha256": "4dd221db4b5ecf68def387bbab6aec0e5952a96da76ea87c4df9f6a5ff8d440b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "CLOSEM",
+        "role": "outreach platform",
+        "status": "used",
+        "context": "Core product combines email, SMS and postal mail.",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/closem#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 705,
+            "char_end": 793,
+            "support_sha256": "6a5618213f2af7a197f7b9a8cb514c3fe74b71876befba3a596742054ce607f9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LINKEM",
+        "role": "link management",
+        "status": "used",
+        "context": "Separate product integrated with CLOSEM.",
+        "scope": "other_product",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/closem#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 301,
+            "char_end": 390,
+            "support_sha256": "cb7c3eebae94dac6ab7d0c00196b387dac8cd56b020d573e5df40a80fa35becb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "FINDM",
+        "role": "prospect data",
+        "status": "used",
+        "context": "Separate pay-per-download lead-data product.",
+        "scope": "other_product",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/closem#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1529,
+            "char_end": 1586,
+            "support_sha256": "64c0d269196103b3629013be3e0291dcbc29016973d9d9dd0c348ff002ca5ec4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "BOOKM",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Separate scheduling product integrated with CLOSEM.",
+        "scope": "other_product",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/closem#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1801,
+            "char_end": 1885,
+            "support_sha256": "ce2ee94ec661ebac730080c1ee05286a8b16d45025fb0c5f41e84233d65f858f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "These are portfolio products; no named implementation language, hosting or messaging vendor is established."
+  },
+  "business_type": "software_product",
+  "description": "The December 2022 update describes CLOSEM adding postal mail to automated email/SMS follow-up and expanding into adjacent link, lead-data and scheduling products. The account emphasizes product breadth rather than measured financial progress.",
+  "customer": "Small businesses and marketers wanting integrated outreach and follow-up, with niche plans for real estate, financial services, insurance and home services.",
+  "problem": "Owners want to follow up across channels, obtain prospects and book meetings without managing disconnected tools or expensive data commitments.",
+  "business_model": "CLOSEM subscriptions, separate annual products LINKEM and BOOKM, and pay-per-contact FINDM data access. The company remains bootstrapped and says limited capital restricts promotion.",
+  "pricing_at_source_date": "CLOSEM is $49 or $99 per month. LINKEM and BOOKM are each stated as $89 per year; FINDM charges for downloaded contacts, with free searching.",
+  "acquisition": [
+    {
+      "channel": "Vertical positioning",
+      "status": "planned",
+      "tactic": "Plans emphasize industry-specific solutions and cart-abandonment workflows using postal mail and QR codes. No acquisition results are supplied.",
+      "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+      "source_url": "https://www.starterstory.com/stories/closem#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 691,
+        "support_sha256": "7bafa0e6a42a6fc102e6671a3358daa563fa87e71b2f458136875f43cd1a2d8f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "The founder reports constrained promotion resources but no current campaign data.",
+      "section": "What have been your biggest challenges in the last year?",
+      "source_url": "https://www.starterstory.com/stories/closem#what-have-been-your-biggest-challenges-in-the-last-year",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 102,
+        "support_sha256": "1132ad6b5c86c33bd23ddb5bd981ca35e6e99acb97a9aedac4bf842d79c28d38"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "CLOSEM monthly plan prices",
+      "value": {
+        "lower": 49,
+        "higher": 99
+      },
+      "unit": "money",
+      "period": "December 2022 offer",
+      "currency": "unspecified_dollar",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/closem#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2300,
+        "char_end": 2359,
+        "support_sha256": "8f92f20c475fd3996bed075ac35bf85c0ce1396c3978556f9b231275864dcceb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-12-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "LINKEM and BOOKM annual price each",
+      "value": 89,
+      "unit": "money",
+      "period": "December 2022 offer",
+      "currency": "unspecified_dollar",
+      "qualifier": "Separate product offers; not bundle revenue",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/closem#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2223,
+        "char_end": 2259,
+        "support_sha256": "3a17a54ba9c36e1d3ce5ea6153b6fe53420ac6593f186238aadc54ae3d16afd7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-17T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Postal letters/postcards can be included in message sequences. LINKEM and BOOKM are standalone products integrated into the core app; FINDM uses partnerships with data houses. A developer hire improved capability, while the founder cautions against losing focus.",
+    "section": "Tell us about what you’ve been up to. Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/closem#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2359,
+      "support_sha256": "22cf73cee3f2e640c83c6dc67590dac71d54a5aed26c2a91a20ffc7744157878"
+    }
+  },
+  "advantages": [
+    "Adjacent products address related workflow gaps and can integrate into the existing user experience.",
+    "Postal mail differentiates the stated outreach workflow from email/SMS-only tools."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: evaluate each product’s recurring costs and buyer need separately before copying a suite.",
+    "Postal effectiveness and data quality need actual customer-level measurements; founder comparisons do not prove superiority."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, paid-ad results, CAC, LTV or churn.",
+    "The 2021 revenue forecasts are not confirmed by this update. Data-volume claims are inventory, not customer counts."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

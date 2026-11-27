@@ -1,0 +1,243 @@
+[
+  {
+    "slug": "titlecapture",
+    "description": "White-label quoting software for US title companies, letting real-estate agents produce title quotes, seller net sheets and buyer estimates without waiting for staff.",
+    "customer": "US title companies serving real-estate agents and lenders",
+    "problem": "Agents need timely, accurate transaction-cost estimates that incorporate local fees and each title company's rules.",
+    "business_model": "B2B SaaS subscription; branded quoting applications",
+    "pricing_at_source_date": "Approximately $300 per month, according to the 2023 retention discussion.",
+    "acquisition": [
+      {
+        "channel": "Industry partnerships",
+        "status": "used",
+        "tactic": "An underwriter relationship formed at the 2013 ALTA trade show reportedly grew the customer base from one to over 150 in the first year, with demos and referrals supporting sales.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid search and LinkedIn ads",
+        "status": "used",
+        "tactic": "The team moved toward Google and LinkedIn after Facebook reduced the B2B targeting options used in its earlier campaigns; no campaign costs or CAC are disclosed.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid social",
+        "status": "used",
+        "tactic": "Historical Facebook campaigns targeted industry employers, job titles and an association audience. Those historical targeting conditions should not be assumed available now.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 300000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "Monthly at source date",
+        "qualifier": "More than; self-reported",
+        "section_index": 5,
+        "support": "$300K+ MRR (close to $4m ARR)"
+      },
+      {
+        "metric": "Average monthly churn",
+        "value": 0.7,
+        "unit": "percent",
+        "currency": null,
+        "period": "Monthly; historical averaging window unspecified",
+        "section_index": 4,
+        "support": "our churn is at around 0.7% MoM on average"
+      },
+      {
+        "metric": "Demo close rate",
+        "value": 70,
+        "unit": "percent",
+        "currency": null,
+        "period": "Unspecified historical period",
+        "qualifier": "More than; denominator and qualification process not supplied",
+        "section_index": 4,
+        "support": "close more than 70% of the demos we gave"
+      }
+    ],
+    "build": {
+      "summary": "Initial product focused on two calculators and white-label branding. The founder learned Angular while using prior HTML/PHP knowledge and programmer friends; accurate state/local fee schedules and customer-specific inputs were substantial domain work.",
+      "section_index": 2
+    },
+    "advantages": [
+      "An existing large title-company client supplied the initial problem and paid validation.",
+      "Underwriter distribution, domain-specific calculation accuracy and agents' adoption made replacement harder."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate one expensive workflow with a domain customer before generalizing the product.",
+      "Include sales demos, integration of fee rules and ongoing accuracy requirements; this was not merely a generic calculator."
+    ],
+    "evidence_gaps": [
+      "The founder's zero-CAC partnership language excludes unpriced trade-show, sales and relationship work.",
+      "Ad spend and cohort payback are absent; revenue growth does not establish current paid-channel profitability.",
+      "The 2.5x growth target is a forecast, and the approximate 30% profitability claim has no accounting detail."
+    ]
+  },
+  {
+    "slug": "ai-powered-free-ats-resume-builder",
+    "description": "Resume-building software that helps job seekers format and tailor resumes, with AI-assisted writing in the workflow.",
+    "customer": "Job seekers preparing resumes for applications",
+    "problem": "Job seekers need usable formatting and tailored content that can be parsed by hiring systems.",
+    "business_model": "Consumer SaaS with subscription and promotional/deal distribution",
+    "pricing_at_source_date": "The former $3/month Basic plan was removed; current full plan prices are not specified.",
+    "acquisition": [
+      {
+        "channel": "SEO",
+        "status": "used",
+        "tactic": "The founder says relevant resume-search keywords and an organized content team drive ongoing acquisition.",
+        "section_index": 4
+      },
+      {
+        "channel": "Deal marketplaces and promotions",
+        "status": "used",
+        "tactic": "AppSumo and StackCommerce supported early distribution; a free-subscription promotion reportedly generated nearly 70,000 one-day signups, not necessarily paying customers.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "stopped",
+        "tactic": "After roughly 15K monthly spending for a year while trying to exceed 1x ROAS, the founder says ads were stopped. The currency is not explicit in that spend sentence.",
+        "section_index": 5,
+        "excerpt": "We no longer run ads"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 215000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "Monthly at source date",
+        "section_index": 0,
+        "support": "currently at $215K MRR"
+      },
+      {
+        "metric": "Customer lifetime value",
+        "value": 101.9,
+        "unit": "money",
+        "currency": "USD",
+        "period": "At source date; cohort calculation unspecified",
+        "section_index": 5,
+        "support": "Customer Lifetime Value: $101.90"
+      },
+      {
+        "metric": "Reported profitability percentage",
+        "value": 54.97,
+        "unit": "percent",
+        "currency": null,
+        "period": "At source date; accounting basis unspecified",
+        "section_index": 5,
+        "support": "Profitable: 54.97%"
+      }
+    ],
+    "build": {
+      "summary": "Started in 2015 with a Word resume template and guide sold for about $9.69. Financing and agency development preceded the 2019 SaaS launch; an in-house founding engineer then became important to the product. This was a multi-year path, not an instant AI wrapper.",
+      "section_index": 2,
+      "additional_section_indices": [
+        7
+      ]
+    },
+    "advantages": [
+      "Early resume-template demand and a distinctive founder story supported Reddit distribution.",
+      "The company already had a working product and AI integration before the broad ChatGPT demand surge."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: separate paid-acquisition losses from SEO-driven company profitability.",
+      "Test a lightweight paid solution to the underlying job-seeker problem before assuming a large software build is necessary."
+    ],
+    "evidence_gaps": [
+      "CAC is explicitly not measured; organic acquisition still has website and content costs.",
+      "Reported CLV, margin and anti-churn improvements lack cohort definitions and a quantified causal comparison.",
+      "The article's strongest claims about resume quality and interview outcomes are promotional and unaudited."
+    ]
+  },
+  {
+    "slug": "this-self-taught-programmer-built-a-360k-year-gpt-3-app",
+    "description": "AI-assisted idea and marketing-content generation for copywriters, small businesses and agencies.",
+    "customer": "Price-sensitive small businesses, copywriters and marketing agencies",
+    "problem": "Produce marketing copy and business-content drafts quickly through a simpler interface to an AI model.",
+    "business_model": "Paid software sold heavily through AppSumo deals; recurring versus lifetime-sale mix is not fully disclosed",
+    "pricing_at_source_date": "Exact current plan prices are not given; the founder describes discount positioning against competitors and AppSumo revenue shares.",
+    "acquisition": [
+      {
+        "channel": "Paid social and search",
+        "status": "stopped",
+        "tactic": "Early Facebook/Google campaigns brought initial sales; December 2020 Facebook ads reportedly returned about three dollars per dollar spent. Ads were not running at the interview date; restarting was a future plan.",
+        "section_index": 4
+      },
+      {
+        "channel": "AppSumo",
+        "status": "used",
+        "tactic": "AppSumo became the main distributor. The founder describes a 30% marketplace share or 50% for better placement, so this is not cost-free acquisition.",
+        "section_index": 4
+      },
+      {
+        "channel": "Email and customer community",
+        "status": "used",
+        "tactic": "Product-update emails and a Facebook group supported feedback, upselling and launches; no causal retention effect is quantified.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly business revenue",
+        "value": 30000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "Monthly at dated source; not explicitly MRR",
+        "qualifier": "Approximately; self-reported",
+        "section_index": 0,
+        "support": "The business brings in ~ $30,000 a month."
+      },
+      {
+        "metric": "First AppSumo month revenue after platform cut",
+        "value": 100000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "First AppSumo month, identified elsewhere as January 2021",
+        "section_index": 9,
+        "support": "in the first month I made $100,000 AFTER their cut"
+      },
+      {
+        "metric": "Historical Facebook revenue-to-spend ratio",
+        "value": 3,
+        "unit": "revenue per ad dollar",
+        "currency": null,
+        "period": "December 2020 launch preparation",
+        "section_index": 3,
+        "support": "about $3 back for every $1 I put in"
+      },
+      {
+        "metric": "AI generation expense",
+        "value": 2000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "Monthly at dated source",
+        "section_index": 5,
+        "support": "AI Generation Costs: $2,000/mo"
+      }
+    ],
+    "build": {
+      "summary": "A self-taught developer/designer built the MVP from November to December 2020, using task-specific examples and structured inputs around GPT-3. Direct startup costs were described as domain/hosting, excluding the founder's own work.",
+      "section_index": 2,
+      "additional_section_indices": [
+        1
+      ]
+    },
+    "advantages": [
+      "The founder could build and design without outsourcing and had lower living costs after relocating.",
+      "An early affordable AI product aligned with an existing software-deal audience."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: model lifetime-service obligations and marketplace commissions before comparing deal sales with subscription MRR.",
+      "A historical 3x revenue/ad-spend result is not proof of today's paid-channel profitability or net profit."
+    ],
+    "evidence_gaps": [
+      "The source says no acquisition costs while also describing substantial marketplace revenue shares.",
+      "Lifetime-deal versus recurring revenue, support liabilities and founder compensation are unspecified.",
+      "Proposed ad restart, affiliate launch and new content products are future plans, not achieved outcomes."
+    ]
+  }
+]

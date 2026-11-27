@@ -1,0 +1,74 @@
+[
+  {
+    "slug":"socialbu",
+    "description":"Social-media management software for scheduling posts, managing audience interactions and analyzing account performance.",
+    "customer":"Social-media managers, marketing agencies and small businesses",
+    "problem":"Managing multiple social accounts otherwise required several tools that the founder found expensive and insufficient.",
+    "business_model":"Bootstrapped SaaS with a free plan, trials and an early lifetime-deal campaign",
+    "pricing_at_source_date":"Current plan prices are not supplied. A predecessor scheduling tool charged $5/month, which should not be treated as current SocialBu pricing.",
+    "acquisition":[
+      {"channel":"Google search ads","status":"used","tactic":"Google was the strongest reported paid channel; search campaigns outperformed display. The source cites $20–30 CAC in this discussion, but later gives a different overall acquisition-cost range.","section_index":4},
+      {"channel":"Paid social","status":"used","tactic":"Facebook, LinkedIn, Reddit and Twitter campaigns reportedly converted poorly. The founder later describes wasted ad spending, without a complete platform-level profit calculation.","section_index":4},
+      {"channel":"SEO and content","status":"used","tactic":"The founder says most conversions come from organic traffic, supported by keyword research and social-media/digital-marketing articles.","section_index":5},
+      {"channel":"Communities and lifetime deals","status":"used","tactic":"Community participation supplied early feedback and users; a small deal marketplace brought cash and testing opportunities.","section_index":4}
+    ],
+    "reported_metrics":[
+      {"metric":"CAC in Google Ads discussion","value":"20–30","unit":"money","currency":"USD","period":"Historical campaigns; exact dates unspecified","section_index":4,"support":"We had our CAC at about $20 to $30."},
+      {"metric":"Later stated customer acquisition cost","value":"50–70","unit":"money","currency":"USD","period":"At source date; channel mix and costing unspecified","section_index":5,"support":"It takes about $50 to $70 to acquire one new customer"},
+      {"metric":"Signup-to-trial rate","value":10,"unit":"percent","currency":null,"period":"At source date","section_index":5,"support":"We have a 10% signup-to-trial rate"},
+      {"metric":"Reported initial direct startup costs","value":2000,"unit":"money","currency":"USD","period":"Initial launch","qualifier":"Approximately; legal and infrastructure costs, not founder labor","section_index":2,"support":"I think it totaled about $2000 to start."}
+    ],
+    "build":{"summary":"An experienced full-stack freelancer began with Facebook/Twitter scheduling, gathered community feedback and designed the backend for additional integrations. The later restriction of Twitter/Instagram API access caused customer departures, showing material platform dependency.","section_index":2,"additional_section_indices":[6]},
+    "advantages":["Prior work with social-media APIs and personal account-management experience informed the product.","Freelancing and part-time earnings helped fund a bootstrapped start."],
+    "replication_notes":["Analyst interpretation: verify API access and support obligations before copying a social-management tool.","Separate trial starts from paid conversions and reconcile paid-channel CAC with company-wide acquisition cost."],
+    "evidence_gaps":["The $20–30 and $50–70 acquisition-cost figures are not reconciled by method or date.","The claimed 4–5x return lacks a measurement horizon and margin definition.","Lifetime-deal obligations, churn and current subscription prices are not quantified."]
+  },
+  {
+    "slug":"folk",
+    "description":"A collaborative CRM intended to bring leads and conversations from modern communication tools into a simpler sales workflow.",
+    "customer":"Teams managing leads and customer relationships across spreadsheets, messages and meetings",
+    "problem":"Existing CRM tools felt complex to configure and disconnected from the founder's everyday communication workflow.",
+    "business_model":"Per-seat B2B SaaS, initially venture-funded",
+    "pricing_at_source_date":"Per-seat billing began in September 2022; exact seat prices are not supplied.",
+    "acquisition":[
+      {"channel":"LinkedIn and Product Hunt","status":"used","tactic":"Organic LinkedIn activity built the initial waitlist; a heavily prepared Product Hunt launch promoted the product after beta.","section_index":4},
+      {"channel":"Micro-influencers","status":"used","tactic":"The team invested in LinkedIn creators as recognizable people who could reassure CRM buyers.","section_index":5},
+      {"channel":"SEO","status":"used","tactic":"Search content was one of a small number of sustained distribution investments; organic sources reportedly accounted for about half of revenue.","section_index":5},
+      {"channel":"Affiliates","status":"used","tactic":"Sales coaches and agencies were recruited to introduce the product through their audiences; individual channel economics are not given.","section_index":5}
+    ],
+    "reported_metrics":[
+      {"metric":"Total funding raised","value":9000000,"unit":"money","currency":"USD","period":"Cumulative by source date","section_index":0,"support":"we've raised $9m in total"},
+      {"metric":"Overall CAC payback target","value":6,"unit":"months","currency":null,"period":"Management target; not an achieved result","qualifier":"Target","section_index":5,"support":"We try to be at 6 months CAC payback for the overall business"},
+      {"metric":"Paid-channel CAC payback target","value":12,"unit":"months","currency":null,"period":"Management target; not an achieved result","qualifier":"Target ceiling; wanted below 12 months","section_index":5,"support":"we want paid channels to be below 12 months payback"},
+      {"metric":"Revenue attributed to organic channels","value":50,"unit":"percent","currency":null,"period":"At source date; attribution window unspecified","qualifier":"Approximately; self-reported","section_index":5,"support":"organic makes about 50% of our revenue"}
+    ],
+    "build":{"summary":"After a 10,000-signup landing-page test, the team designed in Figma and iterated with waitlist interviews, backed by a $2.5M pre-seed round. It delayed broad release until engagement/retention improved and later integrated self-service per-seat payments.","section_index":3,"additional_section_indices":[2]},
+    "advantages":["Access to an experienced startup founder/studio network, a technical cofounder and substantial early capital.","An established CRM buying category reduced the need to explain why businesses use the category, while creating strong competition."],
+    "replication_notes":["Analyst interpretation: treat the payback numbers as goals, not verified profitable acquisition results.","A mature CRM challenger can require substantial integration and engineering work before buyers will switch; the funding context matters."],
+    "evidence_gaps":["Actual CAC, realized payback, gross margin, churn and per-seat prices are absent.","User/client counts and waitlist signups use different populations; they do not establish a conversion rate.","The title's $1.8M/year claim is not a dated financial statement in the main narrative."]
+  },
+  {
+    "slug":"ktool",
+    "description":"Sends articles, newsletters and RSS content to Kindle, including combined daily reading bundles.",
+    "customer":"Kindle-owning professionals seeking an alternative to reading more material on a computer or phone",
+    "problem":"Existing transfer tools did not support the founder's desired online-reading workflow well enough.",
+    "business_model":"Niche consumer SaaS; moved from lifetime deals to subscriptions",
+    "pricing_at_source_date":"Described as a $5/month product in the August 2023 source.",
+    "acquisition":[
+      {"channel":"App-store optimization","status":"used","tactic":"The Mac App Store became the best reported traffic source, with strong ranking for a Kindle-related search term; mobile-store ranking was much weaker.","section_index":4},
+      {"channel":"Paid search","status":"used_unprofitable","tactic":"Google Ads trials produced acquisition costs the founder considered too high for a $5/month product.","section_index":4,"excerpt":"The CAC is too high for a $5/mo product like KTool."},
+      {"channel":"Newsletter sponsorships","status":"stopped","tactic":"Mixed results and excessive acquisition cost led the founder to stop pursuing sponsorships.","section_index":4},
+      {"channel":"Twitter and Hacker News","status":"used","tactic":"Building publicly and sharing the founder's personal motivation generated feedback and sales; launch visibility was episodic.","section_index":3},
+      {"channel":"SEO and free tools","status":"used","tactic":"Search content and free utilities were explored, with the founder warning that maintaining free tools is like running additional products.","section_index":4}
+    ],
+    "reported_metrics":[
+      {"metric":"Monthly recurring revenue","value":1000,"unit":"money","currency":"USD","period":"Recently reached at source date","currency_basis":"USD explicitly stated in source","section_index":0,"support":"USD 1,000 in monthly recurring revenue (MRR)"},
+      {"metric":"Early lifetime-deal sales","value":3000,"unit":"money","currency":"USD","period":"Initial months before switching to subscriptions in July 2022","section_index":3,"support":"I reached $3k in LTDs sales"},
+      {"metric":"Landing-page template expense","value":59,"unit":"money","currency":"USD","period":"Initial product setup; not total build cost","section_index":2,"support":"I purchased a landing page template for $59"}
+    ],
+    "build":{"summary":"The MVP was a simple URL submission form, with the first months focused on a parser converting articles into Kindle format. A browser extension followed once usage supported the core feature. The founder already had extensive consulting and side-project experience.","section_index":2,"additional_section_indices":[1]},
+    "advantages":["Personal familiarity with the reading problem and a supportive indie-maker network.","At the time, a less competitive Mac-store search niche than the mobile store."],
+    "replication_notes":["Analyst interpretation: low pricing can make ads uneconomic even when a focused product has genuine users.","Account for maintenance of integrations/free tools and the cost of audience-building, not only the inexpensive landing page."],
+    "evidence_gaps":["No numerical CAC, retention or gross-margin data are supplied.","Other AI products were generating revenue used to reinvest in KTool, so standalone cash economics are unclear.","Historical store rankings and advertising results do not establish current conditions."]
+  }
+]

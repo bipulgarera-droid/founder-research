@@ -1,0 +1,383 @@
+{
+  "id": "story-kovai-co",
+  "business_name": "Kovai.co",
+  "business_domain": "kovai.co",
+  "source_url": "https://www.starterstory.com/stories/kovai-co",
+  "content_sha256": "50af5bf8b72097b26280206af6a87994348943f031985dd1d410805124998ba8",
+  "source_published_at": "2023-09-24T00:00:00+00:00",
+  "source_word_count": 2903,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:59:35.345516+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/kovai-co",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1279,
+      "support_sha256": "3e4b67bbf1a3257ac07418a85b2198ab2c50f27106e0d8955b124881bdfd203f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/kovai-co",
+    "content_sha256": "50af5bf8b72097b26280206af6a87994348943f031985dd1d410805124998ba8",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "QuickBooks",
+        "role": "Billing",
+        "context": "Used for first invoices.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 528,
+            "char_end": 538,
+            "support_sha256": "44db1c34e10757e61a8f669268bd8c63a34f10fc7f8928d645bf7524718ef57d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Churn360",
+        "role": "Customer success",
+        "context": "Document360 uses the sister product.",
+        "status": "used",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 2973,
+            "char_end": 2998,
+            "support_sha256": "532cd7c706de63901e8791a026982ede6beb495c52dfa13733842943bbf3e9e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Teams",
+        "role": "Communication",
+        "context": "Internal communications.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 203,
+            "char_end": 218,
+            "support_sha256": "a7b52b269a23c025905190cdd81a2123f01b23aba7e7458b46f56dd0ab5a6ee8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Marketing analytics",
+        "context": "Traffic and lead analysis.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 256,
+            "char_end": 272,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Freshdesk",
+        "role": "Support",
+        "context": "Tickets and live chat.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 413,
+            "char_end": 422,
+            "support_sha256": "04d50da529f457500db0ae158d1f9eab0e6f077e954d492370306d58f382746d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Product analytics",
+        "context": "Product usage.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 480,
+            "char_end": 488,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Segment",
+        "role": "Customer data",
+        "context": "Customer analytics.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 524,
+            "char_end": 531,
+            "support_sha256": "29ee089ccecadf9d4eaccb22512a3eece8cb15230412bda3b5d648c92abe154e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pipedrive",
+        "role": "CRM",
+        "context": "Sales/customer management.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 627,
+            "char_end": 636,
+            "support_sha256": "0c5e9bb40fa16b92c81955144a9d70b8f31badece20ffef8fbc5d6614221e485"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Outlook",
+        "role": "Scheduling",
+        "context": "Founder calendar.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 682,
+            "char_end": 699,
+            "support_sha256": "2f83b6ede8a1a4d65fa5aca5599df759ffa89587a5429c0f5a008acef2b23934"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OneNote",
+        "role": "Notes",
+        "context": "Founder notes.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kovai-co#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 835,
+            "char_end": 843,
+            "support_sha256": "8ff8b1ab64c698147a29df9f719a59e79ad23a6f74071c3a4afc6e5b023a14eb"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Kovai.co is a multiproduct enterprise SaaS company including BizTalk360, Serverless360, Document360 and Churn360.",
+  "customer": "Enterprise integration/cloud teams and SaaS companies needing documentation or customer-success software.",
+  "problem": "Products address operational monitoring, fragmented documentation and customer-success workflows.",
+  "business_model": "Portfolio of B2B SaaS products, funded through founder earnings and product cash flow.",
+  "pricing_at_source_date": "No product plan or enterprise-contract prices disclosed.",
+  "acquisition": [
+    {
+      "channel": "Technical blog",
+      "tactic": "Longstanding BizTalk blog and founder credibility generated early inbound enterprise customers.",
+      "status": "used",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/kovai-co#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 3477,
+        "support_sha256": "ca8a73858714bf6241cf2d1aeea813804f7871c131e0b1220cfe31c6a2ec07bc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Niche conferences/partners",
+      "tactic": "Demonstrated prototypes at focused events and gained feedback and partner distribution.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/kovai-co#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1441,
+        "support_sha256": "3e60a937df0115c126500c89d696166f86eaa4b0721b9eb4e26d746ef6e1bed1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Word of mouth",
+      "tactic": "Responsive relationships and honest expectations supported credibility and referrals.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/kovai-co#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1223,
+        "support_sha256": "89706c2c1509ba5f22a4d4d20c8fe927a02ce54c8a5dd29f1f5543e58bf0fc5c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Digital marketing",
+      "tactic": "Now spends heavily on digital marketing; precise paid channels and results unspecified.",
+      "status": "unclear",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/kovai-co#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1441,
+        "support_sha256": "3e60a937df0115c126500c89d696166f86eaa4b0721b9eb4e26d746ef6e1bed1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Outbound/partnerships",
+      "tactic": "Building UK enterprise sales and partner programs for newer products.",
+      "status": "planned",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/kovai-co#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1612,
+        "support_sha256": "107dd78358d151e3e6ede3f041f5cf72f0e070d8aae1d2c550992097e0b4d897"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Portfolio ARR milestone",
+      "value": 10000000,
+      "unit": "dollars/year",
+      "currency": "unspecified_dollar",
+      "period": "2021",
+      "qualifier": "Lower-bound historical company total, not Document360 alone",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/kovai-co",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1208,
+        "char_end": 1239,
+        "support_sha256": "3b2ef34a5ea6c71336debe6334d7041eb82ecd3eaf6c0180ea6143ae0f2dfdbc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Document360 customers",
+      "value": 1500,
+      "unit": "customers",
+      "currency": null,
+      "period": "September 2023",
+      "qualifier": "Lower bound; single product within portfolio",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/kovai-co",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 919,
+        "char_end": 944,
+        "support_sha256": "08648a44f40247addcf8b3074d06d22350c8cd3948bf9668f050b8ec0aaf1015"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Group workforce",
+      "value": 280,
+      "unit": "people",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Lower bound across company",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/kovai-co",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1105,
+        "char_end": 1116,
+        "support_sha256": "c1f4384b9d3c9cc2bb5a19587ffc25045974fe493b73176d9dd4f7946916d076"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported company growth",
+      "value": 20,
+      "unit": "percent/year",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Approximate growth; measure not explicitly defined",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/kovai-co#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 637,
+        "char_end": 662,
+        "support_sha256": "a4509322653b250b6121dabdaa9d31273122103dbd2b20dd7da88b65f733b529"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder developed BizTalk360 while reducing consulting to three days weekly, tested at Microsoft events and launched through his blog. Hired after roughly thirty customers, then later introduced distinct products over years. Internal documentation loss and customer-success needs inspired subsequent tools.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/kovai-co#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1441,
+      "support_sha256": "3e60a937df0115c126500c89d696166f86eaa4b0721b9eb4e26d746ef6e1bed1"
+    }
+  },
+  "advantages": [
+    "Deep BizTalk expertise, Microsoft MVP status and a technical audience built over years.",
+    "Profitable earlier product cash flow financed later products and a larger team."
+  ],
+  "replication_notes": [
+    "Portfolio diversification offsets churn as customers migrate from BizTalk to cloud services.",
+    "Later products benefited from established staff and distribution, not independent zero-to-one conditions.",
+    "The earlier Document360 case and this later account assign the company ARR milestone to different years; retain their source dates rather than silently reconcile."
+  ],
+  "evidence_gaps": [
+    "No exact current ARR, product revenue splits, margin, prices, CAC or churn rates.",
+    "Future tripling and unicorn goals are plans; hypothetical VC-fueled growth is not achieved history."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

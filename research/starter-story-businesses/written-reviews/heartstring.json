@@ -1,0 +1,382 @@
+{
+  "id": "story-heartstring",
+  "business_name": "heartstring",
+  "business_domain": "heartstring.app",
+  "source_url": "https://www.starterstory.com/stories/heartstring",
+  "content_sha256": "e8ad505b8a2d0d8194e0635566700e3b4b5a40bb293b898499e9ca563149ac25",
+  "source_published_at": "2022-09-29T00:00:00+00:00",
+  "source_word_count": 1804,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:53:57.978624+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/heartstring",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 730,
+      "support_sha256": "1246160317702b774dc224a2bf3e48b460f2a2038a8f86b9e58d0be1b6332d9f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/heartstring",
+    "content_sha256": "e8ad505b8a2d0d8194e0635566700e3b4b5a40bb293b898499e9ca563149ac25",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Visual Studio Code",
+        "role": "development",
+        "status": "used",
+        "context": "Code editor.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 27,
+            "char_end": 45,
+            "support_sha256": "bf90b52b774f4802a79b02962da055d6ad04531fe125a6eaf0b17d4aca237220"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Xcode",
+        "role": "development",
+        "status": "used",
+        "context": "Apple development tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 48,
+            "char_end": 53,
+            "support_sha256": "5ab413d93c4a9ab5e8e95974f09e475e48a6dcc8497d1d332afc139b98a9f1a1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase",
+        "role": "backend services",
+        "status": "used",
+        "context": "Development backend platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 60,
+            "char_end": 68,
+            "support_sha256": "4f3a3e91015ed845f6eb5550bc3334001c9501620b1d75299234903fe95f527e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "FlutterFlow",
+        "role": "UI builder",
+        "status": "used",
+        "context": "UI/UX app building.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 110,
+            "char_end": 121,
+            "support_sha256": "ab4854af4e7516c68da72536f05e774efdf7f432ebad1cc1655c9e12134fa010"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flutter",
+        "role": "frontend",
+        "status": "used",
+        "context": "Application framework.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 136,
+            "char_end": 153,
+            "support_sha256": "4019877e3b55042db2bed2eeef44792f3b33f6a7d10c094e59f1dfa341b4c516"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "application language",
+        "status": "used",
+        "context": "Named app technology.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 155,
+            "char_end": 165,
+            "support_sha256": "eda71746c01c3f465ffd02b6da15a6518e6fbc8f06f1ac525be193be5507069d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "used",
+        "context": "Source says node.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 155,
+            "char_end": 175,
+            "support_sha256": "5d1ecf5c44694032f01b81751bd104ecc5b864ec28b42d46d4d78b02a6ef7e95"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pollfish",
+        "role": "user research",
+        "status": "used",
+        "context": "Quantitative UX feedback.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 219,
+            "char_end": 227,
+            "support_sha256": "a95f8e4ecc97a340e752d96076759dfab12e03af9f7e2aa9a788e8c788ac6769"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Marketing site.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 254,
+            "char_end": 261,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "VEED",
+        "role": "video production",
+        "status": "used",
+        "context": "Promotional videos.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 288,
+            "char_end": 292,
+            "support_sha256": "b6e8bcee878c3e712f0bc4b786739d479260768330296f79d0b3470b37eb7020"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Design work.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 316,
+            "char_end": 321,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "Process management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 375,
+            "char_end": 381,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Heartstring combines local and global messaging, social search and news to help people discover nearby activity and connect around topics. The account describes a newly launched consumer app with no revenue yet.",
+  "customer": "People seeking local conversations and connections, initially friends and expat communities in Barcelona.",
+  "problem": "Finding local contacts and current activity required searching fragmented Facebook, Reddit and private messaging groups.",
+  "business_model": "Freemium consumer app with future monetization unspecified. Founder hoped sharing and community activity would support low-cost growth.",
+  "pricing_at_source_date": "Free download; no paid feature, subscription price or actual paying customers established.",
+  "acquisition": [
+    {
+      "channel": "Friends and expat groups",
+      "status": "used",
+      "tactic": "Initial users came from personal contacts and local communities, followed by word of mouth and social sharing.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/heartstring#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1350,
+        "support_sha256": "272f8f80997fed38e5b25912f24961ae7fc6b483f285ba8729fd5d6c1d27d870"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Feedback-driven soft launches",
+      "status": "used",
+      "tactic": "Small releases collected bugs and usability feedback instead of relying on one major launch.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/heartstring#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1350,
+        "support_sha256": "272f8f80997fed38e5b25912f24961ae7fc6b483f285ba8729fd5d6c1d27d870"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Local events and social video",
+      "status": "planned",
+      "tactic": "Planned further event promotion and YouTube/TikTok content.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/heartstring#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1493,
+        "support_sha256": "abea3170cc2adfa810d138ff02584f70ff61ab4f3b4073ab0917e1bb29197511"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "not_used",
+      "tactic": "Founder explicitly built the model without paid acquisition; zero future acquisition cost was a hypothesis, not measured economics.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/heartstring#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1350,
+        "support_sha256": "272f8f80997fed38e5b25912f24961ae7fc6b483f285ba8729fd5d6c1d27d870"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Product revenue",
+      "value": 0,
+      "unit": "money",
+      "period": "At September 2022 interview shortly after launch",
+      "qualifier": "Pre-revenue",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/heartstring#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 65,
+        "char_end": 93,
+        "support_sha256": "79dc7fd7bf78cedb333fd46081f650be807aed255f5b84533ddd9009beb7e577"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Development duration",
+      "value": 6,
+      "unit": "months",
+      "period": "Initial self-built version",
+      "qualifier": "Approximate, while consulting on the side",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/heartstring#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1176,
+        "char_end": 1211,
+        "support_sha256": "c9208ca34515927073f9f3f5ace952d93e0f9d78ddc98cbe32f7b97539309f6a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported daily app openings",
+      "value": {
+        "min": 6,
+        "max": 8
+      },
+      "unit": "opens per day",
+      "period": "Early small user cohort",
+      "qualifier": "Sample and active-user denominator undefined; not retention",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/heartstring#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 922,
+        "char_end": 957,
+        "support_sha256": "4f1224b600c434dcfd8b74fe0ae51be5e952405441942d23b57fc28e5fcc19f6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-29T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founder learned enough full-stack work to build the app while consulting for income. Repeated prototypes, user pilots and simple usability checks shaped the interface. Flutter, JavaScript, Node and Firebase are named, alongside FlutterFlow for interface development.",
+    "section": "What platform/tools do you use for your business?",
+    "source_url": "https://www.starterstory.com/stories/heartstring#what-platform-tools-do-you-use-for-your-business",
+    "evidence_location": {
+      "section_index": 7,
+      "char_start": 0,
+      "char_end": 383,
+      "support_sha256": "4519b8fcbfc47055560cdb062e50d9c6d51a68e89b3cb381600682b84fe01613"
+    }
+  },
+  "advantages": [
+    "Consumer-app marketing experience and personal exposure to the problem informed UX and early community choices."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a functioning consumer app and frequent use among early testers do not establish a sustainable business model.",
+    "The founder’s claim of no marketing/development costs excludes substantial personal labor and does not reconcile paid tooling or infrastructure. Network density and repeat use remain unproven at scale."
+  ],
+  "evidence_gaps": [
+    "No prices, paying users, profit, CAC, LTV or cohort retention.",
+    "Zero-cost sharing, self-sustaining communities and eventual mass adoption are hypotheses, not outcomes."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

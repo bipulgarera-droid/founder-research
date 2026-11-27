@@ -1,0 +1,390 @@
+[
+  {
+    "slug": "on-building-a-disruptive-management-app-for-the-cleaning-industry",
+    "business_type": "software_product",
+    "description": "Booking Bucket was building mobile-first quoting and job management for cleaners. Its proposed workflow combined locally informed pricing with billing, follow-ups, account management and marketing automation; it remained a free beta.",
+    "customer": "Individual cleaners and midsize residential cleaning companies, initially around Toronto. Commercial cleaning and other service industries were later expansion ideas.",
+    "problem": "Cleaners lack a consistent quoting process and lose time to repetitive administration. The founders built a pricing formula using operating costs, experience, reviews and location.",
+    "business_model": "Bootstrapped by three founders, with tiered freemium pricing under development. There were no paying customers or product revenue established in this interview.",
+    "pricing_at_source_date": "Beta was free; paid-tier amounts were not finalized. User statements that they would pay are not completed purchases.",
+    "acquisition": [
+      {
+        "channel": "Industry contacts and observed trials",
+        "status": "used",
+        "tactic": "Shared an automated spreadsheet with cleaners and watched prospective users create quotes on a phone, using questions and confusion to guide features.",
+        "section_index": 3
+      },
+      {
+        "channel": "Outbound email",
+        "status": "used",
+        "tactic": "Built a prospect list from public business directories and map data, then used email for product updates. Reported success is not quantified as paid conversion.",
+        "section_index": 4
+      },
+      {
+        "channel": "Community expansion",
+        "status": "planned",
+        "tactic": "Wanted a Facebook community and broader geographic rollout after local validation; had deliberately limited public promotion during beta.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Product revenue",
+        "value": 0,
+        "unit": "money",
+        "period": "Free beta at May 2022 source date",
+        "section_index": 0,
+        "support": "currently not making any money",
+        "qualifier": "Explicitly pre-revenue, not a profitable SaaS example"
+      },
+      {
+        "metric": "Lost frontend contractor payment",
+        "value": 5000,
+        "unit": "money",
+        "period": "Initial MVP development",
+        "section_index": 2,
+        "support": "paid him $5k",
+        "currency": "unspecified_dollar",
+        "qualifier": "Reported payment lost after the relationship ended; not total startup cost"
+      },
+      {
+        "metric": "MVP build time",
+        "value": 6,
+        "unit": "months",
+        "period": "Initial development",
+        "section_index": 2,
+        "support": "about 6 months to build the MVP",
+        "qualifier": "Approximate elapsed time"
+      },
+      {
+        "metric": "Prospect emails collected",
+        "value": 600,
+        "unit": "email addresses",
+        "period": "Before launch",
+        "section_index": 4,
+        "support": "collected over 600 emails",
+        "qualifier": "More than 600 prospects, not users or customers"
+      }
+    ],
+    "build": {
+      "summary": "Spreadsheet validation preceded a mobile-friendly MVP. Outsourced design became internal after a cofounder learned UI/UX, and a frontend contractor departed after a paid engagement. In-person usability observations shaped additional features. No production framework or hosting provider is named.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Direct involvement in a family cleaning business exposed the problem and provided contacts for early tests."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: first validate that cleaners accept the pricing logic and pay for the workflow; enthusiasm for a free prototype is insufficient.",
+      "The source describes an unfinished experiment with limited runway, not evidence that paid advertising or subscriptions will work."
+    ],
+    "evidence_gaps": [
+      "No finalized pricing, paid conversion, CAC, LTV, churn, ad campaign result or total build cost.",
+      "Launch timing and first-year paying-user targets were plans, not achieved milestones."
+    ],
+    "tools": [
+      {
+        "name": "Microsoft Excel",
+        "role": "prototype",
+        "status": "used",
+        "context": "Automated spreadsheet used for customer observation.",
+        "section_index": 3,
+        "support": "an Excel sheet"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website traffic.",
+        "section_index": 7,
+        "support": "Google Analytics to monitor website traffic"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Marketing and sales management.",
+        "section_index": 7,
+        "support": "Hubspot for marketing and sales management"
+      },
+      {
+        "name": "Mailgun",
+        "role": "email",
+        "status": "used",
+        "context": "Signup auto-responses.",
+        "section_index": 7,
+        "support": "Mailgun to automate auto-responses"
+      },
+      {
+        "name": "Apify",
+        "role": "prospect research",
+        "status": "used",
+        "context": "Web scraping tool reported by founders.",
+        "section_index": 7,
+        "support": "Apify to scrape the web"
+      }
+    ]
+  },
+  {
+    "slug": "how-we-increased-revenue-to-50k-month-since-last-year",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Browserless provides hosted browser automation for developers producing screenshots, PDFs and extracted page data. This January 2021 update focuses on reliability, customer education and moving a solo side project into full-time work.",
+    "customer": "Developers and organizations across multiple industries, including shipping and third-party logistics, that need programmable browser tasks.",
+    "problem": "Browser automation is technically sophisticated; customers need reliable execution and clear examples of how to use the service correctly.",
+    "business_model": "Hosted software with monthly and usage-based billing. Hourly billing for larger organizations and a no-code recorder were future additions, not existing product features.",
+    "pricing_at_source_date": "The two billing models are identified but no rates or plan prices are provided.",
+    "acquisition": [
+      {
+        "channel": "Word of mouth",
+        "status": "used",
+        "tactic": "Existing users introduced new customers, reducing dependence on purchased traffic.",
+        "section_index": 2
+      },
+      {
+        "channel": "Tutorials, comparisons and SEO",
+        "status": "used",
+        "tactic": "Task-specific posts helped existing customers succeed while reaching people researching automation approaches. Comparison content made time and cost benefits explicit, without measured attribution.",
+        "section_index": 6
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "not_used",
+        "tactic": "Founder explicitly says the business did no paid advertising during this period.",
+        "section_index": 2
+      },
+      {
+        "channel": "Cancellation feedback",
+        "status": "used",
+        "tactic": "Personally contacted departing users to thank them and request optional feedback; no quantified retention improvement follows.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly revenue",
+        "value": 50000,
+        "unit": "money",
+        "period": "At January 2021 update",
+        "section_index": 1,
+        "support": "average about $50,000 a month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate monthly revenue; monthly and usage billing coexist, so not established as strict MRR"
+      },
+      {
+        "metric": "Operating reserve coverage",
+        "value": 12,
+        "unit": "months",
+        "period": "At source date",
+        "section_index": 3,
+        "support": "operate the business for over a year without revenue",
+        "qualifier": "More than 12 months, founder-reported reserve coverage; cash amount and expense base withheld"
+      }
+    ],
+    "build": {
+      "summary": "A solo operator prioritized fault tolerance, observability and onboarding documentation after conversations with large users. The planned no-code feature would record browser interactions and repeat tasks on a schedule, but the update supplies no confirmed framework or hosting stack.",
+      "section_index": 2
+    },
+    "advantages": [
+      "An existing developer user base provided focused reliability feedback; tutorial work could improve onboarding and discovery together."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: documentation can be part of the product when successful use requires code, making customer education commercially important.",
+      "Revenue from a working solo service does not establish that a new entrant can buy customers profitably. Technical operations, support and resilience remain core requirements."
+    ],
+    "evidence_gaps": [
+      "No costs, profit, prices, CAC, LTV, churn or paid-ad test.",
+      "The account does not isolate recurring commitments from consumption revenue or quantify cancellation feedback outcomes."
+    ],
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "planned notification integration",
+        "status": "planned",
+        "context": "Proposed no-code automation could send results through Slack; not established as currently implemented.",
+        "section_index": 4,
+        "support": "email or Slack them the results"
+      }
+    ],
+    "stack_note": "No production implementation stack established in this update."
+  },
+  {
+    "slug": "carazocreative-com",
+    "business_type": "services",
+    "description": "Carazo Creative combines creative strategy, digital marketing, e-commerce and growth services. Its internal workflow software evolved into Cora, a proposed additional SaaS revenue stream for auditing, reporting and marketing intelligence.",
+    "customer": "Consumer brands needing coordinated marketing services; Cora also targets agencies and marketing teams burdened by fragmented reporting tools.",
+    "problem": "Disconnected creative, paid-media, SEO and commerce teams work from different information. Agency staff spend substantial time collecting data and reconciling platforms before making decisions.",
+    "business_model": "Historically a service agency, expanding into proprietary software. The disclosed prior-year revenue was primarily services and must not be labeled Cora ARR or SaaS revenue.",
+    "pricing_at_source_date": "No agency package, Cora subscription price or software customer count disclosed.",
+    "acquisition": [
+      {
+        "channel": "Relationships and referrals",
+        "status": "used",
+        "tactic": "Career contacts generated first clients; trusted work expanded accounts and produced introductions. More than half of early clients reportedly came through referrals.",
+        "section_index": 2
+      },
+      {
+        "channel": "SEO and content",
+        "status": "used",
+        "tactic": "Invested in an organic presence to reduce dependence on referrals, with no attributed revenue or conversion figures.",
+        "section_index": 3
+      },
+      {
+        "channel": "Founder media and thought leadership",
+        "status": "used",
+        "tactic": "Interviews, social posts and the founder’s AI book communicate an agency/software point of view and introduce prospects to the business.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid customer acquisition",
+        "status": "unclear",
+        "tactic": "The agency performs paid media for clients and Cora includes media guardrails; neither establishes a profitable paid-acquisition program for its own software.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Prior-year business revenue",
+        "value": 180000,
+        "unit": "money",
+        "period": "2025, described as last year in September 2026 article",
+        "section_index": 0,
+        "support": "Last year, we brought in about $180,000 in revenue",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate mainly service revenue; not SaaS ARR"
+      },
+      {
+        "metric": "Brands served",
+        "value": 40,
+        "unit": "brands",
+        "period": "Cumulative through source date",
+        "section_index": 1,
+        "support": "collaborated with more than 40 brands",
+        "qualifier": "More than 40 cumulative brands, not current subscribers"
+      }
+    ],
+    "build": {
+      "summary": "Cora originated inside an operating agency and was tested on actual client work before being positioned as standalone software. It combines auditing, rank tracking, backlink research, reporting, planning and AI visibility. The interview names capabilities but no languages, hosting, database or model implementation.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Existing client relationships and practical marketing expertise supplied workflow knowledge, internal users and a revenue foundation."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: an internal tool can reveal a software opportunity, but internal usefulness does not establish external willingness to pay or SaaS profitability.",
+      "Separate agency labor economics from software unit economics; repeated founder involvement remained a scaling constraint."
+    ],
+    "evidence_gaps": [
+      "No Cora revenue, pricing, external paid adoption, margin, CAC, LTV or churn.",
+      "AI platforms listed as visibility-monitoring destinations are not evidence that they power the application."
+    ],
+    "tools": [
+      {
+        "name": "Cora",
+        "role": "internal marketing operations",
+        "status": "used",
+        "context": "Proprietary platform used inside the agency before commercialization.",
+        "section_index": 1,
+        "support": "Cora started as an internal solution"
+      }
+    ],
+    "stack_note": "No external production stack established; AI search products mentioned are monitoring targets."
+  },
+  {
+    "slug": "cartfox",
+    "business_type": "software_product",
+    "description": "CartFox turns an internal e-commerce workflow into SMS marketing and abandoned-cart recovery software. It connects store platforms and uses personalized messages to bring shoppers back.",
+    "customer": "Small and midsize online stores, initially local and regional merchants near the founders’ Slovenian operations.",
+    "problem": "Rising advertising competition increased the value of recovering existing shoppers and improving conversion rather than continually buying new traffic.",
+    "business_model": "SaaS sold to external merchants after internal use across the founders’ retail brands. The e-commerce portfolio’s large sales figures are separate from CartFox revenue and profit.",
+    "pricing_at_source_date": "No subscription, message or usage rates supplied. CartFox was loss-making when salaries were included.",
+    "acquisition": [
+      {
+        "channel": "Cold outreach and demos",
+        "status": "used",
+        "tactic": "LinkedIn and other social outreach reached local store owners; product demonstrations supported sales. Founder called this the best channel so far without conversion figures.",
+        "section_index": 3
+      },
+      {
+        "channel": "Google and Meta advertising",
+        "status": "stopped",
+        "tactic": "Tried both channels and described the tests as failures, with little intention of repeating them. No spend or numeric loss supplied, so profitable ad scaling is not established.",
+        "section_index": 4
+      },
+      {
+        "channel": "Conferences and relationships",
+        "status": "used",
+        "tactic": "Attended the Balkans eCommerce Summit and sought further industry meetings; hands-on configuration support maintained customer relationships.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly surplus excluding salaries",
+        "value": 1500,
+        "unit": "money",
+        "period": "At June 2023 source date",
+        "section_index": 0,
+        "support": "$1.5K a month of profit if we are not counting the salaries",
+        "currency": "unspecified_dollar",
+        "qualifier": "Explicitly excludes salaries; overall business slightly loss-making including them, not net profit"
+      }
+    ],
+    "build": {
+      "summary": "Experienced in-house developers built the MVP over several months in plain PHP without a framework. Internal stores provided initial requirements and testing before integrations and onboarding extended to outside merchants.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Established retail operations and an engineering team supplied real workflows, testing environments and financial support for software development."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: retail advertising expertise did not transfer automatically to selling B2B software; the founder explicitly contrasted successful store ads with failed CartFox campaigns.",
+      "Include engineering salaries and onboarding/support time when evaluating profitability. Reusing an internal tool is not equivalent to building from no existing resources."
+    ],
+    "evidence_gaps": [
+      "No CartFox revenue amount, prices, CAC, LTV, churn, SMS cost or campaign-level ad economics.",
+      "The much larger e-commerce turnover and inherited startup capital belong to the separate retail history."
+    ],
+    "tools": [
+      {
+        "name": "PHP",
+        "role": "backend",
+        "status": "used",
+        "context": "MVP coded without a framework by in-house engineers.",
+        "section_index": 2,
+        "support": "plain PHP, without any framework"
+      },
+      {
+        "name": "WooCommerce",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Integrated store platform used to test CartFox.",
+        "section_index": 7,
+        "support": "WooCommerce"
+      },
+      {
+        "name": "Shopify",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Integrated store platform used to test CartFox.",
+        "section_index": 7,
+        "support": "Shopify"
+      },
+      {
+        "name": "Magento",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Integrated store platform used to test CartFox.",
+        "section_index": 7,
+        "support": "Magento"
+      },
+      {
+        "name": "PrestaShop",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Integrated store platform used to test CartFox.",
+        "section_index": 7,
+        "support": "PrestaShop"
+      }
+    ]
+  }
+]

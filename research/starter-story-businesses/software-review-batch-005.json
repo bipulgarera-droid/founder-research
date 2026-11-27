@@ -1,0 +1,71 @@
+[
+  {
+    "slug":"aiapply",
+    "description":"AI tools for job applications, including tailored resumes, cover letters, job matching and contact workflows.",
+    "customer":"Job seekers seeking help preparing and organizing applications",
+    "problem":"Preparing tailored applications and navigating recruiting processes is time-consuming and fragmented.",
+    "business_model":"Consumer software subscription",
+    "pricing_at_source_date":"$19/month in the April 2024 source.",
+    "acquisition":[
+      {"channel":"Organic social demos","status":"used","tactic":"Twitter and TikTok demonstration videos generated attention and feedback; early extension adoption still proved hard to monetize.","section_index":4,"additional_section_indices":[2]},
+      {"channel":"Paid search and social","status":"used","tactic":"The founder names Google and Meta PPC within a mixed strategy, but supplies no ad spend, CAC, ROAS or attributed customer figures.","section_index":4},
+      {"channel":"Influencers and partnerships","status":"used","tactic":"HR/tech relationships and influencer collaborations reportedly broadened reach; channel-level contribution is not measured in the article.","section_index":4},
+      {"channel":"SEO","status":"used","tactic":"SEO is described as a longer-term complement to immediate paid and creator-driven traffic, without specific keyword or conversion results.","section_index":4}
+    ],
+    "reported_metrics":[
+      {"metric":"Monthly revenue","value":25000,"unit":"money","currency":"USD","period":"At main-narrative source date; not explicitly MRR","section_index":0,"support":"Our journey to $25K in monthly revenue"},
+      {"metric":"Gross margin","value":98,"unit":"percent","currency":null,"period":"At source date; accounting inclusions unspecified","section_index":5,"support":"a gross margin of 98%"},
+      {"metric":"Subscription price","value":19,"unit":"money","currency":"USD","period":"Monthly at source date","section_index":3,"support":"We charge users $19/month to use the tools."}
+    ],
+    "build":{"summary":"A video concept attracted a technical cofounder with extension experience. The first browser extension struggled with monetization and scale, prompting a web-app pivot and frequent feedback-driven releases; the later stack was primarily PHP. No precise development cost or duration is disclosed.","section_index":2,"additional_section_indices":[7]},
+    "advantages":["Founder experience in HR technology, recruitment product strategy and an earlier AI consumer-product sale.","Prior ventures supplied financial stability and a technical partner, reducing immediate runway pressure."],
+    "replication_notes":["Analyst interpretation: use demos to test interest, then separately test willingness to pay and retention.","A high claimed gross margin does not establish profitable paid acquisition or net profit after marketing and labor."],
+    "evidence_gaps":["The title's $15K/month and narrative's $25K/month are not reconciled by measurement date.","CAC, churn, paid-channel cohorts and job-placement outcomes are not provided.","The 98% gross-margin claim has no cost breakdown or independent support."]
+  },
+  {
+    "slug":"siteguru",
+    "description_section":1,
+    "description":"Website auditing and SEO task prioritization, combining actionable recommendations with search and analytics data in one dashboard.",
+    "customer":"In-house marketers, small-business owners and SEO agencies",
+    "problem":"Make SEO improvements understandable and manageable without requiring users to become experts or switch among several analytics tools.",
+    "business_model":"Software subscription; full founder-update source rather than an initial launch account",
+    "pricing_at_source_date":null,
+    "acquisition":[
+      {"channel":"Content marketing","status":"used","tactic":"The founder describes continued content marketing and product improvements over several years, with a freelancer later taking content and social work off his plate.","section_index":2,"additional_section_indices":[7]},
+      {"channel":"Social content","status":"used","tactic":"A freelancer was hired for social media alongside content marketing; no attributable acquisition result is supplied.","section_index":7}
+    ],
+    "reported_metrics":[
+      {"metric":"Monthly recurring revenue","value":12000,"unit":"money","currency":"USD","period":"At November 2022 update","qualifier":"Approximately; MRR label in introduction, dollar amount repeated in growth section","section_index":2,"support":"Our monthly revenue is now at around $12.000"},
+      {"metric":"Prior-year monthly revenue","value":2000,"unit":"money","currency":"USD","period":"Year before the 2022 update; exact month unspecified","qualifier":"Approximately; distinct from the $400 in an older original story","section_index":2,"support":"up from just around $2.000 last year"},
+      {"metric":"Pages crawled per day","value":100000,"unit":"pages per day","currency":null,"period":"At source date","qualifier":"Approximately; operational scale, not customers","section_index":3,"support":"Crawling around 100,000 pages every day"}
+    ],
+    "build":{"summary":"The follow-up describes scaling a crawler from roughly 10,000 to 100,000 pages daily, resolving bottlenecks and adding broader SEO functions. It does not disclose the original build stack, budget or duration.","section_index":3,"additional_section_indices":[2]},
+    "advantages":["Years of iterative development and direct customer feedback while preserving a simple interface.","Consulting projects provided outside interaction and further insight into customer workflows."],
+    "replication_notes":["Analyst interpretation: account for crawling infrastructure, data-source integration and support as usage grows.","Use the multiyear trajectory as context, not evidence that persistence guarantees growth."],
+    "evidence_gaps":["Churn is described as low but not quantified.","No pricing, CAC, paid-ad outcomes, margin or profit figures are given.","The original $400 MRR and the prior-year $2K figure refer to different comparison points."]
+  },
+  {
+    "slug":"how-we-grew-our-saas-business-from-20k-to-24k-mrr-over-last-year",
+    "description_section":1,
+    "description":"A no-code builder for calculation-based forms and websites, including quotes, bookings, savings calculators and product configuration.",
+    "customer":"Small and medium-sized businesses automating customer-facing calculation workflows",
+    "problem":"Turn user inputs into quotes or other tailored outputs without custom-coding every interactive form.",
+    "business_model":"Bootstrapped tiered SaaS; full follow-up update",
+    "pricing_at_source_date":"Current prices are not disclosed. A new higher-tier plan was planned for year-end, not yet shown to produce expansion revenue.",
+    "acquisition":[
+      {"channel":"SEO","status":"used","tactic":"Search remained the principal acquisition channel, but a traffic drop exposed dependence on one source and prompted experiments elsewhere.","section_index":2},
+      {"channel":"Capterra advertising","status":"stopped","tactic":"The founders closed the experiment because lead quality disappointed and they could not exclude mobile traffic, which was poorly suited to their web-app onboarding.","section_index":2},
+      {"channel":"Onboarding and templates","status":"used","tactic":"Reworking examples and help documentation reportedly improved onboarding conversion and supported lower churn; no isolated experiment results are supplied.","section_index":2}
+    ],
+    "reported_metrics":[
+      {"metric":"Monthly recurring revenue","value":24000,"unit":"money","currency":"USD","period":"At November 2021 update","qualifier":"Approximately; self-reported","section_index":1,"support":"currently around $24k MRR"},
+      {"metric":"Monthly churn upper bound","value":3,"unit":"percent","currency":null,"period":"Monthly at source date","qualifier":"Below 3%; customer/revenue denominator not specified","section_index":1,"support":"keeping churn below 3% per month"},
+      {"metric":"New customers per month","value":40,"unit":"customers","currency":null,"period":"Monthly at source date","qualifier":"Approximately; alongside roughly 400 new users, not a controlled cohort conversion rate","section_index":2,"support":"converting around 40 new customers each month"},
+      {"metric":"Capterra clicks described as unusable","value":40,"unit":"percent","currency":null,"period":"Closed advertising experiment; exact dates unspecified","qualifier":"Founder assessment of mobile traffic, not a general platform conversion statistic","section_index":2,"support":"Making 40% of clicks useless."}
+    ],
+    "build":{"summary":"This update covers improving a drag-and-drop calculation builder, templates and help content. Adding a cofounder in 2021 separated product development from other operations; the original build budget, stack and duration are not supplied.","section_index":3,"additional_section_indices":[1,2]},
+    "advantages":["A differentiated calculation workflow between simple calculators and general website builders.","An established customer base provided feedback for onboarding and planned higher-tier features."],
+    "replication_notes":["Analyst interpretation: match acquisition devices and intent to the actual onboarding flow before buying directory traffic.","Broadly flexible software may still require a specific use-case/customer segment for each acquisition campaign."],
+    "evidence_gaps":["Ad spend, CAC, LTV, profit margin and current prices are not provided.","Targets of $100K MRR in 2022 and $1M MRR later are forecasts, not achieved results in this source.","The proposed new pricing tier had not yet demonstrated expansion revenue."]
+  }
+]

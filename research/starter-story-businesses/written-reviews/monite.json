@@ -1,0 +1,156 @@
+{
+  "id": "story-monite",
+  "business_name": "Monite",
+  "business_domain": "monite.com",
+  "source_url": "https://www.starterstory.com/stories/monite",
+  "content_sha256": "0ab15b89785ee384cf011b08f0c725bdbfe0e50bb437f620be8fa5d4e44835a2",
+  "source_published_at": "2023-12-28T00:00:00+00:00",
+  "source_word_count": 1808,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:08:33.804567+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/monite#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1040,
+      "support_sha256": "3a943f5032ea19a9ff81989f0c180a6313c5547bb8ad28ad86443515a85cae99"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/monite",
+    "content_sha256": "0ab15b89785ee384cf011b08f0c725bdbfe0e50bb437f620be8fa5d4e44835a2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [],
+    "note": "API, SDK and cloud patterns are described without named technologies."
+  },
+  "business_type": "software_product",
+  "description": "Monite provides APIs, SDKs and interface widgets that let B2B software platforms embed invoicing, payables, expense management and accounting workflows for their customers.",
+  "customer": "Vertical SaaS platforms serving smaller businesses and freelancers, with their engineering teams integrating financial workflows.",
+  "problem": "Small businesses use fragmented administrative tools, while software providers face complex work to add financial functionality themselves.",
+  "business_model": "Embedded-finance infrastructure sold to B2B platforms. Partner revenue opportunities are described, but Monite’s own pricing and fee structure are absent.",
+  "pricing_at_source_date": "No contract rates, transaction fees or integration charges disclosed.",
+  "acquisition": [
+    {
+      "channel": "Founder and investor referrals",
+      "status": "used",
+      "tactic": "Initial platform clients came through professional and investor networks.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/monite#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2425,
+        "support_sha256": "b76853e285825cf02b277b8da4b8667a1ec414ce0fefd17477d552f6ceeaf11c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Educational content and industry visibility",
+      "status": "used",
+      "tactic": "Distributed answers to buyer questions through search, social posts, thought leadership, interviews, podcasts and events.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/monite#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2425,
+        "support_sha256": "b76853e285825cf02b277b8da4b8667a1ec414ce0fefd17477d552f6ceeaf11c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Integration and launch support",
+      "status": "used",
+      "tactic": "Supported client engineers with APIs/SDKs plus product and go-to-market help; retention improvement remains qualitative.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/monite#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2425,
+        "support_sha256": "b76853e285825cf02b277b8da4b8667a1ec414ce0fefd17477d552f6ceeaf11c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "unclear",
+      "tactic": "No campaign or spend result established.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/monite#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2425,
+        "support_sha256": "b76853e285825cf02b277b8da4b8667a1ec414ce0fefd17477d552f6ceeaf11c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Client roster",
+      "value": 20,
+      "unit": "clients",
+      "period": "December 2023 source date",
+      "qualifier": "More than 20; contract and active-use definitions unspecified",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/monite#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 921,
+        "char_end": 936,
+        "support_sha256": "a418ef6371142de259d59e18f3d101f3c7b8dd2f365faf86c982ac448dae245f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial product development time",
+      "value": 8,
+      "unit": "months",
+      "period": "Initial standalone product",
+      "qualifier": "Two developers reported; this preceded the API-first pivot",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/monite#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 467,
+        "char_end": 507,
+        "support_sha256": "b1a2ed6aa73e6f26662299aaffc7b998ff6d7645a9d42a018fb968f6bfb1dc98"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-28T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Initially developed a standalone neobank-style product with financial administration features, then pivoted to API-first infrastructure. Public SDKs and configurable screens reduce client integration work. Founder reports security and legal considerations, but no named cloud or programming stack.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/monite#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1394,
+      "support_sha256": "d8c0f584447e038fc1b8440ea4c1fd1b49faf3eca87970b3b3001db808836386"
+    }
+  },
+  "advantages": [
+    "Founders had fintech growth and SME finance-product experience, plus investor connections supplying early introductions."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: successful distribution through platforms depends on partner integration, support and their downstream adoption, not merely shipping an API.",
+    "Eight-month initial development is not the full cost or time required for the current platform. Research preferences for one interface do not demonstrate customer willingness to pay."
+  ],
+  "evidence_gaps": [
+    "No actual revenue, funding amount, profit, pricing, CAC, LTV, quantified retention or ad results.",
+    "Claims of cost savings and faster integration lack measured baselines."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

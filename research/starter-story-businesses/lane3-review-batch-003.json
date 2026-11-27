@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "creating-an-api-for-developers-earning-15k-month",
+    "business_type": "software_product",
+    "description": "Geocode.xyz converts addresses and geographical references in text into location data through a global API.",
+    "customer": "Developers, researchers and enterprise applications needing geocoding or geoparsing.",
+    "problem": "Messy, incomplete or ambiguous location text needs accurate coordinates and normalization.",
+    "business_model": "Paid API access and hourly software rental through AWS Marketplace, with a throttled free API.",
+    "pricing_at_source_date": "Flat unlimited API plan and usage-based options; hourly marketplace software varies by server CPUs. Historical prices are recorded below.",
+    "acquisition": [
+      {
+        "channel": "Existing product cross-link",
+        "tactic": "Founder linked from geocoder.ca and suspects that helped initial discovery; first nonpaying user received use-case improvements.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Cloud marketplace",
+        "tactic": "AWS Marketplace sold software early and standardized enterprise contracts reduced negotiation friction.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Conferences and interviews",
+        "tactic": "Founder gave conference presentations and interviews; he could not explain the timing of rapid growth.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Referrals and reviews",
+        "tactic": "Positive links and reviews were suggested as possible drivers, not measured attribution.",
+        "section_index": 3,
+        "status": "unclear"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 15000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "revenues of over $15k per month",
+        "period": "At 2018 interview",
+        "qualifier": "More than; revenue, not profit"
+      },
+      {
+        "metric": "Unlimited API plan",
+        "value": 200,
+        "unit": "EUR/month",
+        "currency": "EUR",
+        "section_index": 2,
+        "support": "flat monthly fee of 200EUR",
+        "period": "At interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Marketplace hourly software price",
+        "value": {
+          "min": 0.1,
+          "max": 6
+        },
+        "unit": "dollars/hour",
+        "currency": "unspecified_dollar",
+        "section_index": 2,
+        "support": "between $0.10/hr to $6.00/hr",
+        "period": "At interview; CPU-dependent software rental",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Running-cost share",
+        "value": 10,
+        "unit": "percent of revenue",
+        "currency": null,
+        "section_index": 5,
+        "support": "running costs staying below 10% of overall revenue",
+        "period": "At interview",
+        "qualifier": "Below; founder cost definition unspecified, not a verified net margin"
+      }
+    ],
+    "build": {
+      "summary": "A global rewrite combined NLP, computational geometry, in-memory data and open geodata. Prior regional work and continuous edge-case testing preceded the new product; accuracy and speed remained a tradeoff.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Graduate-level computer-science and mathematics background, extensive algorithm work and an established regional API.",
+      "Open geographic datasets and existing marketplace distribution reduced initial cash needs."
+    ],
+    "replication_notes": [
+      "Low cash startup cost excludes years of technical experience and continuing data-quality work.",
+      "Evaluate open-data licensing, infrastructure requirements and enterprise reliability before copying the apparent API economics."
+    ],
+    "evidence_gaps": [
+      "No CAC, paid-ad experiment, retention cohorts or audited costs.",
+      "Founder explicitly could not identify the cause of the growth inflection."
+    ],
+    "tools": [
+      {
+        "name": "AWS",
+        "role": "Cloud hosting and marketplace",
+        "context": "Initial free cloud instance and hourly software sales.",
+        "section_index": 2,
+        "support": "AWS",
+        "status": "used"
+      },
+      {
+        "name": "OpenStreetMap",
+        "role": "Geographic data",
+        "context": "Open geodata used in global API development.",
+        "section_index": 2,
+        "support": "OpenStreetMap",
+        "status": "used"
+      },
+      {
+        "name": "PayPal",
+        "role": "Payments",
+        "context": "Founder-built payment integration.",
+        "section_index": 7,
+        "support": "Paypal",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Founder-built payment integration.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "how-we-grew-our-revenue-by-70-in-one-year",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Geocode.xyz provides global geoparsing and geocoding; this update discusses continued product development and route optimization.",
+    "customer": "Users needing geographical entities converted from text to coordinates, including batch mapping workflows.",
+    "problem": "Ambiguous addresses and location lists need reliable matching and useful routing.",
+    "business_model": "Geographic software/API business; detailed billing model is not restated in this update.",
+    "pricing_at_source_date": "No plan prices disclosed.",
+    "acquisition": [
+      {
+        "channel": "Customer referrals",
+        "tactic": "Founder says growth mostly came from referrals rather than deliberate traffic optimization.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "SEO and marketing",
+        "tactic": "Founder says he had not done SEO or marketing; this is the update’s characterization, not a verified absence of all exposure.",
+        "section_index": 2,
+        "status": "not_used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported annual profit",
+        "value": 200000,
+        "unit": "currency-units/year",
+        "currency": null,
+        "section_index": 1,
+        "support": "making over 200k a year in profits (after subtracting about 30k in server costs.)",
+        "period": "At 2021 update",
+        "qualifier": "More than; currency not stated in body; subtracts server costs only, other expense treatment unclear"
+      },
+      {
+        "metric": "Annual server costs",
+        "value": 30000,
+        "unit": "currency-units/year",
+        "currency": null,
+        "section_index": 1,
+        "support": "about 30k in server costs",
+        "period": "At 2021 update",
+        "qualifier": "Approximate; currency unspecified"
+      },
+      {
+        "metric": "Business growth",
+        "value": 70,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 2,
+        "support": "grown over 70% from a year ago",
+        "period": "Prior year",
+        "qualifier": "More than; passage does not define the measure precisely"
+      }
+    ],
+    "build": {
+      "summary": "Founder worked on accuracy and added a route-optimization feature to batch geocoding. Claimed absence of an input-location cap does not establish universal runtime or optimality guarantees.",
+      "section_index": 4
+    },
+    "advantages": [
+      "Long-standing geocoding expertise and an existing customer base.",
+      "Solo bootstrapped operations avoided employee coordination at this point."
+    ],
+    "replication_notes": [
+      "Technical product improvements and referrals are the reported approach; this does not demonstrate an ad-led acquisition playbook.",
+      "Profit wording subtracts server costs, so a comparable budget must also consider founder labor and other overhead.",
+      "Regional geocoder.ca growth is a separate product metric and is not included in this product’s results."
+    ],
+    "evidence_gaps": [
+      "Currency, accounting scope, customer count, CAC, churn and current plan pricing missing.",
+      "No isolated proof that the new routing feature caused growth.",
+      "Hiring was a plan for a new project; the update does not establish a completed hire."
+    ],
+    "tools": [],
+    "stack_note": "Google Maps and Airbnb appear in the origin story, not as established components of the operating stack."
+  },
+  {
+    "slug": "geocode-xyz",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Geocode.xyz and related Poidata.xyz sell geographic APIs, data and software under the founder’s Geolytica entity.",
+    "customer": "Researchers making geodata dashboards through large enterprises.",
+    "problem": "Finding and validating geographic ground-truth data for downstream applications.",
+    "business_model": "Direct API, data-product and software sales plus AWS and GCP Marketplace distribution.",
+    "pricing_at_source_date": "No prices or billing units disclosed.",
+    "acquisition": [
+      {
+        "channel": "Cloud marketplaces",
+        "tactic": "Products sold indirectly through AWS and GCP marketplaces as well as directly.",
+        "section_index": 1,
+        "status": "used"
+      },
+      {
+        "channel": "Deliberate marketing and SEO",
+        "tactic": "Founder reports no effort directed at traffic or sales; no specific ad experiment or acquisition attribution is provided.",
+        "section_index": 2,
+        "status": "not_used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Portfolio business growth",
+        "value": 2,
+        "unit": "multiple",
+        "currency": null,
+        "section_index": 2,
+        "support": "Business overall has doubled in 2021, if I include profits from new businesses I’ve started this year (poidata.xyz).",
+        "period": "2021",
+        "qualifier": "Portfolio-level statement including new Poidata.xyz; measure mixes business growth and profit context, not standalone Geocode revenue"
+      },
+      {
+        "metric": "Incorporated entity members",
+        "value": 1,
+        "unit": "person",
+        "currency": null,
+        "section_index": 1,
+        "support": "exactly one member, me",
+        "period": "At interview",
+        "qualifier": "Entity membership, not a verified total contractor workforce"
+      }
+    ],
+    "build": {
+      "summary": "Founder developed AI processes for finding and validating geographical data and continued refining methods that he believed were working. Specific models, languages and infrastructure design are not disclosed.",
+      "section_index": 4
+    },
+    "advantages": [
+      "Long experience in NLP and computational geometry and multiple existing products.",
+      "Existing enterprise relationships and cloud distribution broaden potential buyers."
+    ],
+    "replication_notes": [
+      "Treat this as a portfolio update rather than a clean single-product revenue comparison.",
+      "Results reflect accumulated research and existing distribution; a new entrant has no equivalent proof of demand.",
+      "Several large contracts were prospective, not signed revenue outcomes reported here."
+    ],
+    "evidence_gaps": [
+      "No monetary totals, plan pricing, CAC, retention or cost breakdown.",
+      "Founder’s claim of no marketing effort does not explain how each customer discovered the products.",
+      "New AI processes are described generally; no implementation recipe or measured accuracy is supplied."
+    ],
+    "tools": [
+      {
+        "name": "AWS Marketplace",
+        "role": "Distribution",
+        "context": "Indirect software sales channel.",
+        "section_index": 1,
+        "support": "AWS",
+        "status": "used"
+      },
+      {
+        "name": "GCP Marketplace",
+        "role": "Distribution",
+        "context": "Indirect software sales channel.",
+        "section_index": 1,
+        "support": "GCP Marketplaces",
+        "status": "used"
+      }
+    ]
+  }
+]

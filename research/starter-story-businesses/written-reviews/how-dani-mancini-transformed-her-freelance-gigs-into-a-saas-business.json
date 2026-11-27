@@ -1,0 +1,416 @@
+{
+  "id": "story-how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business",
+  "business_name": "Scribly",
+  "business_domain": "scriblymedia.com",
+  "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business",
+  "content_sha256": "880c405710823411bcdc40f465b4a775316c096eb2f8b1f2e51e351bf1e13315",
+  "source_published_at": "2019-02-22T00:00:00+00:00",
+  "source_word_count": 4765,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:03:58.964150+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1738,
+      "support_sha256": "c77123a550405c21946393842296fcf97ffd9fe812c143e9371ceacbb2414cf3"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business",
+    "content_sha256": "880c405710823411bcdc40f465b4a775316c096eb2f8b1f2e51e351bf1e13315",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Webflow",
+        "role": "Website",
+        "context": "Template-based site.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 19,
+            "char_start": 395,
+            "char_end": 402,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "Operations",
+        "context": "Client queues and writer assignments.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 19,
+            "char_start": 707,
+            "char_end": 713,
+            "support_sha256": "bd81ba4ee85c292a859d34d4ba3dd864a57cd7932e956d0646c8dd04be42b821"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Remote writer coordination.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 19,
+            "char_start": 884,
+            "char_end": 889,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slite",
+        "role": "Documentation",
+        "context": "Collaborative planning.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 19,
+            "char_start": 1595,
+            "char_end": 1600,
+            "support_sha256": "7c11cb5b0f2efeb5d5accdcdf0270ec17c77e17121414119fa54220712077119"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "Operations",
+        "context": "Initial system replaced by Trello.",
+        "status": "former",
+        "evidence": {
+          "section": "Funding Scribly.io",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#funding-scribly-io",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 1923,
+            "char_end": 1931,
+            "support_sha256": "61a463ae2530e7960c35f1ac06b8bf310d3b587de79ef9da386289ed3782089d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "Automation",
+        "context": "Lead forms to email segments.",
+        "status": "used",
+        "evidence": {
+          "section": "The Digital Growth Phase",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 2891,
+            "char_end": 2897,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MailChimp",
+        "role": "Email",
+        "context": "Lead nurturing campaign.",
+        "status": "used",
+        "evidence": {
+          "section": "The Digital Growth Phase",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 2989,
+            "char_end": 2998,
+            "support_sha256": "ef67a5017c2375ba6b4fe5d211226bb2396d29c38cf1d49b71061366aea4b923"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Magnify",
+        "role": "Lead capture",
+        "context": "Introductory-offer widget.",
+        "status": "used",
+        "evidence": {
+          "section": "The Digital Growth Phase",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 1118,
+            "char_end": 1125,
+            "support_sha256": "048816e3892a7940ab4ea2474418e940643aa247582766fae0b0148c3de2e978"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Unbounce",
+        "role": "Landing pages",
+        "context": "Planned move for testing.",
+        "status": "planned",
+        "evidence": {
+          "section": "The Digital Growth Phase",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+          "evidence_location": {
+            "section_index": 9,
+            "char_start": 2243,
+            "char_end": 2251,
+            "support_sha256": "73c3d72adb3c28d3d00295064ffa04eb3dfaaa9d8314d5b2512e03ec5180ad5f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Transferwise",
+        "role": "Payments",
+        "context": "Borderless multi-currency accounts.",
+        "status": "used",
+        "evidence": {
+          "section": "The multi-currency challenge",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-multi-currency-challenge",
+          "evidence_location": {
+            "section_index": 11,
+            "char_start": 354,
+            "char_end": 366,
+            "support_sha256": "53c341a524e66876e20ccbaedd742ee1223e27f44f23983b0652a076b1d9c228"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Paypal",
+        "role": "Payments",
+        "context": "Receipts across currencies.",
+        "status": "used",
+        "evidence": {
+          "section": "The multi-currency challenge",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-multi-currency-challenge",
+          "evidence_location": {
+            "section_index": 11,
+            "char_start": 388,
+            "char_end": 394,
+            "support_sha256": "bd6d19f0e6a2e1045ae39b37271ebd7d3ba727770783690bc36126221441ff6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "New payment provider.",
+        "status": "used",
+        "evidence": {
+          "section": "The multi-currency challenge",
+          "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-multi-currency-challenge",
+          "evidence_location": {
+            "section_index": 11,
+            "char_start": 420,
+            "char_end": 426,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "Scribly productizes human copywriting into subscriptions and one-off projects; licensing software was only a future idea.",
+  "customer": "Small businesses, startups and agencies needing repeat copy production.",
+  "problem": "Clients lack time to recruit and manage reliable writers, while in-house writing is expensive.",
+  "business_model": "Human-delivered subscription copywriting with custom packages and project work.",
+  "pricing_at_source_date": "Content-marketing and broader copywriting subscriptions; one backlog task handled at a time. An introductory low price proved unsustainable for heavy users.",
+  "acquisition": [
+    {
+      "channel": "Existing clients and referrals",
+      "tactic": "Converted freelance clients through personal email and free trial tasks; added credit for successful referrals.",
+      "status": "used",
+      "section": "The Word of Mouth Phase",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-word-of-mouth-phase",
+      "evidence_location": {
+        "section_index": 8,
+        "char_start": 0,
+        "char_end": 1783,
+        "support_sha256": "7c23fb95eb89f35e044a732cb4329c2351e9b82558be6758bbbcb12c700230f9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and SEO",
+      "tactic": "Began a knowledge hub, social distribution and segmented landing pages.",
+      "status": "used",
+      "section": "The Digital Growth Phase",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 0,
+        "char_end": 4302,
+        "support_sha256": "99e9d3c611c90634604a26d4c976dcf19c3c530dbd99efc0340a8627ed608444"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Directories and founder communities",
+      "tactic": "Startup listings and an Indie Hackers newsletter feature produced leads; the feature yielded a paid project.",
+      "status": "used",
+      "section": "The Digital Growth Phase",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 0,
+        "char_end": 4302,
+        "support_sha256": "99e9d3c611c90634604a26d4c976dcf19c3c530dbd99efc0340a8627ed608444"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Slack offers",
+      "tactic": "Little substantive response; founder intended to stop generic channel offers.",
+      "status": "stopped",
+      "section": "The Digital Growth Phase",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 0,
+        "char_end": 4302,
+        "support_sha256": "99e9d3c611c90634604a26d4c976dcf19c3c530dbd99efc0340a8627ed608444"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Black Friday promotion",
+      "tactic": "Rushed social/email offer generated no leads; no evidence this was a paid-ad campaign.",
+      "status": "used",
+      "section": "The Digital Growth Phase",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-digital-growth-phase",
+      "evidence_location": {
+        "section_index": 9,
+        "char_start": 0,
+        "char_end": 4302,
+        "support_sha256": "99e9d3c611c90634604a26d4c976dcf19c3c530dbd99efc0340a8627ed608444"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 14000,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At 2019 interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "The current financial picture",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#the-current-financial-picture",
+      "evidence_location": {
+        "section_index": 12,
+        "char_start": 14,
+        "char_end": 40,
+        "support_sha256": "a46536c359c555363e3f7a4688a8e5550528c6ab31c33ef024a5f96239c91e5c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-02-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Content-marketing plan",
+      "value": 2000,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At interview",
+      "qualifier": "Subscription; one concurrent task, not unlimited simultaneous delivery",
+      "section": "Scribly’s business model",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#scribly-s-business-model",
+      "evidence_location": {
+        "section_index": 10,
+        "char_start": 186,
+        "char_end": 223,
+        "support_sha256": "4d1f159e21180e82e1c469d8adfa60c97e72671bce8fda05c0fc3b171bd65da0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-02-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Broad copywriting plan",
+      "value": 3500,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Scribly’s business model",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#scribly-s-business-model",
+      "evidence_location": {
+        "section_index": 10,
+        "char_start": 224,
+        "char_end": 255,
+        "support_sha256": "ac1389da7967fce27001fc6ef03f7a3c7a481088672c31103e3b48acfa2ea973"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-02-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customer retention",
+      "value": 86,
+      "unit": "percent",
+      "currency": null,
+      "period": "At interview; cohort and interval unstated",
+      "qualifier": "Founder-reported; not comparable with monthly retention without definition",
+      "section": "Focusing on customer experience has built retention into the product",
+      "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#focusing-on-customer-experience-has-built-retention-into-the-product",
+      "evidence_location": {
+        "section_index": 17,
+        "char_start": 450,
+        "char_end": 488,
+        "support_sha256": "b12a6628b816bc78c167d60e7b34860774594b911a5193d205784b78b1cb98fd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-02-22T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Used a Webflow template to validate with freelance clients, then coordinated contract writers. Simplified Airtable processes into Trello. Monthly client receipts had to fund weekly writer payments.",
+    "section": "Funding Scribly.io",
+    "source_url": "https://www.starterstory.com/stories/how-dani-mancini-transformed-her-freelance-gigs-into-a-saas-business#funding-scribly-io",
+    "evidence_location": {
+      "section_index": 6,
+      "char_start": 0,
+      "char_end": 2338,
+      "support_sha256": "3daa779bd7b4e4db460edcd7c4aef0e7d39fd34b9c3653a51cc9e6d1cbff09c1"
+    }
+  },
+  "advantages": [
+    "Existing client relationships and experience on both sides of writer hiring.",
+    "UX background informed client and writer onboarding."
+  ],
+  "replication_notes": [
+    "Service delivery, editing and cash-flow capacity constrain growth; recurring billing alone does not make this SaaS.",
+    "High-touch quality and pricing supported the model; cheap unlimited delivery compressed margins."
+  ],
+  "evidence_gaps": [
+    "No paid-ad results, gross margin or defined retention window.",
+    "Founder time and foreign-exchange losses are material costs."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

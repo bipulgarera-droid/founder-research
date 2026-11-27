@@ -1,0 +1,441 @@
+[
+  {
+    "slug": "we-created-a-840k-year-no-code-tool-to-make-apps-finland",
+    "business_type": "software_product",
+    "description": "Choicely is a no-code native mobile-app builder with content management, voting and audience-engagement features. It began with media and entertainment customers and expanded toward broader business applications.",
+    "customer": "Media producers, sports organizations and entertainment brands needing branded iOS and Android apps, including large live-event audiences.",
+    "problem": "Custom app development and maintenance are costly; clients wanted engagement tools inside a full mobile experience rather than standalone voting features.",
+    "business_model": "SaaS platform with tier-dependent customer value and direct sales. Further automation and lower-price self-service tiers were planned.",
+    "pricing_at_source_date": "No actual subscription prices supplied. Customer lifetime and lifetime value were estimates, not mature observed cohorts.",
+    "acquisition": [
+      {
+        "channel": "Outbound sales and inbound leads",
+        "status": "used",
+        "tactic": "Most early business came through direct selling and incoming inquiries, supported by major-brand examples.",
+        "section_index": 4
+      },
+      {
+        "channel": "Referrals and reseller partnerships",
+        "status": "used",
+        "tactic": "Customers recommended the platform and strategic partners began reselling it; platform links and mentions encouraged discovery.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer case studies and SEO",
+        "status": "used",
+        "tactic": "Published agreed customer results to start sales conversations, alongside SEO and further planned funnel automation.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid ads",
+        "status": "unclear",
+        "tactic": "No paid-ad campaign outcome established; the reported acquisition cost is not explicitly advertising-only.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 70000,
+        "unit": "money",
+        "period": "At March 2022 interview",
+        "section_index": 0,
+        "support": "monthly revenue is now $70,000",
+        "currency": "unspecified_dollar",
+        "qualifier": "Reported revenue, not profit; exact recurring share unspecified"
+      },
+      {
+        "metric": "Year-on-year revenue multiple",
+        "value": 4,
+        "unit": "multiple",
+        "period": "2021 compared with 2020",
+        "section_index": 4,
+        "support": "2021 revenue was 4 times the revenue of 2020"
+      },
+      {
+        "metric": "Previous customer acquisition cost",
+        "value": 2000,
+        "unit": "money per customer",
+        "period": "Before further automation at source date",
+        "section_index": 5,
+        "support": "customer acquisition cost now going down gradually from $2000",
+        "currency": "unspecified_dollar",
+        "qualifier": "Founder says falling from this baseline toward an unknown new amount; cost components withheld"
+      },
+      {
+        "metric": "Expected customer lifetime",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "unit": "years",
+        "period": "Forward-looking estimate at source date",
+        "section_index": 5,
+        "support": "expect the average lifetime of an app client to be 3-5 years",
+        "qualifier": "Forecast, not observed retention lifetime"
+      }
+    ],
+    "build": {
+      "summary": "Experienced engineers built a Python/Google Cloud backend, React CMS and Swift/Java native frameworks. Sketch screen flows and modular content components supported iterative customer testing. Live-event scale and simultaneous audiences raised engineering complexity; the final part of provisioning was still being automated.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Established media relationships, an industry-experienced investor and a strong technical team helped obtain early app commitments."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this was a funded, technically complex platform build rather than an inexpensive no-code implementation by the founder.",
+      "No customer departures were reported, but cohort sizes and duration are missing. Near break-even revenue does not establish net profitability or profitable ads."
+    ],
+    "evidence_gaps": [
+      "No prices, measured LTV, numeric margins or CAC calculation method.",
+      "Unicorn ambition, automated sales and lower tiers were future plans."
+    ],
+    "tools": [
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "Platform backend.",
+        "section_index": 1,
+        "support": "backend with Python"
+      },
+      {
+        "name": "Google Cloud",
+        "role": "hosting",
+        "status": "used",
+        "context": "Platform hosting.",
+        "section_index": 1,
+        "support": "Python in Google Cloud"
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Browser CMS.",
+        "section_index": 1,
+        "support": "CMS tool using React"
+      },
+      {
+        "name": "Swift",
+        "role": "iOS application",
+        "status": "used",
+        "context": "Native app framework.",
+        "section_index": 1,
+        "support": "iOS (Swift)"
+      },
+      {
+        "name": "Java",
+        "role": "Android application",
+        "status": "used",
+        "context": "Native app framework.",
+        "section_index": 1,
+        "support": "Android (Java)"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Inbound marketing and sales.",
+        "section_index": 7,
+        "support": "Hubspot"
+      },
+      {
+        "name": "Choicely",
+        "role": "app builder",
+        "status": "used",
+        "context": "Own app-building platform.",
+        "section_index": 7,
+        "support": "Building mobile apps Choicely"
+      },
+      {
+        "name": "Sketch",
+        "role": "design",
+        "status": "used",
+        "context": "App designs.",
+        "section_index": 7,
+        "support": "Sketch"
+      },
+      {
+        "name": "Adobe Creative Cloud",
+        "role": "design",
+        "status": "used",
+        "context": "Visual production.",
+        "section_index": 7,
+        "support": "Adobe Creative Cloud"
+      },
+      {
+        "name": "Fiverr",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "Freelance projects.",
+        "section_index": 7,
+        "support": "Fiverr"
+      },
+      {
+        "name": "Slack",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "section_index": 7,
+        "support": "Slack"
+      }
+    ]
+  },
+  {
+    "slug": "claspo",
+    "business_type": "software_product",
+    "description": "Claspo is a customizable website-widget builder for lead collection, profile enrichment and on-site journeys. A drag-and-drop editor and template library let marketers create forms and gamified experiences without custom coding.",
+    "customer": "Marketers, small businesses and agencies needing flexible widgets integrated with their existing email and CRM systems.",
+    "problem": "Existing widget products either lacked required integrations and customization or charged enterprise-level prices.",
+    "business_model": "Free and paid software use, developed with an agency team and tested through a related email-platform customer base. The majority of active users were not paying.",
+    "pricing_at_source_date": "An average customer check is reported, but its billing period and precise plan structure are not. The company aimed for future break-even.",
+    "acquisition": [
+      {
+        "channel": "SEO and content",
+        "status": "used",
+        "tactic": "Organic search supplied most traffic. Poor localization introduced unoptimized pages and a prolonged decline before corrections; traffic recovery is not itself revenue growth.",
+        "section_index": 3
+      },
+      {
+        "channel": "Product Hunt",
+        "status": "used",
+        "tactic": "A prominent launch brought attention but the team lacked a plan to extend the publicity into press relationships.",
+        "section_index": 3
+      },
+      {
+        "channel": "Paid search and social",
+        "status": "used",
+        "tactic": "Some campaigns reportedly had attractive acquisition costs and were being scaled. The stated cost ceiling and payback window are goals, not reported realized averages.",
+        "section_index": 4
+      },
+      {
+        "channel": "Partnerships, influencers and PR",
+        "status": "used",
+        "tactic": "Co-marketing with integrations, LinkedIn expert collaborations and thematic media were active experiments.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual revenue",
+        "value": 25000,
+        "unit": "money per year",
+        "period": "At February 2024 source date",
+        "section_index": 5,
+        "support": "25K annual revenue as of now",
+        "currency": "unspecified_dollar",
+        "qualifier": "Reported annual revenue; realized annual period versus run rate unspecified"
+      },
+      {
+        "metric": "Reported LTV",
+        "value": 150,
+        "unit": "money per customer",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "LTV is over $150",
+        "currency": "unspecified_dollar",
+        "qualifier": "Greater than 150; calculation, cohort and margin basis withheld"
+      },
+      {
+        "metric": "Average check",
+        "value": 30,
+        "unit": "money",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "average check of $30",
+        "currency": "unspecified_dollar",
+        "qualifier": "Billing period and definition unspecified"
+      },
+      {
+        "metric": "Active users",
+        "value": 650,
+        "unit": "users",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "650 active users"
+      },
+      {
+        "metric": "Paying share of active users",
+        "value": 15,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "about 15% are paying ones",
+        "qualifier": "Approximate share; not visitor conversion rate"
+      },
+      {
+        "metric": "Target paid acquisition ceiling",
+        "value": 100,
+        "unit": "money per paying user",
+        "period": "Prospective campaign target",
+        "section_index": 4,
+        "support": "up to $100 per paying user",
+        "currency": "unspecified_dollar",
+        "qualifier": "Target tied to desired 2–3 month payback; not measured CAC"
+      }
+    ],
+    "build": {
+      "summary": "An initial ten-person agency team built prototypes and tested with eSputnik customers, followed by a configurable MVP. The architecture supports custom components and embedding into other systems. AWS hosting is identified, but no programming framework or database is supplied.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Agency retention-marketing expertise and access to partner clients gave the team early requirements and testers."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: integrations and genuine customization may differentiate a crowded widget product, but require more engineering than a template gallery.",
+      "Validate paid cohorts and contribution margin before treating the target payback as proven; current revenue coexisted with a future profitability goal."
+    ],
+    "evidence_gaps": [
+      "No actual blended CAC, gross margin, churn or LTV method.",
+      "Forecast sixfold revenue growth and future annual target are not achieved results."
+    ],
+    "tools": [
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Business operations.",
+        "section_index": 7,
+        "support": "Calendly"
+      },
+      {
+        "name": "Intercom",
+        "role": "customer communication",
+        "status": "used",
+        "context": "Business operations; specific workflow not expanded.",
+        "section_index": 7,
+        "support": "Intercom"
+      },
+      {
+        "name": "Stripo",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Partner email tool.",
+        "section_index": 7,
+        "support": "For email marketing, we use our partner, Stripo"
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Server hosting.",
+        "section_index": 7,
+        "support": "server side, we utilize AWS"
+      }
+    ]
+  },
+  {
+    "slug": "clearforme",
+    "business_type": "software_product",
+    "description": "ClearForMe supplies ingredient data and a clickable-ingredients API to beauty retailers and brands. It connects ingredient synonyms to accessible information and supports product discovery based on inclusion and exclusion preferences.",
+    "customer": "Beauty brands and retailers, including their shoppers, sales associates, customer-service staff and compliance teams.",
+    "problem": "Inconsistent ingredient naming makes labels difficult to interpret and product selection difficult to personalize.",
+    "business_model": "Recurring B2B licensing of data and services. An early retailer pilot used a revenue-share arrangement funded by the founder.",
+    "pricing_at_source_date": "No license fee or early revenue-share percentage disclosed.",
+    "acquisition": [
+      {
+        "channel": "Warm introductions",
+        "status": "used",
+        "tactic": "Mapped professional connections to a short retailer list and secured an initial beta partner through an introduction.",
+        "section_index": 3
+      },
+      {
+        "channel": "Targeted outbound and demonstrations",
+        "status": "used",
+        "tactic": "Repeated emails, a retailer-specific gap analysis, conference contact and a tailored prototype eventually led to an anchor partner.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer partnerships",
+        "status": "used",
+        "tactic": "Ongoing conversations guided the roadmap; founder attributes growth to relationships and reports almost no marketing spending.",
+        "section_index": 5
+      },
+      {
+        "channel": "Paid ads",
+        "status": "not_used",
+        "tactic": "The account describes organic partnership growth with close-to-zero marketing spend; no paid campaign is reported.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial pilot build cost",
+        "value": 10000,
+        "unit": "money",
+        "period": "First retailer implementation",
+        "section_index": 3,
+        "support": "cost me $10k to build what we scoped out",
+        "currency": "unspecified_dollar",
+        "qualifier": "Founder savings; includes data entry, design, development, servers and fees, not total company investment"
+      },
+      {
+        "metric": "Brand and retailer partners",
+        "value": 350,
+        "unit": "partners",
+        "period": "At July 2022 source date",
+        "section_index": 5,
+        "support": "more than 350+ brands and retailers",
+        "qualifier": "More than 350; paying status of every partner not separately specified"
+      },
+      {
+        "metric": "Ingredient database size",
+        "value": 1600000,
+        "unit": "ingredient entries",
+        "period": "At source date",
+        "section_index": 0,
+        "support": "over 1.6 million ingredients",
+        "qualifier": "More than 1.6 million reported entries; synonyms and unique substances not separated"
+      }
+    ],
+    "build": {
+      "summary": "A clickable consumer-app prototype and small focus group revealed that the product should live inside existing shopping sites. A designer and hired development work supported the first retailer integration. The database is maintained with brand/retailer product data rather than scraped data; the interview does not name backend infrastructure.",
+      "section_index": 2
+    },
+    "advantages": [
+      "A specific personal ingredient-discovery problem, focused retailer relationships and an accumulating partner-maintained dataset shaped the offering."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: locating the solution within the customer’s existing shopping workflow changed both distribution and the payer.",
+      "A comparable product needs dependable data maintenance, mappings and retailer integrations; claims of neutral information are not independent accuracy validation."
+    ],
+    "evidence_gaps": [
+      "No revenue amount, license prices, gross-margin percentage, CAC, LTV or measured retention.",
+      "The early revenue-share pilot should not be substituted for the later licensing model."
+    ],
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "operations",
+        "status": "used",
+        "context": "Communication and community.",
+        "section_index": 7,
+        "support": "Slack : For communication"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Internal and external CRM processes.",
+        "section_index": 7,
+        "support": "Hubspot"
+      },
+      {
+        "name": "Jira",
+        "role": "development operations",
+        "status": "used",
+        "context": "Product development workflow.",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Source says Google for business; email and file collaboration.",
+        "section_index": 7,
+        "support": "Google for business"
+      }
+    ]
+  }
+]

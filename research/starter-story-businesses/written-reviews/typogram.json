@@ -1,0 +1,349 @@
+{
+  "id": "story-typogram",
+  "business_name": "Typogram",
+  "business_domain": "typogram.co",
+  "source_url": "https://www.starterstory.com/stories/typogram",
+  "content_sha256": "27149e9633ce50a3438935769fa88c88b6d33058a8bc1ea5571e5cc719d14bb3",
+  "source_published_at": "2023-09-29T00:00:00+00:00",
+  "source_word_count": 2090,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:39:56.198015+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/typogram",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 952,
+      "support_sha256": "cc12081a420f17a2ed986eb6f5a8861e53fe32d667241e72dcffd73c86f009ee"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/typogram",
+    "content_sha256": "27149e9633ce50a3438935769fa88c88b6d33058a8bc1ea5571e5cc719d14bb3",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Vue",
+        "role": "Core application framework",
+        "status": "used",
+        "context": "Core application framework",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/typogram#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2090,
+            "char_end": 2093,
+            "support_sha256": "b111a2a2185caed785909f1d526207fa2f56160ca1b9f84c82c9bbf49310d05d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Slides",
+        "role": "Workshop prototype",
+        "status": "used",
+        "context": "Workshop prototype",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/typogram#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1378,
+            "char_end": 1391,
+            "support_sha256": "6da41d86110241d3633208764b945609cd5b668e1ddf1a9ac100a5f3cd356d92"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gumroad",
+        "role": "Initial workshop sales",
+        "status": "used",
+        "context": "Initial workshop sales",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/typogram#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1263,
+            "char_end": 1270,
+            "support_sha256": "37afaf61a949c3d90710ae2d558d7d5e45513e42fc6fde019cf8e704c1ebe182"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Prototype and feature validation",
+        "status": "used",
+        "context": "Prototype and feature validation",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/typogram#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 30,
+            "char_end": 36,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "CSS/design system",
+        "status": "used",
+        "context": "CSS/design system",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/typogram#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 39,
+            "char_end": 46,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "status": "used",
+        "context": "Payments",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/typogram#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 49,
+            "char_end": 55,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "Prototyping and operations",
+        "status": "used",
+        "context": "Prototyping and operations",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/typogram#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 58,
+            "char_end": 71,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tallyforms",
+        "role": "Feedback/forms",
+        "status": "used",
+        "context": "Feedback/forms",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/typogram#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 73,
+            "char_end": 83,
+            "support_sha256": "76ee284f4a6db8ea3923de5b2d1ea9a002f9f5bae407b9efb73d2596e7e93ecf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Make",
+        "role": "Payment automation",
+        "status": "used",
+        "context": "Payment automation",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/typogram#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 90,
+            "char_end": 94,
+            "support_sha256": "ccdd25d4230fb997a7ee1166f8afabd157248eb812ea55ec7c3d1b7c8af7fa11"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Beginner-oriented logo and branding design tool with embedded lessons, curated assets and editable icons.",
+  "customer": "New founders and DIY business owners without professional design skills",
+  "problem": "Creating usable logos and brand guidelines without costly or difficult design workflows.",
+  "business_model": "Single-brand lifetime software licenses, with free account exploration.",
+  "pricing_at_source_date": "License amounts absent; cumulative sales disclosed.",
+  "build": {
+    "summary": "Paper prototypes and two-hour user sessions tested flows before coding. Small no-code workshop products tested willingness to pay; core application later built mainly with Vue.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/typogram#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3078,
+      "support_sha256": "11279a0a2253a1931e551efde5ba6e6f56b8c152d0ab70f84aec3d6af62d55b2"
+    }
+  },
+  "advantages": [
+    "Founders’ professional design experience and access to nearby accelerators/coworking users.",
+    "Existing newsletters and small social audience supported preorders."
+  ],
+  "replication_notes": [
+    "The validation sequence is useful: paper workflow, small paid workshop, then broader product preorders. This avoids treating free-user interest as enough by itself.",
+    "Lifetime license receipts are not MRR. Thirteen hundred users do not mean thirteen hundred purchasers.",
+    "A Product Hunt visibility problem interrupted launch; newsletters and communities provided additional distribution."
+  ],
+  "evidence_gaps": [
+    "No recurring revenue, profit, paid-user count, CAC or retention.",
+    "Total build duration, cost, backend and hosting are not disclosed.",
+    "Traffic from free Coding Font may not convert to logo-tool buyers; attribution absent."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Newsletters",
+      "status": "used",
+      "tactic": "Design education and public-building updates attracted prospects and were cross-posted as search content.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/typogram#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 736,
+        "support_sha256": "4d21d704c7c5d5f1b98de0dce35a40c21608bc2eaab68cddaa9851b05da0fa5b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt and preorders",
+      "status": "used",
+      "tactic": "Launched a validated mockup to a waitlist; later full-app launch encountered front-page visibility issues.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/typogram#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1436,
+        "support_sha256": "8819dfeb7cb2569dfaf27e5c89e6b0bc430041ca13cd796ccd510363beb59c47"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free-tool marketing",
+      "status": "used",
+      "tactic": "Coding Font gained Hacker News, Reddit and technology-blog attention.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/typogram#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1194,
+        "support_sha256": "899b0e8a7d33fdce11aac8c15d4eda5636a0efa08ecd1f2e991d2493f7005b2f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reddit and founder communities",
+      "status": "used",
+      "tactic": "Shared learnings and solicited feedback in relevant communities.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/typogram#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1194,
+        "support_sha256": "899b0e8a7d33fdce11aac8c15d4eda5636a0efa08ecd1f2e991d2493f7005b2f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "not_used",
+      "tactic": "Source explicitly says no ads run.",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/typogram",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 0,
+        "char_end": 952,
+        "support_sha256": "cc12081a420f17a2ed986eb6f5a8861e53fe32d667241e72dcffd73c86f009ee"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative lifetime-license revenue",
+      "value": 5000,
+      "unit": "money",
+      "period": "Since launch by interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Lower bound; cumulative one-time sales, not recurring revenue.",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/typogram",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 804,
+        "char_end": 826,
+        "support_sha256": "94c16faa90e3b97eb6210d456b166c9ebe5d6705771659ebfd6adb786b037192"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Registered app users",
+      "value": 1300,
+      "unit": "users",
+      "period": "Since April launch",
+      "qualifier": "Lower bound; paid share unspecified.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/typogram#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 56,
+        "char_end": 71,
+        "support_sha256": "63fc0726177aff5c3904152c21a4054dce0b39e4a4c5651d8156fcd5f56da200"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-29T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly organic traffic",
+      "value": {
+        "min": 1500,
+        "max": 2000
+      },
+      "unit": "visits",
+      "period": "Monthly at interview",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/typogram#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 575,
+        "char_end": 613,
+        "support_sha256": "db14c8041f784f5fc7e4830365591d305cda0ec3d94146afaec912693b083bc7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-09-29T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

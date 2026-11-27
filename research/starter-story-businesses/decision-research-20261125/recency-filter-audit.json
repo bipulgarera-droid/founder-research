@@ -1,0 +1,883 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-25",
+  "scope": "Existing eight shortlist only; no expansion to more business ideas.",
+  "coverage_reference": {
+    "directory_records_screened_previously": 2637,
+    "businesses_with_detailed_reviews": 732,
+    "index_only": 1905,
+    "audited_shortlist_count": 8,
+    "portfolio_screen_sha256": "1eabd897035f936aa24bc1f00085d7abe16ccf9f3e6bee6d7c92d281a5639d5e"
+  },
+  "method_correction": "The first portfolio screen used workflow and implementation judgment but did not rigorously gate every idea on current AI/native substitution or metric recency. This audit makes those filters explicit and downgrades generic ecommerce batching, basic quoting and workspace wrappers. The revised weights below were not retrospectively applied to all2637 rows.",
+  "recency_rule": {
+    "unit": "ordinal publication freshness, not success probability",
+    "bands": [
+      {
+        "score": 5,
+        "age": "0-3calendar months"
+      },
+      {
+        "score": 4,
+        "age": "more than3 through6calendar months"
+      },
+      {
+        "score": 3,
+        "age": "more than6 through12calendar months"
+      },
+      {
+        "score": 2,
+        "age": "more than12 through24calendar months"
+      },
+      {
+        "score": 1,
+        "age": "more than24calendar months"
+      },
+      {
+        "score": null,
+        "age": "unknown"
+      }
+    ],
+    "measurement_date_rule": "Use an explicit financial period when established. Otherwise report publication as a proxy with limited confidence and leave true financial-recency score null. Never convert a current price/product page into current revenue evidence.",
+    "scope_rule": "Freshest source, freshest revenue claim, current capabilities and own customer validation are four separate facts."
+  },
+  "decision_weights": {
+    "purpose": "Transparent relative priorities for later evidence-backed comparison, not calibrated predictors. No aggregate scores are issued while buyer need/access/substitution gaps remain unknown.",
+    "weights": [
+      {
+        "filter": "Current paid need / identifiable unsolved pain",
+        "weight": 25,
+        "question": "Does a recent dated buyer/founder account or direct conversation show people paying to solve this exact recurring problem?",
+        "unknown_policy": "Historical success alone leaves the present opportunity unvalidated."
+      },
+      {
+        "filter": "Access to buyers and affordable first distribution",
+        "weight": 20,
+        "question": "Can Bipul name/reach the buyer group and show the workflow without a large audience or paid acquisition dependency?"
+      },
+      {
+        "filter": "Advantage over Gemini/native/cheap incumbents",
+        "weight": 20,
+        "question": "What recurring work remains after the buyer uses the cheapest competent alternative, including their own AI-assisted script?"
+      },
+      {
+        "filter": "Build, operations and support inside total cash risk",
+        "weight": 15,
+        "question": "Can the narrow scope be delivered with AI assistance and all software, infrastructure, support, payment fees and ads within less than INR50000 over three months?"
+      },
+      {
+        "filter": "Repeat use and realistic recurring payment",
+        "weight": 10,
+        "question": "Does this buyer have a repeated need, or are we mislabeling one-off setup/event work as SaaS?"
+      },
+      {
+        "filter": "Transferable founder advantages",
+        "weight": 5,
+        "question": "Can Bipul obtain the domain knowledge, trust, integrations and reliability that mattered in the source, rather than inheriting an audience or years of expertise?"
+      },
+      {
+        "filter": "Economics evidence and downside",
+        "weight": 5,
+        "question": "Are contribution cost, support time, failed-channel results and churn known well enough to bound an experiment?"
+      }
+    ],
+    "sum": 100
+  },
+  "hard_gates": [
+    {
+      "gate": "Before larger build/spend",
+      "rule": "At least one paid pilot followed by three buyers wanting the same core recurring workflow, or comparably strong current commercial commitments. A low-cost demo/interview can precede these.",
+      "status_all_eight": "Not yet passed; no outreach or customer-payment test conducted."
+    },
+    {
+      "gate": "Differentiation",
+      "rule": "Reject a generic idea when native/free/cheap alternatives satisfy the core need and no buyer will pay for a specific remaining problem."
+    },
+    {
+      "gate": "Budget",
+      "rule": "Total three-month risk below INR50000 INCLUDING ads, hosting, model/runtime usage, required subscriptions and other operating costs. Runtime AI is allowed if feasible; research spend remains INR0."
+    },
+    {
+      "gate": "Buyer access",
+      "rule": "Validate an actual reachable segment; openness to outreach alone is insufficient."
+    },
+    {
+      "gate": "Delivery",
+      "rule": "The core promised result must be testable and supportable by the user; no reliance on an expensive developer hire or unpriced specialist obligations."
+    },
+    {
+      "gate": "Recurring claim",
+      "rule": "Recurring demand and renewal must be observed before forecasting MRR; setup fees, lifetime licenses and occasional event receipts stay separate."
+    }
+  ],
+  "current_ai_and_native_capabilities": [
+    {
+      "source_url": "https://gemini.google/us/overview/canvas/",
+      "checked_on": "2026-11-25",
+      "finding": "Google describes generating working shareable app prototypes from prompts. This supports easy prototype substitution, not proof of reliable unattended business operations."
+    },
+    {
+      "source_url": "https://support.google.com/gemini/answer/16047321?co=GENIE.Platform%3DDesktop&hl=en",
+      "checked_on": "2026-11-25",
+      "finding": "Canvas supports creating/editing apps and code; actual buyer workflow suitability still needs testing."
+    },
+    {
+      "source_url": "https://helpx.adobe.com/photoshop/desktop/automate-tasks/automation-settings-and-presets/automate-photoshop-with-scripts.html",
+      "page_updated_on": "2026-10-04",
+      "checked_on": "2026-11-25",
+      "finding": "Photoshop supports JavaScript/UXP automation and event-triggered scripts."
+    },
+    {
+      "source_url": "https://helpx.adobe.com/photoshop/desktop/automate-tasks/process-a-batch-of-files/batch-process-files.html",
+      "page_updated_on": "2026-02-23",
+      "checked_on": "2026-11-25",
+      "finding": "Native Batch runs recorded actions across groups of files, including chosen output folders."
+    },
+    {
+      "source_url": "https://help.shopify.com/en/manual/ai-powered-tools/media-generation",
+      "checked_on": "2026-11-25",
+      "finding": "On supported plans Shopify offers native AI product-image editing/generation, including backgrounds and lighting. This weakens generic product-image editing as a paid wedge."
+    }
+  ],
+  "recency_ranking": [
+    {
+      "business_name": "NexVolt",
+      "source_published_at": "2026-11-15",
+      "age_days": 10,
+      "publication_proxy_score": 5
+    },
+    {
+      "business_name": "Bulk Mockup",
+      "source_published_at": "2026-02-11",
+      "age_days": 287,
+      "publication_proxy_score": 3
+    },
+    {
+      "business_name": "Data Fetcher",
+      "source_published_at": "2025-08-13",
+      "age_days": 469,
+      "publication_proxy_score": 2
+    },
+    {
+      "business_name": "Bank Statement Converter",
+      "source_published_at": "2025-07-20",
+      "age_days": 493,
+      "publication_proxy_score": 2
+    },
+    {
+      "business_name": "Stagetimer",
+      "source_published_at": "2025-06-25",
+      "age_days": 518,
+      "publication_proxy_score": 2
+    },
+    {
+      "business_name": "Helpkit",
+      "source_published_at": "2022-11-13",
+      "age_days": 1473,
+      "publication_proxy_score": 1
+    },
+    {
+      "business_name": "Studio Wombat",
+      "source_published_at": "2021-09-21",
+      "age_days": 1891,
+      "publication_proxy_score": 1
+    },
+    {
+      "business_name": "Inventora",
+      "source_published_at": "2021-09-04",
+      "age_days": 1908,
+      "publication_proxy_score": 1
+    }
+  ],
+  "records": [
+    {
+      "business_id": "b-c7fd075741fa2698",
+      "business_name": "Data Fetcher",
+      "previous_validation_priority": 1,
+      "latest_reviewed_source": {
+        "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c",
+        "published_at": "2025-08-13",
+        "review_status": "assistant_read_full_transcript",
+        "source_content_sha256": "ea16d517fcacae546965a5644655696026be7f7fd9d3e711dd57ba6afe7db94b",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/382/analyses/0",
+        "analysis_sha256": "c806da3ef1c1159034d4e335468e17357317b657fe0574a0f286d1579d7eb621",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 469,
+      "source_publication_recency_score": 2,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "The August 13, 2025 video reports USD23000 MRR and 600 paying customers at interview. The interview date is not established. The April 2024 article also reports 23000 MRR in unspecified dollars; identical values do not prove later growth or current retention.",
+      "financial_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 23000,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "At interview, about five years operating",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-08-13",
+          "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c&t=1s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Hosting expense",
+          "value": 2500,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-08-13",
+          "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c&t=522s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "SaaS tools expense",
+          "value": 1000,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-08-13",
+          "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c&t=528s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Coworking expense",
+          "value": 150,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-08-13",
+          "source_url": "https://www.youtube.com/watch?v=NvtsM8Nk72c&t=532s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 23000,
+          "currency": "unspecified_dollar",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly",
+          "as_of_verbatim_from_review": "At source publication; exact measurement date not independently established",
+          "qualifier": "Reported",
+          "source_published_at": "2024-04-12",
+          "source_url": "https://www.starterstory.com/stories/data-fetcher#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 1,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "MRR",
+          "value": 6500,
+          "currency": "unspecified_dollar",
+          "unit": "money per month",
+          "period_verbatim_from_review": "At March 2022 source date",
+          "as_of_verbatim_from_review": "At source date; measurement date not independently established",
+          "qualifier": "Self-reported; not independently audited",
+          "source_published_at": "2022-03-07",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#hello-who-are-you-and-what-business-did-you-start",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 1,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Monthly servers and tools cost",
+          "value": 500,
+          "currency": "unspecified_dollar",
+          "unit": "money per month",
+          "period_verbatim_from_review": "At source date",
+          "as_of_verbatim_from_review": "At source date; measurement date not independently established",
+          "qualifier": "Approximate, excludes founder salary",
+          "source_published_at": "2022-03-07",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 1,
+          "true_financial_recency_score": null
+        }
+      ],
+      "paid_need_evidence_status": "Clear historical paid-customer claim, more than 12 months old by publication proxy. No new dated 2026 paid usage evidence collected.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for a simple one-off API-to-sheet script; medium for a monitored recurring workflow if buyers actually value maintenance.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "Gemini can help write a fetch/transform script; generic automation tools and Data Fetcher itself already solve broad integrations.",
+        "possible_paid_residual": "Secure credential handling, retries, alerts, changing schemas and finished client reports may justify a maintained service. Their willingness to pay remains untested.",
+        "falsification_test": "Have a buyer show last month’s repeated export/reporting task. Compare the proposed workflow against their own Gemini-assisted script and existing connector; require a concrete unsolved recurring step before offering a paid pilot."
+      },
+      "fit_verdict": "Conditional buyer-discovery candidate, not an approved build. The earlier rank1 is a test priority only.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": [
+        {
+          "url": "https://datafetcher.com/",
+          "checked_on": "2026-11-25",
+          "finding": "Active API/file connector with no-code integrations and recurring sync; mature direct incumbent."
+        }
+      ]
+    },
+    {
+      "business_id": "b-2bcd339b7d8a702d",
+      "business_name": "Bulk Mockup",
+      "previous_validation_priority": 2,
+      "latest_reviewed_source": {
+        "source_url": "https://www.youtube.com/watch?v=W48emwbUlUE",
+        "published_at": "2026-02-11",
+        "review_status": "assistant_read_full_transcript",
+        "source_content_sha256": "215e2a7980f14385ae7e788d7c333028c60f2a9254c110aa01c80380eff1d56f",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/2534/analyses/0",
+        "analysis_sha256": "73af29a60681b876f8ee221a69310d12d3a913bf3054f830bea2cb79a4f93107",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 287,
+      "source_publication_recency_score": 3,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "The February 11, 2026 interview reports roughly USD12000-13000 monthly revenue over the prior year; the host also calls it MRR. Exact interview date and recurring/lifetime reconciliation are absent. USD213 attributed to another tutorial has an unclear period/basis and is not MRR.",
+      "financial_metrics": [
+        {
+          "metric": "Monthly revenue",
+          "value": 12000,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly over last year",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": "Range $12K–13K; host also calls it MRR",
+          "source_published_at": "2026-02-11",
+          "source_url": "https://www.youtube.com/watch?v=W48emwbUlUE&t=124s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 3,
+          "true_financial_recency_score": null
+        }
+      ],
+      "paid_need_evidence_status": "Dated founder account describes paying subscription customers, but does not establish that a new batch-production workflow has buyers today.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for resizing, renaming, background generation, standard mockups or simple batch export.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "Gemini can draft automation; Photoshop already runs actions and JavaScript scripts across batches. Shopify offers native AI product-image editing. Basic batching was not a new unsolved capability even before Gemini.",
+        "possible_paid_residual": "A repeated multi-client workflow with fixed templates, SKU/variant mapping, review/approval, platform delivery and exception handling could be valuable; no such differentiated buyer need has yet been established.",
+        "falsification_test": "Get a real paid production brief and its current workflow. Run the existing native/Gemini route first; only offer a paid pilot for remaining repeated bottlenecks. If the pain is only initial setup, sell setup rather than call it SaaS."
+      },
+      "fit_verdict": "Downgrade the generic ecommerce asset app. Retain only the paid-job-to-product discovery method, conditional on a specific unsolved workflow.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": []
+    },
+    {
+      "business_id": "b-d517b7572b70913d",
+      "business_name": "Inventora",
+      "previous_validation_priority": 3,
+      "latest_reviewed_source": {
+        "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas",
+        "published_at": "2021-09-04",
+        "review_status": "assistant_read_full_source",
+        "source_content_sha256": "c990f1a34e58fb8c69f87fd65cf14ad3c2b3e6936663fe2ee64a9aa8ba083631",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/2057/analyses/0",
+        "analysis_sha256": "a80fb049b45cc1d9f551ef7ea2df48b68f06b96b78fd23d842e2c5402188bf7d",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 1908,
+      "source_publication_recency_score": 1,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "USD-equivalent conversion is not justified: saved case reports $500 MRR with dollar denomination unspecified during early premium launch in 2021. Source published September 4, 2021. 2500 users includes free users and is not a paid-customer count.",
+      "financial_metrics": [
+        {
+          "metric": "MRR",
+          "value": 500,
+          "currency": "unspecified_dollar",
+          "unit": "dollars/month",
+          "period_verbatim_from_review": "Early premium launch period in 2021",
+          "as_of_verbatim_from_review": "At source date; measurement date not independently established",
+          "qualifier": "Self-reported, not independently audited",
+          "source_published_at": "2021-09-04",
+          "source_url": "https://www.starterstory.com/stories/this-couple-solved-their-own-problem-built-a-profitable-inventory-saas#who-are-you-and-what-business-did-you-start",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 1,
+          "true_financial_recency_score": null
+        }
+      ],
+      "paid_need_evidence_status": "Historical paid revenue in 2021; no recent dated financial or paid-subscriber evidence collected. Active 2026 site is not that evidence.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for recipe-costing or stock spreadsheets; lower for trustworthy operational multi-channel inventory, but that expands implementation/support scope.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "A maker can build a recipe calculator or spreadsheet with AI. Inventora itself already supports extensive inventory and ecommerce workflows.",
+        "possible_paid_residual": "Accurate shared stock, traceable adjustments, purchasing and integrations can be useful, but are substantially more work than a calculator.",
+        "falsification_test": "Find repeated stock/cost errors in an actual maker workflow and demonstrate that free spreadsheets/AI and existing products do not solve them economically. A paid pilot must value the narrow gap, not a whole system copied cheaply."
+      },
+      "fit_verdict": "Historical pattern only until fresh buyer evidence; lower priority than its previous shortlist rank suggests.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": [
+        {
+          "url": "https://inventora.com/",
+          "checked_on": "2026-11-25",
+          "finding": "Active raw-material/finished-goods product with production, purchasing and multiple commerce integrations; free-trial offer."
+        }
+      ]
+    },
+    {
+      "business_id": "b-35503eb1ef8b724b",
+      "business_name": "Stagetimer",
+      "previous_validation_priority": 4,
+      "latest_reviewed_source": {
+        "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE",
+        "published_at": "2025-06-25",
+        "review_status": "assistant_read_full_transcript",
+        "source_content_sha256": "46603a4e8a700f1a2c3043e9fc373e9cbbc38cac4f690a2eeeeb3f5e0255c82c",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/933/analyses/0",
+        "analysis_sha256": "ea5623809a9d5758ad204cb84e0430fcb264223662035c38fa9395a5ee2e7371",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 518,
+      "source_publication_recency_score": 2,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "June 25, 2025 video reports USD25000 monthly revenue, not a reconciled subscription-only MRR figure. 4400 ever-paying users is cumulative. Monthly ad expense USD1400 has no cohort CAC or payback. January 2023 account mixes subscriptions with 10-day licenses and has chronology inconsistencies.",
+      "financial_metrics": [
+        {
+          "metric": "Monthly revenue",
+          "value": 25000,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "At interview",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": "Host calls MRR but founder states revenue and ever-paying counts",
+          "source_published_at": "2025-06-25",
+          "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=63s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Paid ad expense",
+          "value": 1400,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-06-25",
+          "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=608s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Infrastructure expense",
+          "value": 280,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-06-25",
+          "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=599s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Average monthly revenue",
+          "value": 8000,
+          "currency": "unspecified_dollar",
+          "unit": "money",
+          "period_verbatim_from_review": "at source snapshot, mixed subscriptions and licenses",
+          "as_of_verbatim_from_review": "At source date; measurement date not independently established",
+          "qualifier": "Self-reported; not independently audited",
+          "source_published_at": "2023-01-06",
+          "source_url": "https://www.starterstory.com/stories/stagetimer-io-11b472c9-5746-4fea-ae5f-8c82cd389346#hello-who-are-you-and-what-business-did-you-start",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 1,
+          "true_financial_recency_score": null
+        }
+      ],
+      "paid_need_evidence_status": "Historical paid event/software usage is explicit; repeat subscription demand today for the proposed newcomer remains untested.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for a basic countdown; medium for reliable shared production control, which is harder to build and operate.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "AI can create a timer interface. The incumbent already offers multi-screen coordination, production integrations and offline/local options.",
+        "possible_paid_residual": "Show-critical reliability, integration and crew coordination could support payment; these are service obligations, not an automatic moat.",
+        "falsification_test": "Observe a production rehearsal and compare existing tools. Seek a repeat operator with a paid recurring need, and test recovery from disconnection; occasional event purchases must stay separate from MRR."
+      },
+      "fit_verdict": "Conditional specialist niche; no generic timer clone and no assumption that a three-day prototype means fast first revenue.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": [
+        {
+          "url": "https://stagetimer.io/",
+          "checked_on": "2026-11-25",
+          "finding": "Active shared countdown/rundown product with browser access, local desktop apps and production integrations."
+        }
+      ]
+    },
+    {
+      "business_id": "b-0c54b02cda832f88",
+      "business_name": "Studio Wombat",
+      "previous_validation_priority": 5,
+      "latest_reviewed_source": {
+        "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+        "published_at": "2021-09-21",
+        "review_status": "assistant_read_full_source",
+        "source_content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/2026/analyses/0",
+        "analysis_sha256": "c4f8f7953c2cdfe38e21afe1cd37d46eaba9945b079f585017fe35fb1c38a68d",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 1891,
+      "source_publication_recency_score": 1,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "September 21, 2021 case reports over $15000 monthly revenue in unspecified dollars, mixing annual and lifetime licenses. USD49/year is an explicit historical plugin price, not verified current pricing. Neither annual cash receipts nor lifetime revenue can be called MRR without recurring contract treatment.",
+      "financial_metrics": [
+        {
+          "metric": "Monthly revenue",
+          "value": 15000,
+          "currency": "unspecified_dollar",
+          "unit": "money",
+          "period_verbatim_from_review": "monthly at source date",
+          "as_of_verbatim_from_review": "At source date; measurement date not independently established",
+          "qualifier": "More than stated amount; mixed licenses, not pure MRR",
+          "source_published_at": "2021-09-21",
+          "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world#hello-who-are-you-and-what-business-did-you-start",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 1,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Annual plugin price",
+          "value": 49,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "per plugin per year",
+          "as_of_verbatim_from_review": "At source date; measurement date not independently established",
+          "qualifier": "Self-reported; not independently audited",
+          "source_published_at": "2021-09-21",
+          "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world#hello-who-are-you-and-what-business-did-you-start",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 1,
+          "true_financial_recency_score": null
+        }
+      ],
+      "paid_need_evidence_status": "Historic paid product sales; current site downloads/active sites include free repository installations and do not refresh paid-revenue evidence.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for a small standalone feature an agency can script; medium for maintained compatible store infrastructure.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "AI can generate PHP/plugin code and snippets. That does not establish safe checkout compatibility, updates or support, but a new seller must demonstrate these too.",
+        "possible_paid_residual": "Tested compatibility and prompt support may be worth paying for; a plugin that simply duplicates existing options/discounts/search has no identified edge.",
+        "falsification_test": "Ask agencies about repeated issues their current plugins and AI snippets cannot safely solve. Validate a single shared paid requirement on staging sites before expanding."
+      },
+      "fit_verdict": "Historical distribution pattern; require a current feature gap and support feasibility before a build.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": [
+        {
+          "url": "https://www.studiowombat.com/",
+          "checked_on": "2026-11-25",
+          "finding": "Active WooCommerce plugin portfolio. Site explicitly says installation/download counts include free repository products, so they are not paying-customer counts."
+        }
+      ]
+    },
+    {
+      "business_id": "b-5251a8b1cd8a4a3b",
+      "business_name": "Helpkit",
+      "previous_validation_priority": 6,
+      "latest_reviewed_source": {
+        "source_url": "https://www.starterstory.com/stories/helpkit",
+        "published_at": "2022-11-13",
+        "review_status": "assistant_read_full_source",
+        "source_content_sha256": "573ccb616f1ec14143051a0bc9b5db8885c8ed86e56d6148f0d4fb038160655d",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/1040/analyses/0",
+        "analysis_sha256": "173c31b3e8c823f866b3df272bbbf91fe51e9c232ce125e79386c4845679107f",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 1473,
+      "source_publication_recency_score": 1,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "November 13, 2022 review has no structured monetary metric. It mentions two preorders in July 2021 and more than150 companies served by November2022, without reconciling paid/active counts. The approximate MRR narrative is not a current measurement.",
+      "financial_metrics": [],
+      "paid_need_evidence_status": "Historical preorders and SaaS operation, but no recent dated retained-payment evidence collected for the category.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for a generic Notion-to-website wrapper or basic FAQ app.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "Notion Sites now publishes pages and supports paid customization/custom domains; Gemini can create a basic documentation interface. HelpKit already provides mature help-center widgets.",
+        "possible_paid_residual": "A specific team workflow, dependable search/permissions and integration may justify payment, but no distinct missing workflow is identified.",
+        "falsification_test": "Show a support team the native Notion/Gemini solution and identify a measurable remaining issue they will pay to solve repeatedly. Do not count liking a nicer page as purchase intent."
+      },
+      "fit_verdict": "Generic version on hold; stale case economics plus strong native substitution.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": [
+        {
+          "url": "https://www.helpkit.so/",
+          "checked_on": "2026-11-25",
+          "finding": "Active Notion-based help-center product with embedded widget/mobile support; website customer totals are vendor claims."
+        },
+        {
+          "url": "https://www.notion.com/help/public-pages-and-web-publishing",
+          "checked_on": "2026-11-25",
+          "finding": "Native Notion Sites supports public pages and search indexing; paid plans/add-ons offer further customization and custom domains."
+        }
+      ]
+    },
+    {
+      "business_id": "b-df70f281a13e3b69",
+      "business_name": "Bank Statement Converter",
+      "previous_validation_priority": 7,
+      "latest_reviewed_source": {
+        "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM",
+        "published_at": "2025-07-20",
+        "review_status": "assistant_read_full_transcript",
+        "source_content_sha256": "a3624edd20bc78eab99c5646bc22d006c4ff2fbe60dbb5e95c1be6617f43e0e5",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/510/analyses/0",
+        "analysis_sha256": "371cac2fbb12cf753ae8b1bb929b20477ae5eac89b4c565272448e5342262014",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 493,
+      "source_publication_recency_score": 2,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "July 20, 2025 video reports USD40000 MRR and USD39000 monthly profit at interview; exact interview date and owner labor/tax accounting scope are unknown. The November2023 interview describes an earlier lower revenue level; the later40000 figure must not be backdated. USD1000 spend/300 sales is a historical representative ad example, not necessarily a monthly cohort.",
+      "financial_metrics": [
+        {
+          "metric": "Monthly recurring revenue",
+          "value": 40000,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "At interview after 2021 launch",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-07-20",
+          "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM&t=229s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Reported monthly profit",
+          "value": 39000,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "At interview",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": "Owner labor/taxes and full accounting scope unspecified",
+          "source_published_at": "2025-07-20",
+          "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM&t=521s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Illustrative historical ad spend",
+          "value": 1000,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Representative campaign, not monthly",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-07-20",
+          "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM&t=252s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        },
+        {
+          "metric": "Sales from that ad spend",
+          "value": 300,
+          "currency": "USD",
+          "unit": "money",
+          "period_verbatim_from_review": "Same representative campaign",
+          "as_of_verbatim_from_review": "At interview; exact date not established",
+          "qualifier": null,
+          "source_published_at": "2025-07-20",
+          "source_url": "https://www.youtube.com/watch?v=EF3uyvHHBfM&t=254s",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 2,
+          "true_financial_recency_score": null
+        }
+      ],
+      "paid_need_evidence_status": "Historical paid subscriptions strongly reported; no fresh dated paid-customer evidence for the proposed niche was gathered.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for occasional clean-document extraction; medium for repeat bulk processing with demonstrable reconciliation/accuracy, which raises technical and trust demands.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "AI/PDF tools can extract tables. A general upload-to-CSV box therefore needs evidence that it materially outperforms the buyer’s actual alternative.",
+        "possible_paid_residual": "Reliable supported formats, visible exceptions, totals reconciliation, privacy and bulk workflow could be valuable; claims need benchmarked buyer files, not a demo.",
+        "falsification_test": "Use redacted authorized examples to compare accuracy and time with the current AI/manual workflow. Seek recurring professional demand; do not assume search ads work after the founder’s explicit unprofitable experiment."
+      },
+      "fit_verdict": "Reserve only given skill/trust burden and unsuccessful historical paid acquisition; revenue size does not rescue fit.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": [
+        {
+          "url": "https://bankstatementconverter.com/",
+          "checked_on": "2026-11-25",
+          "finding": "Active PDF-bank-statement conversion service offering subscriptions and bespoke processing; accuracy/security statements are vendor claims."
+        }
+      ]
+    },
+    {
+      "business_id": "b-d11c692a02f2dab6",
+      "business_name": "NexVolt",
+      "previous_validation_priority": 8,
+      "latest_reviewed_source": {
+        "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+        "published_at": "2026-11-15",
+        "review_status": "assistant_read_complete_main_article",
+        "source_content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+        "analysis_locator": "sites/founder-atlas/dist/data.json#/businesses/1/analyses/0",
+        "analysis_sha256": "33f9f031348be7a3c9c4623a90508fa4b8497c58d7eec5ac36c1371e872883d1",
+        "source_hash_basis": "Snapshot source record; analysis hash separately pins saved normalized review."
+      },
+      "latest_source_age_days": 10,
+      "source_publication_recency_score": 5,
+      "score_label": "Publication freshness proxy, out of5; not financial freshness or success likelihood",
+      "financial_measurement_date_exact": null,
+      "true_financial_recency_score": null,
+      "financial_recency_confidence": "limited: publication proxy only; do not label source metrics current",
+      "financial_date_audit": "November15,2026 original source says around $1000 a month, dollar denomination unspecified, not explicitly MRR/profit. The introduction uses Today, so measurement date remains publication-linked context rather than an independently dated accounting period. Body explicitly dates launch to lateJuly2026 and first payment to October2026.",
+      "financial_metrics": [
+        {
+          "metric": "Monthly business revenue",
+          "value": 1000,
+          "currency": "unspecified_dollar",
+          "unit": "money",
+          "period_verbatim_from_review": "Monthly at source snapshot",
+          "as_of_verbatim_from_review": null,
+          "qualifier": "Around; body says brings in, not explicitly MRR or profit",
+          "source_published_at": "2026-11-15",
+          "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+          "exact_financial_measurement_date": null,
+          "financial_date_status": "not_established; source publication is not measurement date",
+          "source_publication_proxy_score": 5,
+          "true_financial_recency_score": null
+        }
+      ],
+      "paid_need_evidence_status": "Recent dated founder claim of a first paying customer and current monthly revenue is adequate category evidence; it is not proof that a generic Indian CCTV clone will sell.",
+      "current_product_page_demand_status": "Capabilities/availability checks only; not dated revenue or willingness-to-pay verification",
+      "ai_diy_substitution": {
+        "risk": "High for basic quote calculators/PDFs and follow-up reminders.",
+        "basis": "Analyst assessment, not a measured customer substitution rate",
+        "what_can_be_diy": "Gemini can create quote calculators and templates. Zoho Invoice offers these workflows free; low-priced Indian products already cover much of the proposed feature set.",
+        "possible_paid_residual": "Only a specific extra operational pain not addressed by those alternatives could warrant a price premium; none is demonstrated yet.",
+        "falsification_test": "Ask contractors to use a free/native incumbent for the task, then identify a recurring unsolved gap and seek payment for that gap. If they only want quotes/PDFs, stop."
+      },
+      "fit_verdict": "Recent source score is highest, but generic Indian CCTV quoting remains on hold. Recency cannot override direct competition.",
+      "own_buyer_access_status": "Unknown; user willingness to do outreach is not established access to buyers",
+      "own_paid_pilots": 0,
+      "large_build_commitment_gate": "Not passed",
+      "fit_score": null,
+      "success_probability": null,
+      "current_primary_checks": [
+        {
+          "url": "https://nexvolt.us/",
+          "checked_on": "2026-11-25",
+          "finding": "Active low-voltage quote/invoice product; advertised monthly Solo $29, Team $79, Pro $139, Business $199; dollar denomination shown on site."
+        },
+        {
+          "url": "https://www.zoho.com/invoice/",
+          "checked_on": "2026-11-25",
+          "finding": "Free product explicitly includes quotes, invoice conversion, payment reminders and customer portal."
+        },
+        {
+          "url": "https://championsecuritysystem.com/software",
+          "checked_on": "2026-11-25",
+          "finding": "Product is currently named Munshi; displayed INR440/month Basic is billed INR5280/year + GST. Quotes, GST invoicing and stock/staff features are advertised."
+        },
+        {
+          "url": "https://taskmigo.in/",
+          "checked_on": "2026-11-25",
+          "status": "Parent observed; this agent fetch returned 403",
+          "finding": "Parent reported CCTV catalogue/packages/revisions/WhatsApp PDFs/AMC and a free plan; not independently reverified here."
+        },
+        {
+          "url": "https://tapandbill.in/for/cctv-shop",
+          "checked_on": "2026-11-25",
+          "status": "Parent observed; this agent fetch returned cache miss",
+          "finding": "Parent reported CCTV quote offering from INR199/month; billing details not independently verified here."
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "approved_business_builds": 0,
+    "category_evidence_is_not_rejected_for_being_self_reported": "Recent dated founder/customer claims are acceptable screening evidence, with attribution and dates. Independent financial audits are not required to start interviews or pilots.",
+    "freshness_leader": "NexVolt has the freshest saved account and recent first-payment claim, but direct competition defeats the generic Indian CCTV proposition.",
+    "ecommerce_conclusion": "Ecommerce still supplies buyers and real workflows. Generic image generation, basic mockups and batching are weak offers when native tools/Gemini suffice. Bulk Mockup demonstrates how a paid job can uncover demand, not that another generic mockup app is attractive today.",
+    "remaining_test": "Compare one real buyer task against their native/Gemini route before choosing an app. Seek payment for a repeated unmet outcome; if no residual need remains, reject it rather than invent a new layer.",
+    "no_forced_winner": "Data sync and agency automation are provisional test directions only. None has yet earned a recommendation to commit the full budget."
+  },
+  "api_spend_inr": 0
+}

@@ -1,0 +1,311 @@
+{
+  "id": "story-adminmart",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/adminmart",
+  "content_sha256": "86193defb6c22d2cbe1e6bd27761252409bb1ea9b8e3aa63034a9a087b49de8b",
+  "source_published_at": "2025-01-04T00:00:00+00:00",
+  "source_word_count": 3375,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:56:08.645840+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/adminmart#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 960,
+      "support_sha256": "625e5184391f6fc32cc79afc3c1eb501219f4a1483a34b4d33e2b879d965a62f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/adminmart",
+    "content_sha256": "86193defb6c22d2cbe1e6bd27761252409bb1ea9b8e3aa63034a9a087b49de8b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "React",
+        "role": "template frontend",
+        "status": "used",
+        "context": "First template framework.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 728,
+            "char_end": 745,
+            "support_sha256": "4c12a19b0e511b768362ad48d9e2a23cc8012cdb86ac1b3d886f865ce5069dbd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Visual Studio Code",
+        "role": "development",
+        "status": "used",
+        "context": "Code editor.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2968,
+            "char_end": 2986,
+            "support_sha256": "bf90b52b774f4802a79b02962da055d6ad04531fe125a6eaf0b17d4aca237220"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML/CSS",
+        "role": "frontend",
+        "status": "used",
+        "context": "Template markup and styling.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2995,
+            "char_end": 3003,
+            "support_sha256": "cc9e70625970e825e2d0f7c54f9abbd499f237cd9fddcdea9bc9934d9a5d6c57"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Template code.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3005,
+            "char_end": 3015,
+            "support_sha256": "75712c3ea4c91a3c7089dbfc7ee4dacd29a6cdefb2a71a31c2e011ba44f18eea"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Template design.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3025,
+            "char_end": 3030,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Public storefront site.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3041,
+            "char_end": 3050,
+            "support_sha256": "712297890c221ff0492423f14d5df9faf5f9171813c32428c07c196b335d6fc9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Git",
+        "role": "version control",
+        "status": "used",
+        "context": "Source versioning.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3068,
+            "char_end": 3083,
+            "support_sha256": "a8a53e7f501e5972f763ee96005eb25dc42b5535b03e5527ed10828a53f655ef"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "source hosting",
+        "status": "used",
+        "context": "Source control service.",
+        "evidence": {
+          "section": "How did you build the initial version of AdminMart?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 3077,
+            "char_end": 3083,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "First-sale notification identifies payment processor.",
+        "evidence": {
+          "section": "How did you launch AdminMart and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-launch-adminmart-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 3136,
+            "char_end": 3155,
+            "support_sha256": "20cd9fd672860a90cde3dedfd9646d880b6463dfa70d56ae2622c88a1ece7677"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "AdminMart sells premium admin-dashboard templates for developers building internal tools, SaaS interfaces and custom web applications. Its offer combines reusable components, documentation and support across popular frontend frameworks.",
+  "customer": "Developers, small and midsize businesses and larger teams that want a customizable starting point rather than rebuilding standard interfaces.",
+  "problem": "Repeatedly assembling navigation, tables, forms and other dashboard elements consumes engineering time, while inconsistent templates create extra cleanup.",
+  "business_model": "Premium template licenses. A subscription plan was contemplated but had not been implemented at the source date.",
+  "pricing_at_source_date": "No actual template prices or license tiers supplied. The introduction contains the ambiguous figure $7500K/month, which is not safely normalized into a revenue metric.",
+  "acquisition": [
+    {
+      "channel": "Developer communities and social demonstrations",
+      "status": "used",
+      "tactic": "Shared screenshots, demos and technical contributions in relevant forums and social communities.",
+      "section": "How did you launch AdminMart and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-launch-adminmart-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 4575,
+        "support_sha256": "646da5c722b1fa11c8086dfbc614ec3bd6689395d2665822016bad423ae300c8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free starter templates and email",
+      "status": "used",
+      "tactic": "A useful light template collected emails, demonstrated quality and led some users toward purchases; newsletters promoted updates and new products.",
+      "section": "What was the growth strategy for AdminMart and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/adminmart#what-was-the-growth-strategy-for-adminmart-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 4930,
+        "support_sha256": "973e52255edf21d6e989cc87e48277132a266b1bf5f7ee4797264a1801f0359d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and technical content",
+      "status": "used",
+      "tactic": "Focused on framework-specific long-tail queries and development articles.",
+      "section": "What was the growth strategy for AdminMart and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/adminmart#what-was-the-growth-strategy-for-adminmart-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 4930,
+        "support_sha256": "973e52255edf21d6e989cc87e48277132a266b1bf5f7ee4797264a1801f0359d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads and affiliates",
+      "status": "used",
+      "tactic": "Tested small Google/social campaigns and developer affiliates, increasing spend as campaigns were refined. No paid conversion, spend or payback figures supplied.",
+      "section": "What was the growth strategy for AdminMart and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/adminmart#what-was-the-growth-strategy-for-adminmart-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 4930,
+        "support_sha256": "973e52255edf21d6e989cc87e48277132a266b1bf5f7ee4797264a1801f0359d"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Initial first-year website cost",
+      "value": 500,
+      "unit": "money",
+      "period": "First website year",
+      "currency": "unspecified_dollar",
+      "qualifier": "Website hosting/theme cost, excludes substantial founder design and coding time",
+      "section": "How did you build the initial version of AdminMart?",
+      "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1942,
+        "char_end": 1981,
+        "support_sha256": "ed69d4b87e14d5e1edc484f243382d75f98829934daf94880a8fa101334fd7e4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-01-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial build duration",
+      "value": 3,
+      "unit": "months",
+      "period": "First template and site",
+      "qualifier": "Approximate, while founders held full-time jobs",
+      "section": "How did you build the initial version of AdminMart?",
+      "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 3113,
+        "char_end": 3155,
+        "support_sha256": "b71ee037056c8d3f644c3b7a33d12c1f281bab186dda4545eb13c984bf73e6d4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-01-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Front-end/design founders started with a React template, common admin components, documentation and a simple store. Trusted developers tested it before launch. Wider framework coverage followed, with ongoing maintenance and support required as technologies changed.",
+    "section": "How did you build the initial version of AdminMart?",
+    "source_url": "https://www.starterstory.com/stories/adminmart#how-did-you-build-the-initial-version-of-adminmart",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3783,
+      "support_sha256": "5478934311b8d25db6635bb8cc618cfd604fe174ba237e599a57e034830bc308"
+    }
+  },
+  "advantages": [
+    "Founders experienced the same repetitive work as their users and supplied both design and engineering labor. Free examples demonstrated the actual asset quality."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: reusable licensed code can be a smaller initial scope than a hosted SaaS, but support, compatibility and framework updates remain costs.",
+    "The narrative reports several channels without attribution evidence, so no ad-success conclusion follows. The malformed revenue statement must remain unresolved rather than be silently repaired."
+  ],
+  "evidence_gaps": [
+    "No unambiguous revenue amount, profit, paid-user count, CAC, LTV or repeat-purchase metrics.",
+    "No actual licensing terms, customer conversion rate or campaign-level paid performance."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

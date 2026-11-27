@@ -1,0 +1,364 @@
+{
+  "id": "story-we-raised-1-4m-to-build-an-api-management-tool",
+  "business_name": "Treblle",
+  "business_domain": "treblle.com",
+  "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool",
+  "content_sha256": "58ad1f1be3b2b2899332b53072840a9e0a07392302002ae7a07a24e37b0358c0",
+  "source_published_at": "2021-11-15T00:00:00+00:00",
+  "source_word_count": 2108,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:21:19.967701+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?.",
+    "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 748,
+      "support_sha256": "ef26d04bd622ee41e46eac09d16b988d218ba8b19f48e75e2066785866e60887"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool",
+    "content_sha256": "58ad1f1be3b2b2899332b53072840a9e0a07392302002ae7a07a24e37b0358c0",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Trello",
+        "role": "Project management",
+        "status": "used",
+        "context": "Project management",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 7,
+            "char_end": 13,
+            "support_sha256": "bd81ba4ee85c292a859d34d4ba3dd864a57cd7932e956d0646c8dd04be42b821"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHP",
+        "role": "Backend language",
+        "status": "used",
+        "context": "Backend language",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 88,
+            "char_end": 91,
+            "support_sha256": "0a6a15345ad0c7e36ed9dc3ec9c8ce843af4bc765d1019eb6d563e0836b962f3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML/CSS/JS",
+        "role": "Minimal frontend",
+        "status": "used",
+        "context": "Minimal frontend",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 178,
+            "char_end": 189,
+            "support_sha256": "043422cee4a30d120c3ccd67ee0ac27f9543a280eceb844382e6dd8202c187ad"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bootstrap",
+        "role": "Selected frontend components",
+        "status": "used",
+        "context": "Selected frontend components",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 249,
+            "char_end": 258,
+            "support_sha256": "faab0dc4735c1cfef487c99db19e50909e62460014a0cd3f612695e9d6272dd1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Laravel",
+        "role": "Backend framework",
+        "status": "used",
+        "context": "Backend framework",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 472,
+            "char_end": 479,
+            "support_sha256": "ab5d684a5cac66c6a7c902dda743fb642827b01b8bd4d9514d46834e4c425ff2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "Cloud infrastructure",
+        "status": "used",
+        "context": "Cloud infrastructure",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 700,
+            "char_end": 703,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "S3",
+        "role": "Cloud storage",
+        "status": "used",
+        "context": "Cloud storage",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 734,
+            "char_end": 736,
+            "support_sha256": "44d6a8a73eddb284d49799fdbfa2919a004ece6d2df3546eaa4e246048bcdf81"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SQS",
+        "role": "Queue service",
+        "status": "used",
+        "context": "Queue service",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 738,
+            "char_end": 741,
+            "support_sha256": "9139bc70b12357d3126d22d3b6cbb3695e0ac9596801c08cc858ab61869fe94c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SES",
+        "role": "Email infrastructure",
+        "status": "used",
+        "context": "Email infrastructure",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 743,
+            "char_end": 746,
+            "support_sha256": "f2647c1ee3563fb4b26d99140c510c0011f56858c14ff21da874054e64903067"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "RDS",
+        "role": "Managed database infrastructure",
+        "status": "used",
+        "context": "Managed database infrastructure",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 748,
+            "char_end": 751,
+            "support_sha256": "14723897eca7b2b287c5e0011ca710e40bd47299df22d8a2587a34667492aa47"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Lambda",
+        "role": "Serverless functions",
+        "status": "used",
+        "context": "Serverless functions",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 753,
+            "char_end": 759,
+            "support_sha256": "862a3f0fc3caec5d57e4713acb1700b386315122018971bb86c0864a437a396b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "CloudFront",
+        "role": "Content delivery",
+        "status": "used",
+        "context": "Content delivery",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 761,
+            "char_end": 771,
+            "support_sha256": "d01a39af588122591bd7583b877f54644a8bbe36d4e7a70d605e9702867884ca"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "API Gateway",
+        "role": "API infrastructure",
+        "status": "used",
+        "context": "API infrastructure",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 773,
+            "char_end": 784,
+            "support_sha256": "74974ca396aa0c2c66ead70e05919494173530d0dabc2ccbcf18eecd56cd04e8"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "React, Angular and Vue occur in an incomplete comparative sentence; usage is not established. PHP/MYSQL also describes founder background, so database technology beyond RDS remains uncertain."
+  },
+  "description": "API observability and documentation tool built from a development agency’s internal integration-support problems.",
+  "customer": "API developers, mobile teams and companies running multiple APIs",
+  "problem": "Repeated debugging calls, manual documentation and limited visibility into live API requests.",
+  "business_model": "Early paid developer software, with seed funding before official launch.",
+  "pricing_at_source_date": "Initial pricing described as symbolic; amounts absent.",
+  "build": {
+    "summary": "Began with a PHP SDK and years of performance/scalability iteration, then a prototype with mobile and design collaborators. Agency projects supplied real-world internal testing.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2372,
+      "support_sha256": "0c6da899014908443688b77d165ff2534b289f7a2190c0fe9524324acb046080"
+    }
+  },
+  "advantages": [
+    "Fifteen years of development experience and a decade running an agency with many client projects.",
+    "Existing client developers provided first users, paid validation and referrals."
+  ],
+  "replication_notes": [
+    "The developer workflow and reliable low-overhead capture are the core product, not just a dashboard. Existing client use supplied credible tests.",
+    "Seed funding and customer count do not establish revenue or profitability. Official launch was still planned when the interview was written.",
+    "Named frontend frameworks appear in a grammatically incomplete passage; only explicit implementation choices should drive used-tool filters."
+  ],
+  "evidence_gaps": [
+    "No revenue amount, margins, CAC, churn or customer pricing.",
+    "Paid share of the 200-plus customer figure not given.",
+    "Security and scalability claims not independently tested."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Existing agency clients",
+      "status": "used",
+      "tactic": "Internal use attracted clients and their developers, who paid separately and recommended it.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3330,
+        "support_sha256": "ebcbb59aef81494eb27f1f403318f011910652ac7c7a1efa7ee2ac18330903c4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Developer communities",
+      "status": "used",
+      "tactic": "Helpful Reddit, Hacker News and Quora contributions brought traffic and signups.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3330,
+        "support_sha256": "ebcbb59aef81494eb27f1f403318f011910652ac7c7a1efa7ee2ac18330903c4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Developer influencers",
+      "status": "used",
+      "tactic": "Asked respected developers to try the tool and share if useful.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3330,
+        "support_sha256": "ebcbb59aef81494eb27f1f403318f011910652ac7c7a1efa7ee2ac18330903c4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Technical content",
+      "status": "used",
+      "tactic": "Blogging and Hackernoon distribution supported reach; a featured post was reported.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3330,
+        "support_sha256": "ebcbb59aef81494eb27f1f403318f011910652ac7c7a1efa7ee2ac18330903c4"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Seed funding",
+      "value": 1400000,
+      "unit": "money",
+      "period": "Before official launch",
+      "currency": "unspecified_dollar",
+      "qualifier": "Funding, not customer revenue.",
+      "section": "Hello! Who are you and what business did you start?.",
+      "source_url": "https://www.starterstory.com/stories/we-raised-1-4m-to-build-an-api-management-tool#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 519,
+        "char_end": 538,
+        "support_sha256": "06df28dd5cb422fbf58acf24cc2ea989162806f01c182cab705f2a9b70633bb7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2021-11-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

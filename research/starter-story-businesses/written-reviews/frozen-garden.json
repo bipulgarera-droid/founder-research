@@ -1,0 +1,265 @@
+{
+  "id": "story-frozen-garden",
+  "business_name": "Frozen Garden",
+  "business_domain": "thefrozengarden.com",
+  "source_url": "https://www.starterstory.com/stories/frozen-garden",
+  "content_sha256": "c5f65c7da36e2da0f654b2fc2b5f4614ee7d0308af404bcaf79baadd13ff3558",
+  "source_published_at": "2022-04-18T00:00:00+00:00",
+  "source_word_count": 2338,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:56:56.083352+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/frozen-garden",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1179,
+      "support_sha256": "bc8a567317f59b65bf39084c6b3edc35eb8fb9aff4661ff91f5f6a7b56435b2f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/frozen-garden",
+    "content_sha256": "c5f65c7da36e2da0f654b2fc2b5f4614ee7d0308af404bcaf79baadd13ff3558",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Shopify",
+        "role": "Ecommerce.",
+        "status": "used",
+        "context": "Ecommerce.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/frozen-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 491,
+            "char_end": 498,
+            "support_sha256": "5e875bc90a3601477b5edf4d7640cbf77483971b3735facb115b3125add68c49"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ShipStation",
+        "role": "Fulfillment.",
+        "status": "used",
+        "context": "Fulfillment.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/frozen-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 662,
+            "char_end": 673,
+            "support_sha256": "1e96a29b4036bacc43587ff515b3ef759da54d8558acce4a0bed3b2bfe57c11c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Klaviyo",
+        "role": "Email.",
+        "status": "used",
+        "context": "Email.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/frozen-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 703,
+            "char_end": 710,
+            "support_sha256": "d5e7e20540c5d6048e4fd0dee1c52ec9e4f60945c4dc1c2c63d4b455e30fbe71"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Loox",
+        "role": "Reviews.",
+        "status": "used",
+        "context": "Reviews.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/frozen-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 837,
+            "char_end": 841,
+            "support_sha256": "36a85a46caf51da3d8024d9424ac73832d5caba979e3cfa1c0854b4a731bc2a1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SmarterQueue",
+        "role": "Social management.",
+        "status": "used",
+        "context": "Social management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/frozen-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 905,
+            "char_end": 917,
+            "support_sha256": "3ba17f3b88cb919e0179bc5eb8a723f2f30d122f2fd50a7706846e8ba2b9a26b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Later",
+        "role": "Replaced social tool.",
+        "status": "former",
+        "context": "Replaced social tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/frozen-garden#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 896,
+            "char_end": 901,
+            "support_sha256": "73b6e48a1b552d112502d37a7b7870436efc5ea1de0bca58ccf12d6ae15d3a0c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Frozen food producer selling ready-to-blend smoothies and related products, with private-label manufacturing and fulfillment.",
+  "customer": "Consumers seeking convenient frozen foods and brands needing small production runs.",
+  "problem": "Convenient nutritious food and low-minimum manufacturing options are hard to source.",
+  "business_model": "Direct ecommerce, selective wholesale and private-label/fulfillment services.",
+  "pricing_at_source_date": "Product prices not disclosed.",
+  "build": {
+    "summary": "Developed recipes with local farmers, tested production in free 400-square-foot space, then expanded facilities and cold-shipping capabilities.",
+    "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+    "source_url": "https://www.starterstory.com/stories/frozen-garden#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2115,
+      "support_sha256": "0969ca0a0276ded74d3fd90ba1c02f0b3f422df88d925907cb236987e42ea49e"
+    }
+  },
+  "advantages": [
+    "Health-education clients, manufacturing-experienced father and supportive landlord."
+  ],
+  "replication_notes": [
+    "This is physical manufacturing/logistics, not SaaS despite founder’s software background.",
+    "Evaluate channel contribution after shipping, fees and labor; retail reach alone did not yield profitability."
+  ],
+  "evidence_gaps": [
+    "No revenue, margin, CAC or ad return disclosed.",
+    "Average 95% growth does not specify a clear base/measure.",
+    "Health and sustainability claims not independently checked."
+  ],
+  "business_type": "commerce",
+  "acquisition": [
+    {
+      "channel": "Direct ecommerce",
+      "status": "used",
+      "tactic": "Refocused on direct customer relationships and control.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/frozen-garden#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2067,
+        "support_sha256": "2778ff9008a972c80940fe6d1c10a1d08d933b6cb38c7a40db27a548e5ebba66"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Grocery distribution",
+      "status": "stopped",
+      "tactic": "Reached hundreds of stores but distribution/grocery channel unprofitable.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/frozen-garden#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2067,
+        "support_sha256": "2778ff9008a972c80940fe6d1c10a1d08d933b6cb38c7a40db27a548e5ebba66"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Amazon marketplace",
+      "status": "stopped",
+      "tactic": "Stopped due fees, constraints and customer-service control.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/frozen-garden#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2067,
+        "support_sha256": "2778ff9008a972c80940fe6d1c10a1d08d933b6cb38c7a40db27a548e5ebba66"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Retail storefront and kiosk",
+      "status": "stopped",
+      "tactic": "Extra overhead/labor made early channels unattractive.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/frozen-garden#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2299,
+        "support_sha256": "ba23136319b0a7c55319b57cfbe04bb2ab076930caa95fdfe11e242611e6f883"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Trade shows",
+      "status": "used_unprofitable",
+      "tactic": "Costly with limited return despite contacts.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/frozen-garden#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2299,
+        "support_sha256": "ba23136319b0a7c55319b57cfbe04bb2ab076930caa95fdfe11e242611e6f883"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Support and referrals",
+      "status": "used",
+      "tactic": "Customer care and quality supported repeat buyers and advocacy.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/frozen-garden#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2299,
+        "support_sha256": "ba23136319b0a7c55319b57cfbe04bb2ab076930caa95fdfe11e242611e6f883"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Private-label partnerships",
+      "status": "used",
+      "tactic": "National-brand inquiries opened manufacturing/fulfillment revenue.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/frozen-garden#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2067,
+        "support_sha256": "2778ff9008a972c80940fe6d1c10a1d08d933b6cb38c7a40db27a548e5ebba66"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

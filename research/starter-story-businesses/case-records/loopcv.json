@@ -1,0 +1,194 @@
+{
+  "id": "story-loopcv",
+  "source_url": "https://www.starterstory.com/stories/loopcv",
+  "retrieved_at": "2026-11-16T22:20:39.406132+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "How I Validated My Idea On Reddit And Built A $180K/Year Job Search Automation Platform",
+  "business_name": "Loopcv",
+  "business_url": "https://loopcv.pro",
+  "business_domain": "loopcv.pro",
+  "founder": "George",
+  "published_at": "2022-05-10T00:00:00+00:00",
+  "modified_at": "2026-10-23T09:47:23+00:00",
+  "displayed_date": "May 10th, 2022",
+  "location": "London, UK",
+  "started": "September 2020",
+  "current_profile_revenue_usd_month": 30250.0,
+  "current_profile_revenue_raw": "$30,250",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 3,
+  "employees": 2,
+  "category": "hiring",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Loopcv.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "Hi guys! My name is George Avgenakis, and I’m the founder of Loopcv . I started the company more than 2 years ago to automate my job search, and it became viral on Reddit, helping thousands of users.\n\nToday Loopcv is growing every single day!\n\nOur platform now has not only tools for job seekers but also businesses. More specifically, Loopcv offers solutions for:\n\nBootcamps that want to help their graduates find a job Universities that have a career office and can use our platform to provide job recommendations Career coaches that offer our service to help their clients find job opportunities Developers that use our API to get job search insights and offer our job search automation to their tools and platforms Recruitment companies that use Loopcv as a lead generation tool to find companies that match their pool of candidates and contact them to close the deal Job boards and online platforms that use our Whitelabel product to create an additional revenue stream from their existing audience of job seekers Affiliates (blog owners, newsletters, etc.) that use Loopcv to make money from their subscribers Companies that perform internal restructuring and reshuffling and use Loopcv to identify the matching between new roles and existing employees\n\nWe are growing about 15% MoM, and we are currently improving our business solutions to help businesses that support job seekers!",
+      "source_url": "https://www.starterstory.com/stories/loopcv#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "About 2 years ago, I moved to Belgium (I am originally from Greece, but I was pursuing my master thesis in Belgium at that time). I was in the final months of my master thesis, so If I would like to find a job after my working hours, I had to spend time on this as well.\n\nI was doing research for my master thesis for more than 10 hours per day, and thus finding the time and the courage to search online, apply, and send emails to companies was a very difficult task.\n\nI realized that while there are hundreds of tools for companies (they can filter, match, select candidates, automate emails and interview requests, and a lot more), there is a very limited set of tools for job seekers to help them aggregate jobs in a single platform and apply online providing ways to test different CVs, get feedback during the job search process and help them have a workflow instead of switching between hundreds of tools.\n\nThis is how everything got started!\n\nI quickly created a landing page for Loopcv and started sharing my idea on Reddit. I got hundreds of signups with a single landing page, and people started reaching out to me.\n\nThen I started looking for co-founders to build the platform!\n\nI was looking to bring people with experience building deep technical software as a service product, microservices, and web scraping solutions! So I started reaching out to people using Linkedin! And finally, I found my co-founder!\n\nThis is how a simple idea of just automating my job search was the starting point to create a suite of job search services that serve both job seekers but also companies that want to automate their processes and find the best fit between candidates and jobs.\n\nWhen I first started publishing Loopcv on Reddit, I realized that the demand for such a service was huge (I was receiving hundreds of emails, and people were starting to subscribe on my landing page without even having a product at that moment).",
+      "source_url": "https://www.starterstory.com/stories/loopcv#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "anchor": "take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "text": "The first version of the product was quite simple. I created a very simple script that collected jobs from Indeed and Linkedin (we had only two platforms integrated at that time), and I was using Sendgrid to send emails.\n\nTo find emails from companies, I initially used Hunter , which was very good as a starting point (later on, we built our solution to identify the best email in a company to reach out to). The first product was designed based on the initial discussions I had with early adopters! I built a simple Slack community, and we started bouncing ideas here and there!\n\nOur MVP was super simple and had only 2 inputs asking a user to add their desired job title and their location. It took about 6 weeks to be developed, and the UI was super simple!\n\nAfter our MVP, we released several times, improving the Machine learning model, adding more functionality to manage the job searches (loops), and providing statistics and feedback to the job seekers about their job search progress!\n\nToday it looks super nice:",
+      "source_url": "https://www.starterstory.com/stories/loopcv#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "I launched the business initially on Indie Hackers and Reddit . I started posting in various job-related subreddits where people used to hang out and discuss job hunting and tips on getting a job faster. Every time someone was asking for help with their job search, I tried to provide help, sharing my product link and asking for feedback!\n\nTry to collect all the feedback from your customers but never build everything that they ask. It is very important to focus only on what makes sense for your business and not for a single client.\n\nThis is the initial landing page that we used to have at that moment:\n\nThese are the product screenshots from the initial product we launched after a month! We started seeing traffic immediately, and people started sending support messages and questions!\n\nAfter a couple of months, we also received angel investment, and this is how things started becoming more serious! We found the investor through a European competition after being accelerated for a couple of months!",
+      "source_url": "https://www.starterstory.com/stories/loopcv#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "We started investing time and resources to improve our SEO and start ranking in Google for multiple keywords.\n\nWe have also been performing backlinking activities to get backlinks from high-authority sites.\n\nWe also did a couple of Lifetime deals on various sites such as Appsumo, Dealmirror, etc. This had two main advantages:\n\nWe made a lot of revenue quickly. A lot of businesses found us and started engaging with us, asking for various customizations of our solution so that they could use it for their business case.\n\nTo engage with our customers, we also have multiple email sequences that educate our customers and provide insights about our platform.\n\nWe also joined multiple Facebook groups and youtube channels to engage with the group members.\n\nSo to summarize, our distribution today mainly focuses on:\n\nSEO (content creation, link building, guest posting): We researched topics that are related to the job search, such as interview tips, CV building tips, etc. Affiliate marketing (we have our affiliate program): We found YouTubers that talk about the job search, and we provided details about our affiliate program. Social media (groups, posts, and community building): We mostly used Reddit and some Facebook groups! Partnerships: We recently started working with companies that are in the same industry for cross-posting opportunities",
+      "source_url": "https://www.starterstory.com/stories/loopcv#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "We are still experimenting with various customer segments, and we A/B test a lot of features. Our customers provide amazing feedback and request new features and improvements, so we are focusing on making the most important ones.\n\nMost of our customers provide feedback over our chat and by sending us emails to our support email! We collect the feedback in a spreadsheet (for now), and we try to prioritize new features and bug fixes in our weekly sprints!\n\nWe have hundreds of new subscribers daily, and we are very happy about that (our SEO blog posts and pages finally get thousands of views).\n\nOur focus today is not only on the improvements in our b2c product but also on improving our b2b products (tools for boot camps, recruiters, and career advisors).\n\nShort term goals:\n\nWe have a big backlog of product improvements and bug fixes! Some of them are small touches of the UX. Others are bigger features that we want to include.\n\nLong term goals:\n\nWe would like to integrate more job boards into our platform, improve our machine learning algorithm and launch some VERY COOL product features (we will share more soon).",
+      "source_url": "https://www.starterstory.com/stories/loopcv#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "One of the main lessons is that distribution and marketing are super important.\n\nA lot of technical founders (like I did) believe that product is the most important part of the equation (don’t get me wrong, building a solid product is super important) but what I realized is that at some you should stop focusing only on the product and start focusing on how you should communicate clearly what you are doing, distribute your product in the sales channels that make most of the sense for your specific business model/case.\n\nWhat is also super important is learning to prioritize.\n\nTry to collect all the feedback from your customers but never build everything that they ask. It is very important to focus only on what makes sense for your business and not for a single client. One more feature might not be the answer to why your customers don’t pay you (don’t fall into the one-more-feature trap).\n\nTry to identify the problem that you are solving.\n\nSimple example:\n\nWhat is a problem that a personal trainer is solving for a customer?\n\nLet’s brainstorm here:\n\nSomeone could argue that a personal trainer helps you get fit, but this might not be the real problem. I could get in shape by just doing push-ups in my home, right?\n\nOr someone could argue that a personal trainer knows all the exercises and thus he can help you train your body correctly. But I can find all of those online, right?\n\nSo what is the real problem?\n\nIn my opinion, one of the real problems that a personal trainer is solving is making you accountable and helping you to stick to a schedule. If you are training in your home, you can easily say…. Well, I am going to skip the workout today. I will watch a Netflix series.\n\nWhy is this related to your business?\n\nTry to find the real problem that is being solved. It might surprise you what you will learn.\n\nA great video that talks about the jobs to be done framework will help you get a better idea of how you should think about why your customers might need your product",
+      "source_url": "https://www.starterstory.com/stories/loopcv#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "We use the following tools:\n\nAWS Firebase Pipedrive Sendpulse and Sendgrid Slack for communication Fiver (for freelancer services) Loopcv to find great companies to work with",
+      "source_url": "https://www.starterstory.com/stories/loopcv#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "In my opinion, some of the greatest books for people starting their new company include:\n\nPredictable Revenue Who Not How Secret Sauce: The Ultimate Growth Hacking Guide Hacking Growth Never Split The Difference Finish What You Start The Courage To Be Disliked Give and Take Trillion Dollar Coach",
+      "source_url": "https://www.starterstory.com/stories/loopcv#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "I created this image that shares my view and learning.\n\nOne of the most important lessons here is that the only way to learn is to make mistakes! So don’t be afraid to start! Loopcv wasn’t my first project! I started a couple of other projects before! Every project or company that you create will provide valuable learnings and help you improve on specific topics. So my advice to new entrepreneurs is JUST START.",
+      "source_url": "https://www.starterstory.com/stories/loopcv#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "We are looking for various positions such as software engineers and account managers to support our clients:\n\nThe software engineers’ tasks will include:\n\nWorking on the development of integrations with job board APIs Improving the existing infrastructure\n\nThe account/sales manager’s tasks will include:\n\nSupporting existing clients Cold calls and demos with clients CRM work (Pipedrive)",
+      "source_url": "https://www.starterstory.com/stories/loopcv#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Facebook Linkedin Blog Email",
+      "source_url": "https://www.starterstory.com/stories/loopcv#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 2022,
+  "content_sha256": "10f2006ca5b34aa46e569c9aa235061b58e4b3e1835dca4ddc104887fe426333",
+  "raw_text_path": "articles/loopcv.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "SEO",
+      "excerpt": "e started investing time and resources to improve our SEO and start ranking in Google for multiple keywords.\n\nWe have also been performing backlinking activities to get backlinks from high-authority sites.\n\nWe also did a couple of Lifetime deals on various sites such as Appsumo, Dealmirror, etc.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loopcv#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 55,
+      "match_end": 58
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Facebook",
+      "excerpt": "A lot of businesses found us and started engaging with us, asking for various customizations of our solution so that they could use it for their business case.\n\nTo engage with our customers, we also have multiple email sequences that educate our customers and provide insights about our platform.\n\nWe also joined multiple Facebook groups and youtube channels to engage with the group members.\n\nSo to summarize, our distribution today mainly focuses on:\n\nSEO (content creation, link building, guest posting): We researched topics that are related to the job search, such as interview tips, CV building tips, etc.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loopcv#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 685,
+      "match_end": 693
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "Reddit",
+      "excerpt": " launched the business initially on Indie Hackers and Reddit .",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/loopcv#describe-the-process-of-launching-the-business",
+      "match_start": 55,
+      "match_end": 61
+    },
+    {
+      "channel": "Affiliates",
+      "classification": "mention_only",
+      "matched_text": "Affiliate",
+      "excerpt": "Affiliate marketing (we have our affiliate program): We found YouTubers that talk about the job search, and we provided details about our affiliate program.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loopcv#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 975,
+      "match_end": 984
+    },
+    {
+      "channel": "Partnerships",
+      "classification": "mention_only",
+      "matched_text": "Partnerships",
+      "excerpt": "Social media (groups, posts, and community building): We mostly used Reddit and some Facebook groups! Partnerships: We recently started working with companies that are in the same industry for cross-posting opportunities",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loopcv#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 1234,
+      "match_end": 1246
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Appsumo",
+      "excerpt": "e started investing time and resources to improve our SEO and start ranking in Google for multiple keywords.\n\nWe have also been performing backlinking activities to get backlinks from high-authority sites.\n\nWe also did a couple of Lifetime deals on various sites such as Appsumo, Dealmirror, etc.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loopcv#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 272,
+      "match_end": 279
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "I launched the business initially on Indie Hackers and Reddit . I started posting in various job-related subreddits where people used to hang out",
+    "source_url": "https://www.starterstory.com/stories/loopcv#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/loopcv#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/loopcv#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://loopcv.pro",
+  "business_link_status": "unverified_source_link"
+}

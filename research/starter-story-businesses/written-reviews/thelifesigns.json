@@ -1,0 +1,328 @@
+{
+  "id": "story-thelifesigns",
+  "business_name": "TheLifeSigns",
+  "business_domain": "thelifesigns.com",
+  "source_url": "https://www.starterstory.com/stories/thelifesigns",
+  "content_sha256": "2fb8ac92d5f0ff4f17a44e664d85fc0e23f6606c85232f2fc231c251bbbaa38b",
+  "source_published_at": "2023-02-20T00:00:00+00:00",
+  "source_word_count": 2627,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:46:56.214569+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/thelifesigns",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 978,
+      "support_sha256": "718aba80a8a5a478fe6d34c0a7681e2653a40a86d0bb10b2813ab9e9b2a5d31b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/thelifesigns",
+    "content_sha256": "2fb8ac92d5f0ff4f17a44e664d85fc0e23f6606c85232f2fc231c251bbbaa38b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Python",
+        "role": "Application language.",
+        "status": "used",
+        "context": "Application language.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 313,
+            "char_end": 319,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Django",
+        "role": "Web framework.",
+        "status": "used",
+        "context": "Web framework.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 894,
+            "char_end": 900,
+            "support_sha256": "4445d918dfcf1af804b749eeee4835dccfd27c06b6828533be827473ff63439f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS Lightsail",
+        "role": "Virtual machine hosting.",
+        "status": "used",
+        "context": "Virtual machine hosting.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1852,
+            "char_end": 1861,
+            "support_sha256": "abae824087a9da56dcb7c35a57ab77571f07fe862fd3a2aa2c42ca1c164f340c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ubuntu",
+        "role": "Server OS.",
+        "status": "used",
+        "context": "Server OS.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1862,
+            "char_end": 1868,
+            "support_sha256": "710eb4f4d7f72b0e329a51d30a83377bc7ef6c0cca1a444bd8d2e70e72326e8f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Docker",
+        "role": "App containers.",
+        "status": "used",
+        "context": "App containers.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2045,
+            "char_end": 2051,
+            "support_sha256": "e6169e958b37ce8662817b0f3e0bf450a174742fafc527800e67f430738b4b63"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "Database.",
+        "status": "used",
+        "context": "Database.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2094,
+            "char_end": 2104,
+            "support_sha256": "cc52d03280b7034c8e3653d2748ebd489a873ef4bbc89cb187fbfcabfbbf6873"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Nginx",
+        "role": "Web server.",
+        "status": "used",
+        "context": "Web server.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2118,
+            "char_end": 2123,
+            "support_sha256": "b0146d719a60b3088216ca975412829fce5fb9fa9f91f2b678539e2bffba56cb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS EC2",
+        "role": "Tried before choosing Lightsail.",
+        "status": "former",
+        "context": "Tried before choosing Lightsail.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1806,
+            "char_end": 1809,
+            "support_sha256": "cda8f2cb0f23f3503b49b34a3ac3758fc09d37aa919d05043252aee4724215a6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Visual Studio Code",
+        "role": "Editor.",
+        "status": "used",
+        "context": "Editor.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 208,
+            "char_end": 215,
+            "support_sha256": "9970a9c35a93dabbf0575e48832f5f47e0da5f928c02478ed951550a3ae45dc1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GoDaddy",
+        "role": "Domain registration.",
+        "status": "used",
+        "context": "Domain registration.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/thelifesigns#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 393,
+            "char_end": 400,
+            "support_sha256": "278f7d4b9e73fc61b8c890d366aa65bcf8305a655680cfe1dc83882691974893"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Daily email check-in service that alerts buddies when someone living alone fails to respond.",
+  "customer": "Solo-living people and nominated friends, with many older users.",
+  "problem": "A person living alone may become incapacitated without someone noticing.",
+  "business_model": "Free core service at interview; paid communication channels and sponsorship planned.",
+  "pricing_at_source_date": "Core email service free; paid tiers not launched.",
+  "build": {
+    "summary": "Self-taught Python/Django implementation took over a year, around two years including deployment; runs Docker, PostgreSQL and Nginx on AWS Lightsail Ubuntu.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/thelifesigns#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3179,
+      "support_sha256": "929a05222cccbf74d52145eedb6c1e0e291d93ea6afff1f53ccc888a2e241894"
+    }
+  },
+  "advantages": [
+    "Financially independent founder with time to learn; family and friends tested product."
+  ],
+  "replication_notes": [
+    "User engagement is not payment validation: monetization remained future work.",
+    "Reliability and escalation workflows are central to this safety-related use case."
+  ],
+  "evidence_gaps": [
+    "No revenue, paid conversion, CAC or audited reliability data.",
+    "800 count includes both users and buddies.",
+    "Claims about saving lives and very low churn are not independently validated."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Friends and family",
+      "status": "used",
+      "tactic": "Initial users tested and helped correct bugs.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/thelifesigns#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2556,
+        "support_sha256": "c0f67eea4f555ac25a435d65e612627fe48033d9082607458940bee9090367f9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PR outreach",
+      "status": "used",
+      "tactic": "Contacted editors of print and online publications focused on older audiences.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/thelifesigns#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2556,
+        "support_sha256": "c0f67eea4f555ac25a435d65e612627fe48033d9082607458940bee9090367f9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Online publications",
+      "status": "used",
+      "tactic": "Seniorweb story reportedly brought around forty users; online links outperformed print.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/thelifesigns#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1679,
+        "support_sha256": "e68b8321090c351f6c6accb210f390379d7b60f41fdc2116c1edc433c05f35b4"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "not_used",
+      "tactic": "No marketing budget; funding-funded promotion considered but not selected.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/thelifesigns#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1434,
+        "support_sha256": "e2689a1e740532a08ad3180feed086f2e5122a54621501aa631b8cfe18ad001f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Users and buddies",
+      "value": 800,
+      "unit": "accounts",
+      "period": "at source date",
+      "qualifier": "Approximate combined role count, not paid customers",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/thelifesigns",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 832,
+        "char_end": 859,
+        "support_sha256": "c30935fd774eb089d41dded90bbdfdad493cdc06079dc35efbcdd918a4e6e721"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Seniorweb referred users",
+      "value": 40,
+      "unit": "users",
+      "period": "one publication",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/thelifesigns#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1434,
+        "char_end": 1452,
+        "support_sha256": "16a7c906a800b028d1c9fb51fabd696941a1a47a0664966b46201e92cb19b96a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-02-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

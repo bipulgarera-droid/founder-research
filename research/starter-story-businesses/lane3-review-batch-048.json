@@ -1,0 +1,428 @@
+[
+  {
+    "slug": "recall",
+    "business_type": "software_product",
+    "description": "Recall is an AI-assisted browser extension that summarizes saved content and connects it in a personal knowledge graph.",
+    "customer": "People consuming substantial online content who want saved material to become useful again.",
+    "problem": "Conventional bookmarks and notes are rarely revisited; related content remains disconnected.",
+    "business_model": "Consumer/prosumer SaaS subscriptions, supported by venture funding after an initial side-project period.",
+    "pricing_at_source_date": "No subscription prices disclosed. Charging was delayed until an existing free-user base had formed.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt",
+        "tactic": "Generated early signups and approximately twenty initial paying users, but the original product struggled with retention.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Hacker News",
+        "tactic": "An honest post about the project’s difficulties attracted traffic and an investor; financing did not resolve retention.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "AI directories",
+        "tactic": "Listed on directories and bought advertising on some; no attributable spend or return supplied.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Twitter automation",
+        "tactic": "A bot posted article summaries under relevant tweets and attracted traffic; higher API pricing made this strategy unprofitable.",
+        "section_index": 4,
+        "status": "used_unprofitable"
+      },
+      {
+        "channel": "SEO content",
+        "tactic": "Began publishing use-case articles on summarization and recall practices.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported recurring revenue",
+        "value": 9000,
+        "unit": "MRR",
+        "currency": "USD",
+        "section_index": 0,
+        "support": "9k USD MMR",
+        "period": "at October 2023 interview",
+        "qualifier": "Source opening typo MMR; later explicitly describes MRR just under USD10,000"
+      },
+      {
+        "metric": "Venture investment",
+        "value": 120000,
+        "unit": "funding",
+        "currency": "USD",
+        "section_index": 2,
+        "support": "120,000 USD investment",
+        "period": "November 2022",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Full-time employees",
+        "value": 3,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "3 full-time employees",
+        "period": "at interview",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Founder used prior link-analysis software experience to build an MVP over several months in 2022 while freelancing. After poor retention he paused, later obtained funding and recruited a technical cofounder. Watching users attempt onboarding exposed problems that survey forms had not revealed.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Relevant graph/link-analysis expertise and freelance income enabled experimentation.",
+      "Funding provided runway and a complementary developer increased capacity."
+    ],
+    "replication_notes": [
+      "A viral post and rapid investment are exceptional events, not a repeatable acquisition forecast.",
+      "Observe users reaching a useful first result before scaling paid traffic.",
+      "API pricing changes can destroy a previously cheap distribution tactic."
+    ],
+    "evidence_gaps": [
+      "Not yet profitable; salaries were the largest expense and covering them was a future goal.",
+      "No quantified churn improvement, CAC, paid ad return or cohort retention.",
+      "Current production AI model and technical architecture are not named."
+    ],
+    "tools": [
+      {
+        "name": "SemRush",
+        "role": "SEO",
+        "context": "Keyword and search-behavior research.",
+        "section_index": 7,
+        "support": "SemRush",
+        "status": "used"
+      },
+      {
+        "name": "Stripe Atlas",
+        "role": "company formation",
+        "context": "US company registration.",
+        "section_index": 7,
+        "support": "Stripe Atlas",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "section_index": 7,
+        "support": "Stripe which we were already using for payments",
+        "status": "used"
+      },
+      {
+        "name": "Twitter API",
+        "role": "marketing automation",
+        "context": "Summary-posting bot became unprofitable after price changes.",
+        "section_index": 4,
+        "support": "Twitter API",
+        "status": "former"
+      }
+    ]
+  },
+  {
+    "slug": "regpack",
+    "business_type": "software_product",
+    "description": "Regpack provides configurable registration, onboarding and payment management for service businesses.",
+    "customer": "Camps, events, classes, educational travel and other services tied to a time or place.",
+    "problem": "Complex registration requirements and payment schedules are poorly served by rigid forms and billing tools.",
+    "business_model": "Bootstrapped B2B software with integrated payment workflows; commercial pricing basis is not disclosed.",
+    "pricing_at_source_date": "No software subscription or payment-processing fees supplied.",
+    "acquisition": [
+      {
+        "channel": "existing relationships",
+        "tactic": "Initial organizations came through founder connections and exposed missing workflow requirements.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "SEO and referrals",
+        "tactic": "Founder identifies inbound search, word of mouth and referrals as the main marketing channels.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "associations",
+        "tactic": "Participated with associations to reach member organizations.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly company income claim",
+        "value": 800000,
+        "unit": "monthly_revenue",
+        "currency": null,
+        "section_index": 0,
+        "support": "making over 800k each month",
+        "period": "at November 2023 interview",
+        "qualifier": "Over 800k; currency and precise accounting basis omitted in this passage"
+      },
+      {
+        "metric": "Employees",
+        "value": 31,
+        "unit": "employees",
+        "currency": null,
+        "section_index": 0,
+        "support": "company with 31 employees",
+        "period": "at interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Annual growth",
+        "value": 40,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "40% yearly increase",
+        "period": "at interview",
+        "qualifier": "No explicit metric definition or comparison endpoints"
+      }
+    ],
+    "build": {
+      "summary": "The founder developed the concept from research in computer languages and coordinated six intense months of design and development. Customer use revealed mismatched definitions, missing undo functions and bugs. The narrative also acknowledges a complete software/customer-relationship restart without dating it.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Specialist academic and technical background supported a highly configurable system.",
+      "Initial institutional relationships provided access to organizations willing to test it."
+    ],
+    "replication_notes": [
+      "Configuration flexibility creates onboarding and support complexity; useful defaults became a retention tactic.",
+      "Payment reliability and clear customer workflows matter more than a broad feature checklist.",
+      "The claimed average 30% customer revenue gain is a customer-outcome claim without methodology, not Regpack revenue growth."
+    ],
+    "evidence_gaps": [
+      "No margin, CAC, churn, customer count or pricing.",
+      "Profitability is asserted, not reconciled to costs.",
+      "Current profile revenue is higher than the historical interview figure; no shared measurement date is established."
+    ],
+    "tools": [
+      {
+        "name": "Regpack",
+        "role": "payments and onboarding",
+        "context": "Uses its own product.",
+        "section_index": 7,
+        "support": "Regpack",
+        "status": "used"
+      },
+      {
+        "name": "Asana",
+        "role": "project management",
+        "context": "Team project coordination.",
+        "section_index": 7,
+        "support": "Asana",
+        "status": "used"
+      },
+      {
+        "name": "Quickbooks",
+        "role": "accounting",
+        "context": "Business accounting.",
+        "section_index": 7,
+        "support": "Quickbooks",
+        "status": "used"
+      },
+      {
+        "name": "Hubspot",
+        "role": "business operations",
+        "context": "Named operational tool; specific use not elaborated.",
+        "section_index": 7,
+        "support": "Hubspot",
+        "status": "used"
+      },
+      {
+        "name": "Google Docs",
+        "role": "documents",
+        "context": "Team documents.",
+        "section_index": 7,
+        "support": "Google Docs",
+        "status": "used"
+      },
+      {
+        "name": "Google Sheets",
+        "role": "spreadsheets",
+        "context": "Team spreadsheets.",
+        "section_index": 7,
+        "support": "Google Sheets",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "restworld",
+    "business_type": "services",
+    "description": "Restworld matches Italian restaurant employers with hospitality workers using software plus human recruitment support.",
+    "customer": "Restaurants seeking staff and jobseekers in Italy; employers are customers while candidates form a separate user community.",
+    "problem": "Hospitality hiring involves fragmented requirements and applicants, and restaurant owners were not ready to run a self-service matching system.",
+    "business_model": "Recruiting as a service supported by matching software, deliberately chosen over pure SaaS.",
+    "pricing_at_source_date": "No employer fees, contract terms or worker charges disclosed.",
+    "acquisition": [
+      {
+        "channel": "direct outreach",
+        "tactic": "Visited restaurants, sent flyers/emails and made calls for first customers; later moved away from unscalable visits.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Meta ads and sales funnel",
+        "tactic": "Main later employer funnel was ad to Typeform, Calendly, sales call and onboarding; reputation also contributed.",
+        "section_index": 5,
+        "status": "used"
+      },
+      {
+        "channel": "referrals",
+        "tactic": "Encouraged satisfied customers to recommend the service without paid referral rewards.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "job boards",
+        "tactic": "Primary candidate acquisition channel, with additional channels planned to reduce acquisition cost.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Employer customers",
+        "value": 800,
+        "unit": "customers",
+        "currency": null,
+        "section_index": 0,
+        "support": "more than 800 customers",
+        "period": "at July 2023 interview",
+        "qualifier": "Over 800; active-paying definition unspecified"
+      },
+      {
+        "metric": "Candidate community",
+        "value": 72000,
+        "unit": "subscribers",
+        "currency": null,
+        "section_index": 0,
+        "support": "more than 72,000 subscribers",
+        "period": "at interview",
+        "qualifier": "Jobseeker community, not paying employer accounts"
+      },
+      {
+        "metric": "Claimed LTV/CAC ratio",
+        "value": 20,
+        "unit": "ratio",
+        "currency": null,
+        "section_index": 5,
+        "support": "LTV/CAC ratio that is more than x20",
+        "period": "at interview",
+        "qualifier": "Greater than twenty; lifetime estimation, gross margin and CAC cost scope omitted"
+      },
+      {
+        "metric": "Daily new customers",
+        "value": {
+          "min": 2,
+          "max": 5
+        },
+        "unit": "customers",
+        "currency": null,
+        "section_index": 3,
+        "support": "2 to 5 customers per day mostly with ads",
+        "period": "at interview",
+        "qualifier": "Founder-reported acquisition pace, not audited cohort economics"
+      }
+    ],
+    "build": {
+      "summary": "Validated with visits to 102 restaurants and worker interviews. Began with documents, forms and manual selection, then developed complex matching systems with two developers. Sequential fundraising and founder savings supported repeated experiments and a long pandemic period with little revenue.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder combined restaurant work with psychology/HR training and complementary technical cofounders.",
+      "Hands-on recruiting exposed why human assistance remained necessary."
+    ],
+    "replication_notes": [
+      "Include recruiter labor and candidate acquisition in unit economics; this is not a high-margin self-service app by default.",
+      "Assess both employer and worker supply, and account for industry hiring cycles.",
+      "The reported high LTV/CAC did not make the company profitable; total investment exceeded revenue."
+    ],
+    "evidence_gaps": [
+      "No exact gross margin, fees, ad spend or retention data.",
+      "Half-million 2023 revenue wording is temporally ambiguous in a July publication and lacks currency.",
+      "Growth ambitions and funding-step amounts do not establish current profitability."
+    ],
+    "tools": [
+      {
+        "name": "Google Calendar",
+        "role": "scheduling",
+        "context": "Founder calendar.",
+        "section_index": 7,
+        "support": "Google Calendar",
+        "status": "used"
+      },
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "context": "Calls and sales funnel.",
+        "section_index": 7,
+        "support": "Calendly",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Team coordination.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Polly",
+        "role": "team feedback",
+        "context": "Team feedback automation.",
+        "section_index": 7,
+        "support": "Polly",
+        "status": "used"
+      },
+      {
+        "name": "Geekbot",
+        "role": "team updates",
+        "context": "Standups.",
+        "section_index": 7,
+        "support": "Geekbot",
+        "status": "used"
+      },
+      {
+        "name": "Typeform",
+        "role": "forms",
+        "context": "Acquisition and other forms.",
+        "section_index": 7,
+        "support": "Typeform",
+        "status": "used"
+      },
+      {
+        "name": "investory.io",
+        "role": "investor relations",
+        "context": "Investor updates.",
+        "section_index": 7,
+        "support": "investory.io",
+        "status": "used"
+      },
+      {
+        "name": "Gmail",
+        "role": "email",
+        "context": "Initial manual recruiting workflow.",
+        "section_index": 2,
+        "support": "Gmail",
+        "status": "former"
+      },
+      {
+        "name": "Google Docs",
+        "role": "documents",
+        "context": "Initial manual recruiting workflow.",
+        "section_index": 2,
+        "support": "google docs",
+        "status": "former"
+      }
+    ]
+  }
+]

@@ -1,0 +1,287 @@
+{
+  "id": "story-pony-express-studio",
+  "business_name": "Tweet Hunter (Acquired by Lemlist)",
+  "business_domain": "tweethunter.io",
+  "source_url": "https://www.starterstory.com/stories/pony-express-studio",
+  "content_sha256": "127c6adcb9eb1bab87d753b046fe10613c83506d9f94e44a6b45708a7c445cae",
+  "source_published_at": "2023-05-18T00:00:00+00:00",
+  "source_word_count": 1642,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:21:13.162708+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/pony-express-studio#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 908,
+      "support_sha256": "1c85024242e84f251ad923318886f93cf043ed0998d9a3208b84aad2db9eaf83"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/pony-express-studio",
+    "content_sha256": "127c6adcb9eb1bab87d753b046fe10613c83506d9f94e44a6b45708a7c445cae",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "GPT-3",
+        "role": "AI analysis",
+        "status": "used",
+        "context": "Analyzed/categorized tweets, not initially generic generation.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pony-express-studio#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 542,
+            "char_end": 585,
+            "support_sha256": "9cea8955708d441649bb9815426d8b6a4bf7697da5c4909f5f19bcd3b2a8d0af"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Next.js",
+        "role": "web framework",
+        "status": "used",
+        "context": "Rapid initial development and subsequent stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/pony-express-studio#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 910,
+            "char_end": 932,
+            "support_sha256": "29f9b1ec5575819ebc14b7aa37d0ec986f98f5165e5a45437994e45318230ddd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "frontend framework",
+        "status": "used",
+        "context": "Later development stack.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pony-express-studio#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 96,
+            "char_end": 133,
+            "support_sha256": "0f2c9d25d8e05d65480e3755016baa16f443c4221692bd79eff9a6279b99b83f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Later development stack.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pony-express-studio#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 96,
+            "char_end": 133,
+            "support_sha256": "0f2c9d25d8e05d65480e3755016baa16f443c4221692bd79eff9a6279b99b83f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bubble",
+        "role": "prototyping",
+        "status": "former",
+        "context": "Earlier validation tools; scope includes experiments before winning products.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pony-express-studio#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 22,
+            "char_end": 53,
+            "support_sha256": "60bd8e290ead426d8e1f8354b564e845198b8316385a28ba5bbcbc2845f0f39a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "card (source spelling)",
+        "role": "prototyping",
+        "status": "unclear",
+        "context": "Source likely names a no-code tool but identity is not normalized without evidence.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/pony-express-studio#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 22,
+            "char_end": 53,
+            "support_sha256": "60bd8e290ead426d8e1f8354b564e845198b8316385a28ba5bbcbc2845f0f39a"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Pony Express Studio built Tweet Hunter for Twitter and Taplio for LinkedIn. Both help creators publish and grow a professional audience, with separate platform-specific products sharing an initial technical foundation.",
+  "customer": "Creators, freelancers and founders using social visibility to develop trust and business opportunities.",
+  "problem": "Publishing schedulers did not solve the harder task of generating useful content ideas and adapting them to each platform.",
+  "business_model": "Two subscription software products, acquired by Lempire with reported consideration partly dependent on subsequent performance. Portfolio figures cover both products.",
+  "pricing_at_source_date": "Tweet Hunter’s earliest subscribers paid $9 per month; this is historical launch pricing, not the current price of either product.",
+  "acquisition": [
+    {
+      "channel": "Creator equity partnerships",
+      "status": "used",
+      "tactic": "JK Molina joined and helped launch Tweet Hunter to a relevant audience. The team sought to repeat the focused distribution model for LinkedIn.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pony-express-studio#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1479,
+        "support_sha256": "672e3fdac992aba76971d4b542dffa784e2a1847b49a182b05c07b0470988b94"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free side tools",
+      "status": "used",
+      "tactic": "Small utilities and content generators attract search and social attention, leading toward paid products.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pony-express-studio#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 785,
+        "support_sha256": "79919febbd70e72c8bed27ebe9c10fdd7bb6343d5b2e737d073d00710f6d448e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "unclear",
+      "tactic": "No paid-campaign economics are supplied in this account.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/pony-express-studio#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 785,
+        "support_sha256": "79919febbd70e72c8bed27ebe9c10fdd7bb6343d5b2e737d073d00710f6d448e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Combined ARR",
+      "value": 3500000,
+      "unit": "money",
+      "period": "At May 2023 source",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; combined Tweet Hunter and Taplio, not each product",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/pony-express-studio#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 37,
+        "char_end": 74,
+        "support_sha256": "98dd8da87cbf445ba3a2c1db712ff3a3a82bcce9c4a23f919567d6813fa2f79e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported gross margin",
+      "value": 50,
+      "unit": "percent",
+      "period": "At source date, combined business",
+      "qualifier": "More than; gross margin, not net profit",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/pony-express-studio#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 112,
+        "char_end": 136,
+        "support_sha256": "07d329c0250478bef1e72e26df10e0392f1f67e2e210faa9b242f70d5bc4efc1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Potential acquisition consideration",
+      "value": {
+        "min": 10000000,
+        "max": 15000000
+      },
+      "unit": "money",
+      "period": "Acquisition announced before May 2023",
+      "currency": "unspecified_dollar",
+      "qualifier": "Conditional consideration range, not cash already received",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pony-express-studio#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 836,
+        "char_end": 907,
+        "support_sha256": "186486078f5d5f8de151be43c41dde267c034cc226ca7f00376ffe0611a0f98f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial Tweet Hunter monthly price",
+      "value": 9,
+      "unit": "money",
+      "period": "Early 2021 launch",
+      "currency": "unspecified_dollar",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/pony-express-studio#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 240,
+        "char_end": 282,
+        "support_sha256": "7f877b4ba66a74025663abe5e73c85932b4f9daff195d0e0d76debfc349fe020"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-05-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Repeated rapid prototypes supplied reusable components. GPT-3 initially analyzed/categorized tweets for discovery. Tweet Hunter’s code base was then adapted into a separate LinkedIn product rather than adding another network to one app.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/pony-express-studio#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1131,
+      "support_sha256": "dbf987470953ed75a6be83ed25e08c38e2dc2b5a68595d4157fb842c7796f80b"
+    }
+  },
+  "advantages": [
+    "Reusable code and tightly matched audience partners accelerated a second product."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: preserve product scope when comparing revenue and tools. A portfolio acquisition is not an individual app’s annual income.",
+    "Platform-specific depth may improve fit but creates external-platform dependency and maintenance needs."
+  ],
+  "evidence_gaps": [
+    "No current product prices, CAC, LTV, churn, net profit or paid-ad result.",
+    "Growth targets and contingent purchase consideration remain uncertain."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

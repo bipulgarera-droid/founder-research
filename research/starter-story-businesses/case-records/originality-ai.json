@@ -1,0 +1,182 @@
+{
+  "id": "story-originality-ai",
+  "source_url": "https://www.starterstory.com/stories/originality-ai",
+  "retrieved_at": "2026-11-16T21:50:56.245455+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "Building An Accurate AI Content Detector With Over 2.2M Site Sessions",
+  "business_name": "Originality.AI",
+  "business_url": "https://originality.ai",
+  "business_domain": "originality.ai",
+  "founder": "Jonathan Gillham",
+  "published_at": "2023-07-22T00:00:00+00:00",
+  "modified_at": "2026-08-23T13:42:48+00:00",
+  "displayed_date": null,
+  "location": "Collingwood, ON, Canada",
+  "started": "June 2022",
+  "current_profile_revenue_usd_month": 191666.0,
+  "current_profile_revenue_raw": "$191,666",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 15,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Originality.AI.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "My name is Jonathan Gillham and I am from Collingwood Ontario. I started Originality.AI in November of 2022, which is the most accurate AI-generated content detector in the world.\n\nWe outperform the alternative detection tools on the latest and most challenging NLP models (ChatGPT, GPT-4). We are also the only tool on the market that can accurately detect Paraphrased content (using paraphrasing tools like Quillbot)\n\nOur main feature is the AI content detector , but we also have great plagiarism and readability features too. We are a premium paid tool for professionals who publish content at scale. We are primarily used by writers, publishers, and content agencies.\n\nWe have been growing very quickly and are excited to share our story with you!",
+      "source_url": "https://www.starterstory.com/stories/originality-ai"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I went to school for engineering and worked at an oil refinery for several years in Sarnia, Ontario.\n\nI dabbled with online side hustles a lot! At that time, I was especially interested in Amazon Affiliate sites and had a large portfolio of sites that I worked on for passive income.\n\nI blogged about my experience with different strategies, especially with relation to content creation to rank on Google as well as backlinking strategies. Doing so, I created a small following for myself. I called this blog Website Income .\n\nIn 2016, with a young family (2 young kids and one on the way), my wife and I decided to move back home (to Collingwood), so we could be closer to family, mountain biking, and skiing. I quit my engineering job and decided to take my entrepreneurial journey to the next level and made my side hustle my full-time gig.\n\nI couldn’t see myself working in the oil refinery for my entire life and wanted to move back for a better lifestyle for me and my family. We are a big ski family and love the outdoors and we wanted to raise our family in an area that was more conducive to those things.\n\nAmongst other ongoing projects, I launched a content service in the fall of 2016. I initially only launched it to my list of blog followers and it quickly took off. I called it Content Refined .\n\nIt mainly focused on content creation for other Amazon Affiliate site owners with the unique use of off-the-shelf content marketing tools within the editorial process. It maintained its steady growth for 6 years until I was able to make a 7 figure exit in 2022.\n\nHaving been at the forefront of a marketing agency, my original idea was to create a Plagiarism Detector that didn’t have the same challenges that I had experienced using the most common alternative (Copyscape).\n\nHaving been one of the longest and most loyal Copyscape customers for many, MANY years, there were so many things that needed to be addressed to enhance the user experience for agency use- such as having team management options, scan history options, credit top-up automation, etc.\n\nAs we started to build the plagiarism tool, the noise of the emergence of AI kept increasing, and it got so loud that we decided that we needed to shift our primary focus and started playing around with GPT-3 generated content detection (this was before ChatGPT had launched).\n\nWe hired an incredible team and figured out how to detect it pretty accurately. This gave us a headstart out of the gates when ChatGPT launched, which unleashed chaos in the content marketing world that nobody would have predicted. It has been full-throttle madness since then.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "As I mentioned earlier, the original prototype was to build a better plagiarism tool because I hated my agency's experience with Copyscape. We wanted to build an improved plagiarism detection system that had some basic functionality that was more conducive to team use.\n\nWe started investigating the ability to build a system that could accurately detect GPT3-powered tools such as Jasper.AI. Keep in mind that ChatGPT hadn’t even been launched yet, so we didn’t quite understand the havoc that it would wreak in the coming months.\n\nHaving a clever marketing plan is great, but when you have a hot trend that is going viral, you need to do everything all at once to get out of the gate ahead of your competition.\n\nWe hired a research and engineering team to see if they could build a detector that could consistently identify AI-written content VS original.\n\nWe understood that plagiarism checking wasn’t going to be enough anymore. In 2023, original content doesn’t simply mean that it wasn’t copied from another location or source and that we were going to be dealing with a much more complex problem.\n\nThis is what our prototype looked like:\n\nThe first decision we made was who we were not launching to, which was academia. We knew that there were already tools that were focused on academia and this was a world that we had no competitive advantage in.\n\nWe also knew that our tool was still not perfect and that false positives were still a problem ( and likely always will be). The devastation and life-altering consequences that a false positive can have in an academic setting are very different from the consequences it can have in other settings and it was something we just didn’t want to be part of.\n\nWe built our AI content detector which is itself an AI using supervised learning and feeding over time millions of records of both human and AI generated content.\n\nImagine someone sitting in a giant warehouse of content and for decades it is provided a human written article and then an AI written article identifying and understanding the subtle patterns that differentiate the two. That is essentially what our AI does.\n\nAlong the way we have had a lot of failures where models we have built and trained turned out to perform worse than previous models and needed to be killed. The iterative process of improvement being non-linear can be very frustrating but also surprisingly exciting.\n\nThe big competitive advantage we had was our affiliates within the digital marketing world that we could leverage within our industry to quickly make our target audience aware of our AI detector's capabilities. This allowed us to get in front of our first customers immediately.\n\nOur original website was pretty low budget as they typically are at first. Sometimes you just need to get it out there and refine it later.\n\nFinancially, this project was self-funded.\n\nThe biggest lessons I learned from the launch of this company were the following:\n\nHaving a clever marketing plan is great, but when you have a hot trend that is going viral, you need to do everything all at once to get out of the gate ahead of your competition. And we did everything! Affiliate marketing, content marketing, backlink building, press releases, paid advertising, you name it we did it all at once. Big brains matter a lot more than prestigious degrees! The disproportionate benefit/ reward from being the best pays off! Our accuracy rate speaks for itself . Talent can come from anywhere in the world and you don’t need to be a Standford Ph.D. graduate to be the best, you just need to have a big, creative brain.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "Retaining customers is made easier when you have the best and most accurate tool available. The steps that we’ve taken to grow have been helped by some of the following.\n\n1) Case studies: We spend a lot of time proving that we are the best and most accurate tool by doing case studies. Some are done internally and some are done independently by users of our tool.\n\na. Every time we roll out another main feature, we have a case study to support why we need that feature with data to back up why we developed things in a certain way. Some examples are these:\n\nAccuracy study Readability study\n\n2) Social Media and Social Listening: AI is obviously a hot trend right now and there is a lot of online buzz about it. Our tool, being heavily used by content marketers across the world, is gaining a lot of attention. With a lot of attention comes a lot of mentions and engagement online, and that needs to be mitigated.\n\na. We have set up a Facebook Group that we encourage users to join so we can try and be part of the conversation as much as possible. b. We have also set up Google Alerts so that we get notified if anyone mentions us or a related topic on Google. This gives us the opportunity to respond and be part of conversations. It also allows us to understand the frustrations with our tool as well as the features that people like!\n\n3) Facebook Ads and Google Ads: We spend quite a bit of our budget on Ad spend! We have hired a great team that manages our paid advertising campaigns for us. It’s an important part of this business and we wanted to make sure that we had the best Ad management talent available to us.\n\n4) Content Marketing: Content Marketing has always been a competitive advantage for us given our history of owning and operating a content marketing agency! We have extensive experience and knowledge about creating content that ranks well on search engines. For this project, we created a topical marketing campaign for content clusters that we cared about ranking for. These were topics like AI, AI Writing, Plagiarism, Readability, etc.\n\n5) Affiliate partnership: As mentioned before, we have an affiliate network of content marketers who will promote high-quality offerings. This has been essential for us as it has allowed us to expand our reach hugely while tying in our affiliates to our success from a commission standpoint.\n\n6) Email Marketing: As our contact list continues to grow, creating thoughtful, useful, and engaging email marketing campaigns is incredibly important for us. We use email marketing to inform our users about new features, educate our users on how to properly use the tool to get the most out of it, nurture our leads, win back churned customers, and offer promotions.\n\nIf you can provide VALUE with your marketing and product, it will only do good things for your business and you will feel good about the business you’re building.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "1) We started off on Wordpress for our website but have recently made the switch to Webflow for an improved user experience! This was important since we are a premium SAAS tool to provide a good user experience in front of the gate as well as behind the gate.\n\nCheck out our new website!\n\n2) We use LinkMink for our affiliate program. This allows our Affiliates to easily create an account and makes tracking, commission,s and management a pretty automated process. This is important because we have over 2000+ affiliates right now!\n\n3) We use Google Analytics to track everything from traffic to conversions. We use Google Looker Studio which turns your data from Google Analytics into very useful reports and dashboards that are easy to read and share with our teamtoo make informed decisions.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "The most influential books I’ve read have been the following:\n\n1) Traction by Gino Wickman: This book gave me the frameworkford how to run my various businesses and how to get the most out of my leadership teams. This book sets a simple and powerful framework around goal setting, focus, and growth.\n\n2) Blitzscaling by Reid Hoffman , Chris Yeh : This book is a book that I think every serious entrepreneur should read or listen to. It teaches about the unique challenges that can come up during every stage of business growth and how to design your businesses to sustain growth, strategies for managing, how to evolve with your company,y etc..\n\n3) The Great Mental Models by Shane Parrish: This book was a great book for my mental clarity. It teaches in a methodological way how to improve your decision-making, your productivity, and how you see the world. A great book for someone who wants to work on increasing their focus and decision-making processes.\n\n4) Measure what matters by John Doerr: Talk to any of my employees across any of my businesses and they will tell you that every business has a quarterly OKR ( objective and key results) meeting. This book teaches you how to implement this system across your organization. OKR’s focus effort and coordination with teams. They keep employees on track and link key results with objectives to crush your organizational goals.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "I have run many businesses now throughout my entrepreneurial journey. The most successful businesses that I have had have one main thing in common.\n\nWe have put a lot of work into providing our audience with as much VALUE as possible.\n\nIf you want a successful business, put yourself in the shoes of your ideal customer and create content, videos, case studies, newsletters, etc.. that will feed your curiosity and answer all of your questions from the perspective of your best customer.\n\nIf you can provide VALUE with your marketing and product, it will only do good things for your business and you will feel good about the business you’re building.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "Yes- We are currently looking for a Director of Operations Position.\n\n[email protected] To provide job description.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Twitter Linkedin Facebook Youtube",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 2297,
+  "content_sha256": "abaeb9f7fbc22bdae3f882b5c4531888b42d182f48131cb8eeeb9d56c83e2529",
+  "raw_text_path": "articles/originality-ai.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "Search ads",
+      "classification": "mention_only",
+      "matched_text": "Google Ads",
+      "excerpt": "It also allows us to understand the frustrations with our tool as well as the features that people like!\n\n3) Facebook Ads and Google Ads: We spend quite a bit of our budget on Ad spend! We have hired a great team that manages our paid advertising campaigns for us.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 1361,
+      "match_end": 1371
+    },
+    {
+      "channel": "Paid social",
+      "classification": "mention_only",
+      "matched_text": "Facebook Ads",
+      "excerpt": "It also allows us to understand the frustrations with our tool as well as the features that people like!\n\n3) Facebook Ads and Google Ads: We spend quite a bit of our budget on Ad spend! We have hired a great team that manages our paid advertising campaigns for us.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 1344,
+      "match_end": 1356
+    },
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "Content Marketing",
+      "excerpt": "It’s an important part of this business and we wanted to make sure that we had the best Ad management talent available to us.\n\n4) Content Marketing: Content Marketing has always been a competitive advantage for us given our history of owning and operating a content marketing agency! We have extensive experience and knowledge about creating content that ranks well on search engines.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 1630,
+      "match_end": 1647
+    },
+    {
+      "channel": "Email",
+      "classification": "mention_only",
+      "matched_text": "Email Marketing",
+      "excerpt": "This has been essential for us as it has allowed us to expand our reach hugely while tying in our affiliates to our success from a commission standpoint.\n\n6) Email Marketing: As our contact list continues to grow, creating thoughtful, useful, and engaging email marketing campaigns is incredibly important for us.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 2363,
+      "match_end": 2378
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Social Media",
+      "excerpt": "Some examples are these:\n\nAccuracy study Readability study\n\n2) Social Media and Social Listening: AI is obviously a hot trend right now and there is a lot of online buzz about it.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 597,
+      "match_end": 609
+    },
+    {
+      "channel": "Affiliates",
+      "classification": "mention_only",
+      "matched_text": "Affiliate",
+      "excerpt": "These were topics like AI, AI Writing, Plagiarism, Readability, etc.\n\n5) Affiliate partnership: As mentioned before, we have an affiliate network of content marketers who will promote high-quality offerings.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 2070,
+      "match_end": 2079
+    },
+    {
+      "channel": "Partnerships",
+      "classification": "mention_only",
+      "matched_text": "partnership",
+      "excerpt": "These were topics like AI, AI Writing, Plagiarism, Readability, etc.\n\n5) Affiliate partnership: As mentioned before, we have an affiliate network of content marketers who will promote high-quality offerings.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 2080,
+      "match_end": 2091
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "Retaining customers is made easier when you have the best and most accurate tool available. The steps that we’ve taken to grow have been",
+    "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+    "section": "Since launch, what has worked to attract and retain customers?",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://originality.ai",
+  "business_link_status": "unverified_source_link"
+}

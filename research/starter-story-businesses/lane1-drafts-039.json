@@ -1,0 +1,330 @@
+[
+  {
+    "slug": "minimalist-phone-app",
+    "business_type": "software_product",
+    "description": "Minimalist Phone is an Android home-screen application designed to reduce distracting phone use through a simplified interface and behavior-focused onboarding.",
+    "customer": "Android users who want to spend less time on social media and improve focus.",
+    "problem": "The founder found ordinary phone interfaces encouraged repeated checking and built a less visually stimulating alternative. Health and behavioral benefits remain founder claims, not clinical conclusions.",
+    "business_model": "Google Play in-app purchases offering subscriptions and one-time purchases with trial/refund arrangements. The app itself is ad-free, while customer acquisition uses ads.",
+    "pricing_at_source_date": "Actual purchase and subscription prices are not supplied.",
+    "acquisition": [
+      {
+        "channel": "Google Ads",
+        "status": "used",
+        "tactic": "Targeted campaigns to the Play Store outperformed homepage destinations. Founder initially ran slightly profitable small campaigns, then hired ePPC Digital and scaled with reported positive ROAS.",
+        "section_index": 4
+      },
+      {
+        "channel": "Affiliate collaborations",
+        "status": "used_unprofitable",
+        "tactic": "Founder says flat-fee affiliate/influencer collaborations were not profitable; no detailed spending or cohorts provided.",
+        "section_index": 7
+      },
+      {
+        "channel": "Community and earned media",
+        "status": "used",
+        "tactic": "Used Reddit, social communities, reviews, interviews and customer support alongside paid distribution.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 20000,
+        "unit": "money per month",
+        "period": "October 2022 interview",
+        "section_index": 5,
+        "support": "approximately 20,000 USD/per month",
+        "currency": "USD"
+      },
+      {
+        "metric": "Average monthly profit",
+        "value": 6500,
+        "unit": "money per month",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "average profit of about 6,500 USD per month",
+        "currency": "USD",
+        "qualifier": "Founder-reported profit; compensation/tax accounting not specified"
+      },
+      {
+        "metric": "Revenue reinvested in ads",
+        "value": 65,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "about 65% of that back into paid advertising"
+      },
+      {
+        "metric": "Reported total ROAS",
+        "value": 200,
+        "unit": "percent",
+        "period": "Eight-month agency-managed scaling period",
+        "section_index": 4,
+        "support": "total ROAS (return on ad spend) hitting 200%",
+        "qualifier": "Attributed revenue/ad spend; not profit margin; dates and attribution method unspecified"
+      },
+      {
+        "metric": "Time to profitability",
+        "value": 24,
+        "unit": "months",
+        "period": "From initial launch",
+        "section_index": 9,
+        "support": "took 24 months to turn profitable"
+      },
+      {
+        "metric": "Website project cost",
+        "value": 3000,
+        "unit": "money",
+        "period": "Launch preparation",
+        "section_index": 3,
+        "support": "roughly 3,000 USD",
+        "currency": "USD"
+      }
+    ],
+    "build": {
+      "summary": "Experienced developer conducted surveys and interviews, then built a basic MVP in eight weeks. Later A/B testing favored onboarding that explained product value over feature instruction. External designers built the site; the small team later used marketing contractors. Application framework is not named.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder could build the product himself, incorporate user feedback and sustain a long development runway alongside employment."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is useful paid-acquisition evidence, but its historical ROAS cannot guarantee returns for another app or market.",
+      "Campaign targeting, Play Store destination, review-style video creative and specialist management changed together, so the narrative does not isolate one causal improvement. Download growth is not growth in paying customers."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, purchase prices, paid-user counts or exact retention rates.",
+      "Reported profit and earlier slightly profitable campaigns use different stages; nearly half a million downloads was not a paid-subscriber milestone."
+    ],
+    "tools": [
+      {
+        "name": "Google Play",
+        "role": "distribution/payments",
+        "status": "used",
+        "context": "Sole distribution and purchase platform.",
+        "section_index": 7,
+        "support": "Google Play"
+      },
+      {
+        "name": "Firebase",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Performance/crash reporting.",
+        "section_index": 7,
+        "support": "Firebase"
+      },
+      {
+        "name": "Impact Radius",
+        "role": "affiliate marketing",
+        "status": "used",
+        "context": "Affiliate experiment reported unprofitable.",
+        "section_index": 7,
+        "support": "Impact Radius"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Internal tools.",
+        "section_index": 7,
+        "support": "Google Workspace"
+      },
+      {
+        "name": "Google Ads",
+        "role": "marketing",
+        "status": "used",
+        "context": "Paid customer acquisition campaigns.",
+        "section_index": 4,
+        "support": "Google Ads"
+      }
+    ]
+  },
+  {
+    "slug": "our-no-code-app-builder-makes-120k-year",
+    "business_type": "software_product",
+    "description": "MobAppCreator lets small businesses and resellers assemble Android and iOS applications through a no-code interface. It grew out of repeated requirements in the founders’ custom app projects.",
+    "customer": "Small businesses wanting mobile apps and resellers building applications for clients.",
+    "problem": "Repeated custom development made similar app requirements costly; reusable components could reduce delivery effort.",
+    "business_model": "Commercial app-building software. The interview discusses paying beta customers and churn but does not specify subscription plans or billing periods.",
+    "pricing_at_source_date": "No current prices. Headline annual revenue is not established in the interview body.",
+    "acquisition": [
+      {
+        "channel": "Paid ads and SEO",
+        "status": "used",
+        "tactic": "Tried Facebook ads, Adwords and SEO; founder considers a changing combination useful without comparative returns.",
+        "section_index": 4
+      },
+      {
+        "channel": "Events, press and mass email",
+        "status": "used",
+        "tactic": "Experimented with events, press releases and mass mailing; no attributed customer counts.",
+        "section_index": 4
+      },
+      {
+        "channel": "Support and product iteration",
+        "status": "used",
+        "tactic": "Responsive support and wishlist-driven development were credited with retention, without a controlled comparison.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported churn rate",
+        "value": 4,
+        "unit": "percent",
+        "period": "At February 2022 source date",
+        "section_index": 4,
+        "support": "churn rate below 4%",
+        "qualifier": "Less than 4%; time interval and customer versus revenue basis unspecified"
+      },
+      {
+        "metric": "Initial paying beta customers",
+        "value": 5,
+        "unit": "customers",
+        "period": "Closed beta",
+        "section_index": 2,
+        "support": "5 paying customers"
+      },
+      {
+        "metric": "Accelerator equity share",
+        "value": 10,
+        "unit": "percent of company",
+        "period": "After accelerator program",
+        "section_index": 3,
+        "support": "acquiring 10% of our company",
+        "qualifier": "Financing ownership, not margin or revenue"
+      }
+    ],
+    "build": {
+      "summary": "Experienced founders converted custom mobile-development components into a web-accessible builder. Work covered backend, APIs, front-end services and app code. A startup accelerator supplied UX and business guidance, and customer testing informed product simplification. Serverless computing is mentioned without a named provider.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Long technical collaboration and repeated client requirements supplied reusable components and domain knowledge. Accelerator contacts added specialized help."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a no-code builder still requires considerable engineering underneath and ongoing compliance with mobile-store requirements.",
+      "The source says running costs are 10% of overall COGS; that is not a 90% gross margin or a revenue-cost ratio. A grant amount has no identified currency and is not treated as revenue."
+    ],
+    "evidence_gaps": [
+      "No dated body revenue, profit, CAC, LTV, ad economics or unambiguous churn period.",
+      "Earlier PHP/MySQL projects do not establish this platform’s current stack; startup cost and financing totals remain unclear."
+    ],
+    "tools": [
+      {
+        "name": "Intercom",
+        "role": "customer support",
+        "status": "used",
+        "context": "Explicitly used tool.",
+        "section_index": 7,
+        "support": "Intercom"
+      },
+      {
+        "name": "Baremetrics",
+        "role": "business analytics",
+        "status": "used",
+        "context": "Explicitly used tool.",
+        "section_index": 7,
+        "support": "Baremetrics"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicitly used tool.",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Monday",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicitly used tool.",
+        "section_index": 7,
+        "support": "Monday"
+      },
+      {
+        "name": "Miro",
+        "role": "collaboration",
+        "status": "used",
+        "context": "Explicitly used tool.",
+        "section_index": 7,
+        "support": "Miro"
+      }
+    ],
+    "stack_note": "Core app-building architecture not named beyond general serverless/microservice discussion."
+  },
+  {
+    "slug": "monite",
+    "business_type": "software_product",
+    "description": "Monite provides APIs, SDKs and interface widgets that let B2B software platforms embed invoicing, payables, expense management and accounting workflows for their customers.",
+    "customer": "Vertical SaaS platforms serving smaller businesses and freelancers, with their engineering teams integrating financial workflows.",
+    "problem": "Small businesses use fragmented administrative tools, while software providers face complex work to add financial functionality themselves.",
+    "business_model": "Embedded-finance infrastructure sold to B2B platforms. Partner revenue opportunities are described, but Monite’s own pricing and fee structure are absent.",
+    "pricing_at_source_date": "No contract rates, transaction fees or integration charges disclosed.",
+    "acquisition": [
+      {
+        "channel": "Founder and investor referrals",
+        "status": "used",
+        "tactic": "Initial platform clients came through professional and investor networks.",
+        "section_index": 4
+      },
+      {
+        "channel": "Educational content and industry visibility",
+        "status": "used",
+        "tactic": "Distributed answers to buyer questions through search, social posts, thought leadership, interviews, podcasts and events.",
+        "section_index": 4
+      },
+      {
+        "channel": "Integration and launch support",
+        "status": "used",
+        "tactic": "Supported client engineers with APIs/SDKs plus product and go-to-market help; retention improvement remains qualitative.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No campaign or spend result established.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Client roster",
+        "value": 20,
+        "unit": "clients",
+        "period": "December 2023 source date",
+        "section_index": 0,
+        "support": "over 20 clients",
+        "qualifier": "More than 20; contract and active-use definitions unspecified"
+      },
+      {
+        "metric": "Initial product development time",
+        "value": 8,
+        "unit": "months",
+        "period": "Initial standalone product",
+        "section_index": 2,
+        "support": "fully functional product in eight months",
+        "qualifier": "Two developers reported; this preceded the API-first pivot"
+      }
+    ],
+    "build": {
+      "summary": "Initially developed a standalone neobank-style product with financial administration features, then pivoted to API-first infrastructure. Public SDKs and configurable screens reduce client integration work. Founder reports security and legal considerations, but no named cloud or programming stack.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founders had fintech growth and SME finance-product experience, plus investor connections supplying early introductions."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: successful distribution through platforms depends on partner integration, support and their downstream adoption, not merely shipping an API.",
+      "Eight-month initial development is not the full cost or time required for the current platform. Research preferences for one interface do not demonstrate customer willingness to pay."
+    ],
+    "evidence_gaps": [
+      "No actual revenue, funding amount, profit, pricing, CAC, LTV, quantified retention or ad results.",
+      "Claims of cost savings and faster integration lack measured baselines."
+    ],
+    "tools": [],
+    "stack_note": "API, SDK and cloud patterns are described without named technologies."
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "id": "story-this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup",
+  "business_name": "SelectSoftware Reviews",
+  "business_domain": "selectsoftwarereviews.com",
+  "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup",
+  "content_sha256": "bddba536eb337b05882889dd52ae895231f5141d99b304db8bc44a49fbf31f37",
+  "source_published_at": "2019-09-21T00:00:00+00:00",
+  "source_word_count": 2002,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:17:50.319107+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 785,
+      "support_sha256": "d01709b77331ded945b4382f5ac33a9a672ed6d3f7049c6829a10ec10702e29d"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup",
+    "content_sha256": "bddba536eb337b05882889dd52ae895231f5141d99b304db8bc44a49fbf31f37",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Squarespace",
+        "role": "CMS/hosting",
+        "status": "used",
+        "context": "Chosen to publish guides without custom development.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1272,
+            "char_end": 1302,
+            "support_sha256": "131544f1288160763c79b74835d316d109ed623dcaf8acaec51529724a0984d8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixmax",
+        "role": "email/scheduling",
+        "status": "used",
+        "context": "Founder operating tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 23,
+            "char_end": 51,
+            "support_sha256": "c19cb08d7d01e62f00cf8e9cada697d6763f5a0cf4ccfc605df1edc8a69afa78"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Newsletter.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 53,
+            "char_end": 81,
+            "support_sha256": "85d5132b51db03bd35f5ee96c346e13eb958edf10d9bb2437f9bb09d227eaee5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Tag Manager",
+        "role": "analytics instrumentation",
+        "status": "used",
+        "context": "Source describes analytics use.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 108,
+            "char_end": 140,
+            "support_sha256": "7ac5490fd2fed42591b10216432f08bc9c72ad99d4398be1a0561eeeaec9a7f9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Headspace",
+        "role": "personal wellbeing",
+        "status": "used",
+        "context": "Founder personal use, not product stack.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 146,
+            "char_end": 166,
+            "support_sha256": "353b562b361d62bbabc9859c376f029d5341719f9660ad92508305fa3797cb0e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "content_education",
+  "description": "SelectSoftware is an expert HR-software review publisher. Phil Strazzulla uses buyer research and specialist content to attract organizations evaluating tools, then sells high-intent referral traffic to software vendors.",
+  "customer": "HR buyers use free research; vendors are the paying sponsorship customers. The founder’s separate NextWave Hire SaaS is not this business.",
+  "problem": "A crowded software market and noisy generic review sites make vendor selection difficult for HR teams.",
+  "business_model": "Cost-per-click vendor sponsorships, with consulting funding early operations. Sponsored educational events also brought receipts, but those are separate from website monetization.",
+  "pricing_at_source_date": "Click rates are not disclosed. The reported operating overhead excludes personal living costs and does not value founder content labor.",
+  "acquisition": [
+    {
+      "channel": "Existing professional audience",
+      "status": "used",
+      "tactic": "Years of HR-focused videos, speaking and guest contributions built credibility before this site launched.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1184,
+        "support_sha256": "f7a7ff69ab06846c7de26c9befc20643baaa18f8a892314ac213e3080b50438c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and expert content",
+      "status": "used",
+      "tactic": "Consulting on actual purchase decisions informed guides. Content and backlinks grew search traffic; no paid acquisition campaign is established.",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1623,
+        "support_sha256": "504fb0eaa887e45362f6c0a9230caf2ce0fdc682a03059a1293860334601ccd9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Events",
+      "status": "used",
+      "tactic": "Small educational breakfasts provided feedback, relationships and sponsorship income.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1178,
+        "support_sha256": "19f1c69136fac7308f51db58fe6bf0ebc39e17ef1ae4a8c4ef8b57b7c1914080"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly site revenue",
+      "value": 1000,
+      "unit": "money",
+      "period": "August 2019, first revenue month",
+      "currency": "unspecified_dollar",
+      "qualifier": "Slightly more than; new site sponsorship revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 709,
+        "char_end": 784,
+        "support_sha256": "73ab6d14689abf3eb1aa2be60c6a51753b9e4f2b8cdab59a7de26d891b0b85e2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-09-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported gross margin",
+      "value": 99,
+      "unit": "percent",
+      "period": "Early revenue period, September 2019",
+      "qualifier": "Approximate gross margin based on hosting as variable cost; founder explicitly says not yet profitable",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 127,
+        "char_end": 194,
+        "support_sha256": "8c9c0c570096701d6f560a9bbc744824ec28c059468a4f591e214ead65e1db36"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-09-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly operating overhead",
+      "value": 50,
+      "unit": "money",
+      "period": "At 2019 source",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; excludes personal costs and unpriced founder labor",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 300,
+        "char_end": 326,
+        "support_sha256": "e27078c6ca0ba5b1852f63592bf74f6e5f78eb8b8869756651ceacdde28f7a97"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-09-21T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founder deliberately used Squarespace despite coding ability, focusing on content quality, distribution and monetization rather than software development. Consulting access revealed buyers’ questions; a future CMS migration was only a plan.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/this-vc-taught-himself-how-to-code-and-is-bootstrapping-his-own-startup#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1623,
+      "support_sha256": "504fb0eaa887e45362f6c0a9230caf2ce0fdc682a03059a1293860334601ccd9"
+    }
+  },
+  "advantages": [
+    "Industry reputation and direct buying-process experience support useful niche reviews."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: distinguish a content/lead-generation model from building HR SaaS.",
+    "High gross margin with minimal variable hosting cost does not establish net profit once editorial and sales work are included."
+  ],
+  "evidence_gaps": [
+    "No click price, net profit, buyer conversion, vendor renewal, CAC or LTV.",
+    "Consulting income and previous-company results must not be added to site revenue."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,537 @@
+[
+  {
+    "slug": "clinicsense",
+    "business_type": "software_product",
+    "description": "ClinicSense combines appointment booking, charting, finances and communication for wellness practices.",
+    "customer": "Initially massage therapists, later allied healthcare providers including physiotherapists, acupuncturists and occupational therapists.",
+    "problem": "Manual recall postcards and fragmented scheduling create administrative work and missed rebooking opportunities.",
+    "business_model": "Paid practice-management software with recurring revenue and expansion-oriented pricing.",
+    "pricing_at_source_date": "Pricing was important to momentum and later expansion, but no actual plan prices are given.",
+    "acquisition": [
+      {
+        "channel": "Conferences",
+        "tactic": "Tested preventative-health niches at conferences; massage therapists responded most strongly and became an advisory group.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Ran Facebook and Google ads after early validation; no spend, CAC or attributable profit.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Associations",
+        "tactic": "Large massage associations endorsed and distributed the product after initial credibility was established.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Word of mouth",
+        "tactic": "Customer feedback, ease of use and support reportedly improved referrals and reduced churn.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "SEO/content",
+        "tactic": "Educational articles, free templates and customer reviews support organic discovery and trust.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Paid users",
+        "value": 7500,
+        "unit": "users",
+        "currency": null,
+        "section_index": 4,
+        "support": "just over 7,500 users across ~4,500 accounts. All paid.",
+        "period": "July 2024",
+        "qualifier": "Lower-bound seat/user count, distinct from customer accounts"
+      },
+      {
+        "metric": "Paid accounts",
+        "value": 4500,
+        "unit": "accounts",
+        "currency": null,
+        "section_index": 4,
+        "support": "just over 7,500 users across ~4,500 accounts. All paid.",
+        "period": "July 2024",
+        "qualifier": "Approximate"
+      },
+      {
+        "metric": "MVP development time",
+        "value": 7,
+        "unit": "months",
+        "currency": null,
+        "section_index": 2,
+        "support": "MVP took about 7 months",
+        "period": "Initial build",
+        "qualifier": "Approximate"
+      },
+      {
+        "metric": "Remote team",
+        "value": 15,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "fully remote team of 15",
+        "period": "At source date",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Automated recall required knowing appointment history, expanding the MVP into scheduling and reminders. Founders financed a Craigslist-hired developer through side gigs. Development took about seven months; the company had operated twelve years by interview.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Cofounder had direct insight from a wellness-focused marketing agency.",
+      "Niche advisory users, association credibility and accumulated support expertise."
+    ],
+    "replication_notes": [
+      "Start with a concrete administrative task, but account for prerequisite workflow integrations.",
+      "Successful paid campaigns followed niche validation; the source does not show that ads alone created success.",
+      "Seven-figure ARR and profitability are qualitative reported scale, not precise verified financials."
+    ],
+    "evidence_gaps": [
+      "No exact ARR, currency, prices, margin, CAC, LTV or churn rate.",
+      "No backend implementation language or healthcare data-handling detail."
+    ],
+    "tools": [
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Ahrefs",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "Project management",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Knowledge/workflow",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Google Workspace",
+        "status": "used"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Analytics",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Canva",
+        "role": "Design",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Canva",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Webflow",
+        "role": "Website",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Webflow",
+        "status": "used"
+      },
+      {
+        "name": "Zendesk",
+        "role": "Support",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Zendesk",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "Automation",
+        "context": "Named among daily business tools; detailed implementation not specified.",
+        "section_index": 6,
+        "support": "Zapier",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "we-built-software-to-solve-our-own-problem",
+    "business_type": "software_product",
+    "description": "commonsku is an industry-specific CRM, ordering and ecommerce platform for promotional-merchandise distributors.",
+    "customer": "Businesses designing and supplying customized promotional products for organizations.",
+    "problem": "Customized orders, numerous suppliers and product variants create fragmented workflows across quoting, presentation, ordering and production.",
+    "business_model": "Monthly software fees with support included; free industry network and educational community support adoption.",
+    "pricing_at_source_date": "Monthly fee is referenced and support is included; price and seat structure are undisclosed.",
+    "acquisition": [
+      {
+        "channel": "Community",
+        "tactic": "Launched a free industry social network that attracted early adopters and collaborators.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Content/events",
+        "tactic": "Niche blog, podcast, in-app education and events build trust among nontechnical buyers.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Word of mouth",
+        "tactic": "Invested in support and customer feedback to reduce churn and encourage referrals, without measured rates.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Platform gross merchandise volume",
+        "value": 1000000000,
+        "unit": "dollars of GMV",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "powering over $1BN of gross merchandise volume",
+        "period": "Measurement window unstated; reported September 2021",
+        "qualifier": "Lower-bound transaction volume, not commonsku revenue, profit or necessarily annual volume"
+      },
+      {
+        "metric": "Multitenant product development",
+        "value": 12,
+        "unit": "months",
+        "currency": null,
+        "section_index": 3,
+        "support": "spent 12 months creating an enterprise-class, multi-tenanted software application",
+        "period": "Before 2011 external launch",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "External beta feedback period",
+        "value": {
+          "min": 6,
+          "max": 8
+        },
+        "unit": "months",
+        "currency": null,
+        "section_index": 3,
+        "support": "collected feedback for another 6-8 months",
+        "period": "2011 beta",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Founders first used custom software in their existing Rightsleeve agency for about five years. A developer consolidated documents and accounting workflows into ROMAN, then the company rebuilt it as multitenant software and tested with external businesses. Early CTO and UX hires were important.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Nearly two decades of industry experience and a successful operating business supplied customer knowledge and financial cushion.",
+      "Internal real-world usage exposed workflow failures before commercialization."
+    ],
+    "replication_notes": [
+      "This is an agency-funded vertical SaaS transition with years of prior development, not a cheap generic CRM launch.",
+      "Bootstrapped initially but later accepted a strategic seed investor; claims of pure lifetime bootstrapping would be misleading.",
+      "Content depends on credible domain expertise and ongoing support, not just publishing volume."
+    ],
+    "evidence_gaps": [
+      "No SaaS revenue, customer count, prices, margin, retention cohort or CAC.",
+      "Paid acquisition is not discussed; internal programming stack is not identified."
+    ],
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Internal collaboration.",
+        "section_index": 6,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "Project management",
+        "context": "Product work.",
+        "section_index": 6,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Code repository.",
+        "section_index": 6,
+        "support": "Github",
+        "status": "used"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM/marketing/support",
+        "context": "Customer systems.",
+        "section_index": 6,
+        "support": "Hubspot",
+        "status": "used"
+      },
+      {
+        "name": "Squarespace",
+        "role": "Website",
+        "context": "Frontend site and blog.",
+        "section_index": 6,
+        "support": "Squarespace",
+        "status": "used"
+      },
+      {
+        "name": "SoundCloud",
+        "role": "Podcast",
+        "context": "Podcast hosting.",
+        "section_index": 6,
+        "support": "Soundcloud",
+        "status": "used"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Team documents/apps.",
+        "section_index": 6,
+        "support": "Google Workspace",
+        "status": "used"
+      },
+      {
+        "name": "Asana",
+        "role": "Project management",
+        "context": "Project tracking.",
+        "section_index": 6,
+        "support": "Asana",
+        "status": "used"
+      },
+      {
+        "name": "Upwork",
+        "role": "Hiring",
+        "context": "Freelance support.",
+        "section_index": 6,
+        "support": "Upwork",
+        "status": "used"
+      },
+      {
+        "name": "Eventbrite",
+        "role": "Events",
+        "context": "In-person events.",
+        "section_index": 6,
+        "support": "Eventbrite",
+        "status": "used"
+      },
+      {
+        "name": "Hopin",
+        "role": "Events",
+        "context": "Virtual events.",
+        "section_index": 6,
+        "support": "Hopin",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "creme-digital",
+    "business_type": "services",
+    "description": "Creme Digital builds client MVPs and internal business applications using no-code platforms.",
+    "customer": "Startups needing initial products and larger companies needing internal tools.",
+    "problem": "Clients want software delivered quickly without staffing a full internal product team.",
+    "business_model": "Agency services with a recently adopted recurring fractional product-team engagement, billed every two weeks.",
+    "pricing_at_source_date": "$4,500 per two weeks for a designer, developer and project manager; this cadence is not equivalent to a fixed $9,000 calendar-month fee.",
+    "acquisition": [
+      {
+        "channel": "Networks/referrals",
+        "tactic": "Existing marketing clients, personal networks and referrals supplied early work and later inbound demand.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Platform RFPs",
+        "tactic": "Requests for proposals tied to no-code platforms supplied many initial deals.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Paid search",
+        "tactic": "Some Google advertising used; no channel economics disclosed.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "PR/content",
+        "tactic": "Media and podcasts educate prospects unfamiliar with no-code capabilities.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Cold email",
+        "tactic": "New campaigns provide slow but steady leads after growth stagnation.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly agency revenue",
+        "value": 100000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "doing about $100k/month",
+        "period": "July 2024",
+        "qualifier": "Approximate service revenue, not product MRR"
+      },
+      {
+        "metric": "Net margin",
+        "value": 30,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "profitable at about 30% net margins",
+        "period": "At source date",
+        "qualifier": "Approximate self-reported net margin; accounting treatment unspecified"
+      },
+      {
+        "metric": "Main-offer revenue share",
+        "value": 75,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "About 75% of that revenue comes from our main offer",
+        "period": "At source date",
+        "qualifier": "Approximate"
+      },
+      {
+        "metric": "Typical time to market",
+        "value": 2,
+        "unit": "months",
+        "currency": null,
+        "section_index": 5,
+        "support": "average time to market in about ~2 months",
+        "period": "Client delivery at source date",
+        "qualifier": "Approximate founder average, not a guaranteed schedule"
+      }
+    ],
+    "build": {
+      "summary": "Founder shifted a marketing agency toward Bubble applications during the pandemic, beginning with a client martial-arts community. Delivery now uses two-week sprints, asynchronous communication and regular meetings; no proprietary repeatable SaaS product is described.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing clients and earlier agency experience helped obtain first projects.",
+      "Early familiarity with no-code and a specialized delivery team."
+    ],
+    "replication_notes": [
+      "Recurring service billing still requires continuous designer/developer/project-manager labor.",
+      "Revenue had stagnated for years; the new model aims to improve lifetime value but its results are unproven.",
+      "Hiring and educating the market are key constraints despite low startup cash needs."
+    ],
+    "evidence_gaps": [
+      "No retention, actual LTV, CAC, marketing spend or close rates in archived text.",
+      "Client project outcomes and no-code cost/time comparisons are not independently verified."
+    ],
+    "tools": [
+      {
+        "name": "WeWeb",
+        "role": "Client development",
+        "context": "Named no-code platform for client products.",
+        "section_index": 0,
+        "support": "WeWeb",
+        "status": "used"
+      },
+      {
+        "name": "Xano",
+        "role": "Client development",
+        "context": "Named no-code platform for client products.",
+        "section_index": 0,
+        "support": "Xano",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "Communication",
+        "context": "Asynchronous client collaboration.",
+        "section_index": 2,
+        "support": "Loom",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Operations",
+        "context": "Main internal/client task and scope management.",
+        "section_index": 7,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Bubble",
+        "role": "Client development",
+        "context": "Primary no-code development platform.",
+        "section_index": 7,
+        "support": "Bubble",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Client and team messages.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "Automation",
+        "context": "Connects operating tools.",
+        "section_index": 7,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Collaborative design.",
+        "section_index": 7,
+        "support": "Figma",
+        "status": "used"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Email, calendar and docs.",
+        "section_index": 7,
+        "support": "Gsuite",
+        "status": "used"
+      }
+    ]
+  }
+]

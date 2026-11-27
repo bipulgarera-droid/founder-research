@@ -1,0 +1,207 @@
+{
+  "id": "story-saasrock",
+  "source_url": "https://www.starterstory.com/stories/saasrock",
+  "retrieved_at": "2026-11-16T22:10:31.517892+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "I Turned My 'MVP Template' Into A Business That Now Makes $4,380/Month",
+  "business_name": "SaasRock",
+  "business_url": "https://saasrock.com",
+  "business_domain": "saasrock.com",
+  "founder": "Alexandro Martinez",
+  "published_at": "2022-10-05T00:00:00+00:00",
+  "modified_at": "2026-09-06T13:29:13+00:00",
+  "displayed_date": "October 5th, 2022",
+  "location": "Zapopan, Jalisco, Mexico",
+  "started": "March 2022",
+  "current_profile_revenue_usd_month": 4333.0,
+  "current_profile_revenue_raw": "$4,333",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 0,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about SaasRock.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "I’m Alexandro Martínez, and I’m working on SaasRock , a Remix boilerplate with out-of-the-box features like Authentication, Subscriptions, Audit-trails, Events & Webhooks, Pricing Plan Builder, Entity Builder, Blogging, Permissions, and more. It’s built with Remix , Tailwind CSS and Prisma , and integrates nicely with Stripe for payments, Postmark for emails and Zapier for Webhooks. The demo is at saasrock.com and it’s hosted on Vercel using Supabase as the postgres database provider.\n\nMy customers are full-stack developers and low-code engineers looking to build SaaS applications quickly with a powerful starter codebase.\n\nThe current MRR of SaasRock is $4,380. I started working on this on March 19 and pre-launched on June 1st .",
+      "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I was a C# (.NET WinForms) developer for 8 years, but I wanted to start building web applications, so I learned Vue2 and .NET Core and built 2 websites for my clients.\n\nI fell in love with Vue on the frontend and .NET on the backend, so I built a boilerplate called NetcoreSaas , a SaaS Codebase on NET, Vue, and Tailwind CSS. I launched it on AppSumo and overall I got around 50 customers.\n\nBut I felt that my development could be faster because I had to run on VS Code the frontend app and on Visual Studio the backend app, so my journey of finding the perfect stack began. I migrated my Vue2 app to Vue3, then to React, and then to Svelte. The result was the same boilerplate but with different frontends, I called it SaasFrontends . After a while, I got $765 from it.\n\nThen I found out about Remix , a full-stack JavaScript framework focused on web standards. I instantly knew this was the perfect stack, so I built v0.0.1 of “The Remix SaaS kit” (now SaasRock) in 7 days and gave it for free for 24 hours.\n\nembed:tweet .\n\nThe tweet got popular because the Remix team retweeted it and I got more than 1,000 downloads:\n\nAt this point, I decided to open source the other SaaS kits and focus 100% on SaasRock.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of designing the initial product.",
+      "anchor": "take-us-through-the-process-of-designing-the-initial-product",
+      "text": "I start with the end. Before I would start splitting my time with frontend-first (design/UX) and then the backend (DB/logic). Now - thanks to Remix - I build full-stack features, meaning that in one file I touch the frontend, the database, the email server, the meta tags for SEO, the authorization/subscription/permissions logic…everything with the end feature in mind.\n\nBefore Remix, I would split my time in:\n\nBackend Database Email server Frontend SEO Authorization logic Role and Permissions logic Current subscription logic UI/UX components\n\n7 files for 1 feature! Now it’s all inside 1 full-stack Remix route, I wrote about this here .\n\nI have a whole “Building a SaaS with SaasRock” youtube series where you can see my building process in detail:",
+      "source_url": "https://www.starterstory.com/stories/saasrock#take-us-through-the-process-of-designing-the-initial-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "I bootstrapped all of it. I paid around $300 for saasrock’s domain, $250 for the logo (which I didn’t use), and $70/month for hosting + database.\n\nThis is how the website looked on the first release:\n\nAnd this is how it looks now:\n\nFor each website I release I need to:\n\nBuy a domain Create a Stripe account Create a Postmark server Create a Gmail account with Google Workspace with my domain Create a Twitter account Create an Instagram account Create a custom logo and illustrations with Canva Set up the domain with Cloudflare Commit my code to a private GitHub repository Create a Supabase database server Deploy to Vercel Make a blog post about it at IH , Medium , Dev.to , HN , hashnode , LinkedIn Tweet about the blog post Send my newsletter subscribers the blog post using ConvertKit\n\nThere were 3 main stages:\n\nStage 1) Free for 24 hrs - March 28th\n\nI got around 1,000 gumroad “customers” ($0 each) for v0.0.1, but my phone didn’t stop ringing.\n\nFree Remix SaaS Kit\n\nEnd result: 1066 people downloaded the Remix SaaS kit v0.0.1, in other words, 1066 prospects.\n\nStage 2) The Remix SaaS kit - March 29th - $299\n\nThe next day, I switched the gumroad price from $0 to $299. On the first day, I got my first 2 customers, the day after another one, and at the end of April, I reached 19 customers with a total of $3,063 (I offered discounts to pretty much anyone who asked).\n\nApril Remix SaaS kit customers:\n\nThe Remix SaaS kit overall analytics:\n\nAt this stage I met my product/marketing mentor, and friend, Chris Kluis (check out his services here ). He offered to help me with my boilerplate since he has a passion for SaaS applications. He pointed out 2 things:\n\nFind a name decoupled from Remix and pre-launch it with that domain name Switch from $299 to $99 per month.\n\nAnd so I did, I named it saasrock.com.\n\nStage 3) SaasRock pre-launch - June 1st - $99/m\n\nFor this pre-launch, Chris and I decided to have a Core Edition and an Enterprise Edition.\n\nCore 🪨 $99/m: Everything you need to build a SaaS. Enterprise 🚀 $149/m: Core + Enterprisey features: SSO, Affiliate+Referrals, HelpDesk…\n\nYou can view the full comparison here .\n\nI got my first $99 subscriber 2 days after pre-launching saasrock.com, and at the end of the month, I had 5% of the views and 1/3 of the sales from the Remix SaaS kit. But this is MRR, not one-time payments:\n\nAs of September 15th, 3.5 months since pre-launch, I’ve got 69 subscribers, and 8k in revenue. Not enough to go full-time but enough to know that there’s a market for a Remix SaaS boilerplate.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "Starting the Discord server was key. This way a community around SaasRock is growing, and everybody shares their thoughts on where SaasRock should be headed.\n\nPlus, getting feedback and nice comments about me and the product keeps me motivated to give back!\n\nYou can join by clicking here .\n\nThe 3 top channels are:\n\n#general - I keep everyone updated on what I’m working on and what I’ll be working on next.\n\n#feedback - Members notify me about errors and post their questions, sometimes they help each other with is so nice to see.\n\n#enterprise - We talk about upcoming enterprise features.\n\nOverall, I think the discord server allows me to keep in touch with end users while building a community, and that’s a good social proof boost for SaasRock’s prospects.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "As of September 15, these are my stats:\n\nRevenue\n\nVisitors ( I created built-in analytics if you’re interested )\n\nAcquisition\n\nDiscord\n\nTwitter\n\nThe future of Remix\n\nI’m pretty excited about the future of Remix, so I hope SaasRock will be safe. I’m so grateful for Ryan and Michael ’s work. But to tell you the truth, Kent C. Dodds leaving the Remix team was a bummer.\n\nI don’t think Remix will reach Next.js ’s popularity, but I don’t care about where’s the market at, I care about my DX, and Remix ticks all the boxes for me. Otherwise, SaasRock would be another SaasFrontends a dead project.\n\nThe future of SaasRock\n\nI cannot keep up with the current pace I’m delivering SaasRock updates - 2 major releases each month. We’re currently at v0.6 with a lot of features waiting to be built. So the post-v1.0 pricing will be something like this:\n\nCore $1,399 : Perpetual license - 1 dev - Unlimited websites - 1 year of updates Enterprise $2,099 : Perpetual license - 1 dev - Unlimited websites - 1 year of updates\n\nThis way I hope to get a longer customer life cycle (I’m taking inspiration from Gravity , and ABP pricing models).\n\nMy long-term goal is to build actual SaaS applications using SaasRock’s codebase, that’s why I’m releasing YouTube video series like this one: Building a SaaS with SaasRock in 10 days .",
+      "source_url": "https://www.starterstory.com/stories/saasrock#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "Great coding is not enough. I thought that the best marketing strategy is “build high-quality products, and customers will come”. I realized that I needed to try every strategy I can think of: Every other day tweets, YouTube videos, and Blog posts.\n\nThe key to my marketing strategy is that everything is connected. I build a feature, I add it to the changelog, I create a blog post about it, I tweet the post with my thoughts and I post a YouTube video explaining how to use it. So now, for every feature I build I have a:\n\nBlog post: IH, Dev.to, Medium, Hashnode, LinkedIn, and my blog. YouTube video Tweet\n\nConclusion: Start writing about what you enjoy doing so you can build a system around it.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "GumRoad : Marketplace for my products and services + manage subscriptions.\n\nStripe : Payment links + Invoices.\n\nLoom : Create short videos for customer support, releases announcements, and quick guides.\n\nCanva : Custom illustrations, blog post covers, social media images, and more.\n\nSimpleAnalytics : A privacy-first Google Analytics alternative.\n\nPostmark : Transactional and Inbound emails for my SaaS applications.\n\nConvertKit : For SaasRock’s newsletter.\n\nFiver : Creating quick illustrations, although the chances of getting what you wanted are 50/50.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I have great admiration for the Tailwind Labs team, created by Adam Wathan . The guy is an absolute beast in software development and design. The dream of all SaaS builders. So read the book by him and Steve Schoger, RefactoringUI.\n\nThis book inspired me to start designing my things, with zero designing skills, just look at my initial designs .",
+      "source_url": "https://www.starterstory.com/stories/saasrock#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "Just build it, experience is more important than talent. I know it’s cliché but consistency is key for software developers/entrepreneurs.\n\nI was afraid of starting a youtube channel where I’d need to post frequently because 1) I would lose quality and 2) I’m not an English speaker. Instead of posting long videos, I started with short Loom videos that I shared on Twitter, like this one .\n\nI started to gain confidence and after two months of loom videos, I started SaasRock’s youtube channel and it ended up being one of the best decisions I’ve made with this project since it keeps me in schedule and motivated.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "Right now I’m still trying to create a solid base for a company so in 1 year I can start hiring people to help me. Especially with the things I’m not good at Marketing, Design, Copy, and Video production.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Personal\n\nBlog Twitter Dev.to IndieHackers Medium Instagram Facebook\n\nSaasRock\n\nTwitter YouTube Blog",
+      "source_url": "https://www.starterstory.com/stories/saasrock#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1835,
+  "content_sha256": "ff2c5e7db87c02e17165a4fa39cc37dd261402c9ece54aeda7f5698e6b4c3029",
+  "raw_text_path": "articles/saasrock.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "The current MRR of SaasRock is $4,380. I started working on this on March 19 and pre-launched on June 1st .",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "I got my first $99 subscriber 2 days after pre-launching saasrock.com, and at the end of the month, I had 5% of the views and 1/3 of the sales from the Remix SaaS kit. But this is MRR, not one-time payments:",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "blog post",
+      "excerpt": "I paid around $300 for saasrock’s domain, $250 for the logo (which I didn’t use), and $70/month for hosting + database.\n\nThis is how the website looked on the first release:\n\nAnd this is how it looks now:\n\nFor each website I release I need to:\n\nBuy a domain Create a Stripe account Create a Postmark server Create a Gmail account with Google Workspace with my domain Create a Twitter account Create an Instagram account Create a custom logo and illustrations with Canva Set up the domain with Cloudflare Commit my code to a private GitHub repository Create a Supabase database server Deploy to Vercel Make a blog post about it at IH , Medium , Dev.to , HN , hashnode , LinkedIn Tweet about the blog post Send my newsletter subscribers the blog post using ConvertKit\n\nThere were 3 main stages:\n\nStage 1) Free for 24 hrs - March 28th\n\nI got around 1,000 gumroad “customers” ($0 each) for v0.0.1, but my phone didn’t stop ringing.\n\nFree Remix SaaS Kit\n\nEnd result: 1066 people downloaded the Remix SaaS kit v0.0.1, in other words, 1066 prospects.\n\nStage 2) The Remix SaaS kit - March 29th - $299\n\nThe next day, I switched the gumroad price from $0 to $299.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "match_start": 634,
+      "match_end": 643
+    },
+    {
+      "channel": "Email",
+      "classification": "mention_only",
+      "matched_text": "newsletter",
+      "excerpt": "I paid around $300 for saasrock’s domain, $250 for the logo (which I didn’t use), and $70/month for hosting + database.\n\nThis is how the website looked on the first release:\n\nAnd this is how it looks now:\n\nFor each website I release I need to:\n\nBuy a domain Create a Stripe account Create a Postmark server Create a Gmail account with Google Workspace with my domain Create a Twitter account Create an Instagram account Create a custom logo and illustrations with Canva Set up the domain with Cloudflare Commit my code to a private GitHub repository Create a Supabase database server Deploy to Vercel Make a blog post about it at IH , Medium , Dev.to , HN , hashnode , LinkedIn Tweet about the blog post Send my newsletter subscribers the blog post using ConvertKit\n\nThere were 3 main stages:\n\nStage 1) Free for 24 hrs - March 28th\n\nI got around 1,000 gumroad “customers” ($0 each) for v0.0.1, but my phone didn’t stop ringing.\n\nFree Remix SaaS Kit\n\nEnd result: 1066 people downloaded the Remix SaaS kit v0.0.1, in other words, 1066 prospects.\n\nStage 2) The Remix SaaS kit - March 29th - $299\n\nThe next day, I switched the gumroad price from $0 to $299.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "match_start": 738,
+      "match_end": 748
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Twitter",
+      "excerpt": "I paid around $300 for saasrock’s domain, $250 for the logo (which I didn’t use), and $70/month for hosting + database.\n\nThis is how the website looked on the first release:\n\nAnd this is how it looks now:\n\nFor each website I release I need to:\n\nBuy a domain Create a Stripe account Create a Postmark server Create a Gmail account with Google Workspace with my domain Create a Twitter account Create an Instagram account Create a custom logo and illustrations with Canva Set up the domain with Cloudflare Commit my code to a private GitHub repository Create a Supabase database server Deploy to Vercel Make a blog post about it at IH , Medium , Dev.to , HN , hashnode , LinkedIn Tweet about the blog post Send my newsletter subscribers the blog post using ConvertKit\n\nThere were 3 main stages:\n\nStage 1) Free for 24 hrs - March 28th\n\nI got around 1,000 gumroad “customers” ($0 each) for v0.0.1, but my phone didn’t stop ringing.\n\nFree Remix SaaS Kit\n\nEnd result: 1066 people downloaded the Remix SaaS kit v0.0.1, in other words, 1066 prospects.\n\nStage 2) The Remix SaaS kit - March 29th - $299\n\nThe next day, I switched the gumroad price from $0 to $299.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "match_start": 402,
+      "match_end": 409
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "community",
+      "excerpt": "This way a community around SaasRock is growing, and everybody shares their thoughts on where SaasRock should be headed.\n\nPlus, getting feedback and nice comments about me and the product keeps me motivated to give back!\n\nYou can join by clicking here .\n\nThe 3",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/saasrock#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 48,
+      "match_end": 57
+    },
+    {
+      "channel": "Word of mouth",
+      "classification": "mention_only",
+      "matched_text": "Referrals",
+      "excerpt": "Enterprise 🚀 $149/m: Core + Enterprisey features: SSO, Affiliate+Referrals, HelpDesk…\n\nYou can view the full comparison here .\n\nI got my first $99 subscriber 2 days after pre-launching saasrock.com, and at the end of the month, I had 5% of the views and 1/3 of the sales from the Remix SaaS kit.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "match_start": 2077,
+      "match_end": 2086
+    },
+    {
+      "channel": "Affiliates",
+      "classification": "mention_only",
+      "matched_text": "Affiliate",
+      "excerpt": "Enterprise 🚀 $149/m: Core + Enterprisey features: SSO, Affiliate+Referrals, HelpDesk…\n\nYou can view the full comparison here .\n\nI got my first $99 subscriber 2 days after pre-launching saasrock.com, and at the end of the month, I had 5% of the views and 1/3 of the sales from the Remix SaaS kit.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "match_start": 2067,
+      "match_end": 2076
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "I bootstrapped all of it. I paid around $300 for saasrock’s domain, $250 for the logo (which I didn’t use), and $70/month for hosting",
+    "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/saasrock#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://saasrock.com",
+  "business_link_status": "unverified_source_link"
+}

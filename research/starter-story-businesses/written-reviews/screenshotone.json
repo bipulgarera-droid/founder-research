@@ -1,0 +1,453 @@
+{
+  "id": "story-screenshotone",
+  "business_name": "ScreenshotOne",
+  "business_domain": "screenshotone.com",
+  "source_url": "https://www.starterstory.com/stories/screenshotone",
+  "content_sha256": "963e127235420941984ba2f992feff756fcb5043aa94ba37d23499ca815562cb",
+  "source_published_at": "2023-11-13T00:00:00+00:00",
+  "source_word_count": 2538,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:10:44.159024+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/screenshotone#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 600,
+      "support_sha256": "f164aea71f025c1df82cc603412b5953a12333b50bafe51fbd7ed25746cbefcd"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/screenshotone",
+    "content_sha256": "963e127235420941984ba2f992feff756fcb5043aa94ba37d23499ca815562cb",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Go",
+        "role": "Dashboard rendering.",
+        "status": "used",
+        "context": "Dashboard rendering.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1562,
+            "char_end": 1564,
+            "support_sha256": "6cc8519b91584e8bd435d63341e0838a99721948718b1c9c1e9c358c64ba992a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML",
+        "role": "Dashboard markup.",
+        "status": "used",
+        "context": "Dashboard markup.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1524,
+            "char_end": 1528,
+            "support_sha256": "07239dbd2a1a1dd793be9062a205eb6be88c36af3fe7e4d6426aea45aa253815"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "CSS",
+        "role": "Dashboard styling.",
+        "status": "used",
+        "context": "Dashboard styling.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1530,
+            "char_end": 1533,
+            "support_sha256": "b581e46042cbfbb0af4542a858079a84fd3ae98e5563f615710191d5b3597680"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "Dashboard behavior.",
+        "status": "used",
+        "context": "Dashboard behavior.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1539,
+            "char_end": 1549,
+            "support_sha256": "b27ad06d123c6145fba7e9217a4cfbf2488b4743810ed8c8ff14ad01a5bbe515"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Next.js",
+        "role": "Dashboard rewrite in progress.",
+        "status": "planned",
+        "context": "Dashboard rewrite in progress.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1707,
+            "char_end": 1714,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "Earlier hosting.",
+        "status": "former",
+        "context": "Earlier hosting.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1764,
+            "char_end": 1777,
+            "support_sha256": "c3ecc6773b5c335703b0bc5c0a5bfbde165a852c72640c9825ec1f19a59448d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Render",
+        "role": "Earlier hosting.",
+        "status": "former",
+        "context": "Earlier hosting.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1827,
+            "char_end": 1833,
+            "support_sha256": "6d89eb7d0938564938636b4a5ee73c09e55c2e6e5aaa9e3016781bf54805e8d3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Cloud Platform",
+        "role": "Current hosting.",
+        "status": "used",
+        "context": "Current hosting.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1873,
+            "char_end": 1894,
+            "support_sha256": "0d5cec753dbda7805e65ae29b40b1ac5b8f280d52e1e08f49f18d9d5f2eac61f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Kubernetes",
+        "role": "Cluster for cost optimization.",
+        "status": "used",
+        "context": "Cluster for cost optimization.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1941,
+            "char_end": 1951,
+            "support_sha256": "a37d07fe30048d3ae9db9a02c8c16da029bb44a586c5adaea2a1ce7be2c9d904"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "Monthly manual metric review.",
+        "status": "used",
+        "context": "Monthly manual metric review.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 73,
+            "char_end": 86,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pirsch Analytics",
+        "role": "Website analytics.",
+        "status": "used",
+        "context": "Website analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 326,
+            "char_end": 342,
+            "support_sha256": "74ca7677f536a159662e18700daccf24d1c6583be83001750873f15e6eb07987"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Crisp",
+        "role": "Customer support.",
+        "status": "used",
+        "context": "Customer support.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 498,
+            "char_end": 506,
+            "support_sha256": "9ec477cd94a4cbd52aaa639712c90048fb41abedba6e7cd221d72a0733babe92"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apple Notes",
+        "role": "Planning.",
+        "status": "used",
+        "context": "Planning.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 708,
+            "char_end": 719,
+            "support_sha256": "4493051573e9abb3b6abe6e2a24319ff0f23dab31775cca4eec48b123ef74ec7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "Tasks.",
+        "status": "used",
+        "context": "Tasks.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/screenshotone#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 724,
+            "char_end": 730,
+            "support_sha256": "bd81ba4ee85c292a859d34d4ba3dd864a57cd7932e956d0646c8dd04be42b821"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "API that renders screenshots of website URLs with customization.",
+  "customer": "Website directories, copyright tools and marketing/software developers.",
+  "problem": "Building and operating reliable website screenshot infrastructure.",
+  "business_model": "Paid API plans.",
+  "pricing_at_source_date": "Exact prices not disclosed.",
+  "build": {
+    "summary": "Five months elapsed to launch, about two inactive; first HTML/CSS/JS dashboard rendered by Go. Hosting moved DigitalOcean to Render to Google Cloud; Kubernetes introduced to reduce costs; Next.js rewrite in progress.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2418,
+      "support_sha256": "b07e718443f42a10bae519ef1d61cce1b26121ec50b696eaa1f86dcd27abaf44"
+    }
+  },
+  "advantages": [
+    "Fifteen years coding, ten server-side years, two-year runway and eventual10kTwitter following."
+  ],
+  "replication_notes": [
+    "Sell a narrow working API before building every imagined feature.",
+    "Track rendering infrastructure cost and support effort alongside subscription revenue."
+  ],
+  "evidence_gaps": [
+    "$2200MRR at opening versus $2500average monthly revenue later may describe different measures/timing.",
+    "Profitable overall business includes consulting; software-only net profit not established.",
+    "LTV method and CAC unknown; $10kMRR is a goal."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Developer how-to pages published during build; refined based on traffic.",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2418,
+        "support_sha256": "b07e718443f42a10bae519ef1d61cce1b26121ec50b696eaa1f86dcd27abaf44"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Second customer came from paid search; reported useful recurring channel but no CAC.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1145,
+        "support_sha256": "ea0fb73f787ba4d9af3c7667ba1a5280b18f69f084e4bc4d8534e715b2213e19"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter community",
+      "status": "used",
+      "tactic": "Helpful participation and referrals; stopped aggressive mentions.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1732,
+        "support_sha256": "105f78d3becff0bd2595de56b97662d8e648ed3b52ee05601ca344ca033bd6c9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Launch reportedly helped awareness, sales and backlinks.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 1497,
+        "support_sha256": "9c471599f279d1ec04e11ea96b3ce4c61468a63983f126e1cd0dbe3569c8b868"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer support",
+      "status": "used",
+      "tactic": "Fast support and refunds contributed testimonials and upgrades.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1732,
+        "support_sha256": "105f78d3becff0bd2595de56b97662d8e648ed3b52ee05601ca344ca033bd6c9"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 2200,
+      "unit": "money",
+      "period": "source opening",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 590,
+        "char_end": 599,
+        "support_sha256": "7268225c8b40d1290f4f62ef4e4762d13620b1a9432ba9cfc2e9e046b313da28"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-11-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average monthly revenue",
+      "value": 2500,
+      "unit": "money",
+      "period": "at source date",
+      "currency": "unspecified_dollar",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 272,
+        "char_end": 291,
+        "support_sha256": "c3ad83a4294e29409b5108f7ae6808b7402daa3f5cba3a3e1db3d0b258aabebe"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-11-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly server cost",
+      "value": {
+        "min": 600,
+        "max": 800
+      },
+      "unit": "money",
+      "period": "at source date",
+      "currency": "unspecified_dollar",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 324,
+        "char_end": 343,
+        "support_sha256": "ddd4f3013fbb7cd1fc3072ff6b097cbbbc75245994861c86496196bf2a5d30c6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-11-13T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customer lifetime value",
+      "value": 500,
+      "unit": "money per customer",
+      "period": "at source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; method not stated",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/screenshotone#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 397,
+        "char_end": 415,
+        "support_sha256": "dc1d1dfb9ec6c6175e416e0fefef4f1ab6257ba46db35e6cdf3279c2247f601d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-11-13T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

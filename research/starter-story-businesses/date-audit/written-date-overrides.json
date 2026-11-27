@@ -1,0 +1,94 @@
+{
+  "audit_as_of_date": "2026-11-20",
+  "records": [
+    {
+      "source_url": "https://www.starterstory.com/stories/he-s-launching-a-new-1m-business-every-month",
+      "record_path": "case-records/he-s-launching-a-new-1m-business-every-month.json",
+      "field": "published_at",
+      "archived_value": null,
+      "proposed_value": "2023-09-20T00:00:00+00:00",
+      "date": "2023-09-20",
+      "basis": "recovered_from_retained_html_publication_metadata",
+      "scope": "episode_or_other_format",
+      "evidence": [
+        {
+          "kind": "html_meta",
+          "locator": "meta[property=\"article:published_time\"]",
+          "field": "article:published_time",
+          "raw": "2023-09-20T00:00:00+00:00",
+          "date": "2023-09-20",
+          "html_path": "raw/nonarticle-audit-he-s-launching-a-new-1m-business-every-month.html",
+          "html_sha256": "06ec415f8b48a3b0dd900931a6c5ac06c036951c3f15e4cc64816fd743be32f8"
+        }
+      ],
+      "safe_for_collected_prose_display": false
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/i-built-a-90k-month-saas-in-19-months",
+      "record_path": "case-records/i-built-a-90k-month-saas-in-19-months.json",
+      "field": "published_at",
+      "archived_value": null,
+      "proposed_value": "2026-06-10T00:00:00+00:00",
+      "date": "2026-06-10",
+      "basis": "recovered_from_retained_html_publication_metadata",
+      "scope": "episode_or_other_format",
+      "evidence": [
+        {
+          "kind": "html_meta",
+          "locator": "meta[property=\"article:published_time\"]",
+          "field": "article:published_time",
+          "raw": "2026-06-10T00:00:00+00:00",
+          "date": "2026-06-10",
+          "html_path": "raw/nonarticle-audit-i-built-a-90k-month-saas-in-19-months.html",
+          "html_sha256": "1b2b9913610ca2405a73311ac2de909f45ffe9b22a0faeb504a323743dca6cd7"
+        }
+      ],
+      "safe_for_collected_prose_display": false
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/i-quit-my-250k-job-to-become-an-author",
+      "record_path": "case-records/i-quit-my-250k-job-to-become-an-author.json",
+      "field": "published_at",
+      "archived_value": null,
+      "proposed_value": "2023-12-20T00:00:00+00:00",
+      "date": "2023-12-20",
+      "basis": "recovered_from_retained_html_publication_metadata",
+      "scope": "episode_or_other_format",
+      "evidence": [
+        {
+          "kind": "html_meta",
+          "locator": "meta[property=\"article:published_time\"]",
+          "field": "article:published_time",
+          "raw": "2023-12-20T00:00:00+00:00",
+          "date": "2023-12-20",
+          "html_path": "raw/nonarticle-audit-i-quit-my-250k-job-to-become-an-author.html",
+          "html_sha256": "56254a97e9e69ecbd51ff123c6d4cd65837273bc20bcc3a7a66789eb38f2234d"
+        }
+      ],
+      "safe_for_collected_prose_display": false
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/this-app-made-over-100k-in-1-year",
+      "record_path": "case-records/this-app-made-over-100k-in-1-year.json",
+      "field": "published_at",
+      "archived_value": null,
+      "proposed_value": "2026-11-15T00:00:00+00:00",
+      "date": "2026-11-15",
+      "basis": "recovered_from_retained_html_publication_metadata",
+      "scope": "episode_or_other_format",
+      "evidence": [
+        {
+          "kind": "html_meta",
+          "locator": "meta[property=\"article:published_time\"]",
+          "field": "article:published_time",
+          "raw": "2026-11-15T00:00:00+00:00",
+          "date": "2026-11-15",
+          "html_path": "raw/episode-sample.html",
+          "html_sha256": "aec500c4a3cd11b8f2f98c4debcfdece2932f2200d7624d407a2c94a82d5d406"
+        }
+      ],
+      "safe_for_collected_prose_display": false
+    }
+  ],
+  "policy": "Only retained-HTML supported recoveries. No archived source or review changed. Non-prose recovered dates must not create founder cases."
+}

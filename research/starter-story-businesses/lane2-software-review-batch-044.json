@@ -1,0 +1,559 @@
+[
+  {
+    "slug": "permit-io",
+    "business_type": "software_product",
+    "description": "Permit.io is Or and Asaf’s developer-focused permissions service built on open-source authorization tools. The 2022 account describes venture-backed product-led growth, not a small self-funded app with established ad economics.",
+    "customer": "Developers implementing and maintaining application access-control policies.",
+    "problem": "Repeatedly rebuilding permissions consumes engineering effort and makes evolving policies difficult.",
+    "business_model": "Self-service SaaS layered over OPA and the founders’ open-source OPAL project.",
+    "pricing_at_source_date": "No prices or usage tiers. Body says it is looking at a few hundred thousand dollars in ARR without a precise booked amount.",
+    "acquisition": [
+      {
+        "channel": "Open source and developer community",
+        "status": "used",
+        "tactic": "OPAL adoption, Slack discussions and word of mouth brought developers into the commercial product. Early design partners helped product maturity.",
+        "section_index": 3
+      },
+      {
+        "channel": "Product-led self-service",
+        "status": "used",
+        "tactic": "Low-touch onboarding and developer value were emphasized; founder reports no salespeople.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid ads",
+        "status": "used",
+        "tactic": "Founder says spending was very small; no channel results or acquisition cost.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Seed investment",
+        "value": 6000000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "raised after initial bootstrapping",
+        "section_index": 3,
+        "support": "$6m seed round"
+      },
+      {
+        "metric": "Team size",
+        "value": 17,
+        "unit": "people",
+        "currency": null,
+        "period": "after seed raise",
+        "section_index": 3,
+        "support": "from two to 17"
+      },
+      {
+        "metric": "Initial SaaS users",
+        "value": 12,
+        "unit": "users",
+        "currency": null,
+        "period": "before seed raise, approximate",
+        "section_index": 3,
+        "support": "a dozen users"
+      }
+    ],
+    "build": {
+      "summary": "Founders combined security/enterprise experience with repeated access-control problems at a previous venture. Interviewed dozens of developers and security managers, discovering developers often made buying decisions. Built OPAL to support scalable/event-driven OPA, then commercial SaaS with design partners.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "OPA",
+        "role": "authorization",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "OPA (open-policy-agent)"
+      },
+      {
+        "name": "OPAL",
+        "role": "authorization",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "OPAL ( Open Policy Administration Layer )"
+      },
+      {
+        "name": "Linear.app",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Linear.app"
+      },
+      {
+        "name": "Logrocket",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Logrocket"
+      },
+      {
+        "name": "Pendo",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Pendo"
+      }
+    ],
+    "advantages": [
+      "Prior devtools entrepreneurship, security engineering, Meta experience, industry networks and six-million-dollar seed capital supported execution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: an open-source wedge can build trust, but authorization requires substantial reliability and security work. Validate paid conversion and maintenance costs; low-touch sales does not prove high net margins after engineering payroll."
+    ],
+    "evidence_gaps": [
+      "No precise body ARR, prices, profitability, paid conversion, churn or acquisition economics. Broad-margin and low-COGS claims are qualitative founder assertions, not audited costs."
+    ]
+  },
+  {
+    "slug": "planable-1f02c04a-3ea7-4826-95ea-e91070bfacec",
+    "business_type": "software_product",
+    "description": "Planable is Xenia, Vlad Caluș and Nick Gudumac’s collaboration platform for social content teams. The article combines a five-thousand-team introduction with an older-looking twelve-hundred-company growth narrative, so those counts are retained separately.",
+    "customer": "Marketing agencies and internal teams, especially small and medium businesses in North America and Western Europe.",
+    "problem": "Approvals handled through spreadsheets, presentations and email fragment collaboration and delay publishing.",
+    "business_model": "SaaS content coordination and scheduling; subscription details absent.",
+    "pricing_at_source_date": "No prices, trial terms or average contract size.",
+    "acquisition": [
+      {
+        "channel": "Blog and organic social",
+        "status": "used",
+        "tactic": "Company reports active social accounts and publishing practical marketing content, but the article does not attribute customer growth to a specific channel.",
+        "section_index": 9
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Teams choosing product",
+        "value": 5000,
+        "unit": "teams",
+        "currency": null,
+        "period": "over, introduction at published source; paid status unspecified",
+        "section_index": 0,
+        "support": "over 5,000 teams"
+      },
+      {
+        "metric": "Companies using product",
+        "value": 1200,
+        "unit": "companies",
+        "currency": null,
+        "period": "over, separate growth passage referencing 2021 plans",
+        "section_index": 3,
+        "support": "over 1,200 companies"
+      },
+      {
+        "metric": "Clients at 2020 year end",
+        "value": 800,
+        "unit": "clients",
+        "currency": null,
+        "period": "over, end of 2020",
+        "section_index": 3,
+        "support": "over 800 clients"
+      }
+    ],
+    "build": {
+      "summary": "Founders experienced approval friction in agencies, moved to Romania and developed at Spherik pre-accelerator, then attended Techstars and raised seed investment. Product expanded from four integrated social networks to include Google MyBusiness, YouTube and TikTok. Engineering stack and investment size absent.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Slack"
+      },
+      {
+        "name": "Superhuman",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Superhuman"
+      },
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Notion"
+      },
+      {
+        "name": "Linear",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Linear"
+      },
+      {
+        "name": "Sunsama",
+        "role": "planning",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Sunsama"
+      },
+      {
+        "name": "Mutiny",
+        "role": "marketing",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Mutiny"
+      }
+    ],
+    "advantages": [
+      "Three founders’ advertising experience, accelerator support, seed capital and recognizable early brands supported product development."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: workflow knowledge is a useful starting point, but test approval behavior in a specific team segment and the cost of maintaining platform integrations. Large brand names do not disclose revenue concentration or small-customer conversion."
+    ],
+    "evidence_gaps": [
+      "No absolute revenue, price, profit, churn, CAC or paid-channel result. April 2022 publication contains forward-looking 2021 language; five-thousand teams and twelve-hundred companies cannot be assumed to be the same dated paid-customer measure."
+    ]
+  },
+  {
+    "slug": "plans-collective-on-creating-an-event-planning-mobile-app-with-250-users",
+    "business_type": "software_product",
+    "description": "Plans Collective is Adnan Kharuf’s free event-organizing social app. This early launch story shows adoption and founder-funded spending rather than a proven revenue model.",
+    "customer": "Friends, families, sports groups and clubs organizing social events.",
+    "problem": "Existing social platforms do not provide the desired focused communication before, during and after events.",
+    "business_model": "Free app at interview; monetization was not established, and founder hoped to raise investment.",
+    "pricing_at_source_date": "Free download and use. A new US promotion offered $50 to organizers inviting at least twenty-five friends; outcome unreported.",
+    "acquisition": [
+      {
+        "channel": "Personal network and flyers",
+        "status": "used",
+        "tactic": "Friends, family and flyers at campuses, cafes and shops produced the initial user base of about one hundred fifty.",
+        "section_index": 4
+      },
+      {
+        "channel": "Facebook and Google ads",
+        "status": "used",
+        "tactic": "Combined campaigns reportedly produced one hundred fifty downloads; small budgets stated but not quantified.",
+        "section_index": 4
+      },
+      {
+        "channel": "Prelaunch social and content",
+        "status": "used",
+        "tactic": "Built social pages about a year before launch, then used previews, a landing page, blog content and media outreach.",
+        "section_index": 4
+      },
+      {
+        "channel": "App-store optimization",
+        "status": "used",
+        "tactic": "Used AppTweak and keyword experiments, with a category-ranking claim but no attributed retained users.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Users",
+        "value": 500,
+        "unit": "users",
+        "currency": null,
+        "period": "over, almost two months after October 2021 launch",
+        "section_index": 5,
+        "support": "over 500 users"
+      },
+      {
+        "metric": "Events created",
+        "value": 150,
+        "unit": "events",
+        "currency": null,
+        "period": "over, same early-launch period",
+        "section_index": 5,
+        "support": "over 150 created events"
+      },
+      {
+        "metric": "MVP development estimate",
+        "value": 30000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "initial estimate, not final audited spend",
+        "section_index": 2,
+        "support": "cost about $30k"
+      },
+      {
+        "metric": "Development duration",
+        "value": 1,
+        "unit": "years",
+        "currency": null,
+        "period": "backend plus iOS and Android initial release",
+        "section_index": 2,
+        "support": "about 1 year"
+      }
+    ],
+    "build": {
+      "summary": "Founder retained a senior engineering day job and managed product, research, QA and design. An initial agency contract failed and lost money; freelancers then completed the product. Five full/part-time contractors covered design, development and marketing, with ongoing infrastructure and salary costs paid personally.",
+      "section_index": 6
+    },
+    "tools": [
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "Asana",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Asana"
+      },
+      {
+        "name": "Airtable",
+        "role": "marketing operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Airtable"
+      },
+      {
+        "name": "Jira",
+        "role": "issue tracking",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Bitbucket",
+        "role": "code hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Bitbucket"
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "AWS"
+      },
+      {
+        "name": "Wix",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Wix"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Google Firebase",
+        "role": "mobile platform",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Firebase"
+      },
+      {
+        "name": "Twilio",
+        "role": "SMS",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Twilio"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "SendGrid",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "SendGrid"
+      },
+      {
+        "name": "AppTweak",
+        "role": "ASO",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "AppTweak"
+      }
+    ],
+    "advantages": [
+      "Seven years of technical/product experience and employment income enabled funding and coordinating contractors."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test repeat event creation and willingness to pay before scaling app-install spend. Network effects require engaged groups, and a paid download is not evidence of profitable revenue acquisition."
+    ],
+    "evidence_gaps": [
+      "No revenue, actual retention, CAC, monthly burn or final build cost. One thousand users and twenty-five-percent retention were goals, not achieved results."
+    ]
+  },
+  {
+    "slug": "how-i-bootstrapped-a-1-8m-year-ux-research-software",
+    "business_type": "software_product",
+    "description": "PlaybookUX is Lindsey Allard and Kristen’s research platform for recruiting testers and analyzing feedback on digital products. The 2022 interview reports profitable, bootstrapped growth supported by search and recommendations.",
+    "customer": "Researchers, product managers, designers, marketers and founders, from freelancers to large enterprises.",
+    "problem": "Accessible all-in-one research tools were either too costly, difficult or incomplete.",
+    "business_model": "Paid research software with recruited participants and qualitative/quantitative testing; exact subscription and session pricing absent.",
+    "pricing_at_source_date": "No monetary pricing; low-cost positioning relative to incumbents is qualitative.",
+    "acquisition": [
+      {
+        "channel": "Prelaunch content and search",
+        "status": "used",
+        "tactic": "Months of written and YouTube content preceded the five-month MVP; first customer paid days after launch.",
+        "section_index": 3
+      },
+      {
+        "channel": "Word of mouth and localization",
+        "status": "used",
+        "tactic": "Founder says traffic remained organic search and recommendations. Translation into thirty languages attracted non-English users.",
+        "section_index": 6
+      },
+      {
+        "channel": "Customer success",
+        "status": "used",
+        "tactic": "Added a success manager, training and weekly check-ins; used its own research tool to prioritize feedback.",
+        "section_index": 4
+      },
+      {
+        "channel": "Advertising and outbound",
+        "status": "not_used",
+        "tactic": "Explicitly no ad spend or outbound at interview; both were being considered for future growth.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 150000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "early 2022",
+        "section_index": 0,
+        "support": "revenue was $150k/month"
+      },
+      {
+        "metric": "Customers",
+        "value": 1100,
+        "unit": "customers",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 0,
+        "support": "1,100 customers"
+      },
+      {
+        "metric": "MVP build time",
+        "value": 5,
+        "unit": "months",
+        "currency": null,
+        "period": "initial version",
+        "section_index": 0,
+        "support": "5 months building our MVP"
+      }
+    ],
+    "build": {
+      "summary": "Founders brought UX, sales and product experience; used LinkedIn interviews and compensated research participants to iterate Sketch/Invision prototypes. Hired known developers plus DevOps and data-science support, building several web platforms and recording apps. Startup credits reduced costs, while manual operations delayed internal automation.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Sketch",
+        "role": "design",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Sketch"
+      },
+      {
+        "name": "Invision",
+        "role": "prototyping",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Invision"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 0,
+        "support": "Stripe account"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Zoom",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Zoom"
+      },
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Notion"
+      },
+      {
+        "name": "Copper",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Copper"
+      },
+      {
+        "name": "Upwork",
+        "role": "hiring",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Upwork"
+      }
+    ],
+    "advantages": [
+      "Relevant product/research skills, developer relationships and self-funding capacity; remote-research demand accelerated growth around May 2020."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: lower-friction research can attract underserved segments, but account for participant recruiting, operations and recording-platform maintenance. This result supports organic distribution, not a demonstrated ad-funded replication strategy."
+    ],
+    "evidence_gaps": [
+      "No profit amount, churn, CAC, recruitment incentives, startup cash total or complete engineering stack. Profitability within a year is self-reported; mobile recording depended on Apple/Android changes."
+    ]
+  }
+]

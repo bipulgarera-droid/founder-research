@@ -1,0 +1,300 @@
+{
+  "id": "story-sleekflow",
+  "business_name": "SleekFlow",
+  "business_domain": "sleekflow.io",
+  "source_url": "https://www.starterstory.com/stories/sleekflow",
+  "content_sha256": "c5e99cf689ec6a7e109a2e8e6a5add9ee3b609c368baceb5788dd781b332a6cc",
+  "source_published_at": "2023-04-30T00:00:00+00:00",
+  "source_word_count": 2010,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:17:50.322643+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 4416,
+      "support_sha256": "aa43b68125516d895ec3e36d09e5c5233342f7e4c86108aead6a433f8442133e"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/sleekflow",
+    "content_sha256": "c5e99cf689ec6a7e109a2e8e6a5add9ee3b609c368baceb5788dd781b332a6cc",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Stripe",
+        "role": "payments integration",
+        "status": "used",
+        "context": "In-chat payments and refunds.",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3197,
+            "char_end": 3263,
+            "support_sha256": "d101f8adb6495e4bb5086c72ae2a617220c7ab7b0852c57c4906a997e1823b20"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Shopify",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Customer contacts/orders synchronization.",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3366,
+            "char_end": 3412,
+            "support_sha256": "086002e2a7dc9d007fd57f8d6c35d081ccac19cccdc617eda74dd684ec6dd20c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Magento",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Customer contacts/orders synchronization.",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3366,
+            "char_end": 3412,
+            "support_sha256": "086002e2a7dc9d007fd57f8d6c35d081ccac19cccdc617eda74dd684ec6dd20c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Salesforce Commerce Cloud",
+        "role": "commerce integration",
+        "status": "used",
+        "context": "Customer contacts/orders synchronization.",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3366,
+            "char_end": 3412,
+            "support_sha256": "086002e2a7dc9d007fd57f8d6c35d081ccac19cccdc617eda74dd684ec6dd20c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM integration",
+        "status": "used",
+        "context": "Contact sync, not necessarily internal CRM use in this update.",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3513,
+            "char_end": 3548,
+            "support_sha256": "fd4f9d603e1055a5b0240f0e4ce10d4270ec5f257252b5ef2a26c3948141e9d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Salesforce",
+        "role": "CRM integration",
+        "status": "used",
+        "context": "Contact sync.",
+        "evidence": {
+          "section": "Hello again! Remind us who you are and what business you started.",
+          "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3513,
+            "char_end": 3548,
+            "support_sha256": "fd4f9d603e1055a5b0240f0e4ce10d4270ec5f257252b5ef2a26c3948141e9d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "Team dashboard described.",
+        "evidence": {
+          "section": "Tell us about what you’ve been up to. Has the business been growing?",
+          "source_url": "https://www.starterstory.com/stories/sleekflow#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 259,
+            "char_end": 286,
+            "support_sha256": "229500d8f31b4ce67c2f07f36c3b3f640d737fdffd3d6dab15c083cf0cc6cf69"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "The April 2023 SleekFlow update follows the shared social inbox expanding into chat-based commerce, payments and CRM synchronization. Venture funding supported geographic expansion and a much larger team.",
+  "customer": "Retail and service organizations coordinating sales, marketing and support through messaging channels across multiple staff members.",
+  "problem": "Single-phone access and disconnected personal conversations obstruct team collaboration; customers also drop out when payment requires leaving the conversation.",
+  "business_model": "B2B social-commerce software integrating messaging, orders and payment links. Financing and message throughput are distinct from recurring software revenue.",
+  "pricing_at_source_date": "No current subscription, seat, message or payment-link fees are disclosed.",
+  "acquisition": [
+    {
+      "channel": "Strategic partnerships and geographic expansion",
+      "status": "used",
+      "tactic": "Reports partnerships with Meta and Microsoft and expansion into Southeast Asia and Brazil. No partner-attributed sales or acquisition cost is given.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/sleekflow#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1242,
+        "support_sha256": "e2e76746e6c5d267efd01df3cd56ce1169fd9459bc3e1bf9e56b0ed32f2b5598"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product feedback and vertical expansion",
+      "status": "used",
+      "tactic": "Customer requests shape features; industry-specific solutions are part of the expansion direction.",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 4416,
+        "support_sha256": "aa43b68125516d895ec3e36d09e5c5233342f7e4c86108aead6a433f8442133e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "unclear",
+      "tactic": "The text discusses customers using organic message automation instead of ads, which is not evidence of SleekFlow’s own acquisition economics.",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 4416,
+        "support_sha256": "aa43b68125516d895ec3e36d09e5c5233342f7e4c86108aead6a433f8442133e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Series A funding",
+      "value": 8000000,
+      "unit": "money",
+      "period": "June 2022",
+      "currency": "USD",
+      "qualifier": "Equity financing, not revenue",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/sleekflow#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 384,
+        "char_end": 413,
+        "support_sha256": "4a2fa8669c3ecd5d29e0e2852b132c4f27905a28e422e164e074ae409d3aeaa4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Staff",
+      "value": 120,
+      "unit": "people",
+      "period": "At April 2023 source",
+      "qualifier": "More than",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/sleekflow#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 101,
+        "char_end": 123,
+        "support_sha256": "c995ad70d802a2476fd4a8d2fdd2ba3e8e0e19d8cd8113d4caafa9ce046a5f01"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Clients",
+      "value": 5000,
+      "unit": "clients",
+      "period": "2022 achievements",
+      "qualifier": "More than; paying/active status not specified",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 3867,
+        "char_end": 3909,
+        "support_sha256": "e50fb243e9c3d8d09cde4fae961680ed48956a775fcc0c3291d2e3b14050f328"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "WhatsApp messages enabled",
+      "value": 32000000,
+      "unit": "messages",
+      "period": "Calendar 2022",
+      "qualifier": "Usage throughput, not company revenue or customers",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 4085,
+        "char_end": 4144,
+        "support_sha256": "fae33d8d174695cb914f89764400433bab469bc802a631750c572e2dd2b63cdf"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-30T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Added comment-to-message automation, Stripe-powered in-chat payments/refunds and ecommerce/CRM synchronization. Team scaling required managers, training and coordination. Future live-streaming and booking features remained roadmap items.",
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/sleekflow#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 4416,
+      "support_sha256": "aa43b68125516d895ec3e36d09e5c5233342f7e4c86108aead6a433f8442133e"
+    }
+  },
+  "advantages": [
+    "Connecting conversation to checkout reduces workflow fragmentation.",
+    "Platform partnerships and integrated customer data can broaden enterprise usefulness."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: identify a specific conversation-to-purchase bottleneck before building a broad social-commerce suite.",
+    "Do not treat reported client sales-uplift claims as representative measured outcomes without their study design."
+  ],
+  "evidence_gaps": [
+    "No current revenue, margin, pricing, CAC, LTV, churn or ad results.",
+    "Historical headline revenue and industry market forecasts are not present company revenue."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,298 @@
+{
+  "id": "story-estii",
+  "business_name": "Estii",
+  "business_domain": "estii.com",
+  "source_url": "https://www.starterstory.com/stories/estii",
+  "content_sha256": "0cd0f434280b769649189a0addb820e47b933e917505402d97a63d57d8200cb1",
+  "source_published_at": "2024-02-15T00:00:00+00:00",
+  "source_word_count": 2117,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:48:14.017046+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/estii#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 574,
+      "support_sha256": "22058243fe678e56cf0ed006fb472b578dde55318c7d73caaf1624c84a1723f5"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/estii",
+    "content_sha256": "0cd0f434280b769649189a0addb820e47b933e917505402d97a63d57d8200cb1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Cloudflare",
+        "role": "serverless hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/estii#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1888,
+            "char_end": 1927,
+            "support_sha256": "f73d58f4f91f9a9eff57d604c6c2b4d68206338ec6db644d3694d4777c0380b8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "sales prospecting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/estii#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 399,
+            "char_end": 429,
+            "support_sha256": "71493191802291850a499ed2e59b6c7c944ba2f18ada3dd3a24d58fa6cf55e80"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "UX and design",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/estii#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 157,
+            "char_end": 187,
+            "support_sha256": "eff9fe4a1df4bc2c6ef51147e0ed458dba20c2b99d9f80f2cd128f0cccadf088"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspaces",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/estii#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 430,
+            "char_end": 466,
+            "support_sha256": "8c0ec952bb4dc9d0cbfb703b75c7e8a5c7f496895bb770b4117649f8f5dc7589"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "knowledge management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/estii#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 430,
+            "char_end": 466,
+            "support_sha256": "8c0ec952bb4dc9d0cbfb703b75c7e8a5c7f496895bb770b4117649f8f5dc7589"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/estii#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 430,
+            "char_end": 466,
+            "support_sha256": "8c0ec952bb4dc9d0cbfb703b75c7e8a5c7f496895bb770b4117649f8f5dc7589"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Estii is David Peek and Dom De Lorenzo’s estimation and pricing software for service businesses. It coordinates scope, rate cards, roles and proposals across sales and delivery; reported customer contract wins are distinct from Estii’s own subscription revenue.",
+  "customer": "Tech services companies and other service providers with complex commercial estimates and multiple sales/delivery stakeholders.",
+  "problem": "Spreadsheets disconnect scope, pricing and proposal workflows, creating slow manual transfers and weak visibility into profitability.",
+  "business_model": "Bootstrapped B2B software platform, selling to organizations through prolonged relationship-led adoption; exact seat/workspace billing scheme absent.",
+  "pricing_at_source_date": "No public plan prices in the interview. Example developer daily rates illustrate customers’ estimates and are not Estii subscription prices.",
+  "acquisition": [
+    {
+      "channel": "Professional network and LinkedIn outreach",
+      "status": "used",
+      "tactic": "Launched through prior contacts and pain-point content, with nearly a thousand personalized LinkedIn messages. First customer took six months to close.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/estii#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1279,
+        "support_sha256": "c7679f51f6c02ab5fb35aff3e3feaa8c332b2684b4a53adecb5b124e07f75426"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google and LinkedIn campaigns",
+      "status": "used",
+      "tactic": "Targeted marketing combined with SEO; founders cautiously increased ad spend with revenue, but reported no CAC or payback.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/estii#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1999,
+        "support_sha256": "be63c3006c83bec955d28efebd549b4979e845b826c03b1a155bfb04d183807e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Trade shows",
+      "status": "used",
+      "tactic": "Approached tech-service vendors at their booths with an iPad demonstration, reaching decision makers directly.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/estii#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1999,
+        "support_sha256": "be63c3006c83bec955d28efebd549b4979e845b826c03b1a155bfb04d183807e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product-assisted enterprise adoption",
+      "status": "used",
+      "tactic": "Trials, guides, importers and sample deals helped internal champions make the case to buyers; guest access expanded stakeholder visibility.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/estii#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1999,
+        "support_sha256": "be63c3006c83bec955d28efebd549b4979e845b826c03b1a155bfb04d183807e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 20000,
+      "unit": "money",
+      "currency": "USD",
+      "period": "at February 2024 interview",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/estii#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 546,
+        "char_end": 573,
+        "support_sha256": "11451f641fbb12bacab118153a8396e3c23156fc54ce1378ee2e88ac02940a23"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-02-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Active workspaces",
+      "value": 50,
+      "unit": "workspaces",
+      "currency": null,
+      "period": "just over stated value at interview",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/estii#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 511,
+        "char_end": 541,
+        "support_sha256": "a51be79de72efb0225186b660994d1a24f6c4c149d1ad3e4e18071dbc7499551"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-02-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customer new business won",
+      "value": 8000000,
+      "unit": "money",
+      "currency": "USD",
+      "period": "preceding twelve months; customer outcomes, not Estii revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/estii#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 414,
+        "char_end": 443,
+        "support_sha256": "44392b7abec8e3020ade0c58ee2c8208c94b71e2bf7f464d985b5ca69360ef5d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-02-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial product cash cost",
+      "value": 10000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "ten-month version-one build; excludes founders’ salaries",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/estii#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2587,
+        "char_end": 2605,
+        "support_sha256": "401bde8c322401f55f3653e7a2c3c95d044698c58af282e3f777052611335329"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-02-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founders had worked together for twelve years in complex video products/services and tested early ideas at their employer. A failed attempt at a flexible spreadsheet replacement gave way to a structured business/project taxonomy. The two built version one over ten months, including real-time collaboration; three months of early access preceded the April 2022 launch.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/estii#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2655,
+      "support_sha256": "1453c70d5e6b5c96145e2b172a9675974cfe43c6cc0677754f1d2996212e62eb"
+    }
+  },
+  "advantages": [
+    "Deep first-hand enterprise workflow experience, a long-standing co-founder relationship and proceeds from prior employer transactions supported full-time development and long sales cycles."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: target workflow handoffs that existing generic tools handle poorly, but allow significant runway for decision-maker trust and migration friction. Customer wins cannot be treated as proof of vendor profitability or causal product impact."
+  ],
+  "evidence_gaps": [
+    "No churn, CAC, gross margin, pricing or verified ROI; $10k build excludes ten months of missing founder salaries.",
+    "The original no-code website vendor is unnamed; Webflow is a considered example, not confirmed usage."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

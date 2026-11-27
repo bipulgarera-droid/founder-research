@@ -1,0 +1,385 @@
+{
+  "id": "story-we-created-a-840k-year-no-code-tool-to-make-apps-finland",
+  "business_name": "Choicely",
+  "business_domain": "choicely.com",
+  "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland",
+  "content_sha256": "aa8b9b3a88925d81d5b5117e6b9ff33cf1c82ec58c49ad16ffc07dde3dd601c3",
+  "source_published_at": "2022-03-15T00:00:00+00:00",
+  "source_word_count": 3005,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:18.283140+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1894,
+      "support_sha256": "097d9bbdd66993acebf289516b8d3fed29aea75bb771a2286f54c000bfb64636"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland",
+    "content_sha256": "aa8b9b3a88925d81d5b5117e6b9ff33cf1c82ec58c49ad16ffc07dde3dd601c3",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "Platform backend.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3477,
+            "char_end": 3496,
+            "support_sha256": "503e2ca1ef3a329fc116efd062d606fd36a826929d1a0b03f6c3fb2d02f42e76"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Cloud",
+        "role": "hosting",
+        "status": "used",
+        "context": "Platform hosting.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3490,
+            "char_end": 3512,
+            "support_sha256": "a4f09de939acc848bb37e528936b7b646782bdee7faa006f5fc06d5781905f70"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Browser CMS.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3552,
+            "char_end": 3572,
+            "support_sha256": "7331437e9964a474d881f8567b95328ec05415eec85ff444a7e1514786417e91"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Swift",
+        "role": "iOS application",
+        "status": "used",
+        "context": "Native app framework.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3603,
+            "char_end": 3614,
+            "support_sha256": "6c614c430f409e0911dfad5b5c5a42a271b3aa799777c7ffc7d94f701d231ccd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Java",
+        "role": "Android application",
+        "status": "used",
+        "context": "Native app framework.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 3619,
+            "char_end": 3633,
+            "support_sha256": "40dc883c73ff4ceed8237680baa81032c9877a72916dec7cc1305f22294a7e5b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Inbound marketing and sales.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 105,
+            "char_end": 112,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Choicely",
+        "role": "app builder",
+        "status": "used",
+        "context": "Own app-building platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 113,
+            "char_end": 142,
+            "support_sha256": "e7e2d2e54c52fa589ea8076d2b0293f6ccf44ba4c0edb75d13adfe44aa07eac1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sketch",
+        "role": "design",
+        "status": "used",
+        "context": "App designs.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 155,
+            "char_end": 161,
+            "support_sha256": "0f9b002dd25fed1b628aeb3f38b64df71f0d7a8d586a6aec527895e23ef7b425"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Adobe Creative Cloud",
+        "role": "design",
+        "status": "used",
+        "context": "Visual production.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 170,
+            "char_end": 190,
+            "support_sha256": "02e75c98a053e2284b02b490420470dffd9766c97e9aa4b9ade07094855744d2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Fiverr",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "Freelance projects.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 210,
+            "char_end": 216,
+            "support_sha256": "bbfb5f409c7b349e05662659bc5b8224b69e8f673fe89de0b625143442efcb53"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 236,
+            "char_end": 241,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Choicely is a no-code native mobile-app builder with content management, voting and audience-engagement features. It began with media and entertainment customers and expanded toward broader business applications.",
+  "customer": "Media producers, sports organizations and entertainment brands needing branded iOS and Android apps, including large live-event audiences.",
+  "problem": "Custom app development and maintenance are costly; clients wanted engagement tools inside a full mobile experience rather than standalone voting features.",
+  "business_model": "SaaS platform with tier-dependent customer value and direct sales. Further automation and lower-price self-service tiers were planned.",
+  "pricing_at_source_date": "No actual subscription prices supplied. Customer lifetime and lifetime value were estimates, not mature observed cohorts.",
+  "acquisition": [
+    {
+      "channel": "Outbound sales and inbound leads",
+      "status": "used",
+      "tactic": "Most early business came through direct selling and incoming inquiries, supported by major-brand examples.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 876,
+        "support_sha256": "203a4e6673f85dc727aca5e620b50192667391a22bc7c6f865462791a93f4388"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals and reseller partnerships",
+      "status": "used",
+      "tactic": "Customers recommended the platform and strategic partners began reselling it; platform links and mentions encouraged discovery.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 876,
+        "support_sha256": "203a4e6673f85dc727aca5e620b50192667391a22bc7c6f865462791a93f4388"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer case studies and SEO",
+      "status": "used",
+      "tactic": "Published agreed customer results to start sales conversations, alongside SEO and further planned funnel automation.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1727,
+        "support_sha256": "d81af08564c6bacb7e4fdbd1cab413b621b7ee66c6d0663c3e7e434f6ccee096"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "unclear",
+      "tactic": "No paid-ad campaign outcome established; the reported acquisition cost is not explicitly advertising-only.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1727,
+        "support_sha256": "d81af08564c6bacb7e4fdbd1cab413b621b7ee66c6d0663c3e7e434f6ccee096"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 70000,
+      "unit": "money",
+      "period": "At March 2022 interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Reported revenue, not profit; exact recurring share unspecified",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1584,
+        "char_end": 1614,
+        "support_sha256": "c4968d734bff87f0ae8f1299969f2c862fd22430940df7908956bc795044df72"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Year-on-year revenue multiple",
+      "value": 4,
+      "unit": "multiple",
+      "period": "2021 compared with 2020",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 172,
+        "char_end": 216,
+        "support_sha256": "95e8e870a4954e9e29a7f935a1272ba9b8f4df20dde88d4d950ec1579437962e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Previous customer acquisition cost",
+      "value": 2000,
+      "unit": "money per customer",
+      "period": "Before further automation at source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Founder says falling from this baseline toward an unknown new amount; cost components withheld",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 885,
+        "char_end": 946,
+        "support_sha256": "82a70353fdd36bc95734021b90280fda8990cd94eac84ccffe230bd2f79576fa"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Expected customer lifetime",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "unit": "years",
+      "period": "Forward-looking estimate at source date",
+      "qualifier": "Forecast, not observed retention lifetime",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 768,
+        "char_end": 828,
+        "support_sha256": "4f79827cff17272a5b6b5a8a082ad8a510c6f30fba628e059d3809c074f6e195"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced engineers built a Python/Google Cloud backend, React CMS and Swift/Java native frameworks. Sketch screen flows and modular content components supported iterative customer testing. Live-event scale and simultaneous audiences raised engineering complexity; the final part of provisioning was still being automated.",
+    "section": "What's your backstory and how did you come up with the idea?",
+    "source_url": "https://www.starterstory.com/stories/we-created-a-840k-year-no-code-tool-to-make-apps-finland#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 4119,
+      "support_sha256": "9591ed18b1fc8d4435b927aac1d273ccffa722528fc12022076d2b863140f789"
+    }
+  },
+  "advantages": [
+    "Established media relationships, an industry-experienced investor and a strong technical team helped obtain early app commitments."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: this was a funded, technically complex platform build rather than an inexpensive no-code implementation by the founder.",
+    "No customer departures were reported, but cohort sizes and duration are missing. Near break-even revenue does not establish net profitability or profitable ads."
+  ],
+  "evidence_gaps": [
+    "No prices, measured LTV, numeric margins or CAC calculation method.",
+    "Unicorn ambition, automated sales and lower tiers were future plans."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

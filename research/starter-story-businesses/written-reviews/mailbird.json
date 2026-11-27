@@ -1,0 +1,330 @@
+{
+  "id": "story-mailbird",
+  "business_name": "Mailbird, Inc.",
+  "business_domain": "getmailbird.com",
+  "source_url": "https://www.starterstory.com/stories/mailbird",
+  "content_sha256": "4bac60d7d1291b7d193ab2cfeab9101a1aeb3ee3f4e274b9ffdedc15b221efc1",
+  "source_published_at": "2024-08-28T00:00:00+00:00",
+  "source_word_count": 3018,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:52:39.708078+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/mailbird#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2342,
+      "support_sha256": "5ab346eb860f099874314a1ce2662a8ddc13bab8aca16e18d3c148f9d61518d4"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/mailbird",
+    "content_sha256": "4bac60d7d1291b7d193ab2cfeab9101a1aeb3ee3f4e274b9ffdedc15b221efc1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Skype",
+        "role": "communication",
+        "status": "former",
+        "context": "Early remote team communication.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mailbird#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1201,
+            "char_end": 1225,
+            "support_sha256": "183d232b7fa549e659d294d12041e752f7eb7bff3c6791c502ceb7e4c3940eb1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Team messages.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mailbird#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 154,
+            "char_end": 159,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ClickUp",
+        "role": "project management",
+        "status": "used",
+        "context": "Task workflows.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mailbird#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 387,
+            "char_end": 394,
+            "support_sha256": "95ce1ec7edce8dc7e69211f2bb0daa35a326683c4cb3ce6cc01c930f1d50be5c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Files and meetings.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mailbird#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1024,
+            "char_end": 1040,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Design work and feedback.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mailbird#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1270,
+            "char_end": 1275,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HiBob",
+        "role": "HR",
+        "status": "used",
+        "context": "Performance, onboarding and leave.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mailbird#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1432,
+            "char_end": 1437,
+            "support_sha256": "0e0ff32bb3813a0653db7338eabf3226dd977630f39245291ba860312b82bbdf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailbird",
+        "role": "email",
+        "status": "used",
+        "context": "Team uses own client.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mailbird#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1655,
+            "char_end": 1667,
+            "support_sha256": "23b08ca38c202139811ee9d019d1b0e7bd724f97c8217a4312cfc87a99243755"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "C#",
+        "role": "application engineering",
+        "status": "mentioned",
+        "context": "Named in developer hiring, not an explicit implementation account.",
+        "evidence": {
+          "section": "Are you looking to hire for certain positions right now?",
+          "source_url": "https://www.starterstory.com/stories/mailbird#are-you-looking-to-hire-for-certain-positions-right-now",
+          "evidence_location": {
+            "section_index": 10,
+            "char_start": 406,
+            "char_end": 419,
+            "support_sha256": "d7565fba0948891427ff50a52ae657e17409577854bc9be1587541a2ba169035"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Mailbird is an email client that combines multiple inboxes and app integrations in a simpler desktop workspace. This August 2024 account concerns the Windows product; its Mac version was still awaiting an autumn launch.",
+  "customer": "People and teams handling multiple email accounts, plus less technical personal users who prefer a simplified interface.",
+  "problem": "Existing Windows email options can be cluttered and make switching between accounts and connected tools cumbersome.",
+  "business_model": "Consumer-oriented paid email software with a free version. Limited revenue per customer shapes the allowable acquisition spending.",
+  "pricing_at_source_date": "No actual plan prices or billing terms supplied. Historical seed financing supported the initial development despite the founder’s mostly self-funded description.",
+  "acquisition": [
+    {
+      "channel": "Launch PR and relationships",
+      "status": "used",
+      "tactic": "Press coverage benefited from timely interest in a comparable Mac email client; relationships with publications and partners helped visibility.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/mailbird#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1873,
+        "support_sha256": "e7c23b96916a65400d99f4c4eaffb8511996bcf930c292bd7823a6014e4f2b16"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and comparison content",
+      "status": "used",
+      "tactic": "Targeted high-intent searches for alternatives, using technical and programmatic SEO plus genuine reviews.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/mailbird#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2100,
+        "support_sha256": "0d36dc7299b26533ffc6c4d55afb2699dd3d875b67e2ce06472542bcdc86ba50"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid search",
+      "status": "used",
+      "tactic": "Continued advertising within a small target CPC; larger competitors drove bids higher and limited viable expansion.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/mailbird#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2100,
+        "support_sha256": "0d36dc7299b26533ffc6c4d55afb2699dd3d875b67e2ce06472542bcdc86ba50"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Website conversion experiments",
+      "status": "used",
+      "tactic": "Tested copy, design and a welcome banner; the claimed large historical revenue lift lacks baseline and experiment details.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/mailbird#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1873,
+        "support_sha256": "e7c23b96916a65400d99f4c4eaffb8511996bcf930c292bd7823a6014e4f2b16"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average customer lifetime value",
+      "value": 120,
+      "unit": "money per customer",
+      "period": "At August 2024 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; method and revenue-versus-profit basis withheld",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mailbird#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 655,
+        "char_end": 700,
+        "support_sha256": "aadf44f8e5dd16a9fc99a6fc0d5ba6b79c3bfb2491ceab8bb964545152ed291a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-08-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly Google visitors",
+      "value": 150000,
+      "unit": "visitors per month",
+      "period": "At source date",
+      "qualifier": "More than 150k; source associates SEO with substantial installs, not measured paid conversion",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mailbird#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 898,
+        "char_end": 932,
+        "support_sha256": "1f197a4e0bacdcba8442150abf6dd2c8a698c4306260d3f6f16c9f932008fbee"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-08-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly installs attributed in SEO discussion",
+      "value": 20000,
+      "unit": "installs per month",
+      "period": "At source date",
+      "qualifier": "More than 20k installs, not paying customers",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mailbird#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1016,
+        "char_end": 1054,
+        "support_sha256": "95827090d8d004aa2327356e8dcf704b8abe38177363156a6d1ea5f23a70c8b6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-08-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue growth multiple",
+      "value": 35,
+      "unit": "multiple",
+      "period": "Since 2015 through source date",
+      "qualifier": "Absolute revenue and exact comparison dates absent",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mailbird#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 410,
+        "char_end": 435,
+        "support_sha256": "f15bf157811cfde60174b6222dd816fc827558dafa7d7b2eb977e0465eddf67b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-08-28T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Technical founders divided core application and interface work, then hired engineers. They initially supported Gmail and IMAP before adding other protocols and providers. Embedding a browser proved difficult. The source’s C# hiring need suggests engineering skills but does not explicitly document the current full application stack.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/mailbird#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1752,
+      "support_sha256": "36ee8086b1ec6c760b1991962c61cba1de9883ba3349c50c430d6ef648c6a1d6"
+    }
+  },
+  "advantages": [
+    "Engineering experience, a focused Windows market gap, small seed rounds and a timely press narrative supported the early product."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: low consumer LTV can cap paid-search bids even for a mature product, making organic discovery commercially significant.",
+    "Reliance on search and third-party integrations creates maintenance and distribution risk. Planned Mac expansion is not evidence of its later outcome."
+  ],
+  "evidence_gaps": [
+    "No exact revenue, CAC, actual CPC, gross margin, plan prices or retention.",
+    "Marketing percentages describe a rough channel mix, not clearly spend or attributed sales; not treated as customer shares."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,245 @@
+{
+  "id": "story-originality-ai",
+  "business_name": "Originality.AI",
+  "business_domain": "originality.ai",
+  "source_url": "https://www.starterstory.com/stories/originality-ai",
+  "content_sha256": "abaeb9f7fbc22bdae3f882b5c4531888b42d182f48131cb8eeeb9d56c83e2529",
+  "source_published_at": "2023-07-22T00:00:00+00:00",
+  "source_word_count": 2297,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:09:32.670877+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/originality-ai",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 752,
+      "support_sha256": "e78163e218992711685d7e5e2308b4d1caccd420c5db354185c265c2af39ca47"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/originality-ai",
+    "content_sha256": "abaeb9f7fbc22bdae3f882b5c4531888b42d182f48131cb8eeeb9d56c83e2529",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Wordpress",
+        "role": "website",
+        "context": "Former marketing website.",
+        "status": "former",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/originality-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 21,
+            "char_end": 30,
+            "support_sha256": "c7f095a9daebecabd1b0f81b44e7c7733fad6f7d3700ae53315a0385f91d8f62"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "context": "Replacement marketing website.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/originality-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 84,
+            "char_end": 91,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkMink",
+        "role": "affiliate management",
+        "context": "Affiliate tracking, commissions and management.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/originality-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 299,
+            "char_end": 307,
+            "support_sha256": "32188b626a5a7d81ecf2915ed9ae78bb6f87ffb7311f61ea18742592700c937a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "Traffic and conversions.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/originality-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 544,
+            "char_end": 560,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Looker Studio",
+        "role": "reporting",
+        "context": "Analytics reports and dashboards.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/originality-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 617,
+            "char_end": 637,
+            "support_sha256": "a0d3f1e59509f1b8276f598f2b078a6747624398def79d091c4aba5d33b48da3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Alerts",
+        "role": "social listening",
+        "context": "Monitors brand and topic mentions.",
+        "status": "used",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1074,
+            "char_end": 1087,
+            "support_sha256": "fd6d0f7bccf4faec88554d7ee3be8a4d48e9b17ce66558e332609a125c0eeef0"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Originality.AI sells AI-content detection, plagiarism and readability tools for professional publishing workflows.",
+  "customer": "Writers, publishers and content agencies publishing at scale; the founder explicitly avoided academia.",
+  "problem": "Content teams wanted shared workflows, scan histories and automation, then faced new uncertainty about AI-written submissions.",
+  "business_model": "Premium paid SaaS, self-funded by an experienced content entrepreneur.",
+  "pricing_at_source_date": "No plan prices, credit rates or billing intervals are supplied.",
+  "acquisition": [
+    {
+      "channel": "affiliate partnerships",
+      "tactic": "Used an existing digital-marketing affiliate network to reach first customers and compensate promotion by commission.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3597,
+        "support_sha256": "d636d56aed2777f1b9d6ea84122481ddef49be75ace5af8f0e5278ee05c03246"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook and Google ads",
+      "tactic": "Hired a specialist advertising team and spent a substantial but undisclosed budget; no attributable return or CAC supplied.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2891,
+        "support_sha256": "f9da2bc0b1e08e7565899cd83fe977f2371129f0e979d363839c2c6f9511bf26"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and content",
+      "tactic": "Created topical clusters, backlinks, releases and explanatory studies, drawing on previous content-agency expertise.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2891,
+        "support_sha256": "f9da2bc0b1e08e7565899cd83fe977f2371129f0e979d363839c2c6f9511bf26"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "email and community",
+      "tactic": "Email educated users, promoted features and attempted win-backs; Facebook discussions and social listening captured feedback.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2891,
+        "support_sha256": "f9da2bc0b1e08e7565899cd83fe977f2371129f0e979d363839c2c6f9511bf26"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Affiliates",
+      "value": 2000,
+      "unit": "affiliates",
+      "currency": null,
+      "period": "at July 2023 interview",
+      "qualifier": "Over 2,000 registered affiliates; active or revenue-producing count unknown",
+      "section": "What platform/tools do you use for your business?",
+      "source_url": "https://www.starterstory.com/stories/originality-ai#what-platform-tools-do-you-use-for-your-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 500,
+        "char_end": 531,
+        "support_sha256": "473226e983e6a8b8f282639674926c2b4f40c2b04815d498ac4cccf6d65789ef"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-07-22T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Originally developed a better agency-focused plagiarism checker, then hired researchers and engineers to train an AI detector before ChatGPT launched. Used supervised examples of human and generated writing, discarded weaker model iterations and continued refinement. The November 2022 launch benefited from timing around widespread AI adoption.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/originality-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3597,
+      "support_sha256": "d636d56aed2777f1b9d6ea84122481ddef49be75ace5af8f0e5278ee05c03246"
+    }
+  },
+  "advantages": [
+    "Founder had content publishing experience, an audience and an affiliate network before this product.",
+    "Self-funding and specialist researchers supported model development."
+  ],
+  "replication_notes": [
+    "Distribution and technical validation both matter; a generic detector UI would not recreate the training work or affiliate reach.",
+    "False positives are explicitly acknowledged. Claims of best accuracy are founder claims and not verified by this saved interview.",
+    "Evaluate model maintenance, false-positive handling and customer use cases before pursuing this niche."
+  ],
+  "evidence_gaps": [
+    "No company revenue, gross margin, CAC, churn or paid acquisition return disclosed.",
+    "A prior agency’s seven-figure exit is not Originality.AI revenue.",
+    "Source links to studies but their full results were not part of this case review; no independent accuracy conclusion follows."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

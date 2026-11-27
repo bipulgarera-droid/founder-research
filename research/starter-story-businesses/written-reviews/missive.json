@@ -1,0 +1,294 @@
+{
+  "id": "story-missive",
+  "business_name": "Missive",
+  "business_domain": "missiveapp.com",
+  "source_url": "https://www.starterstory.com/stories/missive",
+  "content_sha256": "e59f3bd70fc72944d2261fa79bdb1c00e00abda2e518818e6e20836ae9a4321d",
+  "source_published_at": "2022-10-22T00:00:00+00:00",
+  "source_word_count": 1500,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:04:58.035134+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/missive#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 222,
+      "support_sha256": "42490e6c39d720752667bba6f94b28fd7febb6d2dfeade40b9d8c0d0a6ec8816"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/missive",
+    "content_sha256": "e59f3bd70fc72944d2261fa79bdb1c00e00abda2e518818e6e20836ae9a4321d",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "HTML/JS",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 64,
+            "char_end": 88,
+            "support_sha256": "617574a9f5a23f6e6fa6b03445464ea5f168faee71ef0b615b924d8580ab30c4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ruby on Rails",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 100,
+            "char_end": 121,
+            "support_sha256": "ba7f67f870ed83197d3bfd830a8b136f332692276b0892fa8c797cdc30ef0f28"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Postgres",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 123,
+            "char_end": 142,
+            "support_sha256": "5b6458af0ea80865cbf63543c329a87545263b0a2b1676f2f98fcfc7f04accbc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Electron",
+        "role": "desktop packaging",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 181,
+            "char_end": 201,
+            "support_sha256": "67d27467a483471b041e675f801b6eb64517e2889b1526e4d7eb768fe53e1a99"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cordova",
+        "role": "mobile packaging",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 181,
+            "char_end": 201,
+            "support_sha256": "67d27467a483471b041e675f801b6eb64517e2889b1526e4d7eb768fe53e1a99"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Heroku",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 219,
+            "char_end": 235,
+            "support_sha256": "0fbcf0b343197a56baf039fde48b21b55b60fc23b1be3a7c3ae9070dcfad140a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 244,
+            "char_end": 267,
+            "support_sha256": "4e1566d6586f57f14e2a690071658c61bf7256d0ced816d0d34bc14c876cf0aa"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Missive",
+        "role": "internal communications",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/missive#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 288,
+            "char_end": 330,
+            "support_sha256": "8f00d94e8d8effbe8c2d428727e2c4fc3498b56269082fd27fed8e598dae8d72"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Missive is Philippe Lehoux and co-founders’ shared email inbox and team-chat application. Reaching $2m ARR took seven years, with a separate profitable product supporting the long early development and adoption period.",
+  "customer": "Businesses collaborating on incoming email and internal conversations across desktop and mobile devices.",
+  "problem": "Conventional email clients do not make shared drafting and discussion around messages easy.",
+  "business_model": "Business collaboration software with recurring subscriptions and affiliate distribution; exact prices unstated.",
+  "pricing_at_source_date": "No plan prices or per-seat structure specified in the interview.",
+  "acquisition": [
+    {
+      "channel": "Tech communities",
+      "status": "used",
+      "tactic": "Product Hunt and Hacker News attracted early adopters seeking a cross-platform email client; some initial users remained paid years later.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/missive#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1687,
+        "support_sha256": "595de579d59fa2e1f38a53215739a6326b506aff25b75459112df472c3b2e90a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Word of mouth and affiliates",
+      "status": "used",
+      "tactic": "Product quality and responsive founder support encouraged sharing, later formalized in an affiliate program.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/missive#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1687,
+        "support_sha256": "595de579d59fa2e1f38a53215739a6326b506aff25b75459112df472c3b2e90a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and comparison pages",
+      "status": "used",
+      "tactic": "More recent marketing employed freelance writers, keyword optimization and competitor comparisons.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/missive#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1687,
+        "support_sha256": "595de579d59fa2e1f38a53215739a6326b506aff25b75459112df472c3b2e90a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Live webinars",
+      "status": "used",
+      "tactic": "Weekly demonstrations and Q&A supported customer engagement and acquisition; results unquantified.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/missive#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1687,
+        "support_sha256": "595de579d59fa2e1f38a53215739a6326b506aff25b75459112df472c3b2e90a"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual recurring revenue",
+      "value": 2000000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "April 2022 milestone, approximately seven years after launch",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/missive#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 188,
+        "char_end": 221,
+        "support_sha256": "f7489e41fcd7df575a3eb7bd330fba2f2b368bbf8d30d1da2ae3d21f61fc77c3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-22T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Full-time employees",
+      "value": 4,
+      "unit": "people",
+      "currency": null,
+      "period": "at October 2022 interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/missive#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 108,
+        "char_end": 132,
+        "support_sha256": "7a6ae23623e3a980929774af88cae2f59a10f65e675165d68b88a0f65ee60ed7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-22T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "ConferenceBadge.com funded the team while they built Missive. A year went into basic email-client functionality before collaborative features; the October 2015 launch still required three more years to find traction. One responsive HTML/JS codebase across web, desktop and mobile reduced maintenance and enabled a small team to compete.",
+    "section": "Take us through the process of building the MVP.",
+    "source_url": "https://www.starterstory.com/stories/missive#take-us-through-the-process-of-building-the-mvp",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1271,
+      "support_sha256": "ebe40cd9ff8df879340676215c4bf2c219025960ccf4fc9410f9ac8e4de8d51e"
+    }
+  },
+  "advantages": [
+    "Complementary co-founders, an earlier revenue-generating business, long technical investment and founder-run support sustained the product before meaningful traction."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: mature categories can require reliable baseline functionality across devices before users switch. Shared code reduces maintenance, but seven years of iteration and external product cash flow are important replication constraints."
+  ],
+  "evidence_gaps": [
+    "No profit, expenses, CAC, churn, actual prices or paid-ad performance.",
+    "The $10m ARR target is future ambition; ConferenceBadge revenue and Eventbrite promotion belong to the predecessor business."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,178 @@
+{
+  "id": "story-how-we-developed-a-50k-month-scheduling-api",
+  "business_name": "Spurwing",
+  "business_domain": "spurwing.io",
+  "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api",
+  "content_sha256": "f040db97d2a90a452e856e59eab9e44060389b7e289b3ae7dffa837c57a8a158",
+  "source_published_at": "2021-07-27T00:00:00+00:00",
+  "source_word_count": 1345,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:19:32.007763+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 672,
+      "support_sha256": "0b1349bbac088a0da7129a3ee965596297fa408958cbadbeff6f3b7c072b789d"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api",
+    "content_sha256": "f040db97d2a90a452e856e59eab9e44060389b7e289b3ae7dffa837c57a8a158",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google App Suite",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 53,
+            "char_end": 69,
+            "support_sha256": "255fef4ba7b3d9d82b9c1d67380bb0f83e8e2f8fc626450a0b503cfa41d422b1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "live chat",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 102,
+            "char_end": 110,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 127,
+            "char_end": 132,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 8,
+            "char_start": 137,
+            "char_end": 144,
+            "support_sha256": "053bc65874ad6098e58c41c57b378a2f36b0220e5e0b46722245e6c2f796818c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Spurwing was Ilya Nevolin, Cavan and Erica’s scheduling API, spun from infrastructure work at parent Healthie. The 2021 account gives adoption claims but no body revenue figure; a later notice says it shut down in2024.",
+  "customer": "Developers, startups, consultancies and software teams embedding scheduling into their own products.",
+  "problem": "Building timezone, calendar-sync and multi-user availability logic repeatedly wastes development time.",
+  "business_model": "Scheduling API plus free open-source widgets/apps; commercial pricing unspecified.",
+  "pricing_at_source_date": "No plans, rates or trial limits. The $50k/month headline is not substantiated by a body revenue statement.",
+  "acquisition": [
+    {
+      "channel": "Developer and consultancy targeting",
+      "status": "used",
+      "tactic": "Launch focused on software companies building for clients; specific outreach channels and results are not provided.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 950,
+        "support_sha256": "667cf9f757f5de046c483050445d4f64a4cedd417c7a70dc33df79bbc25f0036"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Support and product feedback",
+      "status": "used",
+      "tactic": "Dedicated assistance and customer feedback guided improvements; retention benefit asserted without rate.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 892,
+        "support_sha256": "b75f7ae613f0746218da445a266648b898b3595162aa0eacd5da36a52ba654ef"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Appointment bookings",
+      "value": 10000000,
+      "unit": "bookings",
+      "currency": null,
+      "period": "cumulative product use by interview; accounting boundaries not detailed",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 276,
+        "char_end": 308,
+        "support_sha256": "2c4f83761a6d6c5463dc1ec032c8c752e31591b22d9fafdd3be6ab92b9420155"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-07-27T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Scheduling infrastructure was first developed for Healthie, then separated into a product starting February2020. Founder had software-engineering education and enterprise experience; development/research took months with own funds, but parent resources and exact cost are unquantified.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/how-we-developed-a-50k-month-scheduling-api#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 923,
+      "support_sha256": "14aa1eda571589f66cbbfb3fa953c76245598c884f82693cdff4ff4160b1ae57"
+    }
+  },
+  "advantages": [
+    "A parent product with real scheduling requirements, prebuilt infrastructure and experienced engineers supplied a starting point beyond a fresh idea."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: validate a precise scheduling integration and ongoing reliability obligations before building a general API. Parent-product deployment can establish utility but does not establish external buyer demand or standalone economics."
+  ],
+  "evidence_gaps": [
+    "No revenue in body, profit, paid-customer count, pricing, CAC, retention or technical architecture. Thousands of businesses and bookings do not reveal paid/API customer boundaries. Later closure reason beyond shutdown unknown."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

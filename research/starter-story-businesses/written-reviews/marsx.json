@@ -1,0 +1,241 @@
+{
+  "id": "story-marsx",
+  "business_name": "MarsX",
+  "business_domain": "marsx.dev",
+  "source_url": "https://www.starterstory.com/stories/marsx",
+  "content_sha256": "d525f11d2ab223940ca5a616bbc944bc03dc5b09fd8a8111f2528957c83758b7",
+  "source_published_at": "2022-10-24T00:00:00+00:00",
+  "source_word_count": 2324,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:03:40.642963+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/marsx#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1027,
+      "support_sha256": "c5937e89f45450ef521f3c9132a1889769e0f3313b925a6f4e0d7506924dcf2b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/marsx",
+    "content_sha256": "d525f11d2ab223940ca5a616bbc944bc03dc5b09fd8a8111f2528957c83758b7",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "JavaScript",
+        "role": "platform language",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/marsx#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 767,
+            "char_end": 791,
+            "support_sha256": "6af0128b96bc0dd01d1c27e2708772a8e45949fe55e85d29f6fb815c482cbf5c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mars",
+        "role": "own development platform",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What tools do you use for the business?",
+          "source_url": "https://www.starterstory.com/stories/marsx#what-tools-do-you-use-for-the-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 16,
+            "support_sha256": "d4a81f81729f8c5d8856e636d816e943b2027bc02492b360781dd0d03e58405c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What tools do you use for the business?",
+          "source_url": "https://www.starterstory.com/stories/marsx#what-tools-do-you-use-for-the-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 17,
+            "char_end": 30,
+            "support_sha256": "47aa5b4bd6d6cd51e5b5a175b6b89c1b0ca1f8fbb6f36eff65c6237d2ac596da"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "community",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What tools do you use for the business?",
+          "source_url": "https://www.starterstory.com/stories/marsx#what-tools-do-you-use-for-the-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 137,
+            "char_end": 158,
+            "support_sha256": "948e0350c5fffd58ab9c9f0829130aa079610dfce4787a7359d050221bb84d39"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Meet",
+        "role": "calls",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What tools do you use for the business?",
+          "source_url": "https://www.starterstory.com/stories/marsx#what-tools-do-you-use-for-the-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 238,
+            "char_end": 264,
+            "support_sha256": "3332b8c26fe0b8f2f2c75185d695a55e37636823a5aff89f92a0f7cb7b3b6d0f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "calls",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What tools do you use for the business?",
+          "source_url": "https://www.starterstory.com/stories/marsx#what-tools-do-you-use-for-the-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 238,
+            "char_end": 264,
+            "support_sha256": "3332b8c26fe0b8f2f2c75185d695a55e37636823a5aff89f92a0f7cb7b3b6d0f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "marketplace",
+  "description": "MarsX is an open-source low-code app platform based on reusable micro-apps, with commissions from developer services and component sales. The source describes a substantial multi-year technical effort and network-led adoption, not a simple subscription product.",
+  "customer": "Startup founders needing custom applications and developers willing to learn the platform or contribute reusable components.",
+  "problem": "Repeatedly rebuilding common functions wastes engineering time, while conventional no-code tools can constrain custom requirements.",
+  "business_model": "Commissions on developers hired through its marketplace and on paid micro-app components; open-source platform access itself is not described as subscription revenue.",
+  "pricing_at_source_date": "Developers set component prices; service commissions, platform charges and take rate absent. Early externally recruited projects received very low pricing/grant support.",
+  "acquisition": [
+    {
+      "channel": "Founder network and referrals",
+      "status": "used",
+      "tactic": "Persistently persuaded developer friends to try the platform; contributions increased ownership and they introduced further projects.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/marsx#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1853,
+        "support_sha256": "613e34e20da229d59ea995250fa0edb572373f42f5ef33a04e61e08be57dc8ea"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Discounted/grant-supported projects",
+      "status": "used",
+      "tactic": "Helped outside startups adopt an unknown system and validate finished projects.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/marsx#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1853,
+        "support_sha256": "613e34e20da229d59ea995250fa0edb572373f42f5ef33a04e61e08be57dc8ea"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid social",
+      "status": "stopped",
+      "tactic": "Experiments were judged too early for an unfamiliar brand with a hard-to-explain offer; no campaign metrics.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/marsx#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2126,
+        "support_sha256": "46271394dbacb055d05dbabc6aa4115ae9c2743972f7a2ad9622bb2bdcdb92f0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Credibility and public appearances",
+      "status": "used",
+      "tactic": "Shifted toward podcasts, conferences and expertise-led exposure while still narrowing its audience.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/marsx#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2126,
+        "support_sha256": "46271394dbacb055d05dbabc6aa4115ae9c2743972f7a2ad9622bb2bdcdb92f0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Projects on platform",
+      "value": 261,
+      "unit": "projects",
+      "currency": null,
+      "period": "at October 2022 interview",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/marsx#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 440,
+        "char_end": 460,
+        "support_sha256": "8ab0e9b47de208cf9a0c42e9d810b6dad73cb864584fbe7298be891ab67ef9ee"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder had fifteen years building startups. A basic version took three months, a second version nine more months, and a subsequent iteration about a year with fifteen people. Early developers became contributors, and the team later expanded product/marketing functions. The system is JavaScript-based but has a substantial learning curve.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/marsx#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1208,
+      "support_sha256": "38073ae3d3a8bab9d1fb10f0dda8aad316b8b95c0c24129a88a000609b572edf"
+    }
+  },
+  "advantages": [
+    "Existing developer/startup network, long engineering experience, contributors and an unspecified seed round supported a difficult platform build."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a component/services marketplace requires reliable developer supply and platform trust as well as software. Switching costs may retain users, but they do not establish satisfaction or profitable acquisition."
+  ],
+  "evidence_gaps": [
+    "The $1.2m headline is not substantiated as revenue, funding or valuation in the body.",
+    "No commission rates, revenue, profit, CAC or measured churn; ninety-percent time savings is an unsupported general claim."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

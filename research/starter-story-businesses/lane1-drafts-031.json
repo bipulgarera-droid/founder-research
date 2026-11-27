@@ -1,0 +1,420 @@
+[
+  {
+    "slug": "adminmart",
+    "business_type": "software_product",
+    "description": "AdminMart sells premium admin-dashboard templates for developers building internal tools, SaaS interfaces and custom web applications. Its offer combines reusable components, documentation and support across popular frontend frameworks.",
+    "customer": "Developers, small and midsize businesses and larger teams that want a customizable starting point rather than rebuilding standard interfaces.",
+    "problem": "Repeatedly assembling navigation, tables, forms and other dashboard elements consumes engineering time, while inconsistent templates create extra cleanup.",
+    "business_model": "Premium template licenses. A subscription plan was contemplated but had not been implemented at the source date.",
+    "pricing_at_source_date": "No actual template prices or license tiers supplied. The introduction contains the ambiguous figure $7500K/month, which is not safely normalized into a revenue metric.",
+    "acquisition": [
+      {
+        "channel": "Developer communities and social demonstrations",
+        "status": "used",
+        "tactic": "Shared screenshots, demos and technical contributions in relevant forums and social communities.",
+        "section_index": 3
+      },
+      {
+        "channel": "Free starter templates and email",
+        "status": "used",
+        "tactic": "A useful light template collected emails, demonstrated quality and led some users toward purchases; newsletters promoted updates and new products.",
+        "section_index": 4
+      },
+      {
+        "channel": "SEO and technical content",
+        "status": "used",
+        "tactic": "Focused on framework-specific long-tail queries and development articles.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid ads and affiliates",
+        "status": "used",
+        "tactic": "Tested small Google/social campaigns and developer affiliates, increasing spend as campaigns were refined. No paid conversion, spend or payback figures supplied.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial first-year website cost",
+        "value": 500,
+        "unit": "money",
+        "period": "First website year",
+        "section_index": 2,
+        "support": "totaling around $500 for the first year",
+        "currency": "unspecified_dollar",
+        "qualifier": "Website hosting/theme cost, excludes substantial founder design and coding time"
+      },
+      {
+        "metric": "Initial build duration",
+        "value": 3,
+        "unit": "months",
+        "period": "First template and site",
+        "section_index": 2,
+        "support": "approximately 3 months to build and launch",
+        "qualifier": "Approximate, while founders held full-time jobs"
+      }
+    ],
+    "build": {
+      "summary": "Front-end/design founders started with a React template, common admin components, documentation and a simple store. Trusted developers tested it before launch. Wider framework coverage followed, with ongoing maintenance and support required as technologies changed.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founders experienced the same repetitive work as their users and supplied both design and engineering labor. Free examples demonstrated the actual asset quality."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: reusable licensed code can be a smaller initial scope than a hosted SaaS, but support, compatibility and framework updates remain costs.",
+      "The narrative reports several channels without attribution evidence, so no ad-success conclusion follows. The malformed revenue statement must remain unresolved rather than be silently repaired."
+    ],
+    "evidence_gaps": [
+      "No unambiguous revenue amount, profit, paid-user count, CAC, LTV or repeat-purchase metrics.",
+      "No actual licensing terms, customer conversion rate or campaign-level paid performance."
+    ],
+    "tools": [
+      {
+        "name": "React",
+        "role": "template frontend",
+        "status": "used",
+        "context": "First template framework.",
+        "section_index": 2,
+        "support": "React in our case"
+      },
+      {
+        "name": "Visual Studio Code",
+        "role": "development",
+        "status": "used",
+        "context": "Code editor.",
+        "section_index": 2,
+        "support": "Visual Studio Code"
+      },
+      {
+        "name": "HTML/CSS",
+        "role": "frontend",
+        "status": "used",
+        "context": "Template markup and styling.",
+        "section_index": 2,
+        "support": "HTML/CSS"
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Template code.",
+        "section_index": 2,
+        "support": "Javascript"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Template design.",
+        "section_index": 2,
+        "support": "Figma"
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Public storefront site.",
+        "section_index": 2,
+        "support": "WordPress"
+      },
+      {
+        "name": "Git",
+        "role": "version control",
+        "status": "used",
+        "context": "Source versioning.",
+        "section_index": 2,
+        "support": "Git with GitHub"
+      },
+      {
+        "name": "GitHub",
+        "role": "source hosting",
+        "status": "used",
+        "context": "Source control service.",
+        "section_index": 2,
+        "support": "GitHub"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "First-sale notification identifies payment processor.",
+        "section_index": 3,
+        "support": "Stripe notification"
+      }
+    ]
+  },
+  {
+    "slug": "leanmvp",
+    "business_type": "services",
+    "description": "LeanMVP builds minimum viable products for nontechnical founders. This narrated profile describes a development-services business with fixed-price offers rather than a self-service software product.",
+    "customer": "Early-stage founders who need technical implementation and lack their own development skills.",
+    "problem": "Turning an idea into working software is difficult without an engineer who can scope, communicate and deliver the initial version.",
+    "business_model": "Custom MVP development packages and follow-on client work. Standardizing common requirements supports fixed-price offers.",
+    "pricing_at_source_date": "Profile says packages start at $500, dollar currency unspecified; scope, exclusions and profitability at that price are not supplied.",
+    "acquisition": [
+      {
+        "channel": "Reddit advice",
+        "status": "used",
+        "tactic": "A detailed response to a founder’s product question led to a small paid task and then a larger engagement, according to the profile.",
+        "section_index": 4
+      },
+      {
+        "channel": "LinkedIn",
+        "status": "used",
+        "tactic": "Showcased technical capability and projects to connect with founders; no measured attribution supplied.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Starting MVP package price",
+        "value": 500,
+        "unit": "money",
+        "period": "At January 2025 profile date",
+        "section_index": 6,
+        "support": "packages starting at $500",
+        "currency": "unspecified_dollar",
+        "qualifier": "Starting offer, not average contract value"
+      },
+      {
+        "metric": "Initial paid task",
+        "value": 500,
+        "unit": "money",
+        "period": "First Reddit-sourced engagement",
+        "section_index": 4,
+        "support": "paid project worth $500",
+        "currency": "unspecified_dollar",
+        "qualifier": "Small task followed by a full contract; not whole-project revenue"
+      }
+    ],
+    "build": {
+      "summary": "The narrated source attributes full-stack delivery to Python/Flask, JavaScript/TypeScript/React, MySQL and Azure with Docker/Kubernetes. These are reported service-delivery tools; it supplies no project-specific architecture or direct supporting founder passage for the stack.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Software engineering experience and practical help to prospective clients demonstrated competence before the first sale."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: helpful technical scoping can establish trust, but a low starting package needs tight scope and delivery-cost control.",
+      "The founder’s own engineering labor and a specialist team are central to this service model. This short profile does not demonstrate recurring SaaS economics."
+    ],
+    "evidence_gaps": [
+      "Narrated summary rather than a complete first-person interview; editorial explanations of channel success are not causal proof.",
+      "No company revenue, margin, CAC, LTV, client retention or paid-ad outcomes."
+    ],
+    "tools": [
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "Python"
+      },
+      {
+        "name": "JavaScript",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "JavaScript"
+      },
+      {
+        "name": "TypeScript",
+        "role": "application language",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "TypeScript"
+      },
+      {
+        "name": "Flask",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "Flask"
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "React.js"
+      },
+      {
+        "name": "MySQL",
+        "role": "database",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "MySQL"
+      },
+      {
+        "name": "Microsoft Azure",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "Azure Cloud"
+      },
+      {
+        "name": "Docker",
+        "role": "deployment",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "Docker"
+      },
+      {
+        "name": "Kubernetes",
+        "role": "deployment",
+        "status": "used",
+        "context": "Explicitly attributed by narrated profile; not independently verified or tied to a specific client project.",
+        "section_index": 3,
+        "support": "Kubernetes"
+      }
+    ],
+    "source_interpretation_note": "Narrated researched profile; preserve its weaker direct-founder provenance."
+  },
+  {
+    "slug": "learn-azure-breakdown",
+    "business_type": "software_product",
+    "description": "Learn Azure is an educational mobile app for studying Microsoft Azure and preparing for certification. This short narrated profile focuses on the founder’s learning need, implementation and early distribution.",
+    "customer": "People studying Azure fundamentals and professional certifications who want to learn on a mobile device.",
+    "problem": "The founder could not find a suitable mobile study app for his own cloud-learning and exam-preparation needs.",
+    "business_model": "Free availability helped initial adoption. This source does not establish the later monetization model or whether any features required payment.",
+    "pricing_at_source_date": "Initial free offer; no paid plan or purchase price disclosed.",
+    "acquisition": [
+      {
+        "channel": "Facebook specialist groups",
+        "status": "used",
+        "tactic": "Shared the app in Azure-focused groups, with downloads reportedly increasing. No count or paid conversion rate supplied.",
+        "section_index": 5
+      },
+      {
+        "channel": "Free access",
+        "status": "used",
+        "tactic": "The profile identifies free availability as an adoption incentive; not evidence of profitable acquisition.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Started with a Xamarin application and no backend, then expanded infrastructure as usage grew. The profile lists a Microsoft-centric stack including .NET, ASP.NET, Azure compute/database services and monitoring, without separating every component’s deployment period.",
+      "section_index": 4
+    },
+    "advantages": [
+      "An experienced software developer built for a personal learning problem and could reach an existing specialist community."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a narrowly defined exam-learning task can make community discovery straightforward, but content accuracy and updates remain ongoing work.",
+      "Free downloads alone do not establish a sustainable education business; revenue and paid engagement are absent here."
+    ],
+    "evidence_gaps": [
+      "Short researched profile, not a full original founder interview; no revenue, price, profit, user count, CAC, LTV or retention.",
+      "No paid-ad outcomes or evidence of certification pass-rate improvement."
+    ],
+    "tools": [
+      {
+        "name": "Xamarin",
+        "role": "mobile frontend",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Xamarin"
+      },
+      {
+        "name": "Visual Studio",
+        "role": "development",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Visual Studio"
+      },
+      {
+        "name": ".NET",
+        "role": "application framework",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": ".NET 7"
+      },
+      {
+        "name": "ASP.NET MVC",
+        "role": "backend",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "ASP.NET MVC 7"
+      },
+      {
+        "name": "Azure Functions",
+        "role": "serverless",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Azure Functions"
+      },
+      {
+        "name": "Azure App Service",
+        "role": "hosting",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Azure App Service"
+      },
+      {
+        "name": "Azure SQL",
+        "role": "database",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Azure SQL"
+      },
+      {
+        "name": "App Center",
+        "role": "app operations",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "AppCenter"
+      },
+      {
+        "name": "Azure Application Insights",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Azure App Insights"
+      },
+      {
+        "name": "Azure Virtual Machine",
+        "role": "hosting",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Azure Virtual Machine"
+      },
+      {
+        "name": "GitHub",
+        "role": "source control",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Github"
+      },
+      {
+        "name": "Bitbucket",
+        "role": "source control",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "section_index": 4,
+        "support": "Bitbucket"
+      }
+    ],
+    "source_interpretation_note": "Narrated researched profile; product topic Azure does not itself establish usage, but the separate explicit stack list does."
+  }
+]

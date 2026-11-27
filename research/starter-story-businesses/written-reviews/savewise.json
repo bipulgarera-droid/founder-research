@@ -1,0 +1,243 @@
+{
+  "id": "story-savewise",
+  "business_name": "Savewise",
+  "business_domain": "getsavewise.com",
+  "source_url": "https://www.starterstory.com/stories/savewise",
+  "content_sha256": "f36cda344026667bfb9af5c91425d47a9b3c89da26329ef564b151c71534731d",
+  "source_published_at": "2025-07-05T00:00:00+00:00",
+  "source_word_count": 1385,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:53:19.559627+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/savewise#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 878,
+      "support_sha256": "e84620980879bd719f32b141a820b8d8019dc70d2c99add9e7c56adf98d0dc95"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/savewise",
+    "content_sha256": "f36cda344026667bfb9af5c91425d47a9b3c89da26329ef564b151c71534731d",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Sheets",
+        "role": "marketing resource",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What was the growth strategy for Savewise and how did you scale?",
+          "source_url": "https://www.starterstory.com/stories/savewise#what-was-the-growth-strategy-for-savewise-and-how-did-you-scale",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 806,
+            "char_end": 827,
+            "support_sha256": "427d22067ba30d7ea8dbe24bd010d9b911ce25072b66c85f42dbf65875934040"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Copilot",
+        "role": "AI coding",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What were the biggest lessons learned from building Savewise?",
+          "source_url": "https://www.starterstory.com/stories/savewise#what-were-the-biggest-lessons-learned-from-building-savewise",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1419,
+            "char_end": 1433,
+            "support_sha256": "2774c4f9536faa0828e9b8e571cd98cc6a43291ad00885b0f196476da7c70547"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cursor",
+        "role": "AI coding",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What were the biggest lessons learned from building Savewise?",
+          "source_url": "https://www.starterstory.com/stories/savewise#what-were-the-biggest-lessons-learned-from-building-savewise",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1419,
+            "char_end": 1433,
+            "support_sha256": "2774c4f9536faa0828e9b8e571cd98cc6a43291ad00885b0f196476da7c70547"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Savewise is Avneesh’s solo shopping-rewards comparison product, combining portal and credit-card offers. It reports $25k average monthly revenue, overwhelmingly from lifetime memberships rather than recurring subscriptions.",
+  "customer": "Primarily points-and-miles enthusiasts or travel hackers; general bargain seekers were an initial audience that responded less well.",
+  "problem": "Finding stackable cashback and card offers requires checking many separate sources and remembering applicable promotions.",
+  "business_model": "Free discovery followed by a Pro tier, with subscriptions offered initially and lifetime memberships later dominating receipts.",
+  "pricing_at_source_date": "Exact prices absent. Founder says lifetime buyers were willing to pay approximately two years of subscription value upfront; this is not an ongoing monthly contract.",
+  "acquisition": [
+    {
+      "channel": "Niche communities",
+      "status": "used",
+      "tactic": "Keyword alerts identified relevant Reddit conversations; moderator permissions and useful deal information improved acceptance after earlier bans.",
+      "section": "What was the growth strategy for Savewise and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/savewise#what-was-the-growth-strategy-for-savewise-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1550,
+        "support_sha256": "cd1e4e2f40902b71700de2a37c82e72366ab000404bea9f1c0c7336bc2034e29"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free data resources",
+      "status": "used",
+      "tactic": "Shared public Google Sheets listing stackable discounts in targeted Facebook groups, linking to the product; founder reports thousands of users.",
+      "section": "What was the growth strategy for Savewise and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/savewise#what-was-the-growth-strategy-for-savewise-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1550,
+        "support_sha256": "cd1e4e2f40902b71700de2a37c82e72366ab000404bea9f1c0c7336bc2034e29"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Creator outreach",
+      "status": "used",
+      "tactic": "Persistent cold messages gained traction after creators were offered free Pro memberships and data coverage improved.",
+      "section": "What was the growth strategy for Savewise and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/savewise#what-was-the-growth-strategy-for-savewise-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1550,
+        "support_sha256": "cd1e4e2f40902b71700de2a37c82e72366ab000404bea9f1c0c7336bc2034e29"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Specialist media",
+      "status": "used",
+      "tactic": "Detailed reviews from trusted travel-rewards publishers such as Frequent Miler sent highly matched visitors.",
+      "section": "What was the growth strategy for Savewise and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/savewise#what-was-the-growth-strategy-for-savewise-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1550,
+        "support_sha256": "cd1e4e2f40902b71700de2a37c82e72366ab000404bea9f1c0c7336bc2034e29"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "status": "unclear",
+      "tactic": "Founder says attempts to gain Google rankings had not worked, so relied on other traffic sources.",
+      "section": "What were the biggest lessons learned from building Savewise?",
+      "source_url": "https://www.starterstory.com/stories/savewise#what-were-the-biggest-lessons-learned-from-building-savewise",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 2181,
+        "support_sha256": "3946df61f9c071314587189d3a872f28f35865a9ddc65c3be12a3dc5a7fc3a6e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average monthly revenue",
+      "value": 25000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "at July 2025 interview",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/savewise#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 740,
+        "char_end": 770,
+        "support_sha256": "2d2ca903ba53ca6d90e35a9a3f465654bd61f6d6a2341c1043746de8b6576fe7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-07-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue from lifetime memberships",
+      "value": 97,
+      "unit": "percent",
+      "currency": null,
+      "period": "at interview",
+      "section": "What were the biggest lessons learned from building Savewise?",
+      "source_url": "https://www.starterstory.com/stories/savewise#what-were-the-biggest-lessons-learned-from-building-savewise",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 951,
+        "char_end": 1004,
+        "support_sha256": "502169fe4ca3e88a2019bf9d40783e6a85cb04d99e24e8cc83867dec3ffb4754"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-07-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Employees including founder",
+      "value": 1,
+      "unit": "person",
+      "currency": null,
+      "period": "at interview",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/savewise#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 17,
+        "char_end": 42,
+        "support_sha256": "091b52b9c9eeaa25fe2884538d53789027629b6634c6b0bf4c2d97ed935fdc5e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2025-07-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder’s consumer-product experience at major technology firms informed UX. An initial three-portal version drew little interest; traction improved only after fifteen portals and two card sources. Power users requested paid features about eight months in. The founder used infrastructure services, startup credits and AI coding tools; Black Friday demand exposed capacity failures.",
+    "section": "How did you build the initial version of Savewise?",
+    "source_url": "https://www.starterstory.com/stories/savewise#how-did-you-build-the-initial-version-of-savewise",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 744,
+      "support_sha256": "2a261f0d14b28d61e142f38866b481739abd06927da5aa10a04e578075edf25d"
+    }
+  },
+  "advantages": [
+    "Extensive consumer-product experience, direct rewards knowledge, reusable third-party infrastructure and intensive founder work supported solo operations."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: validate the narrow high-intent audience and minimum useful data coverage before scaling distribution. Lifetime cash receipts must fund ongoing data, hosting and support, so they should not be compared directly with subscription MRR."
+  ],
+  "evidence_gaps": [
+    "No subscription/lifetime prices, margin, acquisition costs or ongoing data/infrastructure expense after credits expire.",
+    "Founder reports roughly seventy-hour weeks; solo employee count does not mean passive operation.",
+    "Revenue is not profit or recurring MRR; no paid-ad return established."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

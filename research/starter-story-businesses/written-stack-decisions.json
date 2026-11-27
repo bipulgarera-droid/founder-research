@@ -1,0 +1,3559 @@
+{
+  "0": {
+    "reviewed_sections": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "tools": [
+      [
+        "Kotlin",
+        "Backend language",
+        "used",
+        "Initial extraction script and backend implementation.",
+        2,
+        "Kotlin"
+      ],
+      [
+        "PDFBox",
+        "PDF processing",
+        "used",
+        "Library used to read uploaded PDF statements.",
+        2,
+        "PDF Box"
+      ],
+      [
+        "Amazon Lightsail",
+        "Hosting",
+        "used",
+        "Virtual machines for the backend.",
+        2,
+        "Amazon Lightsail"
+      ],
+      [
+        "Ansible",
+        "Deployment",
+        "used",
+        "Deployment scripts for backend services.",
+        2,
+        "Ansible"
+      ],
+      [
+        "Buildkite",
+        "CI/CD",
+        "used",
+        "Build, test and deployment automation.",
+        2,
+        "Buildkite"
+      ],
+      [
+        "Ktor",
+        "Backend framework",
+        "used",
+        "HTTP server framework in the Kotlin backend.",
+        2,
+        "Ktor"
+      ],
+      [
+        "Let’s Encrypt",
+        "TLS certificates",
+        "used",
+        "Certificates for the deployed web service.",
+        2,
+        "LetsEncrypt"
+      ],
+      [
+        "JavaFX",
+        "Desktop prototype",
+        "used",
+        "Used in an offline-version experiment; customer demand was not demonstrated.",
+        3,
+        "JavaFX"
+      ],
+      [
+        "GitHub",
+        "Version control",
+        "used",
+        "Code backup and version control.",
+        7,
+        "Github"
+      ],
+      [
+        "Sendinblue",
+        "Transactional email",
+        "used",
+        "Automated customer emails.",
+        7,
+        "SendInBlue"
+      ],
+      [
+        "Fastmail",
+        "Business email",
+        "used",
+        "Mail hosting after the prior GSuite account was banned.",
+        7,
+        "Fastmail"
+      ],
+      [
+        "GSuite",
+        "Business email",
+        "former",
+        "Previously used; founder reports an account ban after unsolicited email.",
+        7,
+        "GSuite"
+      ],
+      [
+        "Crisp",
+        "Customer support",
+        "used",
+        "Live customer chat on the website.",
+        7,
+        "Crisp Chat"
+      ],
+      [
+        "Amazon Textract",
+        "OCR",
+        "used",
+        "Extracts text from scanned statements.",
+        7,
+        "Amazon Textract"
+      ],
+      [
+        "AWS Route 53",
+        "Domains",
+        "used",
+        "Domain registration.",
+        7,
+        "AWS Route 53"
+      ],
+      [
+        "Lemlist",
+        "Cold email",
+        "former",
+        "Former cold-email service; founder says outreach stopped.",
+        7,
+        "Lemlist"
+      ],
+      [
+        "Upwork",
+        "Contractor hiring",
+        "used",
+        "Marketplace for hiring contractors.",
+        7,
+        "Upwork"
+      ],
+      [
+        "Netlify",
+        "Frontend hosting",
+        "used",
+        "Hosts the frontend.",
+        7,
+        "Netlify"
+      ]
+    ],
+    "content_sha256": "7461ee4ad7746fe56b41cd47ead4c889f3357c41d1bea6d817f24c5eff8949bf",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "1": {
+    "reviewed_sections": [
+      2,
+      4,
+      5
+    ],
+    "tools": [
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Web checkout alongside app-store subscriptions.",
+        4,
+        "Stripe"
+      ],
+      [
+        "Apple App Store",
+        "Distribution and in-app payments",
+        "used",
+        "App subscriptions are contrasted with web checkout.",
+        4,
+        "App Store"
+      ]
+    ],
+    "note": "Named payment platforms are explicit. The build passage does not identify programming languages, frameworks or the AI coding tools used.",
+    "content_sha256": "c46b7a57d762fcd59238b007c2b38c2552648653e318c59feea06ad1c8cd6481"
+  },
+  "2": {
+    "reviewed_sections": [
+      2,
+      5
+    ],
+    "tools": [
+      [
+        "SPSS",
+        "Export format compatibility",
+        "mentioned",
+        "SPSS-compatible export is a product capability; no claim the service is built with SPSS.",
+        2,
+        "SPSS"
+      ]
+    ],
+    "note": "No specific implementation stack or AI model is named in the reviewed build passage. SPSS is only an export-format reference.",
+    "content_sha256": "fa594792fdf4f6d4da8e4a237b5b00454f954059c87f6be79cf6d73cfe8cca5d"
+  },
+  "3": {
+    "reviewed_sections": [
+      2,
+      5
+    ],
+    "tools": [],
+    "note": "The reviewed build passage explicitly leaves languages, frameworks, development tools and implementation timeline unspecified.",
+    "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed"
+  },
+  "4": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tools": [
+      [
+        "GPT-4",
+        "Idea inspiration / AI model",
+        "mentioned",
+        "Its release inspired the product; the source does not establish which model powers production.",
+        1,
+        "GPT-4"
+      ],
+      [
+        "PowerPoint",
+        "Export compatibility",
+        "mentioned",
+        "Supported deck export; not established as an implementation dependency.",
+        0,
+        "PowerPoint"
+      ],
+      [
+        "Keynote",
+        "Export compatibility",
+        "mentioned",
+        "Supported export format; not established as a build tool.",
+        0,
+        "Keynote"
+      ]
+    ],
+    "note": "Named model and presentation apps are inspiration/output references. The source leaves actual providers, frameworks and hosting unspecified.",
+    "content_sha256": "8ed12db7153e771e1e12ae5d52b54a615142e9fcc9e0493a9296f909b01b1c70"
+  },
+  "5": {
+    "reviewed_sections": [
+      2,
+      3,
+      5
+    ],
+    "tools": [
+      [
+        "Kolbo.AI",
+        "Own marketing content creation",
+        "used",
+        "Founder creates demonstrations and marketing content with the company’s own platform.",
+        3,
+        "Kolbo"
+      ]
+    ],
+    "note": "The founder explicitly uses Kolbo for its own marketing outputs. Underlying implementation tools and AI providers remain unspecified.",
+    "content_sha256": "b61f811be5c72ddc7564f1f863d75591bb54d9957ad9f58654ef36dd02099c53"
+  },
+  "6": {
+    "reviewed_sections": [
+      2,
+      4,
+      5
+    ],
+    "tools": [
+      [
+        "Swift",
+        "Mobile development language",
+        "unclear",
+        "Editorial text speculates about Swift; actual use is not established.",
+        2,
+        "Swift"
+      ],
+      [
+        "React Native",
+        "Mobile framework",
+        "unclear",
+        "Editorial text presents this as a possibility, not confirmed implementation.",
+        2,
+        "React Native"
+      ],
+      [
+        "Flutter",
+        "Mobile framework",
+        "unclear",
+        "Editorial text presents this as a possibility, not confirmed implementation.",
+        2,
+        "Flutter"
+      ],
+      [
+        "App Store Connect",
+        "App distribution",
+        "used",
+        "Founder describes learning the submission and paywall workflow.",
+        2,
+        "App Store Connect"
+      ],
+      [
+        "CapCut",
+        "Video editing",
+        "used",
+        "Founder describes editing content in CapCut before and during the growth effort.",
+        4,
+        "capcut"
+      ],
+      [
+        "InstantDM",
+        "Comment-to-DM automation",
+        "used",
+        "Sends an app link when viewers comment the trigger word.",
+        4,
+        "InstantDM"
+      ]
+    ],
+    "note": "Swift, React Native and Flutter are conjecture in the website narrative. They must not appear as confirmed used technologies.",
+    "content_sha256": "c54d968e9003494fefa5fb897baf49d3a5e950411a769fdb8a4e8f9b3eba3030"
+  },
+  "7": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Figma",
+        "Product design",
+        "used",
+        "Designed the initial product concept.",
+        2,
+        "Figma"
+      ],
+      [
+        "Webflow",
+        "MVP and marketing website",
+        "used",
+        "Used in the initial MVP and separately for the marketing site.",
+        2,
+        "Webflow"
+      ],
+      [
+        "Typeform",
+        "MVP forms",
+        "former",
+        "Initial low-code MVP component before a custom automated app.",
+        2,
+        "Typeform"
+      ],
+      [
+        "Mailchimp",
+        "MVP email",
+        "former",
+        "Initial low-code MVP component before the custom app.",
+        2,
+        "MailChimp"
+      ],
+      [
+        "Stripe Atlas",
+        "Company formation",
+        "used",
+        "Used to incorporate the business.",
+        3,
+        "Stripe Atlas"
+      ],
+      [
+        "Firebase",
+        "Backend",
+        "used",
+        "Reported backend platform for the custom app.",
+        7,
+        "Firebase"
+      ],
+      [
+        "React",
+        "Frontend",
+        "used",
+        "Reported frontend library.",
+        7,
+        "React"
+      ],
+      [
+        "Postmark",
+        "Transactional email",
+        "used",
+        "Sends transactional emails.",
+        7,
+        "Postmark"
+      ],
+      [
+        "Slack",
+        "Team messaging",
+        "used",
+        "Internal messaging.",
+        7,
+        "Slack"
+      ],
+      [
+        "Zoom",
+        "Video calls",
+        "used",
+        "Team video calls.",
+        7,
+        "Zoom"
+      ],
+      [
+        "Google Meet",
+        "Video calls",
+        "used",
+        "Team video calls; source labels it Meets.",
+        7,
+        "Meets"
+      ],
+      [
+        "Linear",
+        "Task management",
+        "used",
+        "Current software-focused task manager at source date.",
+        7,
+        "Linear"
+      ]
+    ],
+    "content_sha256": "3269ef21baedc092dd340bb79cf2d20e5654927a3e48a0cc495403ea14c1e016",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "8": {
+    "reviewed_sections": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "tools": [
+      [
+        "PHP",
+        "Backend language",
+        "used",
+        "Source explicitly assigns backend development to PHP.",
+        2,
+        "PHP"
+      ],
+      [
+        "React",
+        "Frontend",
+        "used",
+        "Source identifies React on the frontend.",
+        2,
+        "React"
+      ],
+      [
+        "Node.js",
+        "Web implementation",
+        "used",
+        "Source places NodeJS alongside React on the frontend; exact runtime architecture is not clarified.",
+        2,
+        "NodeJS"
+      ],
+      [
+        "PDFLiner",
+        "Internal documentation",
+        "used",
+        "The team uses its own product for documentation and tax work.",
+        7,
+        "PDFLiner"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Sales and payments platform.",
+        7,
+        "Stripe"
+      ],
+      [
+        "Lemlist",
+        "Email outreach",
+        "used",
+        "Email marketing and outreach.",
+        7,
+        "Lemlist"
+      ],
+      [
+        "FirstPromoter",
+        "Affiliate management",
+        "used",
+        "Runs the affiliate program.",
+        7,
+        "FirstPromoter"
+      ],
+      [
+        "ChartMogul",
+        "Revenue analytics",
+        "used",
+        "Analytics platform listed by founder.",
+        7,
+        "ChartMogul"
+      ],
+      [
+        "Serpstat",
+        "SEO",
+        "used",
+        "SEO tooling.",
+        7,
+        "Serpstat"
+      ],
+      [
+        "Netpeak Software",
+        "SEO",
+        "used",
+        "SEO tooling.",
+        7,
+        "Netpeak Software"
+      ],
+      [
+        "Ahrefs",
+        "SEO",
+        "used",
+        "SEO tooling.",
+        7,
+        "Ahrefs"
+      ],
+      [
+        "Netpeak Checker",
+        "SEO outreach research",
+        "used",
+        "Named option for finding relevant sites; source pairs it with Serpstat.",
+        4,
+        "Netpeak Checker"
+      ],
+      [
+        "Hunter.io",
+        "Email lookup option",
+        "unclear",
+        "Source says Hunter.io or Snovio; the precise selection and combination are not specified.",
+        4,
+        "Hunter.io"
+      ],
+      [
+        "Snov.io",
+        "Email lookup option",
+        "unclear",
+        "Source says Hunter.io or Snovio; actual tool selection is not resolved.",
+        4,
+        "Snovio"
+      ]
+    ],
+    "content_sha256": "c604b10bf58a4a12345322d58f4d0d7c6e234e1f1e6ef41cfd023ac6228d9251",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "9": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "HubSpot",
+        "CRM",
+        "used",
+        "Sales and marketing customer relationship management.",
+        7,
+        "Hubspot"
+      ],
+      [
+        "Woodpecker",
+        "Email campaigns",
+        "used",
+        "Campaign email tool.",
+        7,
+        "Woodpecker"
+      ],
+      [
+        "Freshdesk",
+        "Customer support",
+        "used",
+        "Support ticketing.",
+        7,
+        "Freshdesk"
+      ],
+      [
+        "Asana",
+        "Product and engineering workflow",
+        "used",
+        "Listed among engineering and development tools; exact task allocation is not detailed.",
+        7,
+        "Asana"
+      ],
+      [
+        "Mailgun",
+        "Product and engineering workflow",
+        "used",
+        "Listed among engineering tools; specific email use is not detailed.",
+        7,
+        "Mailgun"
+      ],
+      [
+        "Google Workspace",
+        "Product and engineering workflow",
+        "used",
+        "Listed among development and engineering tools.",
+        7,
+        "Google workspace"
+      ],
+      [
+        "Canva",
+        "Product and engineering workflow",
+        "used",
+        "Listed in the engineering tool group; specific design tasks are not detailed.",
+        7,
+        "Canva"
+      ],
+      [
+        "Bitbucket",
+        "Product and engineering workflow",
+        "used",
+        "Listed in the engineering tool group.",
+        7,
+        "Bitbucket"
+      ],
+      [
+        "Jenkins",
+        "DevOps",
+        "used",
+        "Listed alongside DevOps tools.",
+        7,
+        "Jenkins"
+      ],
+      [
+        "HelloSign",
+        "Contract management",
+        "used",
+        "Used for contracts.",
+        7,
+        "Hellosign"
+      ],
+      [
+        "Google Chat",
+        "Team communication",
+        "used",
+        "Primary team chat, called G-Chat in source.",
+        7,
+        "G-Chat"
+      ]
+    ],
+    "content_sha256": "c0aee3aa1fe19984fe6231ccbc97c2097a7fc05c1e698e65e4da89d352e58454",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "10": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Microsoft Excel",
+        "Prototyping",
+        "used",
+        "Founder made the first mockup in a spreadsheet.",
+        2,
+        "Excel"
+      ],
+      [
+        "Photoshop",
+        "Design alternative",
+        "mentioned",
+        "Founder knows this tool but says Excel was used for the first mockup.",
+        2,
+        "Photoshop"
+      ],
+      [
+        "Figma",
+        "Design alternative",
+        "mentioned",
+        "Listed as a familiar alternative, not the initial mockup tool.",
+        2,
+        "Figma"
+      ],
+      [
+        "Adobe XD",
+        "Design alternative",
+        "mentioned",
+        "Listed as a familiar alternative, not the initial mockup tool.",
+        2,
+        "Adobe XD"
+      ],
+      [
+        "HubSpot",
+        "CRM",
+        "used",
+        "Customer relationship management.",
+        7,
+        "Hubspot"
+      ],
+      [
+        "Slack",
+        "Team communication",
+        "used",
+        "Internal communication.",
+        7,
+        "Slack"
+      ],
+      [
+        "ActiveCampaign",
+        "Email newsletters",
+        "used",
+        "Newsletter delivery despite dissatisfaction with its interface.",
+        7,
+        "ActiveCampaign"
+      ],
+      [
+        "Google GSuite",
+        "Productivity",
+        "used",
+        "Team productivity suite.",
+        7,
+        "Gsuite"
+      ],
+      [
+        "Jira",
+        "Project management",
+        "used",
+        "Project management.",
+        7,
+        "Jira"
+      ],
+      [
+        "Stripe",
+        "Subscriptions",
+        "used",
+        "Customer subscription billing.",
+        7,
+        "Stripe"
+      ],
+      [
+        "ProfitWell",
+        "Revenue analytics",
+        "used",
+        "Revenue analysis.",
+        7,
+        "Profitwell"
+      ],
+      [
+        "Pleo",
+        "Expense management",
+        "used",
+        "Card purchases and automated receipts.",
+        7,
+        "Pleo"
+      ],
+      [
+        "Morningscore",
+        "Internal SEO",
+        "used",
+        "Uses its own SEO product.",
+        7,
+        "Morningscore"
+      ],
+      [
+        "Ahrefs",
+        "SEO",
+        "used",
+        "SEO analysis.",
+        7,
+        "Ahrefs"
+      ],
+      [
+        "Slides.com",
+        "Presentations",
+        "used",
+        "Presentation creation.",
+        7,
+        "Slides.com"
+      ],
+      [
+        "TwentyThree",
+        "Video marketing",
+        "used",
+        "Webinars and sales videos.",
+        7,
+        "Twentythree"
+      ],
+      [
+        "Loom",
+        "Screen recording",
+        "used",
+        "Video and screencast communication.",
+        7,
+        "Loom"
+      ],
+      [
+        "FirstPromoter",
+        "Affiliate management",
+        "used",
+        "Affiliate payments.",
+        7,
+        "Firstpromoter"
+      ]
+    ],
+    "content_sha256": "5804ecd9b8948eb22030d88b21051e9485a051b5685aceb768ec01fc1e5bd744",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "11": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "tools": [],
+    "note": "This follow-up names marketing channels and a book, but supplies no development or internal operations stack. Advertising platforms are not relabeled as build tools.",
+    "content_sha256": "b0180f0892e675a247e73d5583ecd827196ec3563dcb33f96bee552a820843b0"
+  },
+  "12": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "tools": [
+      [
+        "Google Search Console",
+        "Product integration",
+        "used",
+        "An integration was added to the product.",
+        4,
+        "Google Search Console"
+      ],
+      [
+        "Fiverr",
+        "Expert-service partnership",
+        "used",
+        "Partner platform supplying experts for customer SEO tasks; not a coding framework.",
+        2,
+        "Fiverr"
+      ],
+      [
+        "Fiverr",
+        "Proofreading service",
+        "planned",
+        "Founder plans proofreading support for translated pages.",
+        5,
+        "Fiverr"
+      ]
+    ],
+    "note": "This update identifies a product integration and service partner. Competitor names are not treated as tools used by the business.",
+    "content_sha256": "b087c0bc789898f901d9f15ffbd1cc56eacc47ed865140b97cf80daef80154f0"
+  },
+  "13": {
+    "reviewed_sections": [
+      0,
+      1
+    ],
+    "tools": [],
+    "note": "Brief growth update does not disclose technology or operational tools.",
+    "content_sha256": "ae37b0914e88f18e40603e2c8a7cb5e3ba2341bfc0d6ff52e8fb11eff584ce27"
+  },
+  "14": {
+    "reviewed_sections": [
+      0,
+      1
+    ],
+    "tools": [],
+    "note": "Brief update plans AI calling but names no provider or implementation stack.",
+    "content_sha256": "a522237db87290664eb050017896e5686add16e2b70bedb7d94428b132bb2fae"
+  },
+  "15": {
+    "reviewed_sections": [
+      0,
+      1
+    ],
+    "tools": [
+      [
+        "Semrush",
+        "Partner relationship",
+        "mentioned",
+        "Agency reports partner status, which does not by itself establish internal software usage.",
+        1,
+        "SEMRush"
+      ],
+      [
+        "Klaviyo",
+        "Partner relationship",
+        "mentioned",
+        "Agency reports partner status; implementation or internal usage is not detailed.",
+        1,
+        "Klaviyo"
+      ]
+    ],
+    "note": "Partnership badges are not evidence of the agency’s development stack.",
+    "content_sha256": "4f86d80e6a30ad8499d52e9e2e3a6209096bddafd5269e9d76b3f11a067f18ad"
+  },
+  "16": {
+    "reviewed_sections": [
+      0,
+      1
+    ],
+    "tools": [
+      [
+        "Amazon",
+        "Book distribution",
+        "planned",
+        "Book release is described as forthcoming.",
+        1,
+        "Amazon"
+      ]
+    ],
+    "note": "No website or newsletter technology is named; Amazon refers only to planned book distribution.",
+    "content_sha256": "751075adbed2f3c68a8e0e76c9349f1d58a1473ebc46b6f32ea9a4d488873719"
+  },
+  "17": {
+    "reviewed_sections": [
+      0,
+      1
+    ],
+    "tools": [],
+    "note": "Brief growth update supplies no named technology stack.",
+    "content_sha256": "f0a0e593ce733c6d21c8650277688fb399229c2e294286abd4d841a2a94a4aa9"
+  },
+  "18": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tools": [
+      [
+        "Stripe",
+        "Product integration",
+        "used",
+        "Source of customer subscription data synchronized by the product; not evidence of the founder’s own billing provider.",
+        0,
+        "Stripe"
+      ],
+      [
+        "HubSpot",
+        "Product integration",
+        "used",
+        "Destination CRM for customer revenue history and workflows.",
+        0,
+        "HubSpot"
+      ],
+      [
+        "HubSpot AEO tools",
+        "Content research",
+        "used",
+        "Used to identify missing answers to buyer questions.",
+        4,
+        "HubSpot's AEO tools"
+      ]
+    ],
+    "note": "The product integrates Stripe and HubSpot. AI coding tools are mentioned without specific names, so no model or development stack is inferred.",
+    "content_sha256": "665ab3c824c48ca3f4c38a424929022839d4beae6310911bdca64c23f420f00b"
+  },
+  "19": {
+    "reviewed_sections": [
+      2,
+      3,
+      6
+    ],
+    "tools": [
+      [
+        "Retool",
+        "Prototype builder",
+        "former",
+        "Initial no-code prototype preceded the rewritten native app.",
+        3,
+        "Retool"
+      ],
+      [
+        "Google Workspace",
+        "Business productivity",
+        "used",
+        "Named subscription used while rewriting the app.",
+        3,
+        "google workspace"
+      ],
+      [
+        "Supabase",
+        "Application platform",
+        "used",
+        "Named paid service in the app build; exact backend responsibilities are not specified.",
+        3,
+        "supabase"
+      ],
+      [
+        "Vercel",
+        "Deployment platform",
+        "used",
+        "Founder reports staying within its free tier.",
+        3,
+        "Vercel"
+      ],
+      [
+        "Expo Application Services",
+        "Mobile app build service",
+        "used",
+        "Founder reports using its free tier.",
+        3,
+        "Expo Application Services"
+      ]
+    ],
+    "content_sha256": "37f548c8f640abec588d6585916385a9dd0163350257dad736a25c8a69d75405",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "20": {
+    "reviewed_sections": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "tools": [
+      [
+        "Google GSuite",
+        "Productivity",
+        "used",
+        "Familiar suite used while developing the business.",
+        2,
+        "G Suite"
+      ],
+      [
+        "Trello",
+        "Project workflow",
+        "used",
+        "Familiar business workflow tool.",
+        2,
+        "Trello"
+      ],
+      [
+        "Balsamiq",
+        "Prototyping",
+        "used",
+        "Used among the early business and product tools.",
+        2,
+        "Balsamiq"
+      ],
+      [
+        "Clojure",
+        "Application language",
+        "used",
+        "Application implementation language.",
+        7,
+        "Clojure"
+      ],
+      [
+        "ClojureScript",
+        "Application language",
+        "used",
+        "Application implementation language.",
+        7,
+        "ClojureScript"
+      ],
+      [
+        "Kubernetes",
+        "Deployment",
+        "used",
+        "Deploys the application.",
+        7,
+        "Kubernetes"
+      ],
+      [
+        "PostgreSQL",
+        "Database",
+        "used",
+        "Application database.",
+        7,
+        "PostgreSQL"
+      ],
+      [
+        "Google Cloud Platform",
+        "Hosting",
+        "used",
+        "Cloud infrastructure located in Finland.",
+        7,
+        "Google Cloud Platform"
+      ],
+      [
+        "Squarespace",
+        "Website and blog",
+        "used",
+        "Still used at source date, with an intended migration to an unnamed alternative.",
+        7,
+        "Squarespace"
+      ],
+      [
+        "Stripe",
+        "Business operations",
+        "used",
+        "Listed operational tool; exact configuration not specified.",
+        7,
+        "Stripe"
+      ],
+      [
+        "Quaderno",
+        "Business operations",
+        "used",
+        "Listed operational tool; role is not detailed in the passage.",
+        7,
+        "Quaderno"
+      ],
+      [
+        "Starling Bank",
+        "Banking",
+        "used",
+        "Business banking service.",
+        7,
+        "Starling Bank"
+      ],
+      [
+        "Mailchimp",
+        "Business operations",
+        "used",
+        "Listed operational tool; exact email workflow not detailed.",
+        7,
+        "Mailchimp"
+      ],
+      [
+        "Fathom Analytics",
+        "Analytics",
+        "used",
+        "Listed analytics service.",
+        7,
+        "Fathom Analytics"
+      ],
+      [
+        "Slack",
+        "Business operations",
+        "used",
+        "Listed operational tool.",
+        7,
+        "Slack"
+      ],
+      [
+        "Nova",
+        "Development editor",
+        "used",
+        "Preferred development editor.",
+        7,
+        "Nova"
+      ],
+      [
+        "Postico",
+        "Development editor",
+        "used",
+        "Founder lists it among preferred development editors.",
+        7,
+        "Postico"
+      ]
+    ],
+    "content_sha256": "4755d0c7b52a61f9c5b3b49e5ad4359a1e78ceda53c868ed1e11dcd144738771",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "21": {
+    "reviewed_sections": [
+      1,
+      2
+    ],
+    "tools": [
+      [
+        "Stripe",
+        "Subscription reporting",
+        "used",
+        "Founder shares the service’s subscription dashboard.",
+        1,
+        "Stripe"
+      ]
+    ],
+    "note": "This growth update identifies Stripe reporting; a development stack is not specified in the reviewed passages.",
+    "content_sha256": "1ccc71ec0e0fc19a1ab2c5cc9993b21aa9dd9e00cb197d92eb9e5d6527285976"
+  },
+  "22": {
+    "reviewed_sections": [
+      2,
+      3,
+      5,
+      6,
+      7
+    ],
+    "tools": [
+      [
+        "Next.js",
+        "Rejected boilerplate",
+        "former",
+        "Purchased boilerplate used this framework; founder abandoned that approach.",
+        2,
+        "Next.js"
+      ],
+      [
+        "Spring",
+        "Application framework",
+        "used",
+        "Chosen familiar stack after rejecting the boilerplate.",
+        2,
+        "Spring"
+      ],
+      [
+        "Kotlin",
+        "Application language",
+        "used",
+        "Chosen implementation language.",
+        2,
+        "Kotlin"
+      ],
+      [
+        "React",
+        "Frontend",
+        "used",
+        "Part of the chosen implementation stack.",
+        2,
+        "React"
+      ],
+      [
+        "AWS",
+        "Hosting and deployment",
+        "used",
+        "Deployment environment for the product.",
+        2,
+        "AWS"
+      ],
+      [
+        "Canva",
+        "Design inspiration",
+        "mentioned",
+        "Editor interaction inspired the product; no claim it is a runtime dependency.",
+        2,
+        "Canva"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Received initial customer payment through Stripe.",
+        3,
+        "Stripe"
+      ],
+      [
+        "Apollo",
+        "Outreach",
+        "used",
+        "Founder is testing outreach with Apollo.",
+        5,
+        "Apollo"
+      ],
+      [
+        "ChatGPT",
+        "Marketing learning",
+        "used",
+        "Used for prompting while learning promotion.",
+        6,
+        "ChatGPT"
+      ],
+      [
+        "Google Search Console",
+        "SEO",
+        "used",
+        "Search performance monitoring.",
+        7,
+        "Google Search Console"
+      ],
+      [
+        "Google Analytics",
+        "Analytics",
+        "used",
+        "Website analysis.",
+        7,
+        "Google Analytics"
+      ],
+      [
+        "Crisp",
+        "Customer support",
+        "used",
+        "Website chat for customer interaction.",
+        7,
+        "Crisp"
+      ]
+    ],
+    "content_sha256": "0cbf92721c80f1cd6ae909d6621488052b9cbc08b39d1207fd33ec76ebb6d6f5",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "23": {
+    "reviewed_sections": [
+      2,
+      5
+    ],
+    "tools": [
+      [
+        "Ruby on Rails",
+        "Web framework",
+        "used",
+        "Named framework used to build the MVP.",
+        2,
+        "Ruby on Rails"
+      ],
+      [
+        "Xero",
+        "Product integration",
+        "used",
+        "Receipt/accounting synchronization destination.",
+        2,
+        "Xero"
+      ],
+      [
+        "QuickBooks",
+        "Product integration",
+        "used",
+        "Receipt/accounting synchronization destination.",
+        2,
+        "QuickBooks"
+      ]
+    ],
+    "note": "Hosting, SMS and AI extraction services are unnamed. Integrations do not establish which accounting service the founders themselves use.",
+    "content_sha256": "328a470ea4b74587fd9f8ce3cb1f347806fd50d59a4a25f09af2dc24c1ec0b91"
+  },
+  "24": {
+    "reviewed_sections": [
+      2
+    ],
+    "tools": [
+      [
+        "Airtable",
+        "Host ecosystem",
+        "used",
+        "Product and second extension operate in the Airtable ecosystem.",
+        2,
+        "Airtable"
+      ]
+    ],
+    "note": "Reviewed update identifies the extension ecosystem, but not programming languages or backend vendors.",
+    "content_sha256": "4c764475ee6ed694b527d1757c799bcc910a38352819961508b1bbe24fc926c4"
+  },
+  "25": {
+    "reviewed_sections": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Notion API",
+        "Product integration",
+        "used",
+        "Syncs customer Notion databases to spreadsheets.",
+        1,
+        "Notion released their public API"
+      ],
+      [
+        "Google Sheets",
+        "Product integration",
+        "used",
+        "Spreadsheet destination, with formatting and data validation.",
+        2,
+        "Sheets"
+      ],
+      [
+        "Hugo",
+        "Marketing website",
+        "used",
+        "Built the initial landing page.",
+        2,
+        "Hugo"
+      ],
+      [
+        "F5Bot",
+        "Keyword monitoring",
+        "used",
+        "Monitors relevant Reddit discussions.",
+        3,
+        "F5Bot"
+      ],
+      [
+        "Firebase",
+        "Hosting and backend",
+        "used",
+        "Hosts API and landing page with cloud functions.",
+        7,
+        "Firebase"
+      ],
+      [
+        "Firestore",
+        "Database",
+        "used",
+        "Database service named within the Firebase stack.",
+        7,
+        "Firestore"
+      ],
+      [
+        "SendGrid",
+        "Email",
+        "used",
+        "Current email service at source date.",
+        7,
+        "Sendgrid"
+      ],
+      [
+        "Postmark",
+        "Email",
+        "planned",
+        "Considering migrating from SendGrid; not yet confirmed.",
+        7,
+        "Postmark"
+      ],
+      [
+        "Mixpanel",
+        "Product analytics",
+        "used",
+        "Tracks user behavior.",
+        7,
+        "Mixpanel"
+      ],
+      [
+        "Sentry",
+        "Error monitoring",
+        "used",
+        "Application error tracking.",
+        7,
+        "Sentry"
+      ],
+      [
+        "Google error reporting",
+        "Error monitoring",
+        "used",
+        "Used alongside Sentry; exact branded service name not stated.",
+        7,
+        "Google's own error reporting tool"
+      ],
+      [
+        "Tidio",
+        "Customer support",
+        "used",
+        "Customer chat.",
+        7,
+        "Tidio"
+      ],
+      [
+        "Paddle",
+        "Payments",
+        "used",
+        "Payment processing and merchant-of-record service.",
+        7,
+        "Paddle"
+      ],
+      [
+        "Notion",
+        "Internal project management",
+        "used",
+        "Internal projects, notes and research, separate from the integration role.",
+        7,
+        "Notion"
+      ],
+      [
+        "Coda",
+        "Internal project management",
+        "used",
+        "Internal projects, notes and research.",
+        7,
+        "Coda"
+      ]
+    ],
+    "content_sha256": "9e4e37ecbbec8082f4d0a8b4c4e1b53643e3de8662fab18973c752a9f7cdb1d0",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "26": {
+    "reviewed_sections": [
+      2,
+      3,
+      6
+    ],
+    "tools": [
+      [
+        "Zoom",
+        "Product integration",
+        "used",
+        "Named example of integrations added after the initial MVP.",
+        3,
+        "Zoom"
+      ]
+    ],
+    "note": "The source identifies a video-platform integration but does not specify the application’s build stack. Calendly is a competitor comparison, not a dependency.",
+    "content_sha256": "41851c67b4eea5678e41ea7ed8283da9f4ecf154f6019afd85c44eca41de2540"
+  },
+  "27": {
+    "reviewed_sections": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "tools": [
+      [
+        "Stripe",
+        "Payments and tax",
+        "used",
+        "Checkout and tax features used for subscriptions.",
+        2,
+        "Stripe"
+      ],
+      [
+        "Nuxt.js",
+        "Static website framework",
+        "used",
+        "Generated the initial gated-content site.",
+        2,
+        "Nuxt.JS"
+      ],
+      [
+        "Tailwind CSS",
+        "UI styling",
+        "used",
+        "Used to build the application interface.",
+        2,
+        "TailwindCSS"
+      ],
+      [
+        "Tailwind UI",
+        "UI components",
+        "used",
+        "Used to reduce interface design work.",
+        2,
+        "TailwindUI"
+      ],
+      [
+        "Google Analytics",
+        "Analytics",
+        "former",
+        "Replaced with Plausible.",
+        2,
+        "Google Analytics"
+      ],
+      [
+        "Plausible",
+        "Analytics",
+        "used",
+        "Replaced Google Analytics.",
+        2,
+        "Plausible analytics"
+      ],
+      [
+        "Auth0",
+        "Authentication",
+        "former",
+        "Used for the initial site; current stack later uses Supabase authentication.",
+        3,
+        "Auth0"
+      ],
+      [
+        "Sentry",
+        "Error monitoring",
+        "used",
+        "Collects web application errors.",
+        3,
+        "Sentry"
+      ],
+      [
+        "Ahrefs",
+        "SEO",
+        "used",
+        "Keyword research and content-gap analysis.",
+        7,
+        "Ahrefs"
+      ],
+      [
+        "Featured",
+        "Media outreach",
+        "used",
+        "HARO-style service used to seek backlinks.",
+        7,
+        "Featured"
+      ],
+      [
+        "Strapi",
+        "Content management",
+        "used",
+        "Headless content management.",
+        7,
+        "Strapi"
+      ],
+      [
+        "Mercury",
+        "Banking",
+        "used",
+        "Business banking and software-credit perks.",
+        7,
+        "Mercury"
+      ],
+      [
+        "Canva",
+        "Design",
+        "used",
+        "Creates simple website images.",
+        7,
+        "Canva"
+      ],
+      [
+        "Confluence",
+        "Documentation",
+        "used",
+        "Internal documents.",
+        7,
+        "Confluence"
+      ],
+      [
+        "Jira",
+        "Project management",
+        "used",
+        "Project tracking in the Atlassian suite.",
+        7,
+        "JIRA"
+      ],
+      [
+        "Supabase",
+        "Authentication and database service",
+        "used",
+        "Authentication and managed PostgreSQL.",
+        7,
+        "Supabase"
+      ],
+      [
+        "PostgreSQL",
+        "Database",
+        "used",
+        "Database managed through Supabase.",
+        7,
+        "postgres"
+      ],
+      [
+        "Vercel",
+        "Hosting",
+        "used",
+        "Marketing site, web app and serverless functions.",
+        7,
+        "Vercel"
+      ],
+      [
+        "Elastic Email",
+        "Marketing email",
+        "used",
+        "Mailing list and drip workflows.",
+        7,
+        "ElasticEmail"
+      ],
+      [
+        "Mailgun",
+        "Transactional email",
+        "used",
+        "Account-related messages.",
+        7,
+        "MailGun"
+      ],
+      [
+        "draw.io",
+        "Diagramming",
+        "used",
+        "Architecture diagrams and content relationships.",
+        7,
+        "draw.io"
+      ],
+      [
+        "Google Workspace",
+        "Email and file storage",
+        "used",
+        "Email and file storage with diagram integration.",
+        7,
+        "Google Workspace"
+      ]
+    ],
+    "note": "The third-party DNS filtering provider remains unnamed. Source distinguishes initial Auth0 implementation from later Supabase authentication.",
+    "content_sha256": "2542113bb23a509d8d1e66dfaa4c89fb055a102bf934a107c4858c1274cd8165"
+  },
+  "28": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Outseta",
+        "Authentication, billing and support",
+        "used",
+        "Handled common SaaS account and commercial functions.",
+        2,
+        "Outseta"
+      ],
+      [
+        "OpenAI API",
+        "AI generation",
+        "used",
+        "API used for the AI content-generation feature; model is unspecified.",
+        2,
+        "OpenAI"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Integrated with Outseta billing.",
+        7,
+        "Stripe"
+      ]
+    ],
+    "note": "No frontend framework is named. Canva, Envato and quoted users’ design tools are comparisons, not established implementation dependencies.",
+    "content_sha256": "ef0321208e91c10a840694db751bc0df3fb9dfa3534c4997ee6f4a5709e43b52"
+  },
+  "29": {
+    "reviewed_sections": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Stable Diffusion",
+        "Image generation",
+        "used",
+        "Explored open-source image models while developing the initial generation pipeline.",
+        1,
+        "Stable Diffusion"
+      ],
+      [
+        "GPT-3",
+        "AI experimentation",
+        "used",
+        "Experimented with the model before defining the product; not evidence it powers headshots.",
+        1,
+        "GPT-3"
+      ],
+      [
+        "Vue 3",
+        "Frontend",
+        "used",
+        "Initial frontend implementation.",
+        2,
+        "Vue 3"
+      ],
+      [
+        "Nuxt",
+        "Frontend framework",
+        "used",
+        "Framework accompanying Vue in the initial build.",
+        2,
+        "Nuxt"
+      ],
+      [
+        "Supabase",
+        "Authentication",
+        "used",
+        "User login service.",
+        2,
+        "Supabase"
+      ],
+      [
+        "PostgreSQL",
+        "Database",
+        "used",
+        "Application database.",
+        2,
+        "PostgreSQL"
+      ],
+      [
+        "Vercel",
+        "Deployment",
+        "used",
+        "Deployment platform.",
+        2,
+        "Vercel"
+      ],
+      [
+        "Node.js",
+        "Backend",
+        "used",
+        "Initial backend runtime.",
+        2,
+        "Node.js"
+      ],
+      [
+        "Canva",
+        "Design",
+        "used",
+        "Created the early logo.",
+        2,
+        "Canva"
+      ],
+      [
+        "ChatGPT",
+        "Content creation",
+        "used",
+        "Helped write early SEO blog content.",
+        2,
+        "ChatGPT"
+      ],
+      [
+        "Revolut",
+        "Banking",
+        "used",
+        "Used to start receiving payments while conventional banking setup lagged.",
+        2,
+        "Revolut"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Payment collection.",
+        2,
+        "Stripe"
+      ],
+      [
+        "Customer.io",
+        "Marketing automation",
+        "used",
+        "Automated feedback, messaging and support handoff workflows.",
+        7,
+        "customer.io"
+      ],
+      [
+        "Mixpanel",
+        "Product analytics",
+        "used",
+        "Weekly reporting and traffic/conversion analysis.",
+        7,
+        "Mixpanel"
+      ]
+    ],
+    "note": "Prior Minecraft/Java and Azure work concerns earlier ventures, so those technologies are not assigned to BetterPic.",
+    "content_sha256": "cbb8356c4f6082e1be15f73ff521ae9450a0b46255ab4ff405d41a5c664850b8"
+  },
+  "30": {
+    "reviewed_sections": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "tools": [
+      [
+        "Python",
+        "Backend language",
+        "used",
+        "Backend and original product version.",
+        2,
+        "python"
+      ],
+      [
+        "React",
+        "Frontend",
+        "used",
+        "Frontend of the second product version.",
+        2,
+        "ReactJS"
+      ],
+      [
+        "Next.js",
+        "Frontend framework",
+        "used",
+        "Frontend of the second product version.",
+        2,
+        "NextJS"
+      ],
+      [
+        "Jira",
+        "Project management",
+        "used",
+        "Project planning and tasks.",
+        7,
+        "Jira"
+      ],
+      [
+        "Google Analytics 4",
+        "Analytics",
+        "used",
+        "User-behavior analysis.",
+        7,
+        "Google Analytics 4"
+      ],
+      [
+        "Amplitude",
+        "Product analytics",
+        "used",
+        "User-behavior analysis.",
+        7,
+        "Amplitude"
+      ],
+      [
+        "Frill",
+        "Product announcements",
+        "used",
+        "Messages and announcements to users.",
+        7,
+        "Frill"
+      ],
+      [
+        "SendPulse",
+        "Email marketing",
+        "used",
+        "Email campaign platform.",
+        7,
+        "SendPulse"
+      ]
+    ],
+    "note": "Planned AI features do not name a provider or model.",
+    "content_sha256": "9ea12149320bc00b3572661c8fb16f33de5403ca161f0811afc9f1dd5ce48f65"
+  },
+  "31": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "tools": [
+      [
+        "OpenAI models",
+        "AI document generation",
+        "used",
+        "Models and chunked API requests used in document generators; model versions unspecified.",
+        2,
+        "OpenAI"
+      ],
+      [
+        "Bubble",
+        "Application builder",
+        "used",
+        "Explicitly named implementation platform.",
+        7,
+        "bubble.io"
+      ],
+      [
+        "ISMS Policy Generator",
+        "Own compliance documentation",
+        "used",
+        "Founder uses the company’s own SaaS for its information-security documentation.",
+        4,
+        "my own SaaS"
+      ]
+    ],
+    "note": "Founder deliberately does not disclose the rest of the stack. Other references to ChatGPT training concern a separate educational product.",
+    "content_sha256": "8ab1a65f73897b51fe108c01229350619fcbaf728296b384464e943df5f5318b"
+  },
+  "32": {
+    "reviewed_sections": [
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "tools": [
+      [
+        "Fiverr",
+        "Design hiring",
+        "used",
+        "Hired a designer for the logo and leaderboard.",
+        2,
+        "Fiverr"
+      ],
+      [
+        "React",
+        "Frontend",
+        "used",
+        "Listed development stack.",
+        7,
+        "React"
+      ],
+      [
+        "Next.js",
+        "Frontend framework",
+        "used",
+        "Listed development stack.",
+        7,
+        "NextJS"
+      ],
+      [
+        "GitHub Copilot",
+        "Coding assistant",
+        "used",
+        "Listed development assistant.",
+        7,
+        "GitHub CoPilot"
+      ],
+      [
+        "Firebase",
+        "Application platform",
+        "used",
+        "Listed development platform; exact services not specified.",
+        7,
+        "Google Firebase"
+      ],
+      [
+        "Vercel",
+        "Deployment",
+        "used",
+        "Listed development service.",
+        7,
+        "Vercel"
+      ],
+      [
+        "Sentry",
+        "Development tooling",
+        "used",
+        "Listed development tool; exact monitoring setup not specified.",
+        7,
+        "Sentry"
+      ],
+      [
+        "LogSnag",
+        "Development tooling",
+        "used",
+        "Listed development tool; exact event setup not specified.",
+        7,
+        "LogSnag"
+      ],
+      [
+        "SendGrid",
+        "Development email service",
+        "used",
+        "Listed development service; exact message types not specified.",
+        7,
+        "Sendgrid"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Customer payments; first sale is also described earlier.",
+        7,
+        "Stripe"
+      ],
+      [
+        "HelpKit",
+        "Customer-facing support",
+        "used",
+        "Listed customer-facing tool.",
+        7,
+        "HelpKit"
+      ],
+      [
+        "Canny",
+        "Customer-facing feedback",
+        "used",
+        "Listed customer-facing tool; exact workflow not specified.",
+        7,
+        "Canny"
+      ],
+      [
+        "Canva",
+        "Customer-facing assets",
+        "used",
+        "Listed customer-facing tool.",
+        7,
+        "Canva"
+      ],
+      [
+        "Apollo",
+        "Customer acquisition tooling",
+        "used",
+        "Listed acquisition tool.",
+        7,
+        "Apollo"
+      ],
+      [
+        "Dux-Soup",
+        "Customer acquisition tooling",
+        "used",
+        "Listed acquisition tool.",
+        7,
+        "Dux-Soup"
+      ],
+      [
+        "LinkedIn",
+        "Customer acquisition platform",
+        "used",
+        "Listed acquisition platform.",
+        7,
+        "LinkedIn"
+      ],
+      [
+        "Rewardful",
+        "Customer acquisition tooling",
+        "used",
+        "Listed acquisition tool; exact program configuration not specified.",
+        7,
+        "Rewardful"
+      ]
+    ],
+    "content_sha256": "0d99d6613880bed75718312c0d5861645d7afeda4d45a9190ad141739214e2c1",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "33": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Google Drive",
+        "Product integration",
+        "used",
+        "Initial interface accesses customer Drive files.",
+        2,
+        "Drive"
+      ],
+      [
+        "Google Sheets",
+        "Host ecosystem",
+        "used",
+        "Product adds customer files into spreadsheets.",
+        3,
+        "Google sheet"
+      ],
+      [
+        "Clicky",
+        "Analytics",
+        "used",
+        "Adopted for website analytics.",
+        7,
+        "Clicky"
+      ],
+      [
+        "Google Analytics",
+        "Analytics comparison",
+        "mentioned",
+        "Compared unfavorably with Clicky; passage does not explicitly establish prior usage.",
+        7,
+        "Google Analytics"
+      ],
+      [
+        "SocialChamp",
+        "Social media management",
+        "used",
+        "Social publishing management.",
+        7,
+        "SocialChamp"
+      ],
+      [
+        "Trello",
+        "Product management",
+        "used",
+        "Product workflow.",
+        7,
+        "Trello"
+      ],
+      [
+        "MailerLite",
+        "Newsletters",
+        "used",
+        "Newsletter delivery.",
+        7,
+        "Mailerlite"
+      ],
+      [
+        "Mailjet",
+        "Transactional email",
+        "used",
+        "Transactional messages.",
+        7,
+        "Mailjet"
+      ],
+      [
+        "Ruul.io",
+        "Freelancer management",
+        "used",
+        "Manages freelancers.",
+        7,
+        "Ruul.io"
+      ],
+      [
+        "DigitalOcean",
+        "Hosting",
+        "used",
+        "Application hosting.",
+        7,
+        "DigitalOcean"
+      ],
+      [
+        "Laravel Forge",
+        "Server management",
+        "used",
+        "Manages servers; does not alone establish the app’s framework.",
+        7,
+        "Laravel Forge"
+      ]
+    ],
+    "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "34": {
+    "reviewed_sections": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "tools": [
+      [
+        "Figma",
+        "Wireframing",
+        "used",
+        "Low-fidelity product flows and interface mockups.",
+        2,
+        "Figma"
+      ],
+      [
+        "Breakcold",
+        "Social selling",
+        "planned",
+        "Described as part of increased LinkedIn selling plans.",
+        4,
+        "Breakcold"
+      ],
+      [
+        "F5Bot",
+        "Keyword alerts",
+        "used",
+        "Alerts for relevant Reddit discussions.",
+        4,
+        "f5bot"
+      ],
+      [
+        "OpenAI",
+        "AI infrastructure",
+        "used",
+        "Core model provider; exact production versions not specified.",
+        7,
+        "OpenAI"
+      ],
+      [
+        "ChatGPT",
+        "Internal AI assistant",
+        "used",
+        "Founders report using it several times daily.",
+        7,
+        "ChatGPT"
+      ],
+      [
+        "CarbonAI",
+        "Knowledge integrations",
+        "used",
+        "Powers knowledge-source integrations.",
+        7,
+        "CarbonAI"
+      ],
+      [
+        "Portkey",
+        "LLM debugging",
+        "used",
+        "Helps debug model requests.",
+        7,
+        "Portkey"
+      ],
+      [
+        "Slack",
+        "Team communication",
+        "used",
+        "Primary remote team communication.",
+        7,
+        "Slack"
+      ],
+      [
+        "Google Meet",
+        "Video calls",
+        "used",
+        "Occasional team meetings.",
+        7,
+        "Google Meet"
+      ],
+      [
+        "Notion",
+        "Documentation and planning",
+        "used",
+        "Business documentation, tasks and roadmaps.",
+        7,
+        "Notion"
+      ],
+      [
+        "Typefully",
+        "Social scheduling",
+        "used",
+        "Social-media scheduling.",
+        7,
+        "Typefully"
+      ],
+      [
+        "Bubble",
+        "Frontend builder",
+        "used",
+        "The product frontend is built on Bubble.",
+        7,
+        "Bubble"
+      ],
+      [
+        "Customer.io",
+        "Customer communication",
+        "used",
+        "Email and communication workflows.",
+        7,
+        "CustomerIO"
+      ],
+      [
+        "Loom",
+        "Asynchronous video",
+        "used",
+        "Bug reports, demos and customer explanations.",
+        7,
+        "Loom"
+      ],
+      [
+        "Browserless",
+        "Infrastructure",
+        "used",
+        "Named as early infrastructure; exact workload not detailed.",
+        7,
+        "Browserless"
+      ],
+      [
+        "VWO",
+        "Experimentation",
+        "used",
+        "Runs landing-page A/B tests.",
+        6,
+        "VWO"
+      ]
+    ],
+    "note": "Zapier is general advice, not an established dependency. Earlier GPT-3 experiments for other products are not assigned as the current model version.",
+    "content_sha256": "a67863b423450cde6e61bf8f84964bb62755f6e9a05bc9533b8d22f09c799a90"
+  },
+  "35": {
+    "reviewed_sections": [
+      1,
+      2
+    ],
+    "tools": [
+      [
+        "React",
+        "Frontend",
+        "used",
+        "Part of the initial application stack.",
+        2,
+        "React"
+      ],
+      [
+        "Node.js",
+        "Backend",
+        "used",
+        "Part of the initial application stack.",
+        2,
+        "NodeJS"
+      ],
+      [
+        "MongoDB",
+        "Database",
+        "used",
+        "Application database.",
+        2,
+        "MongoDB"
+      ],
+      [
+        "DigitalOcean",
+        "Hosting",
+        "used",
+        "Self-hosted on a VPS.",
+        2,
+        "DigitalOcean"
+      ],
+      [
+        "Amazon S3",
+        "Asset storage",
+        "used",
+        "Stores product assets.",
+        2,
+        "AWS S3"
+      ],
+      [
+        "Stripe Atlas",
+        "Company formation",
+        "used",
+        "Used to register the LLC.",
+        2,
+        "Stripe Atlas"
+      ]
+    ],
+    "content_sha256": "a0eff497626cb85a8b9b50d34117c342f37c9c93bd2e41e855e7a62cf29fdc07",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "36": {
+    "reviewed_sections": [
+      0,
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Tailwind CSS",
+        "Underlying styling framework",
+        "used",
+        "Extension operates on Tailwind-based styling.",
+        0,
+        "Tailwind CSS"
+      ],
+      [
+        "Vue.js",
+        "Application framework",
+        "used",
+        "Initial extension is packaged from a Vue app.",
+        2,
+        "Vue.js"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Payment integration.",
+        2,
+        "Stripe"
+      ],
+      [
+        "Simple Analytics",
+        "Analytics",
+        "used",
+        "Web analytics with a public dashboard.",
+        7,
+        "Simple Analytics"
+      ],
+      [
+        "Bento",
+        "Email marketing",
+        "used",
+        "Email marketing and source-to-conversion tracking.",
+        7,
+        "Bento"
+      ],
+      [
+        "BrandBird",
+        "Marketing design",
+        "used",
+        "Produces marketing assets.",
+        7,
+        "BrandBird"
+      ]
+    ],
+    "content_sha256": "bdef671f4b3b27578f97dbb1659f62c4c3c68c24578a2b645b30787cdd0dbafb",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "37": {
+    "reviewed_sections": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "tools": [
+      [
+        "Featurebase",
+        "Customer roadmap",
+        "used",
+        "Founder links the public feedback roadmap hosted on featurebase.app.",
+        0,
+        "waypointbudget.featurebase.app"
+      ],
+      [
+        "HTML",
+        "Application markup",
+        "unclear",
+        "Editorial narrative says likely; actual usage is not established.",
+        2,
+        "HTML"
+      ],
+      [
+        "CSS",
+        "Application styling",
+        "unclear",
+        "Editorial narrative says likely; actual usage is not established.",
+        2,
+        "CSS"
+      ],
+      [
+        "JavaScript",
+        "Application language",
+        "unclear",
+        "Editorial narrative says likely; actual usage is not established.",
+        2,
+        "JavaScript"
+      ],
+      [
+        "Claude",
+        "Internal AI assistant",
+        "used",
+        "Founder uses it for thinking, copywriting and strategy.",
+        3,
+        "Claude"
+      ]
+    ],
+    "note": "The HTML/CSS/JavaScript statement is explicitly speculative editorial text. Claude is an internal assistant, not established as the budgeting app’s runtime model.",
+    "content_sha256": "20e69f70faa9ba87234f148f29a69aef657aac2fabb0d36b17669cd520d46c0c"
+  },
+  "38": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Angular 1.x",
+        "Frontend framework",
+        "used",
+        "Learned for the initial web application.",
+        2,
+        "Angular 1.x"
+      ],
+      [
+        "HTML",
+        "Web markup",
+        "used",
+        "Used alongside the initial web implementation.",
+        2,
+        "HTML"
+      ],
+      [
+        "PHP",
+        "Backend language",
+        "used",
+        "Founder wrote a small framework to accelerate development.",
+        2,
+        "PHP"
+      ],
+      [
+        "HubSpot",
+        "CRM",
+        "used",
+        "Lead, sales, onboarding and upsell workflow.",
+        7,
+        "Hubspot"
+      ],
+      [
+        "ClickUp",
+        "Project management",
+        "used",
+        "Operational project tracking.",
+        7,
+        "ClickUp"
+      ],
+      [
+        "Zoho",
+        "Finance operations",
+        "used",
+        "Subscriptions, books and invoices.",
+        7,
+        "Zoho"
+      ],
+      [
+        "AWS",
+        "Infrastructure",
+        "used",
+        "Application infrastructure.",
+        7,
+        "AWS"
+      ],
+      [
+        "Upwork",
+        "Freelancer hiring",
+        "used",
+        "One-off jobs and freelancers.",
+        7,
+        "Upwork"
+      ],
+      [
+        "Google GSuite",
+        "Communication and files",
+        "used",
+        "Team communication and file storage.",
+        7,
+        "G-Suite"
+      ]
+    ],
+    "content_sha256": "2e83721037adfeec80b2c2d95f39e80bc455c6c066fe7c49be9688132af8d0a2",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "39": {
+    "reviewed_sections": [
+      0,
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "GPT-3",
+        "AI resume workflow",
+        "used",
+        "Incorporated into the resume workflow in December 2020; not necessarily the current model.",
+        0,
+        "GPT-3"
+      ],
+      [
+        "Microsoft Word",
+        "Initial template product",
+        "former",
+        "The first MVP was a Word template before the SaaS version.",
+        2,
+        "Microsoft Word"
+      ],
+      [
+        "Webflow",
+        "Website builder",
+        "used",
+        "Founder says he built the site using Webflow; source spells the site Reiz.ai.",
+        7,
+        "Webflow"
+      ]
+    ],
+    "note": "The source does not disclose the SaaS application framework or hosting. A historical GPT-3 integration does not establish the present model version.",
+    "content_sha256": "2fdecf84544a0c143fd7fa59652d3651494441fb7c5f60b634497e0b2a26402f"
+  },
+  "40": {
+    "reviewed_sections": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "tools": [
+      [
+        "GPT-3 API",
+        "AI text generation",
+        "used",
+        "Generates content from user inputs and examples.",
+        2,
+        "GPT-3 Artificial Intelligence API"
+      ],
+      [
+        "Google Analytics",
+        "Analytics",
+        "used",
+        "Traffic source and user-location analysis.",
+        7,
+        "Google Analytics"
+      ],
+      [
+        "Segment",
+        "Event routing",
+        "used",
+        "Routes user-event data to other services, including ad platforms.",
+        7,
+        "Segment"
+      ],
+      [
+        "June.so",
+        "Product analytics",
+        "used",
+        "Identifies usage, power users and friction points.",
+        7,
+        "June.so"
+      ],
+      [
+        "Facebook Groups",
+        "Customer community",
+        "used",
+        "Founder operates a user community for conversation and feedback.",
+        7,
+        "Facebook Groups"
+      ]
+    ],
+    "content_sha256": "e9ff0aeb5b87c62612376e6fdec161ecf8a7e78c6029c526a71469dde821ed6b",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "41": {
+    "reviewed_sections": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+    ],
+    "tools": [
+      [
+        "Facebook API",
+        "Product integration",
+        "used",
+        "Initial post-scheduling integration.",
+        2,
+        "Facebook"
+      ],
+      [
+        "Twitter API",
+        "Product integration",
+        "used",
+        "Initial post-scheduling integration.",
+        2,
+        "Twitter"
+      ],
+      [
+        "Instagram API",
+        "Product integration",
+        "used",
+        "Source reports a prior access restriction that affected users.",
+        6,
+        "Instagram API"
+      ],
+      [
+        "SocialBu",
+        "Internal social management",
+        "used",
+        "Uses its own product for social accounts.",
+        7,
+        "SocialBu"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Payment processing.",
+        7,
+        "Stripe"
+      ],
+      [
+        "Mailgun",
+        "Transactional email",
+        "used",
+        "Transactional mail.",
+        7,
+        "MailGun"
+      ],
+      [
+        "ActiveCampaign",
+        "Marketing automation",
+        "used",
+        "Marketing and sales automation.",
+        7,
+        "ActiveCampaign"
+      ],
+      [
+        "Basecamp",
+        "Team workflow",
+        "used",
+        "Team communication and work management.",
+        7,
+        "Basecamp"
+      ],
+      [
+        "Help Scout",
+        "Customer support",
+        "used",
+        "Support and hosted knowledge base.",
+        7,
+        "HelpScout"
+      ],
+      [
+        "Google Suite",
+        "Email hosting",
+        "used",
+        "Company email.",
+        7,
+        "Google Suite"
+      ],
+      [
+        "DigitalOcean",
+        "Hosting",
+        "used",
+        "Servers.",
+        7,
+        "DigitalOcean"
+      ],
+      [
+        "Upvoty",
+        "Feedback management",
+        "used",
+        "Customer feedback.",
+        7,
+        "Upvoty"
+      ],
+      [
+        "Headway",
+        "Product updates",
+        "used",
+        "In-app updates.",
+        7,
+        "Headway"
+      ],
+      [
+        "Google Analytics",
+        "Analytics",
+        "used",
+        "Website analytics.",
+        7,
+        "Google Analytics"
+      ],
+      [
+        "Hotjar",
+        "Analytics",
+        "used",
+        "User-behavior analytics.",
+        7,
+        "Hotjar"
+      ],
+      [
+        "WordPress",
+        "Blog",
+        "used",
+        "Hosts the blog.",
+        7,
+        "WordPress"
+      ],
+      [
+        "Ahrefs",
+        "SEO research",
+        "used",
+        "Keyword/content research; source spells the name Ahref.",
+        5,
+        "Ahref"
+      ],
+      [
+        "AnswerThePublic",
+        "Content research",
+        "used",
+        "Keyword and content planning.",
+        5,
+        "AnswerThePublic"
+      ],
+      [
+        "Google Trends",
+        "Content research",
+        "used",
+        "Keyword and content planning.",
+        5,
+        "Google Trends"
+      ]
+    ],
+    "content_sha256": "a23915d5e844bf31db699a2dc16d0c57c19d946bac63e1bfa8a1d1c88a941d93",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "42": {
+    "reviewed_sections": [
+      3,
+      5,
+      6
+    ],
+    "tools": [
+      [
+        "Figma",
+        "Product design",
+        "used",
+        "Designed the initial product after landing-page validation.",
+        3,
+        "Figma"
+      ],
+      [
+        "Stripe payment links",
+        "Early payments",
+        "used",
+        "Early manually managed payment links before integrated product billing.",
+        3,
+        "Stripe payment links"
+      ],
+      [
+        "Slack",
+        "Internal communication",
+        "used",
+        "Team shared revenue updates through Slack.",
+        3,
+        "Slack"
+      ]
+    ],
+    "note": "No programming language, database or hosting provider is specified. Community channels mentioned in marketing strategy are not inferred as the internal stack.",
+    "content_sha256": "19c2a41928cda88e0e6febbf22296473f354b6d7963c366b26bf93dc99da6125"
+  },
+  "43": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Cloudflare Pages",
+        "Landing-page hosting",
+        "used",
+        "Hosted the initial landing page.",
+        2,
+        "Cloudflare Pages"
+      ],
+      [
+        "Render",
+        "Hosting",
+        "used",
+        "Listed domain and hosting service.",
+        7,
+        "Render"
+      ],
+      [
+        "Cloudflare",
+        "Domains and hosting",
+        "used",
+        "Listed domain and hosting service.",
+        7,
+        "Cloudflare"
+      ],
+      [
+        "Bento",
+        "Email",
+        "used",
+        "Email service.",
+        7,
+        "Bento"
+      ],
+      [
+        "Google GSuite",
+        "Email",
+        "used",
+        "Email suite.",
+        7,
+        "GSuite"
+      ],
+      [
+        "Paddle",
+        "Payments",
+        "used",
+        "Payment service.",
+        7,
+        "Paddle"
+      ],
+      [
+        "KeySearch",
+        "SEO",
+        "used",
+        "Listed SEO tool.",
+        7,
+        "KeySearch"
+      ],
+      [
+        "Astro",
+        "Website/SEO tooling",
+        "used",
+        "Listed under SEO by the founder; implementation details are not supplied.",
+        7,
+        "Astro"
+      ],
+      [
+        "Tailwind UI",
+        "Landing-page template",
+        "used",
+        "Landing page and template components.",
+        7,
+        "TailwindUI"
+      ],
+      [
+        "Xnapper",
+        "Marketing images",
+        "used",
+        "Creates marketing visuals.",
+        7,
+        "Xnapper"
+      ],
+      [
+        "Screen Studio",
+        "Marketing video",
+        "used",
+        "Creates marketing videos.",
+        7,
+        "Screen Studio"
+      ],
+      [
+        "Rewardful",
+        "Affiliates",
+        "used",
+        "Affiliate tooling.",
+        7,
+        "Rewardful"
+      ],
+      [
+        "Figma",
+        "Design",
+        "used",
+        "Design tool.",
+        7,
+        "Figma"
+      ]
+    ],
+    "content_sha256": "2f5aa8bd4c5a837c394c8957fccdb608e6521436b394e8fc489a2b5d17469d2b",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "44": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Visual Studio Code",
+        "Development editor",
+        "used",
+        "Initial coding environment.",
+        2,
+        "VSCode"
+      ],
+      [
+        "OpenAI API",
+        "AI processing",
+        "used",
+        "Model API used for the audio-to-formatted-notes workflow; specific model unspecified.",
+        2,
+        "OpenAI API"
+      ],
+      [
+        "Cursor",
+        "Coding assistant/editor",
+        "used",
+        "Founder’s coding tool.",
+        7,
+        "Cursor"
+      ],
+      [
+        "ChatGPT",
+        "Coding assistant",
+        "used",
+        "Used while coding, separate from product model API.",
+        7,
+        "ChatGPT"
+      ],
+      [
+        "Copilot",
+        "Coding assistant",
+        "used",
+        "Named coding assistant; full vendor label not supplied.",
+        7,
+        "Copilot"
+      ],
+      [
+        "Nuxt",
+        "Web framework",
+        "used",
+        "Recently adopted framework at source date.",
+        7,
+        "Nuxt"
+      ],
+      [
+        "Vanilla JavaScript/HTML/CSS",
+        "Previous implementation approach",
+        "former",
+        "Founder says earlier projects used these directly before switching to Nuxt; this does not mean those languages disappear inside the framework.",
+        7,
+        "vanilla Javascript, HTML, and CSS"
+      ],
+      [
+        "Plausible Analytics",
+        "Analytics",
+        "used",
+        "Marketing analytics tool.",
+        7,
+        "Plausible Analytics"
+      ],
+      [
+        "Simple Analytics",
+        "Analytics",
+        "used",
+        "Also used for analytics.",
+        7,
+        "Simple Analytics"
+      ],
+      [
+        "Bento",
+        "Email marketing",
+        "used",
+        "Email marketing.",
+        7,
+        "Bento"
+      ]
+    ],
+    "content_sha256": "ef741150cedef0919892c87ff8bce3203fb1ca6f11b7a65a104a2ef92f7598eb",
+    "note": "Source-dated tools from reviewed build and operations passages. Tool usage does not establish the current stack or suitability for replication. No additional source quotations are published."
+  },
+  "45": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9
+    ],
+    "tools": [
+      [
+        "Crisp Chat",
+        "Customer support",
+        "used",
+        "Instant messaging support.",
+        7,
+        "Crisp Chat"
+      ],
+      [
+        "Hotjar",
+        "UX analytics",
+        "used",
+        "User-experience analysis.",
+        7,
+        "HotJar"
+      ],
+      [
+        "Google Analytics",
+        "Website analytics",
+        "used",
+        "Website analysis.",
+        7,
+        "Google Analytics"
+      ],
+      [
+        "Google GSuite",
+        "Company email",
+        "used",
+        "Company email.",
+        7,
+        "G Suite"
+      ],
+      [
+        "EmailOctopus",
+        "Email marketing",
+        "used",
+        "Email campaigns.",
+        7,
+        "Email Octopus"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Payment processing.",
+        7,
+        "Stripe"
+      ],
+      [
+        "Google reCAPTCHA v3",
+        "Spam protection",
+        "used",
+        "Spam prevention.",
+        7,
+        "Google reCAPTCHA v3"
+      ],
+      [
+        "AWS",
+        "Hosting",
+        "used",
+        "Platform hosting.",
+        7,
+        "Amazon Web Services"
+      ],
+      [
+        "Sentry",
+        "Bug tracking",
+        "used",
+        "Error monitoring.",
+        7,
+        "Sentry"
+      ],
+      [
+        "Ahrefs",
+        "Keyword research",
+        "used",
+        "Researched lower-competition keywords for landing pages.",
+        4,
+        "Ahrefs"
+      ]
+    ],
+    "note": "Communities and general advice about Google Trends are not assigned as implementation tools.",
+    "content_sha256": "9608a0c4d16afc16012f19ca44bbbd10f78de3772c271dd763636de1f2ad3810"
+  },
+  "46": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Upwork",
+        "Developer hiring",
+        "used",
+        "Hired independent developers.",
+        2,
+        "Upwork"
+      ],
+      [
+        "WordPress",
+        "Marketing website",
+        "used",
+        "Built the preliminary public-facing website.",
+        2,
+        "Wordpress"
+      ],
+      [
+        "Twilio",
+        "Communications backend",
+        "used",
+        "Off-the-shelf communication services form part of the backend.",
+        2,
+        "Twilio"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Payment processor.",
+        7,
+        "Stripe"
+      ]
+    ],
+    "note": "The rest of the application is described only as custom software. Founder familiarity with HTML/CSS does not establish the commissioned app’s languages.",
+    "content_sha256": "5e810ba18625e77ad9c5506146b5c557aee11e210fcb00ebb6d9618dfd925106"
+  },
+  "47": {
+    "reviewed_sections": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "Stripe",
+        "Payments for APITemplate.io",
+        "used",
+        "Explicitly part of the APITemplate.io build described in this CraftMyPDF-labeled article.",
+        2,
+        "Stripe"
+      ],
+      [
+        "WordPress",
+        "APITemplate.io marketing website",
+        "used",
+        "Initial website in the APITemplate.io launch narrative.",
+        3,
+        "WordPress"
+      ],
+      [
+        "AWS",
+        "Hosting",
+        "used",
+        "Listed business hosting service; article spans two PDF-generation products.",
+        7,
+        "AWS"
+      ],
+      [
+        "Make.com",
+        "Automation",
+        "used",
+        "Business process automation.",
+        7,
+        "Make.com"
+      ],
+      [
+        "Notion",
+        "Planning",
+        "used",
+        "Tasks and planning.",
+        7,
+        "Notion"
+      ],
+      [
+        "MindMeister",
+        "Mind mapping",
+        "used",
+        "Mind mapping.",
+        7,
+        "MindMeister"
+      ],
+      [
+        "Lucidchart",
+        "Business tooling",
+        "used",
+        "Listed without a specific role.",
+        7,
+        "Lucidchart"
+      ],
+      [
+        "ChartMogul",
+        "Business tooling",
+        "used",
+        "Listed without a specific role.",
+        7,
+        "ChartMogul"
+      ]
+    ],
+    "note": "Scope warning: the CraftMyPDF-labeled source describes APITemplate.io’s build and launch as well as the shared business. Tools tied to that build are labeled accordingly; do not assume an identical stack for each product.",
+    "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49"
+  },
+  "48": {
+    "reviewed_sections": [
+      2,
+      3,
+      6
+    ],
+    "tools": [
+      [
+        "Google Analytics",
+        "Marketing analytics",
+        "used",
+        "Part of the marketing suite.",
+        6,
+        "Google Analytics"
+      ],
+      [
+        "Google Search Console",
+        "Search analytics",
+        "used",
+        "Part of the marketing suite.",
+        6,
+        "Search Console"
+      ],
+      [
+        "Google Optimize",
+        "Marketing experimentation",
+        "used",
+        "Named historical marketing tool; no assertion of present availability or use.",
+        6,
+        "Optimize"
+      ],
+      [
+        "Google Tag Manager",
+        "Marketing tags",
+        "used",
+        "Part of the marketing suite.",
+        6,
+        "Tag manager"
+      ],
+      [
+        "Semrush",
+        "SEO",
+        "used",
+        "SEO, content and competitor research.",
+        6,
+        "Semrush"
+      ],
+      [
+        "Intercom",
+        "Customer engagement",
+        "used",
+        "User and customer engagement.",
+        6,
+        "Intercom"
+      ],
+      [
+        "HubSpot",
+        "Customer engagement",
+        "used",
+        "User and customer engagement.",
+        6,
+        "Hubspot"
+      ]
+    ],
+    "note": "Historical source identifies marketing software, not the application’s programming stack. Usage is dated to the interview.",
+    "content_sha256": "b44e66e8a5180a4215f6e9eb1ab437a2776f2ff8afb0338ab82a6b4535767364"
+  },
+  "49": {
+    "reviewed_sections": [
+      2,
+      6
+    ],
+    "tools": [
+      [
+        "Facebook Ads API",
+        "Product integration",
+        "used",
+        "Third-party API used by the ad-creation/optimization platform.",
+        2,
+        "Facebook Ads API"
+      ],
+      [
+        "Google Ads API",
+        "Product integration",
+        "used",
+        "Third-party API used by the platform.",
+        2,
+        "Google Ads API"
+      ],
+      [
+        "ClickUp",
+        "Project management",
+        "used",
+        "Tasks and development sprints.",
+        6,
+        "ClickUp"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Payment service.",
+        6,
+        "Stripe"
+      ],
+      [
+        "Segment",
+        "Tracking",
+        "used",
+        "Tracking infrastructure.",
+        6,
+        "Segment"
+      ],
+      [
+        "SendGrid",
+        "Email",
+        "used",
+        "Email service.",
+        6,
+        "Sendgrid"
+      ]
+    ],
+    "note": "Advertising APIs are product dependencies here; their presence alone does not establish the founder’s paid customer-acquisition results.",
+    "content_sha256": "8f2f2a572375f9e88753a10a0145c187cfdc515cb2cc1952e2de166eb346c16c"
+  },
+  "50": {
+    "reviewed_sections": [
+      2,
+      3,
+      7
+    ],
+    "tools": [
+      [
+        "PHP",
+        "Application language",
+        "used",
+        "Founder describes the stack as mostly PHP.",
+        7,
+        "PHP"
+      ],
+      [
+        "Slack",
+        "Team communication",
+        "used",
+        "Internal discussions.",
+        7,
+        "Slack"
+      ],
+      [
+        "Trello",
+        "Project management",
+        "used",
+        "Tasks and progress tracking.",
+        7,
+        "Trello"
+      ],
+      [
+        "Google Analytics",
+        "Analytics",
+        "used",
+        "Traffic and user-behavior analysis.",
+        7,
+        "Google Analytics"
+      ],
+      [
+        "Mailchimp",
+        "Email marketing",
+        "used",
+        "Updates and campaign emails.",
+        7,
+        "Mailchimp"
+      ],
+      [
+        "Stripe",
+        "Payments",
+        "used",
+        "Payment processing.",
+        7,
+        "Stripe"
+      ]
+    ],
+    "note": "The source explicitly says Shopify is not used, so it is excluded. AI model/provider is unspecified.",
+    "content_sha256": "c217bce5a5f75524f5c2d63c9058e5ae79bdb6e43e316ecf709214f82140a2dc"
+  },
+  "51": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "tools": [
+      [
+        "Google Search Console",
+        "Product integration",
+        "used",
+        "Customer SEO dashboard imports data from this source.",
+        1,
+        "Google Search Console"
+      ],
+      [
+        "Google Analytics",
+        "Product integration",
+        "used",
+        "Customer SEO dashboard imports analytics data.",
+        1,
+        "Google Analytics"
+      ]
+    ],
+    "note": "The update discusses crawler scaling without naming implementation languages, database or hosting.",
+    "content_sha256": "828e7d78a85b3b393af2932d4d7aaaa639e87eeb1478c7d09d8bc483e338c4bb"
+  },
+  "52": {
+    "reviewed_sections": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "tools": [],
+    "note": "The update does not establish a build or operating stack. Webflow, Squarespace, Wix and Excel are product comparisons, and Tailwind UI appears only in a book-author reference.",
+    "content_sha256": "329e3af00ec86350d165f8a09b83d4091d8766ba28b7f1b9d7e19a7c37f32503"
+  }
+}

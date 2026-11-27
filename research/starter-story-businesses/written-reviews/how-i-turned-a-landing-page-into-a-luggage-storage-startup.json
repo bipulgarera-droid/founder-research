@@ -1,0 +1,223 @@
+{
+  "id": "story-how-i-turned-a-landing-page-into-a-luggage-storage-startup",
+  "business_name": "Bounce",
+  "business_domain": "usebounce.com",
+  "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup",
+  "content_sha256": "adf11e3aa1a2a7117e35dd921f1c421f05415b407172e9cd247b654002007588",
+  "source_published_at": "2019-04-22T00:00:00+00:00",
+  "source_word_count": 1947,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:49:32.237168+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1349,
+      "support_sha256": "201692ccbad9c4c777e28c2d2cb63beae6660ac9aa6bb96866de62b9dc1a8eae"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup",
+    "content_sha256": "adf11e3aa1a2a7117e35dd921f1c421f05415b407172e9cd247b654002007588",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "React Native",
+        "role": "Shared iOS/Android mobile implementation.",
+        "status": "used",
+        "context": "Shared iOS/Android mobile implementation.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 162,
+            "char_end": 174,
+            "support_sha256": "1cd07be18aed5105b1a78df8344ca494a327e6e5548dfba72b9d72f298b1bee9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Team communication.",
+        "status": "used",
+        "context": "Team communication.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 45,
+            "char_end": 50,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "Business operations tool.",
+        "status": "used",
+        "context": "Business operations tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 321,
+            "char_end": 328,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Ads",
+        "role": "Search advertising.",
+        "status": "used",
+        "context": "Search advertising.",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 260,
+            "char_end": 267,
+            "support_sha256": "7ea3747bdf6232a71011479d03d5766865ec45b29992671f8740d19ed12ace6a"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Marketplace connecting people needing temporary bag storage with local hotels and businesses.",
+  "customer": "Travelers and local city users with bags; partner venues supplying storage.",
+  "problem": "Carrying belongings restricts plans between locations and appointments.",
+  "business_model": "Marketplace bookings; subscription beta for frequent users.",
+  "pricing_at_source_date": "Storage prices and marketplace take rate undisclosed.",
+  "build": {
+    "summary": "Three-hour landing page plus AdWords validated requests; founders fulfilled by bike, then shifted to fixed partner locations to reduce logistics. Web booking built in around three-to-four weeks; mobile later.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1505,
+      "support_sha256": "d7120693ca6e88906a614a53270449997223156e5a99203ecc26f6c93fa5f37f"
+    }
+  },
+  "advantages": [
+    "Product-management founder and technical cofounder; early hands-on service testing."
+  ],
+  "replication_notes": [
+    "Validate demand manually before automating, while checking whether delivery economics work.",
+    "Marketplace success requires local supply, reliable operations and customer trust, beyond an app build."
+  ],
+  "evidence_gaps": [
+    "Revenue details deliberately from an earlier 2018 month, not publication-date current performance.",
+    "Annualized $100k is a run-rate; gross bookings versus net platform revenue not clarified.",
+    "Profitable AdWords claim lacks spend, attribution and margin calculations."
+  ],
+  "business_type": "marketplace",
+  "acquisition": [
+    {
+      "channel": "Google search",
+      "status": "used",
+      "tactic": "Strong existing luggage-storage query demand before deliberate SEO work.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1089,
+        "support_sha256": "bc710d8557fce46c18c6ff010851dcd3099e65bd2f1f39555dbfb7d7fe64d0b1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Used for initial demand test and described as profitable later, without supporting unit economics.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1207,
+        "support_sha256": "db2b4b31262bd7bff84eef67fc609e50f045ad7af5d8a63899fd57bf4c6f9a07"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals",
+      "status": "used",
+      "tactic": "Organic customer referrals; formal program upcoming.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1089,
+        "support_sha256": "bc710d8557fce46c18c6ff010851dcd3099e65bd2f1f39555dbfb7d7fe64d0b1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Mobile launch reached product of day after web platform already operated for a year.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1207,
+        "support_sha256": "db2b4b31262bd7bff84eef67fc609e50f045ad7af5d8a63899fd57bf4c6f9a07"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PR and podcasts",
+      "status": "used",
+      "tactic": "Experimented with coverage and podcast appearances.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1089,
+        "support_sha256": "bc710d8557fce46c18c6ff010851dcd3099e65bd2f1f39555dbfb7d7fe64d0b1"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annualized revenue",
+      "value": 100000,
+      "unit": "money",
+      "period": "earlier 2018 month within first seven months; annualized",
+      "currency": "unspecified_dollar",
+      "qualifier": "Historical run-rate, greater than stated amount; not completed year or current revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-i-turned-a-landing-page-into-a-luggage-storage-startup#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1266,
+        "char_end": 1298,
+        "support_sha256": "bc7ac48b7e5e5ec2d0e9e62be932fa126c08a14e3069fb02aa6c2fdaab154591"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-04-22T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

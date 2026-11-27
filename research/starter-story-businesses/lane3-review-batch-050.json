@@ -1,0 +1,394 @@
+[
+  {
+    "slug": "saleshandy-6a1419b6-17b3-429e-b792-6f0b27e34f94",
+    "business_type": "software_product",
+    "description": "Saleshandy provides cold-email outreach, account management and reply workflows for lead generation.",
+    "customer": "Sales professionals, marketers and agencies managing outreach for multiple clients.",
+    "problem": "Users need more than email tracking: coordinated outreach, reply management and team workflows.",
+    "business_model": "Bootstrapped SaaS, evolving from a Chrome email-productivity extension into a cold-email platform.",
+    "pricing_at_source_date": "No subscription tiers supplied. Affiliates earn 25% recurring commission on referred subscriptions.",
+    "acquisition": [
+      {
+        "channel": "Chrome Web Store and SEO",
+        "tactic": "Optimized the extension listing and developed search content, later hiring an SEO team.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "high-intent content",
+        "tactic": "Targeted how-to searches and competitor alternatives with relevant keywords and site improvements.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "referrals and affiliates",
+        "tactic": "Customer recommendations and recurring-commission partnerships brought users.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "ARR",
+        "value": 1500000,
+        "unit": "ARR",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "Annual Recurring Revenue (ARR) of $1.5 million",
+        "period": "at July 2023 interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Gross margin",
+        "value": 45,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "gross margin of over 45%",
+        "period": "at interview",
+        "qualifier": "Greater than 45%; gross margin, not net profit"
+      },
+      {
+        "metric": "Monthly customer-base growth",
+        "value": 10,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "monthly customer base growth rate of 10%",
+        "period": "at interview",
+        "qualifier": "No base count or sustained duration supplied"
+      }
+    ],
+    "build": {
+      "summary": "Founders used savings and JavaScript, Node.js and React.js for an initial extension. A later architecture rewrite took nine months and encountered serious mail-merge and Outlook compatibility bugs. In 2020 the team repositioned toward lead generation and continued expanding agency features.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Complementary coding and marketing founders worked directly with early users.",
+      "The extension audience provided an initial pool for the expanded product."
+    ],
+    "replication_notes": [
+      "Email delivery failures can damage customer accounts; reliability and compatibility are core product risks.",
+      "A mature platform resulted from years of iteration and a long rewrite, not merely the first extension.",
+      "Recurring affiliate fees and infrastructure expenses need inclusion in acquisition economics."
+    ],
+    "evidence_gaps": [
+      "No net profit, CAC, churn, paying-user count or current plan pricing.",
+      "No explicit paid advertising experiment or return in this source.",
+      "Feature additions are claimed to help retention without measured cohort evidence."
+    ],
+    "tools": [
+      {
+        "name": "JavaScript",
+        "role": "programming language",
+        "context": "Initial application stack.",
+        "section_index": 2,
+        "support": "JavaScript (JS)",
+        "status": "used"
+      },
+      {
+        "name": "Node.js",
+        "role": "backend runtime",
+        "context": "Initial application stack.",
+        "section_index": 2,
+        "support": "Node.js",
+        "status": "used"
+      },
+      {
+        "name": "React.js",
+        "role": "UI framework",
+        "context": "Initial application stack.",
+        "section_index": 2,
+        "support": "React.js",
+        "status": "used"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "context": "Behavior and product performance.",
+        "section_index": 7,
+        "support": "Mixpanel",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "automation",
+        "context": "Repetitive workflow automation.",
+        "section_index": 7,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Basecamp",
+        "role": "project management",
+        "context": "Team coordination.",
+        "section_index": 7,
+        "support": "Basecamp",
+        "status": "used"
+      },
+      {
+        "name": "ProfitWell",
+        "role": "subscription metrics",
+        "context": "Subscription monitoring and optimization.",
+        "section_index": 7,
+        "support": "ProfitWell",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "samerun",
+    "business_type": "software_product",
+    "description": "SameRun is a social running app that lets friends join shared audio runs from different locations.",
+    "customer": "Runners, and some cyclists, seeking companionship and motivation at a distance.",
+    "problem": "Running alone is less enjoyable for the founder and initial users; phone-based group runs suggested a lightweight app.",
+    "business_model": "Early community product with monetization unresolved. Founder explicitly does not yet know how to make it profitable.",
+    "pricing_at_source_date": "No paid plan, revenue or commercial pricing established.",
+    "acquisition": [
+      {
+        "channel": "running communities",
+        "tactic": "Talked with clubs and shoe stores, tested with runners and obtained user-led invitations.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "friend sharing",
+        "tactic": "Profile/run links could be viewed before login, with phone confirmation creating an account when joining.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "An experienced startup operator built a basic shared audio channel over several evenings, tested it immediately and reached a first MVP roughly a week later. Added social features after observing reluctance to join public runs. Flutter and Firebase supported the implementation.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder had helped launch more than fifty products through a separate startup studio.",
+      "Existing reusable development and business processes reduced setup effort."
+    ],
+    "replication_notes": [
+      "Rapid development demonstrates technical execution, not validated monetization.",
+      "Test the social dependency: users may need friends present before the app provides continuing value.",
+      "Low cash spending omits founder expertise and labor accumulated through prior ventures."
+    ],
+    "evidence_gaps": [
+      "No revenue, paid customers, active-user count, CAC or retention measurement.",
+      "The proposed link between friend connections and reduced churn is a hypothesis, not established cohort evidence.",
+      "Narrative says the idea arose in July this year despite April 2022 publication; chronology is uncertain.",
+      "FounderBlocks output and venture-building history are separate from SameRun performance."
+    ],
+    "tools": [
+      {
+        "name": "Flutter",
+        "role": "app framework",
+        "context": "SameRun application implementation.",
+        "section_index": 7,
+        "support": "Flutter",
+        "status": "used"
+      },
+      {
+        "name": "Firebase",
+        "role": "backend",
+        "context": "Application backend.",
+        "section_index": 7,
+        "support": "Firebase",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "scalenut",
+    "business_type": "software_product",
+    "description": "Scalenut combines AI-assisted content planning, search research and writing tools for business marketing.",
+    "customer": "Small and medium businesses, marketers and content creators, initially in English-speaking markets.",
+    "problem": "Content production requires fragmented research, writing and coordination workflows that small teams struggle to scale.",
+    "business_model": "B2B/prosumer SaaS developed after operating a managed writer marketplace.",
+    "pricing_at_source_date": "No subscription prices disclosed. Encouraged longer-term plans, but discounts and contract terms are not given.",
+    "acquisition": [
+      {
+        "channel": "organic content and direct traffic",
+        "tactic": "Founder reports most traffic from organic/direct sources, supported by content and community activity.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "paid advertising",
+        "tactic": "Mentions ads and restrained marketing spending, without named platforms or results.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "customer success and reviews",
+        "tactic": "Emphasized support, onboarding and customer feedback; mentions review-site visibility.",
+        "section_index": 3,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 100000,
+        "unit": "MRR",
+        "currency": "unspecified_dollar",
+        "section_index": 4,
+        "support": "trending at $100,000 MRR",
+        "period": "at October 2022 interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Users since launch",
+        "value": 100000,
+        "unit": "users",
+        "currency": null,
+        "section_index": 4,
+        "support": "Over 100k users have used the platform within 6 months",
+        "period": "first six months after launch",
+        "qualifier": "More than 100,000 users, not paying subscriptions"
+      },
+      {
+        "metric": "Organic and direct traffic share",
+        "value": 80,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 3,
+        "support": "over 80% of our traffic comes from organic and direct channels",
+        "period": "at interview",
+        "qualifier": "Greater than 80%; traffic, not revenue attribution"
+      }
+    ],
+    "build": {
+      "summary": "Started a talent marketplace in December 2020 and learned from over one hundred SMBs during six months of research. Built an SEO/writing MVP, described in the detailed narrative as September 2021, then opened broadly in January 2022. The opening contains a conflicting September 2022 MVP date.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Three founders had a decade each of startup leadership or product experience.",
+      "Marketplace delivery exposed recurring customer problems and supported research before the software build."
+    ],
+    "replication_notes": [
+      "Separate an integrated workflow and support organization from a generic AI writing interface.",
+      "The stated tenfold growth lacks a defined underlying metric; do not use it as a reliable revenue series.",
+      "Founder claims that organic growth is more sustainable do not prove future marketing economics."
+    ],
+    "evidence_gaps": [
+      "No CAC/LTV amounts, margin, churn or paid subscriber count.",
+      "Launch dates conflict within the source.",
+      "The $10 million ARR figure is a future ambition; higher current profile revenue has no shared measurement date.",
+      "No production AI provider or model is named."
+    ],
+    "tools": [
+      {
+        "name": "Intercom",
+        "role": "customer engagement",
+        "context": "User communication.",
+        "section_index": 6,
+        "support": "Intercom",
+        "status": "used"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "context": "Marketing site.",
+        "section_index": 6,
+        "support": "Webflow",
+        "status": "used"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "User insights.",
+        "section_index": 6,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Sentry",
+        "role": "monitoring",
+        "context": "Production error monitoring.",
+        "section_index": 6,
+        "support": "Sentry",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "cloud",
+        "context": "Cloud services.",
+        "section_index": 6,
+        "support": "AWS",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Team communication.",
+        "section_index": 6,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "section_index": 6,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Adobe Illustrator",
+        "role": "design",
+        "context": "Design assets.",
+        "section_index": 6,
+        "support": "Adobe Illustrator",
+        "status": "used"
+      },
+      {
+        "name": "Photoshop",
+        "role": "design",
+        "context": "Design assets.",
+        "section_index": 6,
+        "support": "Photoshop",
+        "status": "used"
+      },
+      {
+        "name": "After Effects",
+        "role": "animation",
+        "context": "Animation.",
+        "section_index": 6,
+        "support": "After Effects",
+        "status": "used"
+      },
+      {
+        "name": "Figma",
+        "role": "UI design",
+        "context": "UI/UX design.",
+        "section_index": 6,
+        "support": "Figma",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "video",
+        "context": "Video production.",
+        "section_index": 6,
+        "support": "Loom",
+        "status": "used"
+      },
+      {
+        "name": "Vimeo",
+        "role": "video",
+        "context": "Video production.",
+        "section_index": 6,
+        "support": "Vimeo",
+        "status": "used"
+      }
+    ]
+  }
+]

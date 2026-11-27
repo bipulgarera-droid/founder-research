@@ -1,0 +1,316 @@
+[
+  {
+    "slug": "inventing-a-gadget-to-help-you-track-your-time",
+    "business_type": "commerce",
+    "description": "TimeFlip is a connected physical time tracker: users label polygon faces with activities and turn the relevant face upward to log work in an app.",
+    "customer": "Freelancers, consultants and other professionals measuring billable time or personal activity.",
+    "problem": "Software-only tracking requires repeated screen interaction and can be difficult to adopt consistently.",
+    "business_model": "Hardware device sales with accompanying apps and analytics; no recurring subscription is established.",
+    "pricing_at_source_date": "Not stated. Quantity-discount packs reportedly improved online sales.",
+    "acquisition": [
+      {
+        "channel": "Preorders / Product Hunt",
+        "status": "used",
+        "tactic": "A journalist posted the initial cardboard version, sending thousands of daily visitors to the preorder landing page.",
+        "section_index": 3
+      },
+      {
+        "channel": "CES / press / reviewers",
+        "status": "used",
+        "tactic": "Prepared journalist invitations before CES 2018, gained coverage and met a US distributor; later supported gadget reviews.",
+        "section_index": 3
+      },
+      {
+        "channel": "Amazon / reseller",
+        "status": "used",
+        "tactic": "Distributor handled US Amazon sales, improving reach but consuming substantial margin.",
+        "section_index": 4
+      },
+      {
+        "channel": "Google ads",
+        "status": "used_unprofitable",
+        "tactic": "Repeated experiments were described as inefficient; no spend or quantified return.",
+        "section_index": 4
+      },
+      {
+        "channel": "Facebook ads",
+        "status": "used",
+        "tactic": "Conversions often occurred roughly a week after exposure after further research. No CAC, attribution method or margin supplied.",
+        "section_index": 4
+      },
+      {
+        "channel": "Deals / social",
+        "status": "used",
+        "tactic": "Used deal platforms and social updates for discovery, feedback and customer communication.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Devices sold",
+        "value": 5000,
+        "unit": "units",
+        "currency": null,
+        "period": "Cumulative to December 2018 source",
+        "section_index": 0,
+        "support": "sold over 5000 units",
+        "qualifier": "Over"
+      }
+    ],
+    "build": {
+      "summary": "Hardware-experienced cofounder built an accelerometer/Bluetooth chip, tested cardboard cases and downloadable 3D designs, then moved to molded plastic after users preferred twelve sides. Existing Shenzhen manufacturing contacts and a local team member supported production. Modest angel funding supplemented bootstrapping.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Hardware expertise and established Chinese manufacturing relationships shortened prototyping and supply setup."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate the physical interaction cheaply, but budget tooling, inventory, shipping and warranty support. A connected gadget is materially different from a low-cost software subscription."
+    ],
+    "evidence_gaps": [
+      "Explicitly not yet profitable. Inventory tied up capital and longer-than-promised delivery caused support pressure.",
+      "No product price, gross margin, paid CAC, return rate or software implementation stack. Future retailer and large-enterprise partnerships were not completed distribution."
+    ],
+    "tools": [
+      {
+        "name": "Ecwid",
+        "role": "commerce",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Ecwid"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email marketing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Mailchimp"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Basecamp",
+        "role": "workflow",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Basecamp"
+      },
+      {
+        "name": "Telegram",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Telegram"
+      },
+      {
+        "name": "Redmine",
+        "role": "development project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Redmine"
+      }
+    ]
+  },
+  {
+    "slug": "timeflip-update-how-we-doubled-revenue-to-40k-month-since-last-year",
+    "business_type": "commerce",
+    "description_section": 1,
+    "description": "TimeFlip launched a second-generation app-connected time-tracking device with improved connection stability and light notifications for timers.",
+    "customer": "Knowledge professionals and small teams tracking billable work and productivity.",
+    "problem": "Make manual time capture easier and visible without repeatedly operating software controls.",
+    "business_model": "Physical device sales; B2B integrations and coaching-style analytics were future directions, not established subscription revenue.",
+    "pricing_at_source_date": "No prices given.",
+    "acquisition": [
+      {
+        "channel": "Facebook / Instagram ads",
+        "status": "stopped",
+        "tactic": "Founder called ads efficient but paused them for several months because manufacturing backlog prevented prompt delivery. Campaign profitability is not quantified.",
+        "section_index": 2
+      },
+      {
+        "channel": "Organic search / content",
+        "status": "used",
+        "tactic": "Relied on organic demand during the pause and started a productivity blog welcoming guest contributors.",
+        "section_index": 2
+      },
+      {
+        "channel": "Distributors / retail platforms",
+        "status": "used",
+        "tactic": "Signed CWO, Gloture and Robotshop agreements; other retailer discussions remained prospective. A grocery-store test did not fit this considered purchase.",
+        "section_index": 2
+      },
+      {
+        "channel": "Influencers / reviews",
+        "status": "used",
+        "tactic": "Used Dealspotr for reviews and sought productivity and gadget creators; YouTube Brand Connect remained a plan.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 40000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "At January 2021 source",
+        "section_index": 2,
+        "support": "around $40k/month",
+        "qualifier": "Approximate; hardware sales, not MRR"
+      },
+      {
+        "metric": "Devices sold",
+        "value": 10000,
+        "unit": "units",
+        "currency": null,
+        "period": "Cumulative all versions",
+        "section_index": 2,
+        "support": "over 10k devices sold",
+        "qualifier": "Over"
+      }
+    ],
+    "build": {
+      "summary": "Feedback drove the second-generation hardware. A Polish accelerator supported B2B interviews, EU presence and recruitment of a CTO. Pandemic manufacturing stoppages and shipping delays created months of backlog, while inadequate support contributed to refunds.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing users, manufacturing experience and a remote team were complemented by acceleration support and demand for remote-work tools."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: advertising must be coordinated with fulfillment capacity; orders without deliverable inventory can destroy cash through refunds. Secure customer support alongside development.",
+      "B2B expansion requires workflow integrations, not simply selling consumer hardware in larger packs."
+    ],
+    "evidence_gaps": [
+      "No gross margin, CAC, refunds count, operating profit or software pricing. External funding was sought, not assured.",
+      "Vimix is described as another startup’s tool the founder encountered, not confirmed adoption. No core stack established."
+    ],
+    "tools": [
+      {
+        "name": "Dealspotr",
+        "role": "influencer sourcing",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "We actively utilize Dealspotr"
+      },
+      {
+        "name": "Vimix",
+        "role": "video analysis",
+        "status": "mentioned",
+        "context": "Fellow startup described; actual use not established.",
+        "section_index": 2,
+        "support": "called Vimix"
+      }
+    ]
+  },
+  {
+    "slug": "timeflip",
+    "business_type": "commerce",
+    "description_section": 1,
+    "description": "TIMEFLIP2 combines a desk-based physical time tracker with an app. This update focuses on organic distribution, supplier economics and a delayed software overhaul.",
+    "customer": "Individuals and teams wanting a tangible prompt to track work time.",
+    "problem": "Remembering and recording activities consistently while switching between mobile and desktop devices.",
+    "business_model": "Device sales through its website, ecommerce and dropshipping platforms; subscriptions are not established here.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [
+      {
+        "channel": "SEO / guest articles",
+        "status": "used",
+        "tactic": "Invited professional writers to contribute productivity content; organic and referral traffic supplied most sales. Conversion rose alongside the blog, which is correlation rather than a controlled causal result.",
+        "section_index": 2
+      },
+      {
+        "channel": "Dealspotr referrals",
+        "status": "used",
+        "tactic": "Continued using the influencer marketplace for referral traffic.",
+        "section_index": 2
+      },
+      {
+        "channel": "Robotshop",
+        "status": "used",
+        "tactic": "Reported increasing marketplace sales and favorable economics, without providing fees or margins.",
+        "section_index": 2
+      },
+      {
+        "channel": "Distributors",
+        "status": "stopped",
+        "tactic": "Practically suspended distributor relationships in 2022 because volumes did not justify required margins; shifted toward direct sales and ecommerce platforms.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 50000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "At February 2023 source",
+        "section_index": 2,
+        "support": "around $50K in monthly revenue",
+        "qualifier": "Approximate; not SaaS MRR"
+      },
+      {
+        "metric": "Devices sold",
+        "value": 20000,
+        "unit": "units",
+        "currency": null,
+        "period": "Cumulative to source",
+        "section_index": 2,
+        "support": "over 20,000 devices",
+        "qualifier": "Over"
+      },
+      {
+        "metric": "Website conversion rate",
+        "value": 5,
+        "unit": "percent",
+        "currency": null,
+        "period": "At source, denominator not defined",
+        "section_index": 2,
+        "support": "more than 5% now",
+        "qualifier": "More than; earlier under 3%, no cohort methodology"
+      }
+    ],
+    "build": {
+      "summary": "Kept hardware IP internally while outsourcing software. Two unsatisfactory teams were replaced; a later contractor closed amid war disruption, forcing another search. A redesigned app was planned for Q1 2023 and a Shopify migration for 2023, not proven completed.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Installed hardware base and niche content relationships offered demand despite development setbacks."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: outsourcing cheap software can create costly rework, especially when it controls a physical product’s usability. Evaluate channel contribution margin and support obligations, not just gross sales."
+    ],
+    "evidence_gaps": [
+      "No advertising ROI, manufacturing margin, churn, price, backlog size or net profit. Exact software stack remains absent.",
+      "Founder describes bootstrapping here; this update does not reconcile earlier seed funding. In-house developers were a 2024 ambition."
+    ],
+    "tools": [
+      {
+        "name": "Dealspotr",
+        "role": "referrals",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Dealspotr remains a great tool"
+      },
+      {
+        "name": "Shopify",
+        "role": "commerce",
+        "status": "planned",
+        "context": "Migration described for 2023; completion not established.",
+        "section_index": 5,
+        "support": "migrating our website to Shopify in 2023"
+      }
+    ]
+  }
+]

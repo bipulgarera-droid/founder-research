@@ -1,0 +1,411 @@
+{
+  "id": "story-beppo",
+  "business_name": "Beppo",
+  "business_domain": "beppo.com",
+  "source_url": "https://www.starterstory.com/stories/beppo",
+  "content_sha256": "64e7721a583758058cf276d602aa2238f6ecc12bd886f26dd824700727a8c294",
+  "source_published_at": "2023-06-07T00:00:00+00:00",
+  "source_word_count": 4453,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:40:31.421058+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/beppo",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1258,
+      "support_sha256": "831346cdd3b9d912759834992568862b8ba2e85aac5e3fc3fadf63ce0e90f776"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/beppo",
+    "content_sha256": "64e7721a583758058cf276d602aa2238f6ecc12bd886f26dd824700727a8c294",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "React Native",
+        "role": "frontend",
+        "status": "used",
+        "context": "Mobile MVP.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 488,
+            "char_end": 530,
+            "support_sha256": "aa6bd5bcf6310f3a950b78901cf2f91169837c40f620964830b177a700c7fb12"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MongoDB",
+        "role": "database",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 623,
+            "char_end": 669,
+            "support_sha256": "b25bec20e795909448a51bf553d017f114e8ccd714cc352473e3b1ffa44f77ff"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Express.js",
+        "role": "backend",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 623,
+            "char_end": 669,
+            "support_sha256": "b25bec20e795909448a51bf553d017f114e8ccd714cc352473e3b1ffa44f77ff"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 623,
+            "char_end": 669,
+            "support_sha256": "b25bec20e795909448a51bf553d017f114e8ccd714cc352473e3b1ffa44f77ff"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "used",
+        "context": "MVP MERN stack; source groups all components as backend.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 623,
+            "char_end": 669,
+            "support_sha256": "b25bec20e795909448a51bf553d017f114e8ccd714cc352473e3b1ffa44f77ff"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS Data Store",
+        "role": "data storage",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 784,
+            "char_end": 798,
+            "support_sha256": "fadb1877ee53676301ca854b6bb6929f908e05f78eb5edda0afef05f122422a6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon S3",
+        "role": "file storage",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 800,
+            "char_end": 809,
+            "support_sha256": "a4f63529d272ecf5bba3d81a58b532085e4b93dab1f81bbc7cbd6519460a4a9d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon EC2",
+        "role": "hosting",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 811,
+            "char_end": 821,
+            "support_sha256": "dbd53fe1cf1c21b3ec5252c49d6831749cdcdfc2ec0141bf9f03e79be67eab51"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS Lambda",
+        "role": "serverless computing",
+        "status": "used",
+        "context": "AWS service named in MVP description.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 827,
+            "char_end": 840,
+            "support_sha256": "d8433452ed0d25acefb85351c3e665e721882d228d1a123b37b4dc6cb172daed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Taskade",
+        "role": "operations",
+        "status": "used",
+        "context": "Project management and collaboration.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/beppo#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 2147,
+            "char_end": 2154,
+            "support_sha256": "36cc54e1f7b494fadc7b7f2ebdb60589bf07fb51fc5640e9f43204b6cb9d425d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "In-app user behavior.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/beppo#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 2365,
+            "char_end": 2373,
+            "support_sha256": "c683065e561d601a44e9431baf6597e6e21aecc20cb9d7cee6ec0f2c1ade93b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "customer support",
+        "status": "used",
+        "context": "In-app chat and feedback.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/beppo#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 2622,
+            "char_end": 2630,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Automated sequences and audience segments.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/beppo#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 2782,
+            "char_end": 2797,
+            "support_sha256": "6b69278d18dc6013f27ff1b9f49a3768a8ec39e14554091ea02696eaa2c5ac03"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "development operations",
+        "status": "used",
+        "context": "Bugs, issues and project tracking.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/beppo#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 2991,
+            "char_end": 2995,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "status": "used",
+        "context": "Customer and lead management.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/beppo#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 3158,
+            "char_end": 3165,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website traffic.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/beppo#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 3375,
+            "char_end": 3391,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Beppo combines cash records, tax projections, invoices, budgeting and assisted tax filing for Filipino freelancers. An in-app community adds peer support; several payments and credit features were still a roadmap at publication.",
+  "customer": "Freelancers in the Philippines who need accessible financial administration and local tax support.",
+  "problem": "Independent workers face scattered financial records and difficulty managing taxes and accessing formal financial products. Founder interviews with freelancers challenged some early assumptions about their needs.",
+  "business_model": "Finance software with assisted services and financial partnerships. The pitch-deck passage lists subscriptions, transaction fees and partnerships as possible models rather than confirming the actual revenue mix.",
+  "pricing_at_source_date": "No actual plan prices, transaction charges or filing-service fees disclosed.",
+  "acquisition": [
+    {
+      "channel": "Community partnerships and launch event",
+      "status": "used",
+      "tactic": "Partnered with the Freelance Movement and TribeX convention, demonstrating the app and offering early access and raffle incentives.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/beppo#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 8976,
+        "support_sha256": "1c42b5d1b09b44aad6b5a0b867344d88b9d295250c6641371c4f8e46fb1845c1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid social and email",
+      "status": "used",
+      "tactic": "Targeted Facebook campaigns and email generated traffic and sales according to the founders. The subsequent positive-ROAS statement supplies neither a ratio nor a cost basis.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/beppo#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 4249,
+        "support_sha256": "8accd9985bd8aff4d40ca84eec84f08e91be5d4387de445abbe1ae4a35ad60af"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals",
+      "status": "used",
+      "tactic": "Paid referral bonuses encouraged users to invite others; no conversion or payback figures supplied.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/beppo#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 8976,
+        "support_sha256": "1c42b5d1b09b44aad6b5a0b867344d88b9d295250c6641371c4f8e46fb1845c1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and direct customer feedback",
+      "status": "used",
+      "tactic": "Structured editorial production and personalized in-app support helped discovery and ongoing engagement, without measured retention cohorts.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/beppo#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 4249,
+        "support_sha256": "8accd9985bd8aff4d40ca84eec84f08e91be5d4387de445abbe1ae4a35ad60af"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported user-base growth",
+      "value": 15,
+      "unit": "percent",
+      "period": "Recent months before June 2023",
+      "qualifier": "Greater than 15%; described as month-on-month but exact window and base not supplied; not revenue growth",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/beppo",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1078,
+        "char_end": 1104,
+        "support_sha256": "a7dfbbce187ffa52417cdd3894c2b91a58cc0b06c46d17d6b68ed1a31743ffb6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-06-07T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A technical cofounder and development/design team built a React Native mobile MVP, tested prototypes with freelancers, and used a MERN and AWS architecture. The text loosely calls all MERN components backend; it does not establish React as a backend framework. Financial-institution partnership is reported without naming the institution.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/beppo#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2314,
+      "support_sha256": "9f8f5ea416769c1cea9fc8b749edc057d05cee98df49eb505a697eeddc5e4ce8"
+    }
+  },
+  "advantages": [
+    "CPA domain knowledge, a technical cofounder and access to freelancer communities supported product design and distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: copying the interface alone misses local tax expertise, assisted service delivery, customer support and financial partnerships.",
+    "Positive advertising revenue return is insufficient to establish profitable acquisition because gross margins, spend and customer lifetime value are withheld; the company explicitly remained unprofitable."
+  ],
+  "evidence_gaps": [
+    "No revenue amount, prices, funding amount, CAC, LTV, measured churn or ROAS value.",
+    "Roadmap payment and credit capabilities should not be counted as launched functionality."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

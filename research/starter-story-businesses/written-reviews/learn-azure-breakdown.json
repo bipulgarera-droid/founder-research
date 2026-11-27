@@ -1,0 +1,297 @@
+{
+  "id": "story-learn-azure-breakdown",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown",
+  "content_sha256": "be3f68e6c2db1072e4359f40f17ce61880d63b3efad85a5368ba5a7bf6dcb4be",
+  "source_published_at": "2024-05-17T00:00:00+00:00",
+  "source_word_count": 491,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:56:08.647298+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 123,
+      "support_sha256": "8cf0ce240f5c4b2ca0e6d8287ad31bc799363d867f1e78b815223e6bd924d10d"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown",
+    "content_sha256": "be3f68e6c2db1072e4359f40f17ce61880d63b3efad85a5368ba5a7bf6dcb4be",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Xamarin",
+        "role": "mobile frontend",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 49,
+            "char_end": 56,
+            "support_sha256": "aff2774aead5ec4127e5e4f8f54c6703efcb2adc5a89b4a05cd4e6402f774729"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Visual Studio",
+        "role": "development",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 381,
+            "char_end": 394,
+            "support_sha256": "026bf2b64617f7c3f5945dcecf5ff629ad7dbbe7a5878662f34b61e17870a467"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": ".NET",
+        "role": "application framework",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 413,
+            "char_end": 419,
+            "support_sha256": "6773b7333b298d42f4df2fe38e08349c59c699cfaf8b68289f4bf75c788b757f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ASP.NET MVC",
+        "role": "backend",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 430,
+            "char_end": 443,
+            "support_sha256": "9c27cc951a7f47c827326221c8e69fe1011bef44816e63fca69c7862f15f39fa"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Azure Functions",
+        "role": "serverless",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 457,
+            "char_end": 472,
+            "support_sha256": "a5ce9f7714cb5f6208453e41b5061c063b090095d48b8078fc7fe78600609a30"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Azure App Service",
+        "role": "hosting",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 473,
+            "char_end": 490,
+            "support_sha256": "0934a0d70d42ac4255008ae4e21bab073179ed51c7e0cbef489e47199697a4c7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Azure SQL",
+        "role": "database",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 491,
+            "char_end": 500,
+            "support_sha256": "974ec4acd9eb5c2f9ab22c78b991131ffb3039d020ad0beab89f97d93da06618"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "App Center",
+        "role": "app operations",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 501,
+            "char_end": 510,
+            "support_sha256": "add31042994cd344ebc07f563847acdcb2c64172dbe4f7e8b86dcfe963e7ab45"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Azure Application Insights",
+        "role": "monitoring",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 513,
+            "char_end": 531,
+            "support_sha256": "bbac9b63122b4402bddc362f701fa94e338aaf553784a120bb4aae28a832216f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Azure Virtual Machine",
+        "role": "hosting",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 532,
+            "char_end": 553,
+            "support_sha256": "ce85b7488fd49acafe0da1b3548d6686b683798698fef86411caf15e384fbbf7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "source control",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 554,
+            "char_end": 560,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bitbucket",
+        "role": "source control",
+        "status": "used",
+        "context": "Listed in narrated profile’s stack overview; exact period not supplied.",
+        "evidence": {
+          "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+          "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 563,
+            "char_end": 572,
+            "support_sha256": "9ac8d6aa49ea71e4ca4c81d2d3ce3d81956bd69ebfa2440cb40c4642fe479029"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Learn Azure is an educational mobile app for studying Microsoft Azure and preparing for certification. This short narrated profile focuses on the founder’s learning need, implementation and early distribution.",
+  "customer": "People studying Azure fundamentals and professional certifications who want to learn on a mobile device.",
+  "problem": "The founder could not find a suitable mobile study app for his own cloud-learning and exam-preparation needs.",
+  "business_model": "Free availability helped initial adoption. This source does not establish the later monetization model or whether any features required payment.",
+  "pricing_at_source_date": "Initial free offer; no paid plan or purchase price disclosed.",
+  "acquisition": [
+    {
+      "channel": "Facebook specialist groups",
+      "status": "used",
+      "tactic": "Shared the app in Azure-focused groups, with downloads reportedly increasing. No count or paid conversion rate supplied.",
+      "section": "What was the growth strategy for Learn Azure and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#what-was-the-growth-strategy-for-learn-azure-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 408,
+        "support_sha256": "a2faca84cae26abf32c404913a443a2c9c7e9f851b4c9419ce152b9effa6b57b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free access",
+      "status": "used",
+      "tactic": "The profile identifies free availability as an adoption incentive; not evidence of profitable acquisition.",
+      "section": "What was the growth strategy for Learn Azure and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#what-was-the-growth-strategy-for-learn-azure-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 408,
+        "support_sha256": "a2faca84cae26abf32c404913a443a2c9c7e9f851b4c9419ce152b9effa6b57b"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "Started with a Xamarin application and no backend, then expanded infrastructure as usage grew. The profile lists a Microsoft-centric stack including .NET, ASP.NET, Azure compute/database services and monitoring, without separating every component’s deployment period.",
+    "section": "How did Denis Kazakov build the initial version of Learn Azure?",
+    "source_url": "https://www.starterstory.com/stories/learn-azure-breakdown#how-did-denis-kazakov-build-the-initial-version-of-learn-azure",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 622,
+      "support_sha256": "b59bc53dc026af32df502a88da6a1369b67ee77eee608067e697274d986fa4a4"
+    }
+  },
+  "advantages": [
+    "An experienced software developer built for a personal learning problem and could reach an existing specialist community."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a narrowly defined exam-learning task can make community discovery straightforward, but content accuracy and updates remain ongoing work.",
+    "Free downloads alone do not establish a sustainable education business; revenue and paid engagement are absent here."
+  ],
+  "evidence_gaps": [
+    "Short researched profile, not a full original founder interview; no revenue, price, profit, user count, CAC, LTV or retention.",
+    "No paid-ad outcomes or evidence of certification pass-rate improvement."
+  ],
+  "source_interpretation_note": "Narrated researched profile; product topic Azure does not itself establish usage, but the separate explicit stack list does.",
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

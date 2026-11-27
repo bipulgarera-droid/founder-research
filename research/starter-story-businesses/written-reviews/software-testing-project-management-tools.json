@@ -1,0 +1,571 @@
+{
+  "id": "story-software-testing-project-management-tools",
+  "business_name": "Inflectra Corporation",
+  "business_domain": "inflectra.com",
+  "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools",
+  "content_sha256": "1ba34f0a715d47dd1ed101c9cde81f2182618cb6a0aa029f34a15e1694420336",
+  "source_published_at": "2022-09-04T00:00:00+00:00",
+  "source_word_count": 4977,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:59:50.399080+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1198,
+      "support_sha256": "d61d2ac53441a1d005e24c33de50a9734188a7aad8cefafea75992fe7a89a14c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools",
+    "content_sha256": "1ba34f0a715d47dd1ed101c9cde81f2182618cb6a0aa029f34a15e1694420336",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Visual Studio",
+        "role": "development",
+        "status": "used",
+        "context": "Initial product environment.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 525,
+            "char_end": 538,
+            "support_sha256": "026bf2b64617f7c3f5945dcecf5ff629ad7dbbe7a5878662f34b61e17870a467"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": ".NET",
+        "role": "backend",
+        "status": "used",
+        "context": "Initial product technology.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 540,
+            "char_end": 544,
+            "support_sha256": "357e7188a643a3f15aa4c5829ab5dc22a0c4d8391d399e1ec0b9f225858c2581"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SQL Server Express",
+        "role": "database",
+        "status": "used",
+        "context": "Initial product database.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 546,
+            "char_end": 564,
+            "support_sha256": "2064573281c2f68077d299fc5451df5b0716ddd5aa53afbca862207076cd12a1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PayPal",
+        "role": "payments",
+        "status": "former",
+        "context": "Initial checkout replaced after card issues.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1372,
+            "char_end": 1396,
+            "support_sha256": "55e30ee0ad8207d3cbcbb9967b51b09b3feaf8837a0a4598bb8957a2fb417e85"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Global Payments",
+        "role": "payments",
+        "status": "used",
+        "context": "Merchant processing after PayPal.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1537,
+            "char_end": 1556,
+            "support_sha256": "9d1288491bfdbbf4a6bee9e6667f2d20ac1e68b59231ca1821c7d25960052394"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Authorize.Net",
+        "role": "payments",
+        "status": "used",
+        "context": "Gateway.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1563,
+            "char_end": 1576,
+            "support_sha256": "747631be449d655fe0d1bbd86a61a04303f612a003ca52e18fb05d8cd7cc2cb7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "QuickBooks Online",
+        "role": "accounting",
+        "status": "used",
+        "context": "General ledger.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 86,
+            "char_end": 103,
+            "support_sha256": "ab75d42148434ef161f5cc7a8fcae838b8a372c66b37cb3e0d55c93c1efb5baf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gusto",
+        "role": "payroll",
+        "status": "used",
+        "context": "US employees.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 141,
+            "char_end": 146,
+            "support_sha256": "2ca767f3ea486c083f5161cb86e849d63c54fdfa5f1044e5ecb9016d21cb0d06"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Papaya Global",
+        "role": "employment operations",
+        "status": "used",
+        "context": "Non-US EOR.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 186,
+            "char_end": 199,
+            "support_sha256": "35ef843130cd6029856cc870cbe36146a66ffac26e8d48cf192fa3665f08f6c2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon Web Services",
+        "role": "hosting",
+        "status": "used",
+        "context": "Cloud infrastructure.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 263,
+            "char_end": 282,
+            "support_sha256": "a940fb838463b60b25dd42b20b34e564bad8c5795206b4796914771954bc7e48"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "productivity",
+        "status": "used",
+        "context": "Business operations.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 329,
+            "char_end": 345,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SpiraPlan",
+        "role": "project and quality management",
+        "status": "used",
+        "context": "Own product used internally.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 378,
+            "char_end": 403,
+            "support_sha256": "c384df96ee0e65fa68a1045b093ad3fed71ff23c8eacb8472854503fc82946d8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pipedrive",
+        "role": "CRM",
+        "status": "used",
+        "context": "Sales CRM.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 513,
+            "char_end": 522,
+            "support_sha256": "0c5e9bb40fa16b92c81955144a9d70b8f31badece20ffef8fbc5d6614221e485"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "marketing automation",
+        "status": "used",
+        "context": "Marketing.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 569,
+            "char_end": 583,
+            "support_sha256": "497b9f8d7afa9412494d30c02a68751f886b9af736c72dadb065c2adc0ddb32e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PheedLoop",
+        "role": "conference management",
+        "status": "used",
+        "context": "Own events.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 612,
+            "char_end": 621,
+            "support_sha256": "906eabd4ddcacffddfa6c1b7c0927bdb2d582801e7f525934084723847a8ea75"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LearnWorlds",
+        "role": "education platform",
+        "status": "used",
+        "context": "Inflectra Campus.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 651,
+            "char_end": 662,
+            "support_sha256": "46b18b6a4984cf011cff1d5783a6fca68a7c88d444d04683384fa94b32f67207"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Canva",
+        "role": "design",
+        "status": "used",
+        "context": "Basic graphics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 716,
+            "char_end": 721,
+            "support_sha256": "2f73335c712c9214b73a4ac18ffa87fd17f0dc53d2f3b84b98cc44abd5dcd00e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Hootsuite",
+        "role": "social marketing",
+        "status": "used",
+        "context": "Social management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 762,
+            "char_end": 771,
+            "support_sha256": "bc1d569a89d8e75d1cf0f3dec7923e23c48030ffa632c96586c3dba7d10da553"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "KronoDesk",
+        "role": "customer support",
+        "status": "used",
+        "context": "Own help desk.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 802,
+            "char_end": 811,
+            "support_sha256": "85eb32b103612be6ae19abad50960d7708b7bc6d0763379cc9b59028e4563f4b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Adobe Creative Suite",
+        "role": "design",
+        "status": "used",
+        "context": "Advanced design assets.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 865,
+            "char_end": 885,
+            "support_sha256": "d5b10c13bae7787accb70f5e25721d2247c963fdd6cbf5c81c0398ba0545cc3c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Inflectra provides requirements, project, test and quality-management software, led by SpiraPlan and complemented by Rapise automation. It targets organizations building mission-critical applications, including customers needing on-premise deployment.",
+  "customer": "Medium and large organizations in regulated or infrastructure-heavy sectors, including finance, transport, defense and life sciences.",
+  "problem": "Legacy tools were expensive and poorly suited to modern development practices; customers need integrated planning, testing and release controls.",
+  "business_model": "Annual subscriptions for both cloud and on-premise products since 2020. Technical account managers support sales, renewals and expansion; conferences also have their own revenue/cost activity.",
+  "pricing_at_source_date": "No current plan prices supplied. Early low pricing created difficulty raising renewal prices as the product matured.",
+  "acquisition": [
+    {
+      "channel": "Paid search and software directories",
+      "status": "used",
+      "tactic": "Early Google, Yahoo and Microsoft search ads drove trial traffic; later listings and review platforms broadened discovery.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 4140,
+        "support_sha256": "94ad5c3a6fec0f903ec35bdb9ad3eb2dfb9dae966434afdbff8ae7f660bcb679"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO informed by paid-search queries",
+      "status": "used",
+      "tactic": "A partner translated effective search keywords into organic content and managed paid campaigns. No CAC or campaign profit disclosed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 5669,
+        "support_sha256": "da57d70225231ee57791322a16c422ae8fc98b65af06ad7a2549c4bfc8a00aad"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "In-person events and partners",
+      "status": "used",
+      "tactic": "Trade shows developed consulting/reseller relationships and brand recognition; virtual events were reported to provide little comparable value.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 5669,
+        "support_sha256": "da57d70225231ee57791322a16c422ae8fc98b65af06ad7a2549c4bfc8a00aad"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Technical presales and customer success",
+      "status": "used",
+      "tactic": "Industry/geography-aligned technical staff handled discovery, demos, proofs of concept, renewals and expansion.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 5669,
+        "support_sha256": "da57d70225231ee57791322a16c422ae8fc98b65af06ad7a2549c4bfc8a00aad"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ARR",
+      "value": 10000000,
+      "unit": "money per year",
+      "period": "At September 2022 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate across product business",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 444,
+        "char_end": 462,
+        "support_sha256": "695634457f344e2fd822309b8b278aba14f90e7ae1cb6d661e972b1380f89f1b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Gross profit margin",
+      "value": 80,
+      "unit": "percent",
+      "period": "Typical at source date",
+      "qualifier": "Founder-reported typical margin",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 69,
+        "char_end": 92,
+        "support_sha256": "87c79649d359b2ebaaadc96b8308c1f5e8ea2247cafa805e6cfa2b83a707f73e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Net profit margin",
+      "value": 10,
+      "unit": "percent",
+      "period": "Typical at source date",
+      "qualifier": "Distinguished explicitly from gross margin; reinvests in growth",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 99,
+        "char_end": 120,
+        "support_sha256": "7c79cf8b6b7d5d64ed4b397ccecd9850b02fbc6cac9fbd8d83272cb66009abd6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Revenue from renewals",
+      "value": 60,
+      "unit": "percent",
+      "period": "Annual mix at source date",
+      "qualifier": "Revenue composition, not retention rate",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 830,
+        "char_end": 875,
+        "support_sha256": "2b50877e4733010ae887de1d3b40564fbcea91c9ae3888b00905162ff3cc6e39"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early monthly advertising spend",
+      "value": 500,
+      "unit": "money per month",
+      "period": "Initial bootstrapped phase",
+      "currency": "unspecified_dollar",
+      "qualifier": "Historical early spend, not current ad budget or CAC",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 3876,
+        "char_end": 3905,
+        "support_sha256": "3db92223ac2a5e9ad3ba7513c0fe359425edfd9b7f493002128336c1a26590a4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Time to first sale",
+      "value": 9,
+      "unit": "months",
+      "period": "After first SpiraTest release",
+      "qualifier": "Approximate; early trials preceded sufficient feature fit",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2700,
+        "char_end": 2717,
+        "support_sha256": "b0cba543c079dedbf5840478d5ac26300242df0d6526a7e800c1249b7e653213"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founder coded an on-premise MVP with familiar Visual Studio/.NET/SQL Server Express, reducing initial hosting needs. A website provided trials, payment and license keys. Customers required reporting and custom fields before purchasing; later architecture supported cloud and on-premise versions without duplicated development.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/software-testing-project-management-tools#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1568,
+      "support_sha256": "c9146e65d3e2058eec910b31d8347e266725450b61a7bc413689b745c5c7b896"
+    }
+  },
+  "advantages": [
+    "Domain experience, strong engineering skills, a spouse’s income and constrained expenses supported a slow early sales cycle; later specialist support and partners built trust."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: substantial ARR coexists with much lower net than gross margin because labor, infrastructure and acquisition cost money.",
+    "This is useful paid-search evidence, but early spend and mature profitability do not reveal ad-level payback. Long sales cycles and enterprise proofs require cash and technical selling capacity."
+  ],
+  "evidence_gaps": [
+    "No CAC, LTV, churn rate, exact prices or campaign-level return.",
+    "The claim of profitability since inception sits alongside a pre-revenue launch and later cost coverage; timing is not reconciled."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

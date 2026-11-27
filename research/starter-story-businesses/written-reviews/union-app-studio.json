@@ -1,0 +1,226 @@
+{
+  "id": "story-union-app-studio",
+  "business_name": "Union - App Studio",
+  "business_domain": "unionstudio.app",
+  "source_url": "https://www.starterstory.com/stories/union-app-studio",
+  "content_sha256": "3009aa16d72f7102169d38601e090e139613a50eabdd022eaa1ebd522d473d7c",
+  "source_published_at": "2025-02-26T00:00:00+00:00",
+  "source_word_count": 988,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:46:01.898664+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/union-app-studio",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 114,
+      "support_sha256": "e49812d00253e15ad6f4dc6fed47e83c221da35ae07e169eed8796d401d68f59"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/union-app-studio",
+    "content_sha256": "3009aa16d72f7102169d38601e090e139613a50eabdd022eaa1ebd522d473d7c",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "C",
+        "role": "Native-platform integration.",
+        "status": "used",
+        "context": "Native-platform integration.",
+        "evidence": {
+          "section": "How did you build the initial version of Union - App Studio?",
+          "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-build-the-initial-version-of-union-app-studio",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 124,
+            "char_end": 141,
+            "support_sha256": "e2c0d93a7459a47296fc41a2d0b1e1566f4a0683fd720244d7c4ecede8f11569"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "C++",
+        "role": "Native-platform integration.",
+        "status": "used",
+        "context": "Native-platform integration.",
+        "evidence": {
+          "section": "How did you build the initial version of Union - App Studio?",
+          "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-build-the-initial-version-of-union-app-studio",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 138,
+            "char_end": 141,
+            "support_sha256": "f1deb75fa21d3c47a6e7a45967b79fad2d053947066dc95322c5bcee1e9fe21c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HTML",
+        "role": "Web UI technology supported by studio.",
+        "status": "used",
+        "context": "Web UI technology supported by studio.",
+        "evidence": {
+          "section": "How did you build the initial version of Union - App Studio?",
+          "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-build-the-initial-version-of-union-app-studio",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 388,
+            "char_end": 392,
+            "support_sha256": "07239dbd2a1a1dd793be9062a205eb6be88c36af3fe7e4d6426aea45aa253815"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "CSS",
+        "role": "Web UI styling supported by studio.",
+        "status": "used",
+        "context": "Web UI styling supported by studio.",
+        "evidence": {
+          "section": "How did you build the initial version of Union - App Studio?",
+          "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-build-the-initial-version-of-union-app-studio",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 394,
+            "char_end": 397,
+            "support_sha256": "b581e46042cbfbb0af4542a858079a84fd3ae98e5563f615710191d5b3597680"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "JavaScript",
+        "role": "Web UI logic supported by studio.",
+        "status": "used",
+        "context": "Web UI logic supported by studio.",
+        "evidence": {
+          "section": "How did you build the initial version of Union - App Studio?",
+          "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-build-the-initial-version-of-union-app-studio",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 403,
+            "char_end": 413,
+            "support_sha256": "b27ad06d123c6145fba7e9217a4cfbf2488b4743810ed8c8ff14ad01a5bbe515"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "Example supported frontend library, not confirmed internal implementation.",
+        "status": "mentioned",
+        "context": "Example supported frontend library, not confirmed internal implementation.",
+        "evidence": {
+          "section": "How did you build the initial version of Union - App Studio?",
+          "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-build-the-initial-version-of-union-app-studio",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 456,
+            "char_end": 461,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Public code presence generated inbound.",
+        "status": "used",
+        "context": "Public code presence generated inbound.",
+        "evidence": {
+          "section": "How did you launch Union - App Studio and get initial traction?",
+          "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-launch-union-app-studio-and-get-initial-traction",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 515,
+            "char_end": 521,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Visual app-building studio combining editable web-based interfaces with native cross-platform output; archive later reports closure in 2026.",
+  "customer": "Creative app builders and enterprise/public-sector customers.",
+  "problem": "Moving designs and AI-generated interfaces into maintainable native apps is difficult.",
+  "business_model": "Revenue model and split of product versus enterprise work not disclosed.",
+  "pricing_at_source_date": "Not disclosed.",
+  "build": {
+    "summary": "Built native platform integration in C/C++, then HTML/CSS/JavaScript interfaces and visual components; underlying engineering venture-funded, design tool stage around six months.",
+    "section": "How did you build the initial version of Union - App Studio?",
+    "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-build-the-initial-version-of-union-app-studio",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 1391,
+      "support_sha256": "d4dfbc24f2d9fbbbf337e3b2918cbcf8f6b954da841cba5966d47d0bdfda1b0b"
+    }
+  },
+  "advantages": [
+    "Serial founder and deep developer-tools expertise; public-sector inbound customer found stack on GitHub."
+  ],
+  "replication_notes": [
+    "Developer admiration may not produce paying demand; validate buyer and procurement pathway.",
+    "Closure notice means early traction cannot be treated as evidence of a durable business."
+  ],
+  "evidence_gaps": [
+    "16K opening figure has no currency, period or metric definition; not MRR.",
+    "No ad economics, customer count or retention.",
+    "Figma, Replit and v0 are comparisons, not demonstrated components of the stack."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Personal networks",
+      "status": "used",
+      "tactic": "Early feedback within founders’ networks.",
+      "section": "How did you launch Union - App Studio and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-launch-union-app-studio-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 888,
+        "support_sha256": "5afb6183ba327ceeb7ca436165bf48d94c41ffd587accbe2a78d57d43e2de93c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "GitHub inbound",
+      "status": "used",
+      "tactic": "First customer researched stack and initiated a public-sector opportunity; took months to materialize.",
+      "section": "How did you launch Union - App Studio and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/union-app-studio#how-did-you-launch-union-app-studio-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 888,
+        "support_sha256": "5afb6183ba327ceeb7ca436165bf48d94c41ffd587accbe2a78d57d43e2de93c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social platforms",
+      "status": "planned",
+      "tactic": "Discussion of X and Reddit possibilities, not proven growth results.",
+      "section": "What was the growth strategy for Union - App Studio and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/union-app-studio#what-was-the-growth-strategy-for-union-app-studio-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 764,
+        "support_sha256": "0d254ea1b8f1a4417e5a436d6f48cbe8d48d28cf67ed797dbfeaa35f8296d436"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

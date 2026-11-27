@@ -1,0 +1,410 @@
+[
+  {
+    "slug": "my-marketing-experience-helped-me-create-my-business-and-now-make-492k-year",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "Tweet Hunter helps individuals build a Twitter audience through content inspiration, scheduling, writing assistance and engagement tools. The founders began with a searchable collection of successful tweets, then expanded after early paid demand.",
+    "customer": "Founders, freelancers, creators, consultants and influencers using a personal brand to support their businesses.",
+    "problem": "Users struggle to consistently decide what to post, write engaging content and manage the publishing workflow.",
+    "business_model": "Paid SaaS subscriptions, with free side tools feeding trials and affiliates/influencer partners sharing in economic upside.",
+    "pricing_at_source_date": "No current subscription tiers are disclosed in this interview. MVP cash spend is not a labor-inclusive build budget.",
+    "acquisition": [
+      {
+        "channel": "Founder audience and Reddit",
+        "status": "used",
+        "tactic": "Initial posts generated access requests and early subscriptions; a small but relevant audience already existed.",
+        "section_index": 3
+      },
+      {
+        "channel": "Influencer partnership",
+        "status": "used",
+        "tactic": "A launch with JK Molina’s closely matched audience drove a step change in MRR; partnership economics are not fully specified.",
+        "section_index": 3
+      },
+      {
+        "channel": "Free tools and affiliates",
+        "status": "used",
+        "tactic": "Useful side projects, collections and challenges create exposure; a large affiliate community promotes the main subscription.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid search/social and newsletter sponsorships",
+        "status": "used",
+        "tactic": "Google/Facebook ads and sponsorships were being tested, but founders say these were not their specialty and disclose no return.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 60000,
+        "unit": "money",
+        "period": "At April 2022 source, about ten months after launch",
+        "section_index": 0,
+        "support": "approximately $60,000 MRR",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; body also gives a loose ARR figure that does not exactly reconcile"
+      },
+      {
+        "metric": "MRR after first three months",
+        "value": 3500,
+        "unit": "money",
+        "period": "Initial 2021 launch period",
+        "section_index": 3,
+        "support": "After 3 months, $3500.",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "MRR after partnership launch",
+        "value": 15000,
+        "unit": "money",
+        "period": "30-day September 2021 campaign",
+        "section_index": 3,
+        "support": "In 30 days, we went from $3500 to $15K MRR.",
+        "currency": "unspecified_dollar",
+        "qualifier": "Reported campaign-period endpoint; no controlled attribution"
+      },
+      {
+        "metric": "Paying customers",
+        "value": 1200,
+        "unit": "customers",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "over 1200 paying customers",
+        "qualifier": "More than"
+      }
+    ],
+    "build": {
+      "summary": "An existing tweet database and reusable development skills enabled a very small search MVP. Scheduling arrived after requests, followed by AI writing, automation and analytics. React and Chakra UI are explicit, while the AI provider is not named here.",
+      "section_index": 2
+    },
+    "advantages": [
+      "A narrow audience and equity/profit-aligned promoters provided distribution beyond the founders’ own reach."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a tightly matched creator partnership is a separate acquisition mechanism from buying ads.",
+      "Measure churn and partner commissions before extrapolating MRR growth into sustainable profit; the source gives no such cost breakdown."
+    ],
+    "evidence_gaps": [
+      "No current pricing, net margin, CAC, LTV, churn or paid-ad ROI.",
+      "Historical MRR milestones differ slightly from the later cofounder account; preserve each dated version rather than silently reconciling."
+    ],
+    "tools": [
+      {
+        "name": "React",
+        "role": "frontend framework",
+        "status": "used",
+        "context": "MVP/product stack.",
+        "section_index": 2,
+        "support": "based on React and Chakra UI"
+      },
+      {
+        "name": "Chakra UI",
+        "role": "UI library",
+        "status": "used",
+        "context": "Product interface.",
+        "section_index": 2,
+        "support": "based on React and Chakra UI"
+      },
+      {
+        "name": "Gmail",
+        "role": "email",
+        "status": "used",
+        "context": "Team communication.",
+        "section_index": 7,
+        "support": "Twitter, Gmail, Slack , and Telegram for communication"
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "Internal communication.",
+        "section_index": 7,
+        "support": "Twitter, Gmail, Slack , and Telegram for communication"
+      },
+      {
+        "name": "Telegram",
+        "role": "communications",
+        "status": "used",
+        "context": "Communication.",
+        "section_index": 7,
+        "support": "Twitter, Gmail, Slack , and Telegram for communication"
+      },
+      {
+        "name": "Sendinblue",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Newsletter/campaigns.",
+        "section_index": 7,
+        "support": "SendInBlue for email marketing"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Current payment processor.",
+        "section_index": 7,
+        "support": "Stripe for processing payments"
+      },
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "status": "planned",
+        "context": "Considering migration for VAT handling, not adopted.",
+        "section_index": 7,
+        "support": "considering switching to Paddle"
+      },
+      {
+        "name": "Retool",
+        "role": "internal tools",
+        "status": "used",
+        "context": "Internal operations.",
+        "section_index": 7,
+        "support": "Retool for internal tools"
+      }
+    ]
+  },
+  {
+    "slug": "pony-express-studio",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "Pony Express Studio built Tweet Hunter for Twitter and Taplio for LinkedIn. Both help creators publish and grow a professional audience, with separate platform-specific products sharing an initial technical foundation.",
+    "customer": "Creators, freelancers and founders using social visibility to develop trust and business opportunities.",
+    "problem": "Publishing schedulers did not solve the harder task of generating useful content ideas and adapting them to each platform.",
+    "business_model": "Two subscription software products, acquired by Lempire with reported consideration partly dependent on subsequent performance. Portfolio figures cover both products.",
+    "pricing_at_source_date": "Tweet Hunter’s earliest subscribers paid $9 per month; this is historical launch pricing, not the current price of either product.",
+    "acquisition": [
+      {
+        "channel": "Creator equity partnerships",
+        "status": "used",
+        "tactic": "JK Molina joined and helped launch Tweet Hunter to a relevant audience. The team sought to repeat the focused distribution model for LinkedIn.",
+        "section_index": 3
+      },
+      {
+        "channel": "Free side tools",
+        "status": "used",
+        "tactic": "Small utilities and content generators attract search and social attention, leading toward paid products.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid ads",
+        "status": "unclear",
+        "tactic": "No paid-campaign economics are supplied in this account.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Combined ARR",
+        "value": 3500000,
+        "unit": "money",
+        "period": "At May 2023 source",
+        "section_index": 5,
+        "support": "our ARR for both tools is about $3.5M",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; combined Tweet Hunter and Taplio, not each product"
+      },
+      {
+        "metric": "Reported gross margin",
+        "value": 50,
+        "unit": "percent",
+        "period": "At source date, combined business",
+        "section_index": 5,
+        "support": "with a 50%+ gross margin",
+        "qualifier": "More than; gross margin, not net profit"
+      },
+      {
+        "metric": "Potential acquisition consideration",
+        "value": {
+          "min": 10000000,
+          "max": 15000000
+        },
+        "unit": "money",
+        "period": "Acquisition announced before May 2023",
+        "section_index": 0,
+        "support": "could range from $10m to $15m, depending on the growth in the next year",
+        "currency": "unspecified_dollar",
+        "qualifier": "Conditional consideration range, not cash already received"
+      },
+      {
+        "metric": "Initial Tweet Hunter monthly price",
+        "value": 9,
+        "unit": "money",
+        "period": "Early 2021 launch",
+        "section_index": 3,
+        "support": "first subscribers ($9 / month at the time)",
+        "currency": "unspecified_dollar"
+      }
+    ],
+    "build": {
+      "summary": "Repeated rapid prototypes supplied reusable components. GPT-3 initially analyzed/categorized tweets for discovery. Tweet Hunter’s code base was then adapted into a separate LinkedIn product rather than adding another network to one app.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Reusable code and tightly matched audience partners accelerated a second product."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: preserve product scope when comparing revenue and tools. A portfolio acquisition is not an individual app’s annual income.",
+      "Platform-specific depth may improve fit but creates external-platform dependency and maintenance needs."
+    ],
+    "evidence_gaps": [
+      "No current product prices, CAC, LTV, churn, net profit or paid-ad result.",
+      "Growth targets and contingent purchase consideration remain uncertain."
+    ],
+    "tools": [
+      {
+        "name": "GPT-3",
+        "role": "AI analysis",
+        "status": "used",
+        "context": "Analyzed/categorized tweets, not initially generic generation.",
+        "section_index": 2,
+        "support": "we used it to analyze and categorize tweets"
+      },
+      {
+        "name": "Next.js",
+        "role": "web framework",
+        "status": "used",
+        "context": "Rapid initial development and subsequent stack.",
+        "section_index": 2,
+        "support": "frameworks like NextJS"
+      },
+      {
+        "name": "React",
+        "role": "frontend framework",
+        "status": "used",
+        "context": "Later development stack.",
+        "section_index": 7,
+        "support": "we moved to React, NextJS, and Vercel"
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Later development stack.",
+        "section_index": 7,
+        "support": "we moved to React, NextJS, and Vercel"
+      },
+      {
+        "name": "Bubble",
+        "role": "prototyping",
+        "status": "former",
+        "context": "Earlier validation tools; scope includes experiments before winning products.",
+        "section_index": 7,
+        "support": "we started with card and bubble"
+      },
+      {
+        "name": "card (source spelling)",
+        "role": "prototyping",
+        "status": "unclear",
+        "context": "Source likely names a no-code tool but identity is not normalized without evidence.",
+        "section_index": 7,
+        "support": "we started with card and bubble"
+      }
+    ]
+  },
+  {
+    "slug": "best-childcare-management-software-true-all-in-one-childcare-center-management",
+    "business_type": "software_product",
+    "description_section": 0,
+    "description": "1Core Solution provides cloud management software for childcare and preschool operators. Its long-running platform serves commercial providers and US military childcare programs, combining administrative and user-facing workflows.",
+    "customer": "Childcare centers, preschool operators, directors, staff and parents; government childcare programs form another customer segment.",
+    "problem": "Siloed desktop administration and limited parent-facing interfaces made center operations stressful and communication less reassuring.",
+    "business_model": "Industry-specific SaaS with commercial and government deployments. The company grew organically, was acquired by KinderCare, and later reacquired by its management.",
+    "pricing_at_source_date": "No plan prices, government contract values or payment-processing rates are disclosed.",
+    "acquisition": [
+      {
+        "channel": "Customer and partner referrals",
+        "status": "used",
+        "tactic": "Founder says gradual organic growth relies primarily on word of mouth from existing customers and partners.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer-led product development",
+        "status": "used",
+        "tactic": "Feedback from directors, staff and parents informs improvements and is credited with retention.",
+        "section_index": 4
+      },
+      {
+        "channel": "Industry education",
+        "status": "used",
+        "tactic": "Sponsors The ChildCare Channel; no customer attribution or economics supplied.",
+        "section_index": 11
+      },
+      {
+        "channel": "Paid ads",
+        "status": "unclear",
+        "tactic": "No ad acquisition program or campaign outcomes are described.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported retention",
+        "value": 96,
+        "unit": "percent",
+        "period": "At September 2024 source; period unspecified",
+        "section_index": 4,
+        "support": "over 96% retention rate",
+        "qualifier": "More than; interval, cohort and customer/revenue basis not defined"
+      }
+    ],
+    "build": {
+      "summary": "An industry-aware business founder worked with a technical cofounder and early local providers. The CTO manages a remote India team; AWS supports cloud infrastructure. Strategic integrations and generative-AI-related child-development ideas are discussed without a shipped implementation specification.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Deep domain experience, long customer relationships and early cloud architecture support embedded operational use.",
+      "Complementary business and engineering leadership persisted through ownership changes."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: vertical workflow expertise and implementation trust matter more than copying an all-in-one feature list.",
+      "A mature provider’s retention claim does not establish the time or cost for a new entrant to win government or center accounts."
+    ],
+    "evidence_gaps": [
+      "No revenue amount, profit, price, CAC, LTV, sales cycle or paid-ad return.",
+      "Retention lacks a measurement definition; application benefits and future AI plans are not independently validated."
+    ],
+    "tools": [
+      {
+        "name": "AWS",
+        "role": "hosting/infrastructure",
+        "status": "used",
+        "context": "Cloud services.",
+        "section_index": 7,
+        "support": "hosting and online services from Amazon Web Services (AWS)"
+      },
+      {
+        "name": "Zoom",
+        "role": "communications",
+        "status": "used",
+        "context": "Named operating tool.",
+        "section_index": 7,
+        "support": "Zoom , Box, Calendly and Freshwork"
+      },
+      {
+        "name": "Box",
+        "role": "file collaboration",
+        "status": "used",
+        "context": "Named operating tool.",
+        "section_index": 7,
+        "support": "Zoom , Box, Calendly and Freshwork"
+      },
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Named operating tool.",
+        "section_index": 7,
+        "support": "Zoom , Box, Calendly and Freshwork"
+      },
+      {
+        "name": "Freshwork (source spelling)",
+        "role": "operations",
+        "status": "used",
+        "context": "Named tool family; exact product unspecified.",
+        "section_index": 7,
+        "support": "Zoom , Box, Calendly and Freshwork"
+      }
+    ]
+  }
+]

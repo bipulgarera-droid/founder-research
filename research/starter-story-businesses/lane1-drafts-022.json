@@ -1,0 +1,472 @@
+[
+  {
+    "slug": "codeit-llc",
+    "business_type": "services",
+    "description": "CodeIT develops custom software for startups and technology businesses across healthcare, learning, CRM and other sectors. It grew from small maintenance jobs into full-cycle project delivery with teams in Ukraine and Bulgaria.",
+    "customer": "Companies needing bespoke products, significant system components or ongoing engineering rather than an off-the-shelf application.",
+    "problem": "Clients need a capable delivery team that understands business requirements and can take responsibility for increasingly complex technical work.",
+    "business_model": "Software development services and repeat projects. Internal HR, office and resource-planning tools support the agency; they are not described as commercial SaaS products.",
+    "pricing_at_source_date": "No current hourly rates, project prices or margins supplied. An early small CRM modification was not representative of later enterprise engagements.",
+    "acquisition": [
+      {
+        "channel": "Freelance marketplace and small jobs",
+        "status": "used",
+        "tactic": "Early bug fixes on Elance built trust and led existing clients to commission larger work.",
+        "section_index": 0
+      },
+      {
+        "channel": "Referrals and repeat clients",
+        "status": "used",
+        "tactic": "Founder calls referrals the strongest channel, citing multistep referral relationships and return projects.",
+        "section_index": 4
+      },
+      {
+        "channel": "In-person roadshows",
+        "status": "used",
+        "tactic": "Leadership and acquisition staff visited prospects to discuss needs, sometimes bringing technical specialists.",
+        "section_index": 5
+      },
+      {
+        "channel": "Public knowledge sharing",
+        "status": "used",
+        "tactic": "Sharing company expertise increased visibility and helped recruiting; no attribution figures provided.",
+        "section_index": 6
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial investment",
+        "value": 3000,
+        "unit": "money",
+        "period": "Company launch",
+        "section_index": 3,
+        "support": "initial investment was around $3,000",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate server purchase and office rental, not full later development cost"
+      },
+      {
+        "metric": "Clients returning with new projects",
+        "value": 53,
+        "unit": "percent",
+        "period": "Retrospective experience at October 2022 source date",
+        "section_index": 4,
+        "support": "53% of our clients return with new projects",
+        "qualifier": "Repeat-project share; cohort and period unknown, not SaaS retention"
+      },
+      {
+        "metric": "Clients continuing during disruption",
+        "value": 95,
+        "unit": "percent",
+        "period": "During 2022 wartime relocation",
+        "section_index": 5,
+        "support": "roughly 95% of our clients continued working with us as usual",
+        "qualifier": "Approximate event-specific continuation, not annual retention"
+      }
+    ],
+    "build": {
+      "summary": "The founders initially handled analysis, QA and management themselves while hiring an engineer for complex delivery. They built internal administrative systems but later questioned maintaining them as commercial alternatives improved. No current client-product stack is specified.",
+      "section_index": 7
+    },
+    "advantages": [
+      "Long client relationships, delivery experience and a broad engineering team supported larger projects and referrals."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is a staff-intensive service model, so revenue depends on delivery capacity and relationship management rather than software subscriptions.",
+      "Extending work when a client could not pay was a deliberate financing risk; the eventual collection does not make that policy safe for every agency."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, utilization, project margin, CAC, LTV or advertising results.",
+      "Internal tools are unnamed and their implementation stack is not established."
+    ],
+    "tools": [
+      {
+        "name": "Elance",
+        "role": "client acquisition",
+        "status": "former",
+        "context": "Early freelance marketplace used for small jobs.",
+        "section_index": 0,
+        "support": "Elance marketplace"
+      },
+      {
+        "name": "HP ProLiant",
+        "role": "development hardware",
+        "status": "former",
+        "context": "First development server.",
+        "section_index": 3,
+        "support": "first dev server (HP Proliant)"
+      },
+      {
+        "name": "SugarCRM",
+        "role": "client system",
+        "status": "former",
+        "context": "Early paid customization involved a client’s CRM, not the agency’s own CRM.",
+        "section_index": 1,
+        "support": "updates to its SugarCRM setup",
+        "scope": "other_product"
+      }
+    ]
+  },
+  {
+    "slug": "we-created-a-100k-month-no-code-tool-for-video-game-developers",
+    "business_type": "software_product",
+    "description": "Construct 3 is a browser-based game engine combining visual programming with flexible game creation. It succeeded earlier desktop and open-source versions and shifted the business from perpetual licenses to subscriptions.",
+    "customer": "Game creators who want control over game behavior without needing traditional programming, with educational distribution as an additional segment.",
+    "problem": "Simpler game tools can impose rigid templates, while conventional engines demand coding; users want accessible creation without losing creative control.",
+    "business_model": "Monthly and annual subscriptions sold mainly through a custom website checkout, plus an educational curriculum-and-license partner. Early low-price perpetual licenses belong to Construct 2, not current pricing.",
+    "pricing_at_source_date": "Current plan amounts are not supplied. Country-specific monthly and discounted billing improved uptake in one market; no measured conversion lift is given.",
+    "acquisition": [
+      {
+        "channel": "Existing community and referrals",
+        "status": "used",
+        "tactic": "Construct Classic users seeded the commercial launch; word of mouth and a long-running community remained central.",
+        "section_index": 3
+      },
+      {
+        "channel": "Technical content and SEO",
+        "status": "used",
+        "tactic": "Substantive blog posts and Hacker News distribution attracted attention and built reputation.",
+        "section_index": 4
+      },
+      {
+        "channel": "Publicity campaign",
+        "status": "used",
+        "tactic": "A deliberately unusual billboard generated online press coverage. Reach is reported, but paid sales attribution and ROI are not.",
+        "section_index": 4
+      },
+      {
+        "channel": "Education partnership",
+        "status": "used",
+        "tactic": "StemFuse distributed curriculum and licenses in the United States.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 100000,
+        "unit": "money",
+        "period": "At September 2021 source date",
+        "section_index": 0,
+        "support": "in the region of $100k per month in revenue",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate revenue; not net profit"
+      },
+      {
+        "metric": "Annual revenue growth",
+        "value": {
+          "min": 30,
+          "max": 40
+        },
+        "unit": "percent",
+        "period": "Recent year-on-year growth at source date",
+        "section_index": 5,
+        "support": "revenues are still growing at ~30-40% YoY",
+        "qualifier": "Approximate self-reported range"
+      }
+    ],
+    "build": {
+      "summary": "The brothers supplied complementary engine and web expertise. Earlier engines used substantial C++ code; the product moved toward HTML5 and browser delivery. A custom checkout provides billing flexibility but is hard to maintain. The website uses ASP.NET/C#, SQL Server and Azure; a costly rewrite followed an incompatible initial hosting design.",
+      "section_index": 7
+    },
+    "advantages": [
+      "An established free-product community, deep engineering skills and low living expenses supported the transition into a commercial product."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this outcome reflects years of engine development and community accumulation, not a quick no-code business build.",
+      "Subscription conversion faced resistance, and technical architecture errors caused burnout. Current qualitative profitability does not reveal paid acquisition economics."
+    ],
+    "evidence_gaps": [
+      "No current prices, margins, CAC, LTV or churn cohorts.",
+      "Planned six-figure transition losses did not occur and must not be recorded as actual losses."
+    ],
+    "tools": [
+      {
+        "name": "C++",
+        "role": "game engine",
+        "status": "former",
+        "context": "Earlier Construct Classic and Construct 2 engine implementation.",
+        "section_index": 1,
+        "support": "game engine in C++"
+      },
+      {
+        "name": "HTML5",
+        "role": "game runtime",
+        "status": "used",
+        "context": "Export format and browser technology direction.",
+        "section_index": 1,
+        "support": "exported games exclusively to the HTML5 format"
+      },
+      {
+        "name": "ASP.NET",
+        "role": "web backend",
+        "status": "used",
+        "context": "Website framework.",
+        "section_index": 7,
+        "support": "ASP.net/C#"
+      },
+      {
+        "name": "C#",
+        "role": "web backend",
+        "status": "used",
+        "context": "Website language.",
+        "section_index": 7,
+        "support": "ASP.net/C#"
+      },
+      {
+        "name": "Visual Studio",
+        "role": "development",
+        "status": "used",
+        "context": "Website development environment.",
+        "section_index": 7,
+        "support": "Visual Studio"
+      },
+      {
+        "name": "Microsoft SQL Server",
+        "role": "database",
+        "status": "used",
+        "context": "Website database.",
+        "section_index": 7,
+        "support": "MSSQL database"
+      },
+      {
+        "name": "Amazon SES",
+        "role": "email delivery",
+        "status": "former",
+        "context": "Earlier custom delivery system replaced by SendGrid.",
+        "section_index": 7,
+        "support": "using Amazon SES"
+      },
+      {
+        "name": "SendGrid",
+        "role": "email delivery",
+        "status": "used",
+        "context": "Current email delivery.",
+        "section_index": 7,
+        "support": "moved to Sendgrid"
+      },
+      {
+        "name": "Xero",
+        "role": "accounting",
+        "status": "used",
+        "context": "Replaced spreadsheet accounting.",
+        "section_index": 7,
+        "support": "moved onto Xero"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Custom checkout payment provider.",
+        "section_index": 7,
+        "support": "we use Stripe and Paypal"
+      },
+      {
+        "name": "PayPal",
+        "role": "payments",
+        "status": "used",
+        "context": "Custom checkout payment provider.",
+        "section_index": 7,
+        "support": "we use Stripe and Paypal"
+      },
+      {
+        "name": "Microsoft Azure",
+        "role": "hosting",
+        "status": "used",
+        "context": "Hosts infrastructure.",
+        "section_index": 9,
+        "support": "all our infrastructure on Azure"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Website traffic measurement.",
+        "section_index": 5,
+        "support": "Google Analytics data"
+      },
+      {
+        "name": "Cloudflare Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Comparison traffic source.",
+        "section_index": 5,
+        "support": "Cloudflare analytics"
+      }
+    ]
+  },
+  {
+    "slug": "dashly",
+    "business_type": "software_product",
+    "description": "Dashly combines customer conversations from chat, email, social platforms and messengers with behavioral profiles. Sales, support and marketing teams share context when a person changes channels.",
+    "customer": "Sales, marketing and support leaders at e-commerce, SaaS and marketing-technology companies.",
+    "problem": "Disconnected channels and event data make one customer appear as separate people, preventing personalized and consistent communication.",
+    "business_model": "Conversational-marketing software with recurring revenue, initially funded by the founders’ agency and then product sales.",
+    "pricing_at_source_date": "No subscription plans, contact limits or usage charges supplied.",
+    "acquisition": [
+      {
+        "channel": "Existing agency network",
+        "status": "used",
+        "tactic": "Sold an early version to prior clients whose needs were already understood.",
+        "section_index": 3
+      },
+      {
+        "channel": "Content and search",
+        "status": "used",
+        "tactic": "Created role-specific landing pages, guides, case studies and educational material to reach potential users.",
+        "section_index": 3
+      },
+      {
+        "channel": "Community distribution",
+        "status": "used",
+        "tactic": "Shared content through Reddit, Quora, Slack communities, LinkedIn groups and social media.",
+        "section_index": 4
+      },
+      {
+        "channel": "Founder demos and product feedback",
+        "status": "used",
+        "tactic": "Founder delivered new-client demos, while the team used its own software for customer communication and improvement.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No paid campaign or acquisition-cost outcome is established.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 200000,
+        "unit": "money per month",
+        "period": "At August 2022 source date",
+        "section_index": 0,
+        "support": "$200K MRR",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Businesses using product",
+        "value": 1000,
+        "unit": "businesses",
+        "period": "At source date",
+        "section_index": 0,
+        "support": "1,000+ businesses globally",
+        "qualifier": "More than 1,000; paid status of each business not separately specified"
+      },
+      {
+        "metric": "Team size",
+        "value": 95,
+        "unit": "people",
+        "period": "At source date",
+        "section_index": 0,
+        "support": "team of five to 95 experts",
+        "qualifier": "Source later says 95+, approximate current size"
+      }
+    ],
+    "build": {
+      "summary": "An unsuccessful gamification idea yielded a useful behavior-tracking component. The agency tested it on client sites, then added shared conversations and profiles. A Bootstrap admin interface and some manually implemented features supported early sales before the broader platform evolved.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Prior client access, an existing agency revenue base, technical capabilities and a dedicated content team helped the transition to software."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: finding a useful component inside an unsuccessful product can be more valuable than preserving the original concept.",
+      "The claimed growth multiples vary across sections and sometimes refer to traffic or registrations; they should not be presented as consistent revenue growth."
+    ],
+    "evidence_gaps": [
+      "No profit, subscription prices, CAC, LTV, retention measure or paid-ad economics.",
+      "Chronology references a 2015 tracker and a team timeline starting in 2018 without clearly reconciling them."
+    ],
+    "tools": [
+      {
+        "name": "Bootstrap",
+        "role": "frontend",
+        "status": "used",
+        "context": "Early admin panel.",
+        "section_index": 2,
+        "support": "admin panel for our product on bootstrap"
+      },
+      {
+        "name": "Slack",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Zoom",
+        "role": "operations",
+        "status": "used",
+        "context": "Team communication.",
+        "section_index": 7,
+        "support": "Zoom"
+      },
+      {
+        "name": "Favro",
+        "role": "project management",
+        "status": "used",
+        "context": "Task management.",
+        "section_index": 7,
+        "support": "Favro"
+      },
+      {
+        "name": "Notion",
+        "role": "documentation",
+        "status": "used",
+        "context": "Documentation and information.",
+        "section_index": 7,
+        "support": "Notion"
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "sales",
+        "status": "used",
+        "context": "Lead generation.",
+        "section_index": 7,
+        "support": "LinkedIn Sales Navigator"
+      },
+      {
+        "name": "Semrush",
+        "role": "SEO",
+        "status": "used",
+        "context": "Search research and visibility.",
+        "section_index": 7,
+        "support": "Semrush"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Product, landing-page and graphic work.",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "Dashly",
+        "role": "customer communication",
+        "status": "used",
+        "context": "Own product used for support, sales and marketing.",
+        "section_index": 7,
+        "support": "we use our own product Dashly"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Slides, Docs, Sheets and Gmail.",
+        "section_index": 7,
+        "support": "Google suite"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Analytics tool named in operations list.",
+        "section_index": 7,
+        "support": "Google Analytics"
+      }
+    ]
+  }
+]

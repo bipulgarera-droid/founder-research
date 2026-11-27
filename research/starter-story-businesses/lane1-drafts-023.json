@@ -1,0 +1,487 @@
+[
+  {
+    "slug": "how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+    "business_type": "software_product",
+    "description": "Data Fetcher imports API data into Airtable, covering varied workflows from financial prices to marketing metrics and niche industry systems. A later version reduced the API knowledge required to use it.",
+    "customer": "Airtable users and small business operators who need external data inside their existing tables.",
+    "problem": "Airtable can organize data effectively but importing data from diverse external applications is difficult without additional tooling.",
+    "business_model": "Freemium marketplace extension with usage limits and self-service subscriptions, including a custom billing system because the marketplace lacked native app charging.",
+    "pricing_at_source_date": "Exact plans and limits are not disclosed. Founder stresses price sensitivity among individual professional users.",
+    "acquisition": [
+      {
+        "channel": "Airtable marketplace",
+        "status": "used",
+        "tactic": "An early listing with limited competition drove most customers; testimonials, descriptions and help links reduced friction.",
+        "section_index": 4
+      },
+      {
+        "channel": "Tutorial content",
+        "status": "used",
+        "tactic": "Task-specific blog posts and YouTube videos supplied an additional reported customer share.",
+        "section_index": 4
+      },
+      {
+        "channel": "Public development and launch communities",
+        "status": "used",
+        "tactic": "Twitter updates collected interested emails; Airtable forums and Product Hunt supplied early customers.",
+        "section_index": 3
+      },
+      {
+        "channel": "TikTok",
+        "status": "used",
+        "tactic": "Created a profile to test a new channel; no results yet reported.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 6500,
+        "unit": "money per month",
+        "period": "At March 2022 source date",
+        "section_index": 0,
+        "support": "$6500 in MRR",
+        "currency": "unspecified_dollar"
+      },
+      {
+        "metric": "Paying customers",
+        "value": 190,
+        "unit": "customers",
+        "period": "At source date",
+        "section_index": 0,
+        "support": "190 paying customers"
+      },
+      {
+        "metric": "Monthly servers and tools cost",
+        "value": 500,
+        "unit": "money per month",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "cost about $500/month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate, excludes founder salary"
+      },
+      {
+        "metric": "Reported margin before founder salary",
+        "value": 90,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "90% profit margin before my salary",
+        "qualifier": "Approximate founder-reported margin, not after-salary net profit"
+      },
+      {
+        "metric": "Free-to-paid conversion",
+        "value": 10,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "10% of my free users convert to paying customers",
+        "qualifier": "Cohort and time window unspecified"
+      },
+      {
+        "metric": "Marketplace customer share",
+        "value": {
+          "min": 70,
+          "max": 80
+        },
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 4,
+        "support": "Around 70-80% of my customers",
+        "qualifier": "Approximate attributed share; method unspecified"
+      }
+    ],
+    "build": {
+      "summary": "A JavaScript/React developer built the first app in a month, followed by a substantially longer marketplace review. Own billing, careful release testing and a help center compensated for platform limitations. Heroku hosted the backend; observed task testing improved usability.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Relevant framework expertise, an early marketplace position and living expenses funded by an earlier product sale reduced launch pressure."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: existing marketplace demand can simplify discovery, but approval delays and increased competition create platform dependence.",
+      "Infrastructure margin excludes the founder’s labor. The earlier Influence Grid product’s severe churn is not Data Fetcher churn and must remain separate."
+    ],
+    "evidence_gaps": [
+      "No paid-ad test, CAC, LTV, product-specific churn or exact prices.",
+      "The larger MRR aspiration and future hiring are goals, not current scale."
+    ],
+    "tools": [
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Airtable app technology and founder experience.",
+        "section_index": 2,
+        "support": "React.js"
+      },
+      {
+        "name": "Airtable",
+        "role": "platform",
+        "status": "used",
+        "context": "Host marketplace and internal work organization.",
+        "section_index": 7,
+        "support": "organize my work in Airtable"
+      },
+      {
+        "name": "Heroku",
+        "role": "hosting",
+        "status": "used",
+        "context": "Backend/database hosting.",
+        "section_index": 7,
+        "support": "Heroku"
+      },
+      {
+        "name": "MailerLite",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Newsletters.",
+        "section_index": 7,
+        "support": "Mailerlite"
+      },
+      {
+        "name": "SendGrid",
+        "role": "email delivery",
+        "status": "used",
+        "context": "Transactional emails.",
+        "section_index": 7,
+        "support": "SendGrid"
+      },
+      {
+        "name": "GitBook",
+        "role": "documentation",
+        "status": "used",
+        "context": "Help center.",
+        "section_index": 7,
+        "support": "GitBook"
+      },
+      {
+        "name": "GraphCMS",
+        "role": "content management",
+        "status": "used",
+        "context": "Blog and media.",
+        "section_index": 7,
+        "support": "GraphCMS"
+      },
+      {
+        "name": "Namecheap",
+        "role": "domain registrar",
+        "status": "used",
+        "context": "Launch domain.",
+        "section_index": 3,
+        "support": "Namecheap"
+      },
+      {
+        "name": "Google login",
+        "role": "authentication",
+        "status": "used",
+        "context": "Added sign-in to reduce signup friction.",
+        "section_index": 6,
+        "support": "added Google login"
+      }
+    ]
+  },
+  {
+    "slug": "generating-15-000-month-in-extra-income-with-a-graphic-design-library",
+    "business_type": "commerce",
+    "description": "Designious sells a graphic-design library for designers and print-on-demand businesses, supplemented by an online designer and API. Its core assets are reusable artwork for products such as clothing, posters and mugs.",
+    "customer": "Designers and entrepreneurs needing ready-to-use visual assets and simpler production workflows.",
+    "problem": "Creating distinctive art takes time and specialist talent; some buyers also lack professional vector-design software.",
+    "business_model": "Membership access to a digital-asset library replaced or supplemented individual-item purchases. Expansion into a broader designer marketplace was planned, not yet established.",
+    "pricing_at_source_date": "No membership fee, license conditions or API price supplied.",
+    "acquisition": [
+      {
+        "channel": "Search, articles and directories",
+        "status": "used",
+        "tactic": "Early directories and forums brought discovery; descriptive asset pages and practical tutorials continued to support search traffic.",
+        "section_index": 3
+      },
+      {
+        "channel": "Free assets and useful tools",
+        "status": "used",
+        "tactic": "Free downloads demonstrated quality; calendars, niche resources and production tutorials addressed adjacent customer problems.",
+        "section_index": 4
+      },
+      {
+        "channel": "Email newsletters",
+        "status": "used",
+        "tactic": "Regular newsletters announced new artwork and supported repeat engagement.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid traffic",
+        "status": "used",
+        "tactic": "Paid traffic is listed among current methods, but no channel, spend or return data is given.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly revenue",
+        "value": 13000,
+        "unit": "money per month",
+        "period": "At December 2021 source date",
+        "section_index": 5,
+        "support": "around $13k on average per month",
+        "currency": "unspecified_dollar",
+        "qualifier": "Approximate; introduction gives 12–13k, headline 15k is not the current body figure"
+      },
+      {
+        "metric": "Reported profit share",
+        "value": 60,
+        "unit": "percent",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "over 60% is profit",
+        "qualifier": "Greater than 60%; expense and owner-labor treatment unspecified"
+      },
+      {
+        "metric": "Monthly visitors",
+        "value": 12000,
+        "unit": "visitors per month",
+        "period": "At source date",
+        "section_index": 5,
+        "support": "around 12k visitors per month",
+        "qualifier": "Approximate; traffic had declined with less promotion"
+      }
+    ],
+    "build": {
+      "summary": "The founders repurposed unused studio artwork into an open-source commerce site. Artists sketched by hand, then refined scanned work in Illustrator. They later offered PNG files and a browser designer to broaden usability; the current store runs on WooCommerce.",
+      "section_index": 2
+    },
+    "advantages": [
+      "An existing studio, employed artists and an accumulated library supplied assets before the side project launched."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is a creative-asset membership with supporting software, not evidence of an easily copied pure SaaS model.",
+      "Ongoing new designs and useful customer resources matter; reported light maintenance comes after years of asset creation. Paid traffic use does not establish profitable acquisition."
+    ],
+    "evidence_gaps": [
+      "No CAC, LTV, membership churn, licensing terms, price or advertising ROI.",
+      "The stated management hours have no unambiguous period; not treated as a precise weekly workload metric."
+    ],
+    "tools": [
+      {
+        "name": "Adobe Illustrator",
+        "role": "design",
+        "status": "used",
+        "context": "Digitizes and refines artist sketches.",
+        "section_index": 2,
+        "support": "finished in Adobe Illustrator"
+      },
+      {
+        "name": "WooCommerce",
+        "role": "commerce",
+        "status": "used",
+        "context": "Store platform.",
+        "section_index": 7,
+        "support": "WooCommerce"
+      },
+      {
+        "name": "MailerLite",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Newsletters.",
+        "section_index": 7,
+        "support": "Mailerlite"
+      },
+      {
+        "name": "DropSpace",
+        "role": "image processing",
+        "status": "used",
+        "context": "Founders’ own tool for image processing and backgrounds.",
+        "section_index": 7,
+        "support": "DropSpace"
+      },
+      {
+        "name": "SocialBee",
+        "role": "social marketing",
+        "status": "used",
+        "context": "Social scheduling.",
+        "section_index": 7,
+        "support": "Socialbee"
+      },
+      {
+        "name": "Integromat",
+        "role": "automation",
+        "status": "used",
+        "context": "Business integrations.",
+        "section_index": 7,
+        "support": "Integromat"
+      }
+    ]
+  },
+  {
+    "slug": "dexfolio",
+    "business_type": "software_product",
+    "description": "Dexfolio is a mobile crypto portfolio tracker designed for decentralized-finance wallets and fragmented holdings. The interview describes an early launch, community growth and substantial development costs rather than a proven profitable subscription business.",
+    "customer": "Crypto users holding tokens across wallets and chains who want consolidated balances and alerts.",
+    "problem": "Trackers oriented toward centralized exchanges did not adequately cover the founder’s decentralized holdings or monitoring needs.",
+    "business_model": "Funded through presales of Dexfolio Coin, an in-app token intended to unlock pro features. Token fundraising is separate from recurring operating revenue.",
+    "pricing_at_source_date": "No token-denominated feature prices or subscription rates disclosed.",
+    "acquisition": [
+      {
+        "channel": "Community outreach and giveaways",
+        "status": "used",
+        "tactic": "Joined Telegram groups and ran Twitter and referral competitions; this expanded community size but could attract prize seekers rather than product users.",
+        "section_index": 4
+      },
+      {
+        "channel": "Crypto influencers",
+        "status": "used",
+        "tactic": "Influencer posts engaged the existing community but brought relatively few new users, according to the founder.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO and backlinks",
+        "status": "used",
+        "tactic": "Built keyword-focused content and site structure; reported ranking shifts do not demonstrate paid adoption or revenue.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid marketing",
+        "status": "planned",
+        "tactic": "Free visibility slowed after launch, prompting a need to change acquisition strategy; no successful paid-campaign economics are reported.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Token presale funding",
+        "value": 300000,
+        "unit": "money",
+        "period": "Three funding rounds before/around launch",
+        "section_index": 3,
+        "support": "raise over $300k in 3 funding rounds",
+        "currency": "unspecified_dollar",
+        "qualifier": "Greater than 300k, token financing, not SaaS revenue"
+      },
+      {
+        "metric": "Launch-day downloads",
+        "value": 3000,
+        "unit": "downloads",
+        "period": "Launch day",
+        "section_index": 3,
+        "support": "almost 3,000 downloads on launch day",
+        "qualifier": "Approximate; opening says over 3,000, so exact count is inconsistent"
+      },
+      {
+        "metric": "Community members across channels",
+        "value": 20000,
+        "unit": "members",
+        "period": "At June 2022 source date",
+        "section_index": 5,
+        "support": "over 20,000 members large across Twitter, Telegram, Youtube, email, and SMS",
+        "qualifier": "Greater than 20k; overlapping accounts possible, not active or paying users"
+      },
+      {
+        "metric": "Unexpected backend feature cost",
+        "value": 4700,
+        "unit": "money",
+        "period": "Early operation",
+        "section_index": 6,
+        "support": "backend costs to reach $4700 in total",
+        "currency": "unspecified_dollar",
+        "qualifier": "Total cost attributed to a removed feature; time period unspecified"
+      }
+    ],
+    "build": {
+      "summary": "The designer founder prototyped and observed user tests, then hired an agency for implementation. Unexpected infrastructure costs exposed the absence of a technical cofounder who understood business tradeoffs. A hiring passage identifies Node.js/TypeScript backend and Flutter frontend requirements without fully documenting deployment.",
+      "section_index": 6
+    },
+    "advantages": [
+      "Product-design experience and strong crypto-market attention helped obtain early community participation and token funding."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: giveaways, token presales and a market boom can inflate apparent traction without establishing durable software demand.",
+      "Model feature-level infrastructure costs and maintain technical ownership before relying on outsourced implementation; future investment-performance ambitions are not demonstrated capabilities."
+    ],
+    "evidence_gaps": [
+      "No operating revenue, profit, paid-user count, CAC, LTV or measured retention.",
+      "Future active-user goals and larger fundraising wishes are not achieved metrics."
+    ],
+    "tools": [
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Marketing site.",
+        "section_index": 7,
+        "support": "use Webflow"
+      },
+      {
+        "name": "Telegram",
+        "role": "community",
+        "status": "used",
+        "context": "Crypto discussion and outreach.",
+        "section_index": 7,
+        "support": "Telegram for community building"
+      },
+      {
+        "name": "Upwork",
+        "role": "contractors",
+        "status": "used",
+        "context": "Focused projects.",
+        "section_index": 7,
+        "support": "using Upwork"
+      },
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "Collaborative design.",
+        "section_index": 7,
+        "support": "Figma"
+      },
+      {
+        "name": "Gleam",
+        "role": "marketing competitions",
+        "status": "used",
+        "context": "Sweepstakes.",
+        "section_index": 7,
+        "support": "Gleam"
+      },
+      {
+        "name": "ViralSweep",
+        "role": "marketing competitions",
+        "status": "used",
+        "context": "Later whitelist campaigns.",
+        "section_index": 4,
+        "support": "switched to ViralSweep"
+      },
+      {
+        "name": "Google Forms",
+        "role": "marketing registration",
+        "status": "used",
+        "context": "Initial whitelist form.",
+        "section_index": 4,
+        "support": "created a Google form"
+      },
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "mentioned",
+        "context": "Named in hiring requirements; deployment inferred by source context, not explicit implementation statement.",
+        "section_index": 10,
+        "support": "backend (Node.js and TypeScript)"
+      },
+      {
+        "name": "TypeScript",
+        "role": "backend",
+        "status": "mentioned",
+        "context": "Named in backend hiring requirements.",
+        "section_index": 10,
+        "support": "backend (Node.js and TypeScript)"
+      },
+      {
+        "name": "Flutter",
+        "role": "frontend",
+        "status": "mentioned",
+        "context": "Named as desired frontend experience in hiring passage.",
+        "section_index": 10,
+        "support": "frontend (Flutter)"
+      }
+    ]
+  }
+]

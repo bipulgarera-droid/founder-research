@@ -1,0 +1,387 @@
+{
+  "id": "story-how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+  "business_name": "Data Fetcher",
+  "business_domain": "datafetcher.com",
+  "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+  "content_sha256": "e988013bbc80aa9274ad0efe1fffba08ca518d1a6497aa2117835d3878f034d1",
+  "source_published_at": "2022-03-07T00:00:00+00:00",
+  "source_word_count": 2135,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:46:00.533337+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1213,
+      "support_sha256": "c54a4f36bae856959fe81e3e905c676585fe7a719dcc76f29c20887526305d82"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year",
+    "content_sha256": "e988013bbc80aa9274ad0efe1fffba08ca518d1a6497aa2117835d3878f034d1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "Airtable app technology and founder experience.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 171,
+            "char_end": 179,
+            "support_sha256": "7cb4dc2680fb40f4312516bfa1f2e2e2b15a5651e565fba96e30553dbc3a4782"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "platform",
+        "status": "used",
+        "context": "Host marketplace and internal work organization.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 252,
+            "char_end": 280,
+            "support_sha256": "6e0d6992e947a11da807d62a2cef9b609e0d91e4a7e1dc6428cb35a21bbfa3ce"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Heroku",
+        "role": "hosting",
+        "status": "used",
+        "context": "Backend/database hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 18,
+            "char_end": 24,
+            "support_sha256": "daa4f9df1d6110db4a3241843b0e03773e623cb6c9f470b1d334a6ebe404e47b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MailerLite",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Newsletters.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 158,
+            "char_end": 168,
+            "support_sha256": "911f41dff5e9d3926da9a246d49a2d695024da636ad0a1364c241bc59b05232a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "email delivery",
+        "status": "used",
+        "context": "Transactional emails.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 200,
+            "char_end": 208,
+            "support_sha256": "b889d0027874d63e4685c3a67e8dc1631d4c9533e66687fbbb66109562c4414f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitBook",
+        "role": "documentation",
+        "status": "used",
+        "context": "Help center.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 441,
+            "char_end": 448,
+            "support_sha256": "4b99830d6d19f4065ca11a94b5fbd8c4618bc5f581ef8c21a85556d8e0b6a6dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GraphCMS",
+        "role": "content management",
+        "status": "used",
+        "context": "Blog and media.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 508,
+            "char_end": 516,
+            "support_sha256": "35aa37230b1f2b37d00811342b2d0e2b26735b2e3e601f6960bfaea0894425f1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Namecheap",
+        "role": "domain registrar",
+        "status": "used",
+        "context": "Launch domain.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 249,
+            "char_end": 258,
+            "support_sha256": "5023eb17df342c988af3c5982faa770b6f22f2f116496de885493a44e6304357"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google login",
+        "role": "authentication",
+        "status": "used",
+        "context": "Added sign-in to reduce signup friction.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 151,
+            "char_end": 169,
+            "support_sha256": "4675fb0bd61848da549976ead08c1f1b38f2747d36ec6af4d79f712c8feb0fce"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Data Fetcher imports API data into Airtable, covering varied workflows from financial prices to marketing metrics and niche industry systems. A later version reduced the API knowledge required to use it.",
+  "customer": "Airtable users and small business operators who need external data inside their existing tables.",
+  "problem": "Airtable can organize data effectively but importing data from diverse external applications is difficult without additional tooling.",
+  "business_model": "Freemium marketplace extension with usage limits and self-service subscriptions, including a custom billing system because the marketplace lacked native app charging.",
+  "pricing_at_source_date": "Exact plans and limits are not disclosed. Founder stresses price sensitivity among individual professional users.",
+  "acquisition": [
+    {
+      "channel": "Airtable marketplace",
+      "status": "used",
+      "tactic": "An early listing with limited competition drove most customers; testimonials, descriptions and help links reduced friction.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1817,
+        "support_sha256": "adff6d1cd324b3d89e8787877a322ad5ccb0ef8d6f0c5f25b1ff921ba8b51051"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Tutorial content",
+      "status": "used",
+      "tactic": "Task-specific blog posts and YouTube videos supplied an additional reported customer share.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1817,
+        "support_sha256": "adff6d1cd324b3d89e8787877a322ad5ccb0ef8d6f0c5f25b1ff921ba8b51051"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Public development and launch communities",
+      "status": "used",
+      "tactic": "Twitter updates collected interested emails; Airtable forums and Product Hunt supplied early customers.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1043,
+        "support_sha256": "2cc839658e40a91fabb2f557174f3bbd7af53d13823424ee71f506c8d94be8df"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "TikTok",
+      "status": "used",
+      "tactic": "Created a profile to test a new channel; no results yet reported.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1817,
+        "support_sha256": "adff6d1cd324b3d89e8787877a322ad5ccb0ef8d6f0c5f25b1ff921ba8b51051"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 6500,
+      "unit": "money per month",
+      "period": "At March 2022 source date",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 988,
+        "char_end": 1000,
+        "support_sha256": "dcae51455e8932f5f333c872a4bfcd91005c5dc20473a023e4e59b12052fa47f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying customers",
+      "value": 190,
+      "unit": "customers",
+      "period": "At source date",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 963,
+        "char_end": 983,
+        "support_sha256": "69c36eef5b4830a66ae36c8a67d7e2c7b59b222dfcdda34fd32ca823c4b2cbb2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-03-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly servers and tools cost",
+      "value": 500,
+      "unit": "money per month",
+      "period": "At source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate, excludes founder salary",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 116,
+        "char_end": 137,
+        "support_sha256": "14d5a5081aec56c09727fb23cde2b8e7bbb6c9ad720cceb18950fa5e3f948a5d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported margin before founder salary",
+      "value": 90,
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Approximate founder-reported margin, not after-salary net profit",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 157,
+        "char_end": 191,
+        "support_sha256": "1e2f44174b75b8842f05e3a2f8badc3d1707dd8a879e55a0212236484b837f39"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Free-to-paid conversion",
+      "value": 10,
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Cohort and time window unspecified",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 554,
+        "char_end": 602,
+        "support_sha256": "9362ebcb638bbbccf2975b2a5c6ea499d351ac1da267edfbdb5289c797f22e9f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-07T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Marketplace customer share",
+      "value": {
+        "min": 70,
+        "max": 80
+      },
+      "unit": "percent",
+      "period": "At source date",
+      "qualifier": "Approximate attributed share; method unspecified",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 120,
+        "char_end": 149,
+        "support_sha256": "e31401c368097a99f816fdda04e28962160c69ee70bb95c90f23e08c83131d26"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-07T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A JavaScript/React developer built the first app in a month, followed by a substantially longer marketplace review. Own billing, careful release testing and a help center compensated for platform limitations. Heroku hosted the backend; observed task testing improved usability.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/how-i-built-an-airtable-plugin-will-lets-users-visualize-and-manage-their-data-better-60k-year#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1275,
+      "support_sha256": "adb3cf96e10feeec2ef5a5db6dd07d31fd3b1c13a308e68a46dfd0f9a906d5ff"
+    }
+  },
+  "advantages": [
+    "Relevant framework expertise, an early marketplace position and living expenses funded by an earlier product sale reduced launch pressure."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: existing marketplace demand can simplify discovery, but approval delays and increased competition create platform dependence.",
+    "Infrastructure margin excludes the founder’s labor. The earlier Influence Grid product’s severe churn is not Data Fetcher churn and must remain separate."
+  ],
+  "evidence_gaps": [
+    "No paid-ad test, CAC, LTV, product-specific churn or exact prices.",
+    "The larger MRR aspiration and future hiring are goals, not current scale."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

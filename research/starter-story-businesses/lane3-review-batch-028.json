@@ -1,0 +1,480 @@
+[
+  {
+    "slug": "widebundle",
+    "business_type": "software_product",
+    "description": "WideBundle is a Shopify app for creating product bundles and offers intended to increase merchant order value.",
+    "customer": "Shopify merchants seeking specific bundle and promotional-offer functionality.",
+    "problem": "Merchants could not implement desired offers with available apps; installation and activation also created friction.",
+    "business_model": "Monthly Shopify app subscription with influencer and app-partner distribution.",
+    "pricing_at_source_date": "$16 per month at April 2023 interview. Influencer referrals received roughly 30%, with exact payout duration unspecified.",
+    "acquisition": [
+      {
+        "channel": "Communities",
+        "tactic": "Identified repeated problems in Shopify groups, validated a mockup and directly messaged interested merchants; initial version attracted ten to twelve adopters.",
+        "section_index": 1,
+        "status": "used"
+      },
+      {
+        "channel": "Influencers/affiliates",
+        "tactic": "Shopify-focused creators promoted through Instagram, email and YouTube for an average 30% referral commission.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "App marketplace",
+        "tactic": "Shopify listings, recommendations, searches and partnerships supplied discovery after review/approval.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Founder explicitly says ads were never used.",
+        "section_index": 4,
+        "status": "not_used"
+      },
+      {
+        "channel": "Retention/onboarding",
+        "tactic": "Tracked activation, conversion, onboarding time and same-day uninstall behavior; revised onboarding using customer conversations.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 40000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "doing $40,000 per month with 5 people",
+        "period": "April 2023",
+        "qualifier": "Reported subscription business revenue; profit amount not disclosed"
+      },
+      {
+        "metric": "Historical MRR",
+        "value": 10000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 3,
+        "support": "in December, we reached $10,000 MRR",
+        "period": "December 2020",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Reported churn",
+        "value": 25,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "60 installs per day with a 25% churn",
+        "period": "At source date",
+        "qualifier": "No time period, paid cohort or definition; do not label monthly paid-customer churn"
+      },
+      {
+        "metric": "Average daily installs",
+        "value": 60,
+        "unit": "installs/day",
+        "currency": null,
+        "section_index": 5,
+        "support": "We average 60 installs per day",
+        "period": "At source date",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Initial functioning build",
+        "value": 14,
+        "unit": "days",
+        "currency": null,
+        "section_index": 2,
+        "support": "in 14 days, I had something working",
+        "period": "May 2020",
+        "qualifier": "Narrow version with bugs and limited merchant compatibility"
+      }
+    ],
+    "build": {
+      "summary": "Experienced coder reused HTML/CSS/JavaScript/PHP, designed in Photoshop and prioritized the store widget before dashboard. Early feedback shaped rapid fixes. A prior app closed after Shopify changes; two others failed to find users.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Years of Shopify experiments and direct access to merchant communities.",
+      "Technical skill and existing influencer relationships helped a narrow launch."
+    ],
+    "replication_notes": [
+      "Historical Shopify API details are not current implementation instructions.",
+      "A later second app strained focus; maintenance and platform dependence continue after launch.",
+      "Founder claims first-month profitability, but substantial later churn means growth is not assured."
+    ],
+    "evidence_gaps": [
+      "No CAC including commissions, actual margin, customer count or defined churn cohort.",
+      "Merchant revenue lift is promised, not quantitatively demonstrated here."
+    ],
+    "tools": [
+      {
+        "name": "Shopify API",
+        "role": "Platform integration",
+        "context": "Historical store widget script-tag integration.",
+        "section_index": 2,
+        "support": "Shopify API",
+        "status": "used"
+      },
+      {
+        "name": "HTML/CSS/JavaScript/PHP",
+        "role": "Development",
+        "context": "Founder reused familiar web technologies.",
+        "section_index": 1,
+        "support": "HTML, CSS, Javascript, and PHP",
+        "status": "used"
+      },
+      {
+        "name": "Photoshop",
+        "role": "Design",
+        "context": "Initial mockups.",
+        "section_index": 2,
+        "support": "Photoshop",
+        "status": "used"
+      },
+      {
+        "name": "Northflank",
+        "role": "Hosting",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Northflank",
+        "status": "used"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Analytics",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Mixpanel",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Processes",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Klaviyo",
+        "role": "Email",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Klaviyo",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "Video",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Loom",
+        "status": "used"
+      },
+      {
+        "name": "Sentry",
+        "role": "Error tracking",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Sentry",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Github",
+        "status": "used"
+      },
+      {
+        "name": "Crisp",
+        "role": "Support",
+        "context": "Named operational tool in interview.",
+        "section_index": 7,
+        "support": "Crisp",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "ewebinar",
+    "business_type": "software_product",
+    "description": "eWebinar turns recorded videos into scheduled or on-demand interactive webinars with asynchronous chat.",
+    "customer": "Sales, marketing and customer-success teams, from solo operators to public companies.",
+    "problem": "Repeated live demos, onboarding and training consume staff time and constrain availability.",
+    "business_model": "Paid webinar-automation SaaS, delivered by founders and contractors rather than full-time employees.",
+    "pricing_at_source_date": "Paid plans exist but prices are not stated. Early trial users knew payment would begin after thirty to sixty days.",
+    "acquisition": [
+      {
+        "channel": "Founder network/direct sales",
+        "tactic": "Founder contacted potential users individually and watched initial onboarding to find usability problems.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Word of mouth/referrals",
+        "tactic": "Still the strongest acquisition channel; founder explicitly had not found a controllable scalable alternative.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Marketing experiments/outreach",
+        "tactic": "Tried digital marketing and mass outreach; no specific paid platform or reliable performance supplied.",
+        "section_index": 4,
+        "status": "unclear"
+      },
+      {
+        "channel": "Product-led demos",
+        "tactic": "Own automated webinars deliver demonstrations, onboarding and training.",
+        "section_index": 7,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 50000,
+        "unit": "USD/month",
+        "currency": "USD",
+        "section_index": 0,
+        "support": "MRR is currently around USD 50k",
+        "period": "September 2022",
+        "qualifier": "Approximate; founder explicitly says company is not yet profitable"
+      },
+      {
+        "metric": "Prelaunch development",
+        "value": 18,
+        "unit": "months",
+        "currency": null,
+        "section_index": 0,
+        "support": "spent a year and a half building the product",
+        "period": "Before launch; product live two years at interview",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Founder hired a development shop for a paid-ready version rather than a free beta. Focused on robust asynchronous/live-response chat within automated webinars. Contractor model supplied specialist work internationally; no core language or hosting stack is named.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder personally delivered repetitive webinars for years and had two prior startups.",
+      "Prior company sale and continued acquirer employment provided financial runway; technical cofounder complemented sales experience."
+    ],
+    "replication_notes": [
+      "Eighteen months of building and prior exit resources make this different from a fast low-budget prototype.",
+      "No full-time employees does not mean no labor costs; contractors and founders run the service.",
+      "Revenue and positive user sentiment did not yet produce profit or reliable acquisition scalability."
+    ],
+    "evidence_gaps": [
+      "No CAC, marketing spend, subscription prices, burn, contractor count, churn or retention cohorts.",
+      "Intercom, Zendesk and Zoom appear as comparisons, not confirmed implementation dependencies."
+    ],
+    "tools": [
+      {
+        "name": "eWebinar",
+        "role": "Demos/training",
+        "context": "Uses its own product for automated sales and onboarding.",
+        "section_index": 7,
+        "support": "All of our onboarding and training is also done through our platform.",
+        "status": "used"
+      },
+      {
+        "name": "Monday",
+        "role": "Workflow",
+        "context": "Founder operational tool; exact setup unspecified.",
+        "section_index": 7,
+        "support": "Monday",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Founder/team tool.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "i-launched-an-app-to-help-people-find-financial-freedom",
+    "business_type": "software_product",
+    "description": "Exirio aggregates wealth and investment information to help users monitor their portfolios.",
+    "customer": "Individuals tracking multiple assets, including people maintaining manual wealth spreadsheets.",
+    "problem": "Updating spreadsheets is time-consuming and may provide limited insight into overall performance.",
+    "business_model": "Consumer financial app; monetization, subscription terms and paid uptake are not established in this early account.",
+    "pricing_at_source_date": "No pricing, free/paid split or billing cadence stated.",
+    "acquisition": [
+      {
+        "channel": "Recommendations",
+        "tactic": "Personal recommendations were the primary channel during early growth.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Communities/social",
+        "tactic": "Product Hunt, Crunchbase, social accounts, Quora and Reddit generated discovery and feedback.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Testing basic Google, Facebook and LinkedIn ads; effectiveness still under evaluation.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Customer research",
+        "tactic": "Weekly user conversations guided prioritized features and iteration.",
+        "section_index": 2,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported weekly organic growth",
+        "value": 10,
+        "unit": "percent/week",
+        "currency": null,
+        "section_index": 4,
+        "support": "Organic growth through personal recommendations is still our main channel (growing at ~10% weekly).",
+        "period": "At September 2021 interview",
+        "qualifier": "Approximate early growth, with no baseline, observation window or precise measure; not revenue growth"
+      }
+    ],
+    "build": {
+      "summary": "Founder assembled an international development, design, marketing and investment team, with some intended to become shareholders. Launched a basic spreadsheet-like product and iterated rather than awaiting completeness. A long future feature roadmap remained.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder combined computer science, economics, banking consulting and fintech/AI experience.",
+      "Access to a distributed professional team and early user feedback."
+    ],
+    "replication_notes": [
+      "Useful discovery and stack evidence, but financial viability is unproven in this source.",
+      "The promise of better investment decisions is a product proposition, not measured investment performance.",
+      "The app requires ongoing data/security work; an early growth percentage without a base is insufficient for sizing demand."
+    ],
+    "evidence_gaps": [
+      "No revenue, customers, paid conversion, costs, build duration, CAC or churn.",
+      "No results from the paid tests or substantiation of security/performance claims."
+    ],
+    "tools": [
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "Google Workspace",
+        "status": "used"
+      },
+      {
+        "name": "Discord",
+        "role": "Communication",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "Discord",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "GitHub",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "Cloud",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "AWS",
+        "status": "used"
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "Database",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "PostgreSQL",
+        "status": "used"
+      },
+      {
+        "name": "Redis",
+        "role": "Data/cache",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "REdis",
+        "status": "used"
+      },
+      {
+        "name": "InfluxDB",
+        "role": "Database",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "InfluxDB",
+        "status": "used"
+      },
+      {
+        "name": "Python",
+        "role": "Backend",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "Python",
+        "status": "used"
+      },
+      {
+        "name": "Flask",
+        "role": "Backend framework",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "Flask",
+        "status": "used"
+      },
+      {
+        "name": "React",
+        "role": "Frontend",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "React",
+        "status": "used"
+      },
+      {
+        "name": "WordPress",
+        "role": "Website",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "WordPress",
+        "status": "used"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM/marketing",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "HubSpot",
+        "status": "used"
+      },
+      {
+        "name": "Buffer",
+        "role": "Social marketing",
+        "context": "Explicitly listed as business tooling; precise component configuration unspecified.",
+        "section_index": 7,
+        "support": "Buffer",
+        "status": "used"
+      }
+    ]
+  }
+]

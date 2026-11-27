@@ -1,0 +1,298 @@
+{
+  "id": "story-planyard",
+  "business_name": "Planyard",
+  "business_domain": "planyard.com",
+  "source_url": "https://www.starterstory.com/stories/planyard",
+  "content_sha256": "0fb41f03888ad6ac7ad80dccb75038a206b0b0bd78b545185cecb52f49b8d302",
+  "source_published_at": "2022-04-21T00:00:00+00:00",
+  "source_word_count": 2595,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:13:21.124513+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/planyard",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1833,
+      "support_sha256": "44f19a5fdb0dd60d50ee5b8a5a649179641ba39b8d52e71c065a8b45672f8682"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/planyard",
+    "content_sha256": "0fb41f03888ad6ac7ad80dccb75038a206b0b0bd78b545185cecb52f49b8d302",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "PowerPoint",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Early buyer mockups.",
+        "evidence": {
+          "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+          "source_url": "https://www.starterstory.com/stories/planyard#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 962,
+            "char_end": 972,
+            "support_sha256": "c5203f01adeae5b47c8a5c5cfc704046dcafca87e0b2b6c2f75ed5fe6e5106c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "used",
+        "context": "Explicitly used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planyard#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 249,
+            "char_end": 257,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM/email",
+        "status": "used",
+        "context": "Explicitly used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planyard#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 479,
+            "char_end": 486,
+            "support_sha256": "5f5f6ddd5dbf171077a052fe33f2d349f2b3ee91a732c461fb380d801a482d3e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amplitude",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicitly used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planyard#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 734,
+            "char_end": 743,
+            "support_sha256": "af20d3048029ab28a06aa6826c3df53393accb3c57e3ff9c0219b2a9e8696489"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Segment",
+        "role": "analytics integration",
+        "status": "used",
+        "context": "Explicitly used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planyard#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 931,
+            "char_end": 938,
+            "support_sha256": "29ee089ccecadf9d4eaccb22512a3eece8cb15230412bda3b5d648c92abe154e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Kinsta",
+        "role": "website hosting",
+        "status": "used",
+        "context": "Explicitly used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planyard#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1044,
+            "char_end": 1050,
+            "support_sha256": "108a30fa41af8d5b9957d5fde7599c147f52e0134f4f7e277950d92f64e59938"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Cloud Platform",
+        "role": "cloud infrastructure",
+        "status": "used",
+        "context": "Explicitly used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planyard#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1335,
+            "char_end": 1356,
+            "support_sha256": "0d5cec753dbda7805e65ae29b40b1ac5b8f280d52e1e08f49f18d9d5f2eac61f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Upwork",
+        "role": "contracting",
+        "status": "used",
+        "context": "Explicitly used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planyard#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 1556,
+            "char_end": 1562,
+            "support_sha256": "a4f19bc574254b85fad7db2154a6d891a1b675ad1cf1809437f4df6388b32306"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Planyard helps construction companies track project budgets, expenses and financial forecasts in a structured online system instead of manually compiling reports.",
+  "customer": "Construction firms and project teams managing complex project finances.",
+  "problem": "Project profitability is hard to forecast from scattered invoices, offers and spreadsheets until late in delivery.",
+  "business_model": "Bootstrapped B2B SaaS with customer spending increasing as more projects and capabilities are adopted. Revenue covered founder salaries and operating tools at interview time.",
+  "pricing_at_source_date": "No exact plans or per-project rates supplied.",
+  "acquisition": [
+    {
+      "channel": "SEO and referrals",
+      "status": "used",
+      "tactic": "Most customers found the product through search, then qualified through demos/trials; customer relationships supplied word of mouth.",
+      "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+      "source_url": "https://www.starterstory.com/stories/planyard#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2649,
+        "support_sha256": "e12f5b04e47524f88455a52d4bc94fb35d024c531b71d1fc6795fbb14d834049"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads and Capterra",
+      "status": "used",
+      "tactic": "Small PPC tests acquired customers whose annual payments were described as five times acquisition spending. Lifetime ROI is an assumption, not measured profit.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/planyard#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2557,
+        "support_sha256": "8a05d6524cbf9603678bdea6790413532accdd2617a205bea9cf2b2c083a5f06"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Integration distribution",
+      "status": "planned",
+      "tactic": "Working accounting integrations existed, but further promotion through those ecosystems was planned.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/planyard#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2557,
+        "support_sha256": "8a05d6524cbf9603678bdea6790413532accdd2617a205bea9cf2b2c083a5f06"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Revenue growth multiple",
+      "value": 3,
+      "unit": "multiple",
+      "period": "Year before April 2022 interview",
+      "qualifier": "Relative revenue growth; absolute starting/ending amounts absent",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/planyard",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1455,
+        "char_end": 1487,
+        "support_sha256": "f371ded3f8d977861953f02287548635b26b2d5b4b318a2f4825f9fcf2bfb000"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Annual customer payments to acquisition-spend ratio",
+      "value": 5,
+      "unit": "multiple",
+      "period": "Small early PPC tests",
+      "qualifier": "Payments/ad-acquisition cost comparison; not contribution profit or validated lifetime ROI",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/planyard#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 709,
+        "char_end": 765,
+        "support_sha256": "cf9588785a52abb0a8997165489140db4b8103c5298f6afd2094e0d1e3679b96"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-21T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Expected customer lifetime value",
+      "value": 20000,
+      "unit": "money per customer lifetime",
+      "period": "Founder expectation at source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Forecast of at least 20k, not observed mature-cohort LTV; five-year lifetime assumed",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/planyard#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 931,
+        "char_end": 973,
+        "support_sha256": "83f878692558762e0c5324f27465da4443467cedb55c820a991497453772cb82"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-21T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founders interviewed construction buyers and used PowerPoint mockups before development. Prospects expressed willingness to commit, but binding multi-year contracts were not signed. Iterative discovery continued after launch, with revisions when assumptions missed real workflows.",
+    "section": "Take us through your entrepreneurial journey. How did you go from day 1 to today?",
+    "source_url": "https://www.starterstory.com/stories/planyard#take-us-through-your-entrepreneurial-journey-how-did-you-go-from-day-1-to-today",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2649,
+      "support_sha256": "e12f5b04e47524f88455a52d4bc94fb35d024c531b71d1fc6795fbb14d834049"
+    }
+  },
+  "advantages": [
+    "Technical founders and a cofounder’s existing construction-SaaS relationships supplied domain access and development capacity."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: early PPC evidence is promising but sample size, attribution, costs and retention are missing; the claimed potential 25-fold lifetime return must remain projected.",
+    "Construction/accounting differences across markets increase product complexity. Seed funding was being sought, not confirmed as raised."
+  ],
+  "evidence_gaps": [
+    "No actual revenue amount, profit margin, absolute CAC, observed churn or pricing.",
+    "Funding plan refers to Q1 2022 despite April publication; lifetime assumptions should not drive guaranteed ad budgets."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

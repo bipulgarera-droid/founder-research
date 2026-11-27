@@ -1,0 +1,345 @@
+{
+  "id": "story-helloquery",
+  "business_name": "HelloQuery",
+  "business_domain": "helloquery.com",
+  "source_url": "https://www.starterstory.com/stories/helloquery",
+  "content_sha256": "6e0886adbb7318ed949ad758b664f42c6712296434549cca86742da10f8973ac",
+  "source_published_at": "2023-08-11T00:00:00+00:00",
+  "source_word_count": 2690,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:54:46.195177+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/helloquery",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1212,
+      "support_sha256": "5e11fcdaf5d0c78c01397323063dc2dc2c2448808135fb1ee9377e4568e659e5"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/helloquery",
+    "content_sha256": "6e0886adbb7318ed949ad758b664f42c6712296434549cca86742da10f8973ac",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Quickbooks",
+        "role": "accounting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 84,
+            "char_end": 109,
+            "support_sha256": "c7d36e233c9d00a2de16fd242a4b44d58d193481c0b0cfba43af0a8bf04cf6ef"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Spark",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 117,
+            "char_end": 132,
+            "support_sha256": "53aecbad97d96ada33afc5be70631819383310c07819ce3c2e89ab59ec49a14c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mercury",
+        "role": "banking",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 134,
+            "char_end": 153,
+            "support_sha256": "0d79b106620c8dea83c20ec87e762b477d0b93d8b47ae9b7f040987689dde9c3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Close.io",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 183,
+            "char_end": 191,
+            "support_sha256": "53339875a27fa003b387e2b1a96ab689a8b35d159e0430bf948920b4e380eadf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Reform",
+        "role": "forms",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 193,
+            "char_end": 215,
+            "support_sha256": "8093a3a6439171ee2cfe8d0b380c1498dc9f141f4c4d3e30e621689cf2eddf5c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "integrations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 217,
+            "char_end": 242,
+            "support_sha256": "a63ae7b067527f24bda5118e0c75ef64a08f4e2be62600ff9f8d1a8817cfd9f8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "email marketing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 244,
+            "char_end": 272,
+            "support_sha256": "69b06553923c220d8a876407cb72f4cf26c54bcf4f335b96e39ba3c7116399ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Linkedin SaleNavigator",
+        "role": "prospecting",
+        "status": "used",
+        "context": "Source spelling preserved; elsewhere described as SalesNavigator.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 283,
+            "char_end": 305,
+            "support_sha256": "36fe850d0eecaed6d516e5aabfd148dbefa8e5d4303f6eb3a49f71e073a6a972"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Lavender.ai",
+        "role": "outbound email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 322,
+            "char_end": 333,
+            "support_sha256": "51aac77579e6165d9c7d87abea61282f348cc888347c7e17bb2f956317a5bade"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AHREFS",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 335,
+            "char_end": 348,
+            "support_sha256": "39fa475e999664e382c1695802f11391d01b70c7976877182dfccd09446d763f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ButterCMS",
+        "role": "CMS",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/helloquery#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 350,
+            "char_end": 366,
+            "support_sha256": "0cde2ea807b7ffea7c2cb350e2a5a2baf013f116408880ac66dd414d7df44f48"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "HelloQuery is Colleen Schnettler and Aaron Francis’s hosted, embeddable report builder for data-heavy applications. The founders deliberately shut down a prior reporting-package business because customization scaled like consulting; the new service had not regained the old revenue.",
+  "customer": "Software businesses in inventory, CRM, tax compliance and similar data-heavy sectors whose users need custom reports.",
+  "problem": "Nontechnical customers cannot retrieve database information themselves, creating repeated report requests for developers.",
+  "business_model": "Hosted embeddable SaaS accessed through a secure link across frameworks. Predecessor sold customer-owned Rails/Laravel packages with expected annual licenses and substantial customization labor.",
+  "pricing_at_source_date": "Current subscription price absent. Prior annual license renewal behavior was uncertain and is not evidence of new-product pricing.",
+  "acquisition": [
+    {
+      "channel": "Existing social network",
+      "status": "used",
+      "tactic": "Building publicly on Twitter generated interviews and awareness; both founders had established developer/startup contacts.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1496,
+        "support_sha256": "0b7247a59c394149689bceef7c2a6acc52eb198bceb4e7d3cb4625baed8781cd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "High-touch sales and onboarding",
+      "status": "used",
+      "tactic": "Founder personally spoke with each customer to understand value and support implementation.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1496,
+        "support_sha256": "0b7247a59c394149689bceef7c2a6acc52eb198bceb4e7d3cb4625baed8781cd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn outbound",
+      "status": "used",
+      "tactic": "Sales Navigator lists and automated connection requests followed by one-question messages generated conversations and at least one video interview.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1496,
+        "support_sha256": "0b7247a59c394149689bceef7c2a6acc52eb198bceb4e7d3cb4625baed8781cd"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Founder says campaigns performed fairly well, but irrelevant SQL-challenge searches appeared; no paid customer or ROI metrics.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/helloquery#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1496,
+        "support_sha256": "0b7247a59c394149689bceef7c2a6acc52eb198bceb4e7d3cb4625baed8781cd"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Predecessor reported MRR",
+      "value": 20000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "before shutdown of prior package business; not HelloQuery SaaS revenue",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/helloquery",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1052,
+        "char_end": 1080,
+        "support_sha256": "4e24595abb0559f57e38691c9546b2ce41c7ae1e69c512937eea67ed339930e4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-08-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Predecessor presales",
+      "value": 5000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "prior software package launch",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/helloquery#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 3,
+        "char_end": 24,
+        "support_sha256": "094e9d433a7641f6201c2b0f1de3d794473e9f00343501bbac22d8e5ffc9e197"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-08-11T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "An enterprise customer funded a Rails version of Aaron’s Laravel reporting package, bringing Rails developer Colleen into the team. Over a year of building and nearly two years of domain learning exposed integration labor and narrow framework reach. TinySeed support enabled shutting the package down and rebuilding as a hosted, framework-independent embedded experience after extensive interviews.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/helloquery#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 2957,
+      "support_sha256": "97d5e8d48a3cf67ed73c5fbc26263e4fc3d9f54426505b0ed626f7e18ea46ed6"
+    }
+  },
+  "advantages": [
+    "Complementary experienced developers, customer-funded initial development, a public founder network and accelerator funding/mentorship supplied runway to change models."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: validate whether each additional customer creates reusable product revenue or bespoke engineering hours. Changing packaging can improve scalability, but predecessor revenue is not proof the replacement product will succeed."
+  ],
+  "evidence_gaps": [
+    "Current revenue, pricing, churn, paid acquisition return and burn rate are unspecified.",
+    "Headline $250k/year and $20k MRR describe the predecessor; separate Simple File Upload income also must not be counted as HelloQuery."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

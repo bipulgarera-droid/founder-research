@@ -1,0 +1,178 @@
+{
+  "id": "story-keytunit",
+  "source_url": "https://www.starterstory.com/stories/keytunit",
+  "retrieved_at": "2026-11-16T22:09:09.188423+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "On Building A Keyword Tool With Over 200 Users",
+  "business_name": "Keytunity",
+  "business_url": "https://keytunity.com",
+  "business_domain": "keytunity.com",
+  "founder": "Jason McKee",
+  "published_at": "2022-09-14T00:00:00+00:00",
+  "modified_at": "2025-04-17T08:05:07+00:00",
+  "displayed_date": null,
+  "location": "Milton Keynes, UK",
+  "started": "February 2022",
+  "current_profile_revenue_usd_month": null,
+  "current_profile_revenue_raw": null,
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 0,
+  "category": "marketing",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Keytunity.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "I’m Jason McKee, the founder of Keytunity . Keytunity pulls data from Google Search Console, analyzes it with a scan of your site, and comes up with new and unique growth recommendations.\n\nKeytunity is designed for anyone who has their site, with some existing search traffic and is keen to grow it. The key is in the existing traffic which means a site is appearing in searches and gives Keytunity some data to work with.\n\nNon-seos will find Keytunity especially useful as the recommendations are clear and precise–no experience needed!\n\nKeytunity started as a set of scripts on my computer that I was using for my sites. When I realized how well it worked I wanted to share it with the world.\n\nSince launching Keytunity has seen over 200 users sign up with very positive feedback around the new ideas and insights it gives users.",
+      "source_url": "https://www.starterstory.com/stories/keytunit"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "I’ve worked in Financial Services around data and strategy for most of my career. I love combining data analysis with a real-world understanding to come up with recommendations.\n\nI’d been building a couple of websites on the side for a few years and the opportunity came to work full time on them which I took nearly a year ago.\n\nAlong the way I’d noticed a few things; Existing keyword tools were expensive and used data that in some cases wasn’t too reliable.\n\nI wanted to get data directly from the source but the Google Search Console interface is a bit clunky, so I delved into the API structure and wrote a few scripts which helped me find useful keywords.\n\nI kept refining my scripts to produce better recommendations and found this was working well. At that point, I decided to create an app out of it.\n\nMoving from some scripts on my computer to a web application was harder than I thought but it helped to use an existing framework (Ruby on Rails.)\n\nUsing Keytunity on my sites drove a 4.3 X increase in search traffic. This is by both optimizing existing articles and creating new articles in line with Keytunity’s recommendations.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of designing your first product.",
+      "anchor": "take-us-through-the-process-of-designing-your-first-product",
+      "text": "Initially, I had to sort out the whole Google authentication side, which is a bit messy as it involves getting the user to authorize the app with Google and fetching and storing tokens from Google. The token needs to be sent with every request to “validate” it.\n\nBut tokens only last for an hour, after that you need to request a new token using something called a refresh token.\n\nJust to make it harder, sometimes Google invalidates the refresh token so then you need to get the user to re-authorize. And of course, all this logic needs to happen behind the scenes so the user just gets their data.\n\nOnce I figured out Google Authentication, I then had to figure out how to query Google Search Console to get the data I needed.\n\nThe next step was to scan each page for the keywords and see if there were keywords I was ranking for that I didn’t have on those pages (or didn’t have prominently enough.) I needed to think about the page's structure: keywords in headings were “stronger” and links “weaker.”\n\nOnce it got to that point, it was a case of downloading the data into a spreadsheet and playing around with it. That’s how I figured out the algorithms that needed to go into Keytunity in the end; by coding the steps I’d taken when manipulating the data myself.\n\nOne thing to note is that I didn’t do the traditional talking to prospective users about Keytunity. This is because I built it first to solve a problem I had. Only once it was built (albeit as a set of scripts, not an app) did I think about how to build this for other people.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#take-us-through-the-process-of-designing-your-first-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "I never wanted a big launch as I felt growing slowly initially would help iron out bugs. I’d indeed been using Keytunity myself, but there’s always some edge case or a different way of doing things that can cause problems.\n\nWrite or build something you would read or use. If you build a project you find useful then there’s a good chance someone else will find it helpful as well.\n\nSo I first contacted a few people I knew with SEO experience and asked them to play around with Keytunity, I ended up getting 5 users and had some great conversations, including feedback around how it was presented as well as functionality, like introducing search.\n\nNext, I posted it to a few communities I knew and got a little bit more feedback.\n\nFinally, I started posting to directories, communities, and Reddit, being careful not to spam. Reddit in particular has given me quite a few users, and some really helpful feedback.\n\nI know that people don’t like to pay for something unknown without trying it first, so I set a freemium strategy. There is a free plan which gives some usage and some actual value with no need for any payment details.\n\nBeyond that prices are arbitrary, it will need to be a case of testing the market and finding out. I know I’m well below other keyword tools but I don’t have the same infrastructure to support it.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "Well, I think this is the piece I need to work on. In terms of attracting customers, it’s mainly been through word of mouth, including posting to directories and communities.\n\nIn terms of retention, I’ve been very flexible and quick to make changes to Keytunity based on feedback which I think has helped. I’ve certainly had positive feedback from this.\n\nWhat hasn’t worked is Facebook Advertising, which was expensive and sent me people who couldn’t or wouldn’t use Keytunity (as they didn’t have a Google Search Console Account, or at least didn’t connect it). But perhaps I need to figure this out!",
+      "source_url": "https://www.starterstory.com/stories/keytunit#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "I’ve got 200 users, one of which is paying, so clearly something I need to work on. I want to get more validation around people being willing to pay. If I can’t get more payers, is it worth investing more time?\n\nI plan to first increase the price and send an email out to the current free users notifying them of this to see if it drives conversions (at the current lower price.)\n\nSecondly, I will look at launching a lifetime deal which would again be a validation that people are willing to pay money for this product.\n\nAt the moment I’m planning on growing solo for now. I want Keytunity to be bootstrapped so I would look to hire more team members when there is enough revenue to support this.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "I think that I perhaps should have focused on content and marketing before production. Perhaps a blog on using Google Search Console, or how to find keywords. This would have built a user base I could use to promote Keytunity to.\n\nThis is likely to be an approach I take in the future.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "The main framework I use is Ruby on Rails . I also use something called Jumpstart Pro which has already done a lot of the grunt work in terms of applications built around things like payments and authentication.\n\nThe result of this was that when I was building my application I could focus on building the functionality rather than everything else.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "Go Rails and the Odin Project in terms of coding. The Odin Project taught me to code in Ruby on Rails and Go Rails has helped with more advanced projects.\n\nIn terms of SEO, I’ve learned a lot from the Authority Hacker which is focused on building affiliate sites but has an excellent, straightforward approach to teaching SEO.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "I would say go ahead and write or build. The worst thing to do is procrastinate.\n\nBut, write or build something you would read or use. If you build a project you find useful then there’s a good chance someone else will find it helpful as well.\n\nIf you are starting on your own, your biggest challenge is accountability. It’s making sure you are getting things done.\n\nThat’s not just about working all day, it’s about actually shipping and not constant tinkering with the process.\n\nSet yourself deadlines, and have an accountability buddy, the most effective thing I found, is to push all the nice haves into a post-release to-do list. Is it an essential part of the product? No. Then it can wait until V2 (or 3 or 4!).",
+      "source_url": "https://www.starterstory.com/stories/keytunit#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Twitter Facebook\n\nIf you have any questions or comments, drop a comment below!\n\nPlease note the name is “Keytunity”",
+      "source_url": "https://www.starterstory.com/stories/keytunit#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1531,
+  "content_sha256": "0d4ecebd5703045ac71cb623e0440fa59fd938851aecafed7d30846fe9313391",
+  "raw_text_path": "articles/keytunit.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "Paid social",
+      "classification": "mention_only",
+      "matched_text": "Facebook Advertising",
+      "excerpt": "I’ve certainly had positive feedback from this.\n\nWhat hasn’t worked is Facebook Advertising, which was expensive and sent me people who couldn’t or wouldn’t use Keytunity (as they didn’t have a Google Search Console Account, or at least didn’t connect it).",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/keytunit#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 377,
+      "match_end": 397
+    },
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "SEO",
+      "excerpt": "If you build a project you find useful then there’s a good chance someone else will find it helpful as well.\n\nSo I first contacted a few people I knew with SEO experience and asked them to play around with Keytunity, I ended up getting 5 users and had some great conversations, including feedback around how it was presented as well as functionality, like introducing search.\n\nNext, I posted it to a few communities I knew and got a little bit more feedback.\n\nFinally, I started posting to directories, communities, and Reddit, being careful not to spam.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#describe-the-process-of-launching-the-business",
+      "match_start": 428,
+      "match_end": 431
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Facebook",
+      "excerpt": "I’ve certainly had positive feedback from this.\n\nWhat hasn’t worked is Facebook Advertising, which was expensive and sent me people who couldn’t or wouldn’t use Keytunity (as they didn’t have a Google Search Console Account, or at least didn’t connect it).",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/keytunit#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 377,
+      "match_end": 385
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "communities",
+      "excerpt": "If you build a project you find useful then there’s a good chance someone else will find it helpful as well.\n\nSo I first contacted a few people I knew with SEO experience and asked them to play around with Keytunity, I ended up getting 5 users and had some great conversations, including feedback around how it was presented as well as functionality, like introducing search.\n\nNext, I posted it to a few communities I knew and got a little bit more feedback.\n\nFinally, I started posting to directories, communities, and Reddit, being careful not to spam.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#describe-the-process-of-launching-the-business",
+      "match_start": 676,
+      "match_end": 687
+    },
+    {
+      "channel": "Word of mouth",
+      "classification": "mention_only",
+      "matched_text": "word of mouth",
+      "excerpt": "In terms of attracting customers, it’s mainly been through word of mouth, including posting to directories and communities.\n\nIn terms of retention, I’ve been very flexible and quick to make changes to Keytunity based on feedback which I think has helped.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/keytunit#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 110,
+      "match_end": 123
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "I never wanted a big launch as I felt growing slowly initially would help iron out bugs. I’d indeed been using Keytunity myself, but",
+    "source_url": "https://www.starterstory.com/stories/keytunit#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/keytunit#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/keytunit#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://keytunity.com",
+  "business_link_status": "unverified_source_link"
+}

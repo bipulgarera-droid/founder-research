@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "parakeetai",
+    "business_type": "software_product",
+    "description": "ParakeetAI transcribes live job interviews and generates suggested answers through ChatGPT. The founder emphasizes short-form social distribution; the product’s use during interviews is described as controversial.",
+    "customer": "Job seekers looking for real-time interview assistance.",
+    "problem": "The product addresses difficulty formulating interview answers, though the source does not evaluate hiring outcomes or the acceptability of its use.",
+    "business_model": "Paid access to an AI interview assistant; prices and billing structure are not disclosed.",
+    "pricing_at_source_date": "No prices or average purchase values supplied.",
+    "acquisition": [
+      {
+        "channel": "Organic short-form video",
+        "status": "used",
+        "tactic": "Posted consistently across social channels, borrowing formats observed in competitors; viral videos were credited with customer arrivals.",
+        "section_index": 5
+      },
+      {
+        "channel": "Reddit",
+        "status": "used",
+        "tactic": "Some sales reported, but overall impact limited.",
+        "section_index": 5
+      },
+      {
+        "channel": "Google Ads",
+        "status": "used",
+        "tactic": "Founder reports promising tests despite opening claim that the business does not pay Google/Meta; timing or spending reconciliation is absent.",
+        "section_index": 5
+      },
+      {
+        "channel": "SEO",
+        "status": "planned",
+        "tactic": "Considered a longer-term opportunity but not prioritized.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Single-day revenue milestone",
+        "value": 1000,
+        "unit": "money per day",
+        "period": "About three months after launch",
+        "section_index": 0,
+        "support": "first €1,000 revenue day",
+        "currency": "EUR",
+        "qualifier": "One milestone day; not average daily sales or MRR"
+      },
+      {
+        "metric": "Landing-page design/development cost",
+        "value": 1000,
+        "unit": "money",
+        "period": "Initial launch",
+        "section_index": 3,
+        "support": "approximately €1,000",
+        "currency": "EUR",
+        "qualifier": "Agency landing page only; excludes product labor and operating costs"
+      }
+    ],
+    "build": {
+      "summary": "Built a minimal transcription-to-response proof of concept with payments in three days. Stack named NextJS, Stripe, Speechmatics and ChatGPT; an agency created the Webflow landing page. Early feedback followed a small launch rather than a feature-heavy initial build.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Prior short-form marketing experience in a separate car-gadget brand informed content selection and production."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: controversy can draw attention but does not establish durable customer value or permissible use in a particular interview.",
+      "Organic distribution still consumes production time. Prior e-commerce video views are not this product’s traffic, and one strong sales day cannot be annualized."
+    ],
+    "evidence_gaps": [
+      "No net profit, paid CAC/ROAS, LTV, retention or inference costs.",
+      "Opening no-ad statement conflicts with later Google Ads experiments; high-margin claim has no percentage or accounting basis."
+    ],
+    "tools": [
+      {
+        "name": "NextJS",
+        "role": "frontend/backend",
+        "status": "used",
+        "context": "Explicit MVP implementation.",
+        "section_index": 3,
+        "support": "NextJS"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Explicit MVP implementation.",
+        "section_index": 3,
+        "support": "Stripe"
+      },
+      {
+        "name": "Speechmatics",
+        "role": "transcription",
+        "status": "used",
+        "context": "Explicit MVP implementation.",
+        "section_index": 3,
+        "support": "Speechmatics"
+      },
+      {
+        "name": "ChatGPT",
+        "role": "AI responses",
+        "status": "used",
+        "context": "Explicit MVP implementation.",
+        "section_index": 3,
+        "support": "ChatGPT"
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Explicit MVP implementation.",
+        "section_index": 3,
+        "support": "Webflow"
+      }
+    ]
+  },
+  {
+    "slug": "pcloudy",
+    "business_type": "software_product",
+    "description": "pCloudy provides remote access to real devices and browser environments for testing mobile and web applications. Its offering expanded from manual testing to continuous and automated testing workflows.",
+    "customer": "Developers, testers and enterprises that need coverage across device models, operating systems and browsers.",
+    "problem": "Maintaining a physical device lab and manually checking every release is expensive and time-consuming.",
+    "business_model": "Testing infrastructure delivered as SaaS, with a free trial and support-assisted conversion. Detailed plans and usage pricing are absent.",
+    "pricing_at_source_date": "No subscription or device-minute rates supplied.",
+    "acquisition": [
+      {
+        "channel": "Educational content and testing communities",
+        "status": "used",
+        "tactic": "Produced webinars, blogs and newsletters, co-created with industry figures and attended testing events.",
+        "section_index": 4
+      },
+      {
+        "channel": "Free trial",
+        "status": "used",
+        "tactic": "Frictionless access was credited with initial adoption without a sales team; user counts do not establish paid conversions.",
+        "section_index": 4
+      },
+      {
+        "channel": "Onboarding automation and technical support",
+        "status": "used",
+        "tactic": "Used nurture messages, usage analytics, live chat and video calls to help users realize value.",
+        "section_index": 6
+      },
+      {
+        "channel": "Paid advertising",
+        "status": "unclear",
+        "tactic": "No ad spending or measurable outcomes documented.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported users",
+        "value": 200000,
+        "unit": "users",
+        "period": "November 2022 interview",
+        "section_index": 0,
+        "support": "200k+ users",
+        "qualifier": "More than 200k; not paying customers or active accounts"
+      },
+      {
+        "metric": "Early user milestone",
+        "value": 50000,
+        "unit": "users",
+        "period": "First three years",
+        "section_index": 4,
+        "support": "50K plus users in the first three years",
+        "qualifier": "More than 50k; free-trial and paid split not stated"
+      }
+    ],
+    "build": {
+      "summary": "Founders came from an established testing-services company. A small technical team initially made three physical devices accessible from a small data center for manual tests, then expanded coverage and automation with feedback. Later operations required geographically distributed data centers and substantial device infrastructure.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Enterprise testing experience, existing customer conversations and an established services background informed requirements."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is not simply a web dashboard; device procurement, reliability, lab operations and technical support are core requirements.",
+      "The founder attributes adoption to free trials, but content, relationships and product improvements were concurrent. No isolated conversion experiment is provided."
+    ],
+    "evidence_gaps": [
+      "No revenue, profit, capital expenditure, CAC, LTV, churn or trial-to-paid rate.",
+      "The separate services company’s headcount is not the SaaS team size; device/browser combinations are not all unique physical devices."
+    ],
+    "tools": [
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Google Workspace"
+      },
+      {
+        "name": "Zoom",
+        "role": "demos/meetings",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Zoom"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM/marketing",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Hubspot"
+      },
+      {
+        "name": "Circle",
+        "role": "community",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Circle"
+      },
+      {
+        "name": "Jira",
+        "role": "product delivery",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Jira"
+      },
+      {
+        "name": "Trello",
+        "role": "marketing tasks",
+        "status": "used",
+        "context": "Explicitly used.",
+        "section_index": 7,
+        "support": "Trello"
+      }
+    ],
+    "stack_note": "Device-cloud implementation, framework and infrastructure vendors not named."
+  },
+  {
+    "slug": "pep-ai-stay-on-track-with-your-peptides",
+    "business_type": "software_product",
+    "description": "Pep AI is a mobile logging and reminder app for people tracking peptide-related routines, including dose records, vial information, injection sites and symptoms. It can export records for discussion with a doctor.",
+    "customer": "People already tracking peptide use through notes or spreadsheets.",
+    "problem": "Users wanted a centralized record of schedules and history. The founder’s medical and safety claims are not independently established by this business interview.",
+    "business_model": "Consumer app with a paywall and paid subscribers; exact subscription periods and prices are absent.",
+    "pricing_at_source_date": "No subscription prices, trial terms or average customer values reported.",
+    "acquisition": [
+      {
+        "channel": "Reddit and Discord community participation",
+        "status": "used",
+        "tactic": "Founder discussed the product in niche communities, reporting downloads and early subscribers. Participation preceded promotion.",
+        "section_index": 4
+      },
+      {
+        "channel": "Instagram ads",
+        "status": "used",
+        "tactic": "Ran targeted ads and found screen-recording creatives more engaging; no spend, CAC or profit disclosed.",
+        "section_index": 4
+      },
+      {
+        "channel": "Word of mouth",
+        "status": "used",
+        "tactic": "Users reportedly shared app screenshots without being asked.",
+        "section_index": 4
+      },
+      {
+        "channel": "Creator partnerships",
+        "status": "planned",
+        "tactic": "Planned expansion through Instagram/TikTok creators; monthly revenue goal was a forecast.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Launch-period revenue",
+        "value": 4000,
+        "unit": "money",
+        "period": "First two weeks after mid-February 2026 launch",
+        "section_index": 0,
+        "support": "over $4,000 in revenue",
+        "currency": "unspecified_dollar",
+        "qualifier": "Greater than 4k cumulative early revenue; not MRR"
+      },
+      {
+        "metric": "Early users",
+        "value": 2000,
+        "unit": "users",
+        "period": "First two weeks",
+        "section_index": 0,
+        "support": "hit 2,000 users",
+        "qualifier": "Not specified as paying or active users"
+      },
+      {
+        "metric": "Downloads from one community post",
+        "value": 300,
+        "unit": "downloads",
+        "period": "48-hour window",
+        "section_index": 4,
+        "support": "over 300 downloads in 48 hours",
+        "qualifier": "Greater than 300; founder attribution, not purchases"
+      }
+    ],
+    "build": {
+      "summary": "Founder used Replit and Claude to produce an initial app in about a month, launching with bugs and missing features. Multiple App Store rejections highlighted review requirements. Actual backend, storage, privacy architecture and clinical validation are not described.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Previous app launches and direct familiarity with the community helped identify a recordkeeping need and reach early users."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this is early product-demand evidence, not proof that the application makes drug use safe or that the underlying practices are medically appropriate.",
+      "A health-related tracking product needs reliable records and clear boundaries around advice; the article does not establish those controls. Early revenue cannot support a stable ad budget or retention assumption."
+    ],
+    "evidence_gaps": [
+      "No net profit, CAC, LTV, retention, paid-ad return or recurring-revenue breakdown.",
+      "Founder claims about compounds, storage and health outcomes are unverified and are not reproduced as medical guidance."
+    ],
+    "tools": [
+      {
+        "name": "Replit",
+        "role": "AI coding",
+        "status": "used",
+        "context": "Founder names as a build tool.",
+        "section_index": 5,
+        "support": "Replit"
+      },
+      {
+        "name": "Claude",
+        "role": "AI coding",
+        "status": "used",
+        "context": "Founder names as a build tool.",
+        "section_index": 5,
+        "support": "Claude"
+      }
+    ],
+    "stack_note": "No evidence these tools power an in-app clinical or dosing system; named for development only."
+  }
+]

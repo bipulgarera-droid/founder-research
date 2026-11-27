@@ -1,0 +1,592 @@
+[
+  {
+    "slug": "health-haven",
+    "business_type": "marketplace",
+    "description": "Health Haven combines trainer discovery with coaching delivery, bookings and client-management tools.",
+    "customer": "Paying personal trainers and free consumer users seeking fitness services.",
+    "problem": "Trainers need leads and efficient remote client management while consumers need affordable, suitable coaching.",
+    "business_model": "Monthly trainer subscriptions; consumers use the platform free and trainers keep client payments without platform commission.",
+    "pricing_at_source_date": "Trainer monthly fee amount unspecified; earlier tailored lead-generation service used variable prices.",
+    "acquisition": [
+      {
+        "channel": "Trainer outbound",
+        "tactic": "Targets trainers already using listing platforms with tailored email; no trainer-side paid ads.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Paid search",
+        "tactic": "Google ads recruit consumer leads, requiring geographic balance with trainers.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Community/referrals",
+        "tactic": "Founder offered subsidized nutrition help, built relationships and requested reviews; health outcomes are not independently validated.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Influencers",
+        "tactic": "Exchanged branded merchandise for micro-influencer content; delayed referrals observed without quantified ROI.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Events",
+        "tactic": "An early sponsored event attracted no external audience; later gym visits and bootcamps supported outreach.",
+        "section_index": 2,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly trainer subscription revenue",
+        "value": 500,
+        "unit": "GBP/month",
+        "currency": "GBP",
+        "section_index": 0,
+        "support": "generate ~ £500 ($600USD) per month from trainer subscriptions",
+        "period": "January 2023 after Q4 2022 growth",
+        "qualifier": "Approximate; explicitly not profitable"
+      },
+      {
+        "metric": "Reported CAC",
+        "value": 128,
+        "unit": "GBP/customer",
+        "currency": "GBP",
+        "section_index": 5,
+        "support": "CAC: £128",
+        "period": "At source date",
+        "qualifier": "Customer side, attribution and cost allocation unspecified"
+      },
+      {
+        "metric": "Monthly Google Ads spend",
+        "value": 300,
+        "unit": "GBP/month",
+        "currency": "GBP",
+        "section_index": 5,
+        "support": "Ad costs: £300/month (Google ads)",
+        "period": "At source date",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Reported gross margin",
+        "value": 0.29,
+        "unit": "ratio",
+        "currency": null,
+        "section_index": 5,
+        "support": "Gross Margin: 0.29",
+        "period": "At source date",
+        "qualifier": "Source ratio and listed COGS/revenue not reconciled; not net profit"
+      }
+    ],
+    "build": {
+      "summary": "Early outsourced Android build required repeated redesigns and code rewrites over years. Technical partner found through AngelList rebuilt for iOS/Android, while contractor team iterated. Self-funding plus a university grant supported development; overly broad projects were cut.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder fitness-community access and nutrition credentials; technical cofounder supplied product infrastructure expertise.",
+      "University support and long-running contractor relationships."
+    ],
+    "replication_notes": [
+      "Two-sided acquisition means paying trainers and free consumer leads have different channels and conversion definitions.",
+      "Low revenue followed substantial rework; not a demonstrated cheap app launch.",
+      "LTV was explicitly unknown and the venture unprofitable; ad spend cannot be treated as proven scalable economics."
+    ],
+    "evidence_gaps": [
+      "No trainer pricing, paying count, LTV or net loss. Trainer conversion ranges differ between narrative and snapshot.",
+      "Margin/CAC methodology missing; future AI/wearable features are plans."
+    ],
+    "tools": [
+      {
+        "name": "AngelList",
+        "role": "Team formation",
+        "context": "Found technical cofounder/advisor.",
+        "section_index": 1,
+        "support": "Angellist",
+        "status": "used"
+      },
+      {
+        "name": "DinoRank",
+        "role": "Keyword research",
+        "context": "Keyword selection for ads.",
+        "section_index": 4,
+        "support": "DinoRank",
+        "status": "used"
+      },
+      {
+        "name": "Eventbrite",
+        "role": "Events",
+        "context": "Early event listing.",
+        "section_index": 2,
+        "support": "Eventbrite",
+        "status": "used"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "CRM/email",
+        "context": "Automation integrated with app.",
+        "section_index": 7,
+        "support": "Mailchimp premium",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Documentation",
+        "context": "Onboarding and documents.",
+        "section_index": 7,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "PythonAnywhere",
+        "role": "Automation",
+        "context": "Scheduled scripts.",
+        "section_index": 7,
+        "support": "Pythonanywhere",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "Automation",
+        "context": "Cross-service integrations.",
+        "section_index": 7,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Firebase",
+        "role": "Backend",
+        "context": "Application backend services.",
+        "section_index": 7,
+        "support": "Google Firebase",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "helpkit",
+    "business_type": "software_product",
+    "description": "HelpKit publishes Notion pages as customizable knowledge bases, help centers and documentation sites with embedded support widgets.",
+    "customer": "Companies already using Notion that need professional external documentation.",
+    "problem": "Standalone Notion pages lack desired branding, customization and support-oriented presentation.",
+    "business_model": "Bootstrapped B2B SaaS; original discounted annual preorder preceded regular paid accounts.",
+    "pricing_at_source_date": "One-year discounted preorders offered; exact price and current plans undisclosed.",
+    "acquisition": [
+      {
+        "channel": "Build in public",
+        "tactic": "Shared mockups, development and launch on Twitter; early Notion-community interest and two preorders despite missing a ten-preorder goal.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Founder communities",
+        "tactic": "Reddit and Indie Hackers posts gained newsletter/homepage exposure.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Free tool/SEO",
+        "tactic": "Notion Simple Table solved a specific ecosystem gap and drew community attention and search demand.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Paid ads",
+        "tactic": "Early launch customers came without paid advertising; later paid-channel use is not established.",
+        "section_index": 3,
+        "status": "not_used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Companies served",
+        "value": 150,
+        "unit": "companies",
+        "currency": null,
+        "section_index": 5,
+        "support": "serving over 150 companies",
+        "period": "November 2022",
+        "qualifier": "Lower bound; no independent paid/active reconciliation"
+      },
+      {
+        "metric": "Initial preorders",
+        "value": 2,
+        "unit": "orders",
+        "currency": null,
+        "section_index": 2,
+        "support": "received my first two pre-orders",
+        "period": "July 2021 validation period",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "MVP build",
+        "value": 30,
+        "unit": "days",
+        "currency": null,
+        "section_index": 2,
+        "support": "build the first MVP in 30 days",
+        "period": "Initial build decision/plan",
+        "qualifier": "Founder describes committed MVP schedule; no separately timestamped completion verification"
+      }
+    ],
+    "build": {
+      "summary": "Developer mocked up the idea in Figma and offered preorders before implementation. Built despite weak initial preorder numbers, then shared the MVP and iterated with customers. Notion supplies source content; frontend uses Nuxt/Tailwind and backend Strapi.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder had other software experience, a small existing Twitter audience and direct support-documentation needs.",
+      "Growing Notion ecosystem supplied a concentrated audience and integration opportunity."
+    ],
+    "replication_notes": [
+      "Narrative says the original $3K MRR goal was exceeded by $2K; this is reported approximate scale, not separately verified accounting.",
+      "Platform dependence is explicit: Notion eventually added the table feature that motivated the free acquisition tool.",
+      "Revenue belongs to HelpKit rather than all products under Seven Degrees Labs."
+    ],
+    "evidence_gaps": [
+      "No net margin, CAC, churn, current pricing, development cash cost or channel attribution.",
+      "Founder examples of customer calls are partly advice; not all recommended tools are confirmed used."
+    ],
+    "tools": [
+      {
+        "name": "Nuxt.js",
+        "role": "Frontend",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Nuxt.js",
+        "status": "used"
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "Frontend styling",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Tailwind CSS",
+        "status": "used"
+      },
+      {
+        "name": "Strapi",
+        "role": "Backend",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Strapi",
+        "status": "used"
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Figma",
+        "status": "used"
+      },
+      {
+        "name": "VS Code",
+        "role": "Development",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "VS Code",
+        "status": "used"
+      },
+      {
+        "name": "Fig",
+        "role": "Development",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Fig",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Content/productivity",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Alfred",
+        "role": "Productivity",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Alfred",
+        "status": "used"
+      },
+      {
+        "name": "Texts",
+        "role": "Productivity",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Texts",
+        "status": "used"
+      },
+      {
+        "name": "Spark",
+        "role": "Email/productivity",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Spark",
+        "status": "used"
+      },
+      {
+        "name": "Setapp",
+        "role": "Software bundle",
+        "context": "Explicitly named founder/product tool.",
+        "section_index": 7,
+        "support": "Setapp",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "on-starting-an-outsourcing-business",
+    "business_type": "marketplace",
+    "description": "Mangtas curates agencies and vendors for B2B outsourced projects in software, marketing and lead generation.",
+    "customer": "Startups and scaleups buying project services, plus agencies supplying delivery.",
+    "problem": "Finding dependable agency partners is fragmented and time-consuming compared with established freelancer marketplaces.",
+    "business_model": "Curated service marketplace with hands-on vendor vetting and matching; commission or fee schedule not disclosed.",
+    "pricing_at_source_date": "No project fee, take rate or subscription price stated.",
+    "acquisition": [
+      {
+        "channel": "Partnerships",
+        "tactic": "Founder reports entirely organic growth with strategic partnerships central.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Outreach",
+        "tactic": "Early demand exceeded capacity and outreach was paused after a week while operations caught up.",
+        "section_index": 3,
+        "status": "stopped"
+      },
+      {
+        "channel": "Repeat clients",
+        "tactic": "Reliable fulfillment and curated matching encouraged repeat projects, with definition of purchase ratio unspecified.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Vendor platform size",
+        "value": 700,
+        "unit": "vendors",
+        "currency": null,
+        "section_index": 0,
+        "support": "700 vendor strong platform",
+        "period": "February 2022",
+        "qualifier": "Vendors listed, not all active or transacting"
+      },
+      {
+        "metric": "Repeat purchase ratio",
+        "value": 90,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 4,
+        "support": "90% repeat purchase ratio",
+        "period": "Early business period",
+        "qualifier": "Denominator/window unclear; not subscription retention"
+      },
+      {
+        "metric": "Prototype time",
+        "value": 1,
+        "unit": "week",
+        "currency": null,
+        "section_index": 1,
+        "support": "Within a week we had a prototype built",
+        "period": "Initial build",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Markets covered",
+        "value": 30,
+        "unit": "markets",
+        "currency": null,
+        "section_index": 4,
+        "support": "covers 30 markets worldwide",
+        "period": "At source date",
+        "qualifier": "Geographic presence definition unspecified"
+      }
+    ],
+    "build": {
+      "summary": "Experienced outsourcing founders pooled funds; CEO built the first web app at home, then interns and partner agencies helped. Rapid beta feedback shaped positioning and workflows; full-time CTO added in early 2022. Automated AI matching was a future initiative.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founders had decades of relationships and both buyer/vendor outsourcing experience.",
+      "Technical CEO could prototype directly and partner agencies supplied delivery capabilities."
+    ],
+    "replication_notes": [
+      "A marketplace still needs reliable matching and service operations; growth was deliberately constrained to protect quality.",
+      "Near-completion of the hundredth project is not a completed-project milestone.",
+      "Industry size and technology trends do not establish the platform’s revenue or unit economics."
+    ],
+    "evidence_gaps": [
+      "No revenue, margin, CAC, pricing, order value or complete repeat-purchase cohort.",
+      "No evidence that future AI matching or financing integrations were implemented."
+    ],
+    "tools": [
+      {
+        "name": "Microsoft 365",
+        "role": "Communication",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Office 365",
+        "status": "used"
+      },
+      {
+        "name": "Gather",
+        "role": "Virtual office",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Gather",
+        "status": "used"
+      },
+      {
+        "name": "Virtual Chair",
+        "role": "Virtual office partner",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Virtual Chair",
+        "status": "used"
+      },
+      {
+        "name": "Bubble",
+        "role": "Development",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Bubble",
+        "status": "used"
+      },
+      {
+        "name": "Bluehost",
+        "role": "Hosting",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Bluehost",
+        "status": "used"
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Sendgrid",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "Development workflow",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "Video",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Loom",
+        "status": "used"
+      },
+      {
+        "name": "Pipedrive",
+        "role": "CRM",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Pipedrive",
+        "status": "used"
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "Sales",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "LinkedIn Sales Navigator",
+        "status": "used"
+      },
+      {
+        "name": "ClickUp",
+        "role": "Marketing workflow",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Clickup",
+        "status": "used"
+      },
+      {
+        "name": "Ghost",
+        "role": "Content",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Ghost",
+        "status": "used"
+      },
+      {
+        "name": "Envato Elements",
+        "role": "Creative assets",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Envato Elements",
+        "status": "used"
+      },
+      {
+        "name": "Adobe Stock",
+        "role": "Creative assets",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Adobe Stock",
+        "status": "used"
+      },
+      {
+        "name": "Shutterstock",
+        "role": "Creative assets",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Shutterstock",
+        "status": "used"
+      },
+      {
+        "name": "Canva",
+        "role": "Design",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Canva",
+        "status": "used"
+      },
+      {
+        "name": "Adobe tools",
+        "role": "Design",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Adobe Tools",
+        "status": "used"
+      },
+      {
+        "name": "Riverside",
+        "role": "Media",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Riverside",
+        "status": "used"
+      },
+      {
+        "name": "Matchmaker",
+        "role": "Marketing",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Matchmaker",
+        "status": "used"
+      },
+      {
+        "name": "Xero",
+        "role": "Accounting",
+        "context": "Explicitly listed team tool; detailed configuration unspecified.",
+        "section_index": 7,
+        "support": "Xero",
+        "status": "used"
+      }
+    ]
+  }
+]

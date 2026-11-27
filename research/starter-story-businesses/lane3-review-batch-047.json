@@ -1,0 +1,384 @@
+[
+  {
+    "slug": "i-built-1-54m-year-tool-that-finds-the-best-investment-properties-from-uk",
+    "business_type": "software_product",
+    "description": "PropertyData is a UK residential property research service for local market analysis, sourcing and due diligence.",
+    "customer": "Smaller property investors and developers who cannot justify expensive enterprise data products.",
+    "problem": "Manually rekeying listings and floorplan data into spreadsheets is slow and error-prone.",
+    "business_model": "Subscription data and analytics software; paid marketing and purchased data are major costs.",
+    "pricing_at_source_date": "Initial plans were £6, £12 and £24 monthly, later increased for new users. Current tiers are undisclosed. Affiliate partners receive 25% lifetime commission.",
+    "acquisition": [
+      {
+        "channel": "industry publicity and trade show",
+        "tactic": "Press coverage led to a discounted event stand, conversations, mailing-list signups and the first subscriber.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "referrals",
+        "tactic": "Founder describes word of mouth and referrals as the main growth source.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "paid advertising",
+        "tactic": "Agency managed Google, Facebook/Instagram, Microsoft and LinkedIn campaigns. Conversions increased over several years; no spend, CAC or profit by channel.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "affiliates",
+        "tactic": "Partners promoted through videos, events and networks with recurring commissions.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 128000,
+        "unit": "MRR",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "$128,000 per month in recurring revenue",
+        "period": "at January 2022 interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Founder living-cost loan",
+        "value": 50000,
+        "unit": "founder_runway_loan",
+        "currency": "GBP",
+        "section_index": 3,
+        "support": "borrowed £50,000 from my sister",
+        "period": "after initial validation",
+        "qualifier": "Funded roughly a year of living costs; not initial app development cost"
+      },
+      {
+        "metric": "Affiliate signup share",
+        "value": {
+          "min": 5,
+          "max": 10
+        },
+        "unit": "percent",
+        "currency": null,
+        "section_index": 4,
+        "support": "5-10% of new signups",
+        "period": "at interview",
+        "qualifier": "Signup share, not revenue share or paid conversion"
+      }
+    ],
+    "build": {
+      "summary": "An experienced agency operator built a three-week MVP using the Zoopla API and OCR to extract floorplan area. Initial hosting cost $5 monthly and founder coding time was unpaid. After event validation, he closed the agency and used a family loan as personal runway while reinvesting revenue.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Six years running a development agency and previous ventures supplied technical and operating experience.",
+      "Agency colleagues helped the launch and received a small ownership stake."
+    ],
+    "replication_notes": [
+      "Data rights, availability, quality and purchase costs are essential dependencies.",
+      "The founder’s zero-marginal-cost claim is not proof that support or data expenses remain zero at scale.",
+      "Replicate a narrow valuable analysis first, then compare paid conversions against data costs and recurring commissions."
+    ],
+    "evidence_gaps": [
+      "No churn, paid-user count, CAC, net margin or current pricing.",
+      "Profitability is asserted without expense reconciliation.",
+      "Funding attributed to a separate what3words venture is unrelated to this business."
+    ],
+    "tools": [
+      {
+        "name": "Zoopla API",
+        "role": "property data",
+        "context": "Initial MVP source for local listing analysis.",
+        "section_index": 2,
+        "support": "API of Zoopla",
+        "status": "used"
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "hosting",
+        "context": "Cloud hosting.",
+        "section_index": 7,
+        "support": "DigitalOcean",
+        "status": "used"
+      },
+      {
+        "name": "Cloudflare",
+        "role": "CDN and security",
+        "context": "Website delivery and security.",
+        "section_index": 7,
+        "support": "Cloudflare",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Subscription payment processing.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Xero",
+        "role": "accounting",
+        "context": "Accounting.",
+        "section_index": 7,
+        "support": "Xero",
+        "status": "used"
+      },
+      {
+        "name": "Reviews.io",
+        "role": "reviews",
+        "context": "Review management.",
+        "section_index": 7,
+        "support": "Reviews.io",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "pulpo-wms",
+    "business_type": "software_product",
+    "description": "PULPO WMS provides cloud warehouse management, inventory visibility, picking workflows and integrations.",
+    "customer": "E-commerce merchants, third-party logistics providers and manufacturers.",
+    "problem": "Paper workflows and fragmented systems create fulfillment errors and labor inefficiency.",
+    "business_model": "Multi-tenant B2B warehouse management SaaS with onboarding, support and system integration requirements.",
+    "pricing_at_source_date": "No subscription price, implementation fee or contract terms disclosed.",
+    "acquisition": [
+      {
+        "channel": "organic search and content",
+        "tactic": "Initial customers found the product while searching for modern warehouse software; continued SEO and integration-specific content.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "conferences and partnerships",
+        "tactic": "Industry events supported relationships with prospective customers and partners.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "integrations and onboarding",
+        "tactic": "E-commerce/ERP integrations broadened the customer fit; support, training and feature feedback encouraged continued use.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Prior-year revenue and customer-base growth claim",
+        "value": 500,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 0,
+        "support": "customer base and revenue by more than 500% last year alone",
+        "period": "2022, relative to May 2023 interview",
+        "qualifier": "More than 500%; no starting values, separate series or audited basis"
+      },
+      {
+        "metric": "Estimated customer lifetime",
+        "value": 10,
+        "unit": "years",
+        "currency": null,
+        "section_index": 5,
+        "support": "estimate that customers will use our software for an average of 10 years",
+        "period": "forecast at interview",
+        "qualifier": "Estimate, not ten years of observed retention; source launched in 2017"
+      }
+    ],
+    "build": {
+      "summary": "Founders with warehouse operations and enterprise IT experience researched workflows and built configurable multi-warehouse software. Savings, a grant and angel investment supported the first version. Erlang/Elixir on AWS and React Native mobile delivery support its stated multi-tenant architecture.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Direct experience with B2B and consumer fulfillment shaped detailed picking and inventory rules.",
+      "Funding and technical expertise enabled a broader infrastructure investment."
+    ],
+    "replication_notes": [
+      "Operational reliability, staff onboarding and ERP integration are substantial parts of this product.",
+      "Validate implementation time and measurable customer savings instead of adopting claims of fastest ROI as facts.",
+      "Ten-year estimated lifetime is not an observed retention rate or a reliable LTV calculation."
+    ],
+    "evidence_gaps": [
+      "No absolute revenue, funding amounts, CAC, pricing, margin or measured churn.",
+      "Later 300% growth statement lacks a defined period and metric.",
+      "Industry penetration and superiority claims are not independently substantiated in the saved case."
+    ],
+    "tools": [
+      {
+        "name": "Erlang",
+        "role": "programming language",
+        "context": "Core system implementation.",
+        "section_index": 2,
+        "support": "Erlang and Elixir",
+        "status": "used"
+      },
+      {
+        "name": "Elixir",
+        "role": "programming language",
+        "context": "Core system implementation.",
+        "section_index": 2,
+        "support": "Erlang and Elixir",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "cloud infrastructure",
+        "context": "Cloud platform.",
+        "section_index": 2,
+        "support": "Amazon Web Services (AWS)",
+        "status": "used"
+      },
+      {
+        "name": "React Native",
+        "role": "mobile framework",
+        "context": "Warehouse mobile application.",
+        "section_index": 2,
+        "support": "React Native",
+        "status": "used"
+      },
+      {
+        "name": "Hubspot",
+        "role": "CRM and CMS",
+        "context": "Leads, customer relationships and publishing.",
+        "section_index": 7,
+        "support": "Hubspot",
+        "status": "used"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "Integrated into marketing workflow.",
+        "section_index": 7,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Zapier",
+        "role": "integration",
+        "context": "Workflow connections.",
+        "section_index": 7,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "context": "Development task tracking.",
+        "section_index": 7,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "context": "Internal wiki.",
+        "section_index": 7,
+        "support": "Confluence",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "qrcode-tiger",
+    "business_type": "software_product",
+    "description": "QR TIGER manages static and dynamic QR codes, including editable destinations and tracking, with enterprise functionality and a separate menu product.",
+    "customer": "Marketers and organizations needing manageable QR-code campaigns.",
+    "problem": "Printed codes need persistent destinations, updates and usage tracking after distribution.",
+    "business_model": "Subscription QR-code management; continued payment keeps dynamic-code functionality active. A restaurant ordering/menu product is a separate software initiative.",
+    "pricing_at_source_date": "No actual plan prices disclosed. The founder positions the service as affordable without providing a price comparison.",
+    "acquisition": [
+      {
+        "channel": "SEO and content",
+        "tactic": "Articles, video, social distribution and timely industry guides supplied early discovery and remained the principal approach.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "customer support",
+        "tactic": "Founder personally handled support for two to three years, using feedback to prioritize features.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Google Ads",
+        "tactic": "Initially did not use Google Ads, then introduced them once revenue could fund campaigns. They generate leads, but returns are not quantified.",
+        "section_index": 6,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial company cash budget ceiling",
+        "value": 10000,
+        "unit": "startup_cost",
+        "currency": "unspecified_dollar",
+        "section_index": 4,
+        "support": "started the company with less than $10,000",
+        "period": "initial launch",
+        "qualifier": "Less than this amount, mainly developer expense; founder time excluded"
+      }
+    ],
+    "build": {
+      "summary": "Following a failed startup and personal debt, the founder worked with developers on a simple URL QR code and tracking product in 2018. Small friends/family borrowing and reinvested revenue financed expansion. Enterprise features followed in 2022.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Founder retained a developer relationship after the earlier startup.",
+      "Early entry and later pandemic-driven familiarity with QR codes supported market timing."
+    ],
+    "replication_notes": [
+      "Separate a free QR-code generator from recurring value such as destination management, analytics and enterprise workflows.",
+      "Retention is partly tied to active codes continuing to work; assess customer expectations and service reliability.",
+      "The founder attributes meaningful success to historical market timing that a new entrant cannot reproduce."
+    ],
+    "evidence_gaps": [
+      "The $300,000 monthly headline/profile is not repeated or explained in the interview body; no source-bound revenue metric extracted.",
+      "Profitability is asserted without margin, CAC, ad spend, retention or subscriber counts.",
+      "A claim of no investment refers to outside equity, while the narrative acknowledges family/friend borrowing."
+    ],
+    "tools": [
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "context": "Search research.",
+        "section_index": 8,
+        "support": "Ahrefs",
+        "status": "used"
+      },
+      {
+        "name": "SEMRush",
+        "role": "SEO",
+        "context": "Search research.",
+        "section_index": 8,
+        "support": "SEMRush",
+        "status": "used"
+      },
+      {
+        "name": "Hotjar",
+        "role": "analytics",
+        "context": "Behavior research.",
+        "section_index": 8,
+        "support": "Hotjar",
+        "status": "used"
+      },
+      {
+        "name": "MailChimp",
+        "role": "email",
+        "context": "Email marketing.",
+        "section_index": 8,
+        "support": "MailChimp",
+        "status": "used"
+      },
+      {
+        "name": "Unlayer",
+        "role": "email design",
+        "context": "Email creation.",
+        "section_index": 8,
+        "support": "Unlayer",
+        "status": "used"
+      }
+    ]
+  }
+]

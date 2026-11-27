@@ -1,0 +1,224 @@
+{
+  "id": "story-chatbase-breakdown",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/chatbase-breakdown",
+  "content_sha256": "6311820bde55557d708dc2be3fd5afd85d6366d04652bf3403c9a81c7a359304",
+  "source_published_at": "2024-05-17T00:00:00+00:00",
+  "source_word_count": 592,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:55:42.682890+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/chatbase-breakdown",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 251,
+      "support_sha256": "2f96801110ea274db760a3a7a89bb48022efd8c727c41671c65bbffe44faaf7a"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/chatbase-breakdown",
+    "content_sha256": "6311820bde55557d708dc2be3fd5afd85d6366d04652bf3403c9a81c7a359304",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "React",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+          "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 189,
+            "char_end": 206,
+            "support_sha256": "c611d9b3de6383e16e88466a7080a7d020a036c220431e17f0bde2566b6e09fc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Next.js",
+        "role": "web framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+          "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 189,
+            "char_end": 206,
+            "support_sha256": "c611d9b3de6383e16e88466a7080a7d020a036c220431e17f0bde2566b6e09fc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Supabase",
+        "role": "backend services",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+          "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 230,
+            "char_end": 259,
+            "support_sha256": "02bfe6073af7acc22ee98afc49bcb13eb69834dfabeadfafc276c2fced9db963"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+          "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 265,
+            "char_end": 284,
+            "support_sha256": "0cb02195f8be295d4466c83028d597e90bb069e50b2b1ad3dc18aa5205123a9f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OpenAI API",
+        "role": "AI",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+          "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 318,
+            "char_end": 330,
+            "support_sha256": "6dbd6f3341f5a6496f6852841f9170ead89ea3e73949360dd75939de3aa41364"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Langchain",
+        "role": "AI orchestration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+          "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 332,
+            "char_end": 363,
+            "support_sha256": "9d450bbd2e5c923cbdd3993767a677e8082350ea88664e26687dcc846f63f5a2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pinecone",
+        "role": "semantic search",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+          "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 369,
+            "char_end": 397,
+            "support_sha256": "2242a7e5285c7cf5583c4ffb3ad09b01c533d05d33cad901529c3ad5580522fb"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Chatbase creates data-informed chatbots for websites and applications. This publisher breakdown describes a PDF-chat MVP, social demo distribution and a tiered subscription model, but does not substantiate the headline ARR in its body.",
+  "customer": "Website/app owners and developers needing customer support, lead generation and brand-specific chatbot knowledge.",
+  "problem": "Businesses want ongoing support availability and lead handling using their own information.",
+  "business_model": "Freemium subscription chatbot software; users train/configure bots on supplied content.",
+  "pricing_at_source_date": "Free; Hobby $9/month; Standard $99/month; Unlimited $399/month as presented in the May 2024 article. Most signups reportedly use the cheapest tier then upgrade or churn, while the highest tier supplies most revenue.",
+  "acquisition": [
+    {
+      "channel": "Twitter demos",
+      "status": "used",
+      "tactic": "Short video demonstrations made the capability easy to understand; AI influencers subsequently shared the product.",
+      "section": "What was the growth strategy for Chatbase and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#what-was-the-growth-strategy-for-chatbase-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 586,
+        "support_sha256": "87619cff8008aaa89bc29d5ee0387b1338fb796755f8c83199970689ec43af52"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Launch platforms and communities",
+      "status": "used",
+      "tactic": "Product Hunt, subreddits, Indie Hackers and AI directories provided distribution.",
+      "section": "What was the growth strategy for Chatbase and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#what-was-the-growth-strategy-for-chatbase-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 586,
+        "support_sha256": "87619cff8008aaa89bc29d5ee0387b1338fb796755f8c83199970689ec43af52"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and PPC",
+      "status": "unclear",
+      "tactic": "The breakdown says the founder emphasized SEO and PPC to sustain traffic, but offers no campaign execution or results.",
+      "section": "What was the growth strategy for Chatbase and how did they scale?",
+      "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#what-was-the-growth-strategy-for-chatbase-and-how-did-they-scale",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 586,
+        "support_sha256": "87619cff8008aaa89bc29d5ee0387b1338fb796755f8c83199970689ec43af52"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [],
+  "build": {
+    "summary": "Software engineer Yasser Elsaid experimented with OpenAI while at university and built an initial PDF-chat MVP in about two months, without traditional market research. The source names a React/Next.js interface, Supabase backend services, Stripe payments and OpenAI/Langchain/Pinecone for AI retrieval. Product Hunt launch is dated April 20, 2023.",
+    "section": "How did Yasser Elsaid build the initial version of Chatbase?",
+    "source_url": "https://www.starterstory.com/stories/chatbase-breakdown#how-did-yasser-elsaid-build-the-initial-version-of-chatbase",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 490,
+      "support_sha256": "214786fa0eb40b8ffb62c655d6ee4b65f2118613f311468eface4610b4acc599"
+    }
+  },
+  "advantages": [
+    "Engineering background, prior product experimentation and major-tech internships preceded the build; early generative-AI interest supported demonstrations."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a simple demonstration can explain a new capability, but cheap trial tiers should be evaluated by upgrading cohorts and retained usage rather than signups alone."
+  ],
+  "evidence_gaps": [
+    "Headline $3m ARR in twelve months lacks a dated body claim; no revenue metric extracted.",
+    "No AI costs, gross margin, CAC, quantified churn or paid-ad ROI; early tier movement is qualitative."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

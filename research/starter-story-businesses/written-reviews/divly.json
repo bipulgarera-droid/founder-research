@@ -1,0 +1,451 @@
+{
+  "id": "story-divly",
+  "business_name": "Divly",
+  "business_domain": "divly.com",
+  "source_url": "https://www.starterstory.com/stories/divly",
+  "content_sha256": "d522a2fa96acce3d3e3054cb1187b4dbacb43dd08781b7acc75c7e9999c29ed3",
+  "source_published_at": "2022-11-23T00:00:00+00:00",
+  "source_word_count": 2940,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:09:10.681368+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/divly#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 868,
+      "support_sha256": "3c78005a50bdccd020ae5876011617bacbdfac0697d80517510bfba4df479a6c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/divly",
+    "content_sha256": "d522a2fa96acce3d3e3054cb1187b4dbacb43dd08781b7acc75c7e9999c29ed3",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Excel",
+        "role": "Specifications",
+        "context": "Tax and data structure planning.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/divly#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 658,
+            "char_end": 663,
+            "support_sha256": "faba1e00af8e6c89837f711eeb6f67c0d1bdb573c63abcdcdb2fbf7ab5ad2295"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Python",
+        "role": "Programming",
+        "context": "Cofounder familiar language.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/divly#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 866,
+            "char_end": 872,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Django",
+        "role": "Framework",
+        "context": "MVP framework.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/divly#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 967,
+            "char_end": 973,
+            "support_sha256": "4445d918dfcf1af804b749eeee4835dccfd27c06b6828533be827473ff63439f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "Support",
+        "context": "Customer chat and engagement.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 32,
+            "char_end": 40,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Internal channels.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 718,
+            "char_end": 723,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "context": "Search research and diagnostics.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 806,
+            "char_end": 812,
+            "support_sha256": "9ecf0af4cbc14b1277457c6b5bcdd48558642c1114220250a3dbeea7e42f4654"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Grammarly",
+        "role": "Writing",
+        "context": "Language checks.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 838,
+            "char_end": 847,
+            "support_sha256": "c446a9ee69b4a7dcf69e7f563f2e76c2862b59153f29ef6194b63477f41c2aad"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Operations",
+        "context": "Email, files and calls.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 966,
+            "char_end": 982,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Data Studio",
+        "role": "Analytics",
+        "context": "Data dashboards.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1043,
+            "char_end": 1061,
+            "support_sha256": "eddab14e120dd5771dea5ad7854a6fd03a2de1647029caeffdfaaeebc5e58b0d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Documentation",
+        "context": "Integration knowledge base.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1114,
+            "char_end": 1120,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Most payments.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1199,
+            "char_end": 1205,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Coinpayments",
+        "role": "Payments",
+        "context": "Crypto payments.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1236,
+            "char_end": 1248,
+            "support_sha256": "25e5b6012636955f93fdc6c66f0d01679c2f15225c7b55f5b7a4bca40c08035c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tapfiliate",
+        "role": "Affiliates",
+        "context": "Affiliate automation.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1281,
+            "char_end": 1291,
+            "support_sha256": "94c532d4744dfd03670952f2337611d58ed00a5226eae1020bdf75c43bd346ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "Email",
+        "context": "Customer journey messages.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/divly#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1341,
+            "char_end": 1350,
+            "support_sha256": "9ddaab184c1403cce202b648f1acabfc37d6f9919aa9ec36734b1415802b4803"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Divly imports cryptocurrency transactions and produces localized tax calculations and reports.",
+  "customer": "Cryptocurrency holders in supported tax jurisdictions, initially concentrated in Sweden.",
+  "problem": "Many exchanges and transaction types complicate filing under country-specific tax rules.",
+  "business_model": "Paid tax-report software with strongly seasonal sales.",
+  "pricing_at_source_date": "Actual report prices and payment tiers not disclosed.",
+  "acquisition": [
+    {
+      "channel": "Localized SEO and communities",
+      "tactic": "Swedish tax guide and Facebook groups brought initial users; Ahrefs informed search-intent and localization fixes.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/divly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3760,
+        "support_sha256": "ddb57c3f301ce29578ef1090cf0541f8fc40da407dbe7d663fae7ccf56248d81"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Exchange partnerships",
+      "tactic": "Safello partnership coincided with tax-portal opening and a traffic surge; effects are not separately measured.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/divly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3760,
+        "support_sha256": "ddb57c3f301ce29578ef1090cf0541f8fc40da407dbe7d663fae7ccf56248d81"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Affiliate influencers",
+      "tactic": "Swedish crypto creators promoted the product through affiliates.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/divly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3760,
+        "support_sha256": "ddb57c3f301ce29578ef1090cf0541f8fc40da407dbe7d663fae7ccf56248d81"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook and Instagram ads",
+      "tactic": "Low click cost failed to translate into enough purchases; spend exceeded attributed revenue even after optimizing for conversions.",
+      "status": "used_unprofitable",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/divly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3760,
+        "support_sha256": "ddb57c3f301ce29578ef1090cf0541f8fc40da407dbe7d663fae7ccf56248d81"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid search",
+      "tactic": "Google Ads was proposed for the next season, not validated.",
+      "status": "planned",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/divly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3760,
+        "support_sha256": "ddb57c3f301ce29578ef1090cf0541f8fc40da407dbe7d663fae7ccf56248d81"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Cumulative sales",
+      "value": 50000,
+      "unit": "USD",
+      "currency": "USD",
+      "period": "First 2022 tax season through interview",
+      "qualifier": "Seasonal cumulative sales, not ARR",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/divly#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 518,
+        "char_end": 545,
+        "support_sha256": "1482a0338c0bbf4d9d12ddd5c403c4ac3767c56600773e03dcd6d264cab4fa65"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Social-ad cost per click",
+      "value": 0.4,
+      "unit": "dollars/click",
+      "currency": "unspecified_dollar",
+      "period": "Tax-season social campaign",
+      "qualifier": "Clicks did not establish profitability",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/divly#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 3088,
+        "char_end": 3124,
+        "support_sha256": "ba8997a9e1be09988b5bfea0a53c445e71578cbdfee7b8c33473b0e696460c63"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Recent conversion rate",
+      "value": 20,
+      "unit": "percent",
+      "currency": null,
+      "period": "Over preceding year",
+      "qualifier": "Almost; denominator and cohort unspecified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/divly#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 665,
+        "char_end": 737,
+        "support_sha256": "bd0d6654383cd139547a0588547462510f38023dd5494200322194cb42fdb39f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP development time",
+      "value": 2,
+      "unit": "months",
+      "currency": null,
+      "period": "Initial Swedish launch",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/divly#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 364,
+        "char_end": 394,
+        "support_sha256": "f879cae6cb926720ad19f6110693afd005fdf9848c9ce1e28e5b682301501e06"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-11-23T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Specified tax calculations in Excel; technical cofounder used Python/Django. Exchange samples and community files enabled integrations. After beta validation, rebuilt a modular system for more countries.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/divly#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1762,
+      "support_sha256": "f211038a23c273b78d948458f15b59e9087924f292dd4e10041a7fcda1e1b479"
+    }
+  },
+  "advantages": [
+    "Finance and crypto experience plus technical cofounder; direct understanding of local tax pain.",
+    "Community data and exchange relationships supported integrations and distribution."
+  ],
+  "replication_notes": [
+    "Jurisdiction rules, integrations and seasonal timing require sustained maintenance.",
+    "Business was burning cash; break-even remained projected despite conversion improvement.",
+    "Cheap clicks did not make paid acquisition viable."
+  ],
+  "evidence_gaps": [
+    "No CAC, retention, report prices, gross margin or verified tax accuracy.",
+    "Expansion and market conditions create uncertainty beyond Sweden."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,351 @@
+{
+  "id": "story-i-launched-a-16-5k-month-budgeting-app-with-just-15",
+  "business_name": "ClearCheckbook Money Management",
+  "business_domain": "clearcheckbook.com",
+  "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15",
+  "content_sha256": "ddba2921553afaee23d7ac5372a2503f7243c407710f79769d51352191a8f380",
+  "source_published_at": "2021-09-18T00:00:00+00:00",
+  "source_word_count": 2047,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:42.634080+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 579,
+      "support_sha256": "b46075e27bb3cc8d389bd0d943af0cc5ed4f004e45f0a5f8d4090f38e582410c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15",
+    "content_sha256": "ddba2921553afaee23d7ac5372a2503f7243c407710f79769d51352191a8f380",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "PHP",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 18,
+            "char_end": 27,
+            "support_sha256": "eaf337db3735888d5171b20f04c983058b524ba5a638b29e1d48a8be99288a1c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 39,
+            "char_end": 57,
+            "support_sha256": "1f5f372a1b521315e203ec592371d7920acab74368f04f48fbaeaa02ea77fa8a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Heroku",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 75,
+            "char_end": 93,
+            "support_sha256": "3799261b3714f4a3c0003e13d227595a1405d5e5586faa3a9c7230d4546165cf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sublime Text",
+        "role": "development",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 247,
+            "char_end": 265,
+            "support_sha256": "c4b8ea51400f47e6e86ad89dfc682f030f24752fe924e98a736b07cb7909b796"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bitbucket",
+        "role": "source control",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 278,
+            "char_end": 293,
+            "support_sha256": "71a407d4cc95381ea8f21ffe6e23cf1c2b4222dd3ab4f0436c43f09dc3fd6d79"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Laravel Homestead",
+        "role": "development environment",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 331,
+            "char_end": 364,
+            "support_sha256": "ad673f9140eeff8e4c074cf11592f4a1996486a170a9dd09761ae6cd093c13a0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 219,
+            "char_end": 246,
+            "support_sha256": "4c5f38fd800fb651f3b74043a6c97b3b4d181674ddbe3560f37016c625c8c546"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 219,
+            "char_end": 246,
+            "support_sha256": "4c5f38fd800fb651f3b74043a6c97b3b4d181674ddbe3560f37016c625c8c546"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ClearCheckbook is a budgeting and account-reconciliation web app with iOS and Android companions. Brandon reports a long-lived, profitable freemium business built from his personal tool, with organic discovery and modest operational staffing.",
+  "customer": "People wanting direct control over budgets, spending reports and reconciliation, including users who prefer manual transactions to linked bank accounts.",
+  "problem": "Existing financial software felt excessive for the founder’s student needs; customers wanted straightforward control without mandatory bank linking.",
+  "business_model": "Freemium financial-management software with premium feature subscriptions; self-funded, with no external investment.",
+  "pricing_at_source_date": "Premium launched December 22, 2008 at $4/month. The source does not establish whether that historical price remained current in 2021.",
+  "acquisition": [
+    {
+      "channel": "Organic search and referrals",
+      "status": "used",
+      "tactic": "First users were friends; word of mouth, natural links and useful frontend content drove acquisition. Meta tags and page copy were periodically updated.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1980,
+        "support_sha256": "6a2d632715ff6e19a44f136926e53f69323bca7bf6fe194eb0b52c626187cfe0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Freemium conversion",
+      "status": "used",
+      "tactic": "Making locked premium tools visible instead of hiding their links increased upgrades; magnitude not quantified.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1980,
+        "support_sha256": "6a2d632715ff6e19a44f136926e53f69323bca7bf6fe194eb0b52c626187cfe0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "status": "used",
+      "tactic": "Light holiday campaigns cost $900 in 2020; founder observed better longevity from organic customers but supplies no comparable cohorts or CAC.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1370,
+        "support_sha256": "080215231a7ae49f5d0af3c63d2800733fab645170599a7579efefc78891fc3e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Platform featuring",
+      "status": "used",
+      "tactic": "An early mobile web version was featured on Apple’s web-app portal, bringing substantial unquantified exposure.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 1535,
+        "support_sha256": "8333ea3d1957ef19241ed3bc184f2f37fe4263ffb183764150360fbd486abc06"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 18000,
+      "unit": "money",
+      "currency": "USD",
+      "period": "at September 2021 interview",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 515,
+        "char_end": 541,
+        "support_sha256": "b544f13b6c65e66ddc316560ca708ba55a391317d259de4cafb8cfdb23aa2749"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-09-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Hosting expense",
+      "value": 10500,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "2020 annual cost",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 250,
+        "char_end": 265,
+        "support_sha256": "466fccf0ef3b3c23a9bc51145c4a6143c93e5b00ea242bf71171544497345089"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-09-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Credit card fees",
+      "value": 12700,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "2020 annual cost",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 285,
+        "char_end": 300,
+        "support_sha256": "a2aef23ebce9c255519362241702922ecac696c12a4410a2a0d7cf718144193c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-09-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Advertising expense",
+      "value": 900,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "2020 annual cost",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 360,
+        "char_end": 372,
+        "support_sha256": "45887432f0389fa721427a513c126de3e3562d4be21204c57ac5e7c500b64e66"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-09-18T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "App redevelopment expense",
+      "value": 24500,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "2020 annual cost",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 391,
+        "char_end": 406,
+        "support_sha256": "50ffc3ee74d67219468982f679c9c2c90c3be4f5e47e2d023e66f8bb00e9bde7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2021-09-18T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder’s design/programming experience enabled a one-week conversion of his already year-old personal tool into a multi-user website in May 2006. The service earned nothing until late 2008 while he covered hosting. He now handles support, web development and design, contracting mobile app work; simultaneous mobile releases caused a costly support incident.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-launched-a-16-5k-month-budgeting-app-with-just-15#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1046,
+      "support_sha256": "0f6f1c9beaf8d956999aea5025867618c76f15d3e594dbf8423d6101ee0bd0ce"
+    }
+  },
+  "advantages": [
+    "Existing programming skill, early web/mobile timing, Apple exposure and a year of personal savings supported the transition to full time."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: low staffing can sustain a mature utility, but the one-week build excludes a prior year of use, and the $15 headline does not represent the years of hosting or later mobile development."
+  ],
+  "evidence_gaps": [
+    "Profitable for over ten years is qualitative; complete expenses, founder compensation and margin absent.",
+    "No churn, CAC, retention cohorts or current premium price; annual costs and current monthly revenue belong to different periods."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

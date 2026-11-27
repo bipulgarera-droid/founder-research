@@ -1,0 +1,315 @@
+{
+  "id": "story-freeflow",
+  "business_name": "Freeflow",
+  "business_domain": "freeflow.chat",
+  "source_url": "https://www.starterstory.com/stories/freeflow",
+  "content_sha256": "d9dd0d3eb8113a1ea34bcfcad9fb26d53a7be77a3c7cbae44aec1218f9ccb8ef",
+  "source_published_at": "2022-07-05T00:00:00+00:00",
+  "source_word_count": 3368,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:51:25.835446+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/freeflow#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1262,
+      "support_sha256": "624d7db70f34f28652ca1838c501df8c5bc49c696d7119aeda9236f2e0c4d088"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/freeflow",
+    "content_sha256": "d9dd0d3eb8113a1ea34bcfcad9fb26d53a7be77a3c7cbae44aec1218f9ccb8ef",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Figma",
+        "role": "prototyping",
+        "status": "used",
+        "context": "Founder learned it for mockups before coding.",
+        "evidence": {
+          "section": "Take us through the process of designing and validating your first product.",
+          "source_url": "https://www.starterstory.com/stories/freeflow#take-us-through-the-process-of-designing-and-validating-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 2248,
+            "char_end": 2257,
+            "support_sha256": "98236e7647227db153390f06ccd0b1b1c4faf2531695d8afcc341a00ba537702"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Outreach",
+        "role": "sales automation",
+        "status": "used",
+        "context": "Sales email.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 79,
+            "char_end": 87,
+            "support_sha256": "a5803fdf10e57e66fbccbf8c7e5c06a2ad6239edc570ea4b78223f51b43b0720"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Salesforce",
+        "role": "CRM",
+        "status": "used",
+        "context": "Sales CRM.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 116,
+            "char_end": 126,
+            "support_sha256": "33a7935db79df2a3bf5ac7ff9f2421015ff61623e005da1cf0cc9e1352c98069"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "marketing automation",
+        "status": "used",
+        "context": "Email marketing and capture.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 140,
+            "char_end": 147,
+            "support_sha256": "5193ead7c4faa08e869ea0b5ebf5fa412baa4b2187583ac03252dd4e260a5634"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apollo.io",
+        "role": "prospect research",
+        "status": "used",
+        "context": "Prospecting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 186,
+            "char_end": 195,
+            "support_sha256": "f5b90a25630b87fb314fe7ebe31fce787539ef29095f365bcaae85bab0bab1b1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn Sales Navigator",
+        "role": "prospect research",
+        "status": "used",
+        "context": "Prospecting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 200,
+            "char_end": 224,
+            "support_sha256": "5e6e21203ece0d87c03e0d94fc180d4da2e1fe4d3121a9facd905416c60fed9e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Salesbricks",
+        "role": "billing/contracts",
+        "status": "used",
+        "context": "Contracting and invoicing.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 242,
+            "char_end": 253,
+            "support_sha256": "1e94e647f1e932155e009670dfa421a4da38e3c5650ab15de627ef39649640b9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "automation",
+        "status": "used",
+        "context": "Tool integrations.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 285,
+            "char_end": 291,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Freeflow",
+        "role": "collaboration",
+        "status": "used",
+        "context": "Team uses own remote office.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/freeflow#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 400,
+            "char_end": 412,
+            "support_sha256": "cd7a425971423c02f3bd39d95fa2b1645bd1f0cc0301ece1ea4823b17d102693"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Freeflow is a virtual office for distributed teams, showing who is available and enabling quick conversations without scheduling meetings. It aims to preserve informal collaboration and onboarding connections in remote work.",
+  "customer": "Growing remote companies that hire across locations and want more spontaneous team communication.",
+  "problem": "Scheduled meetings and fragmented messages can make collaboration formal, slow and isolating, especially for new remote staff.",
+  "business_model": "B2B software with an initial paid customer cohort, backed by pre-seed investors. The team was still seeking stronger evidence of repeatable product-market fit.",
+  "pricing_at_source_date": "No plan prices, seat charges, paid-contract values or revenue disclosed.",
+  "acquisition": [
+    {
+      "channel": "Founder network and interviews",
+      "status": "used",
+      "tactic": "Contacted professional connections and cold prospects to understand needs, test mockups and seek signed commitments.",
+      "section": "Take us through the process of designing and validating your first product.",
+      "source_url": "https://www.starterstory.com/stories/freeflow#take-us-through-the-process-of-designing-and-validating-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3307,
+        "support_sha256": "76660cde364e2a43dea6d4e0927fd7201a24c8bf171d8134a1ad6ee4daed159f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email and LinkedIn outreach",
+      "status": "used",
+      "tactic": "Used targeted lower-cost outreach to obtain initial customers willing to iterate, prioritizing buyer fit over volume.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/freeflow#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1528,
+        "support_sha256": "b3d12113fc7c0382d9305476948e5959f392ef5aff2786cb570b4dafe8bda119"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Scaled paid campaigns",
+      "status": "planned",
+      "tactic": "The account warns against spending heavily before identifying the buyer and value proposition; no completed scalable paid program is established.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/freeflow#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1528,
+        "support_sha256": "b3d12113fc7c0382d9305476948e5959f392ef5aff2786cb570b4dafe8bda119"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Pre-seed funding",
+      "value": 1700000,
+      "unit": "money",
+      "period": "Before July 2022 interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Financing, not revenue",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/freeflow#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1027,
+        "char_end": 1056,
+        "support_sha256": "7f2cb0fb77567538e9bc4ca152546ec581b724bffe2500be1ffb90fb2d9a2f02"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Signed validation contracts",
+      "value": 5,
+      "unit": "contracts",
+      "period": "Before fundraising/build expansion",
+      "qualifier": "Contract values, paid status and terms not provided",
+      "section": "Take us through the process of designing and validating your first product.",
+      "source_url": "https://www.starterstory.com/stories/freeflow#take-us-through-the-process-of-designing-and-validating-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 3218,
+        "char_end": 3248,
+        "support_sha256": "ef19805f9bf280f70917eec114cf0c9921c7405e98dfb7f7174cd63e53d934bb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 8,
+      "unit": "people",
+      "period": "At source date",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/freeflow#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1058,
+        "char_end": 1078,
+        "support_sha256": "9707cc637a9c4cdd403d3d8ac3afc76f81c00dbc2d9263bd527f55ae45f64233"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-07-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Two nontechnical founders interviewed prospects and iterated Figma mockups before recruiting an engineer. Savings and friends/family money supported the first technical hire; a rough MVP preceded institutional fundraising and additional engineering/design hires. No production implementation stack is supplied.",
+    "section": "Describe the process of building your MVP and fundraising.",
+    "source_url": "https://www.starterstory.com/stories/freeflow#describe-the-process-of-building-your-mvp-and-fundraising",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 4975,
+      "support_sha256": "5c28f26e5340d9c7a7dc6c865db840017ec542605c9d8b5003641193b73f1674"
+    }
+  },
+  "advantages": [
+    "Enterprise sales experience, a professional network and familiarity with a rapidly growing remote organization helped reach buyers and investors."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: signed commitments are stronger than polite interview enthusiasm, but absent terms they do not prove durable recurring demand.",
+    "The source describes funding and initial adoption rather than an already scaled profitable SaaS. Teamwide usage and integration into work habits remain important adoption challenges."
+  ],
+  "evidence_gaps": [
+    "No revenue, prices, margin, CAC, LTV or churn.",
+    "Claims of meeting-time reduction and daily conversations lack sample definitions and measurement methods; not treated as independently validated productivity outcomes."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

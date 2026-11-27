@@ -1,0 +1,199 @@
+{
+  "id": "story-uphex",
+  "business_name": "UpHex",
+  "business_domain": "uphex.com",
+  "source_url": "https://www.starterstory.com/stories/uphex",
+  "content_sha256": "cef7b791f2e24a21eb0875db0926a157b5947bee46f2159e64f5db4918dc6e16",
+  "source_published_at": "2023-09-02T00:00:00+00:00",
+  "source_word_count": 1597,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:40:42.753863+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/uphex#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1117,
+      "support_sha256": "b6880b441a18897b5facf61347c27214a6db405455997f8d97b49601ac9607fb"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/uphex",
+    "content_sha256": "cef7b791f2e24a21eb0875db0926a157b5947bee46f2159e64f5db4918dc6e16",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "HighLevel",
+        "role": "Primary white-label CRM integration and distribution ecosystem",
+        "status": "used",
+        "context": "Primary white-label CRM integration and distribution ecosystem",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/uphex#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1176,
+            "char_end": 1185,
+            "support_sha256": "abfc6272b5ad06927cfe2eebc1717892428919e15ed940abb0a5e14b2ac4189f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Facebook Ads",
+        "role": "Ad platform the product operates",
+        "status": "used",
+        "context": "Ad platform the product operates",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/uphex#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 147,
+            "char_end": 159,
+            "support_sha256": "6b306b1c75b101f323ab4c19ad032972acbc83799523c94810b6424ba39d485d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "White-label Facebook ad-launching software sold to agencies and integrated into HighLevel, with templates and simplified onboarding.",
+  "customer": "Marketing agencies serving local businesses",
+  "problem": "Running client ads requires expensive media-buying expertise and repetitive setup.",
+  "business_model": "Agencies subscribe and resell a branded lead-generation capability; local businesses are downstream users.",
+  "pricing_at_source_date": "Fourteen-day trial; paid plan prices absent.",
+  "build": {
+    "summary": "Agency operators acquired an existing software effort and funded more than a year of development from agency profits without taking pay. Internal use supplied initial validation.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/uphex#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1499,
+      "support_sha256": "5a58a6282abda483ab49b6f893db4ed9751e47bd5fd2d0378adef3ee6ef8ced2"
+    }
+  },
+  "advantages": [
+    "Agency advertising expertise, a published campaign case study and existing clients.",
+    "Acquired technical groundwork, experienced developers and access to the HighLevel ecosystem."
+  ],
+  "replication_notes": [
+    "The initial launch produced many trials but only ten retained customers. Templates and first-session activation were needed before a successful relaunch.",
+    "Agency customers and fifteen thousand downstream local businesses are different units. The product runs ads for clients; that does not establish UpHex’s own acquisition ROAS.",
+    "A year of subsidized development and platform partnership are meaningful replication requirements."
+  ],
+  "evidence_gaps": [
+    "Opening ARR notation is incomplete; the explicit $190,000 monthly revenue claim is retained separately.",
+    "No plan price, gross margin, churn, CAC or total development investment.",
+    "Internal programming stack and hosting not disclosed."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "HighLevel partnership demo",
+      "status": "used",
+      "tactic": "Partner spotlight drove over 100 trials; initial retention was only ten customers.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/uphex#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 906,
+        "support_sha256": "6d0eaba3f92f412d6f0796409be892e33511de762a2f65e7d26f0b3aa0190d73"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Webinars and free education",
+      "status": "used",
+      "tactic": "Trial-oriented webinars, weekly teaching and later a free agency course supported distribution.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/uphex#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 468,
+        "support_sha256": "d426707accff57817858349d72a0c5cea64b01a6aa24e29f534fa46d578009c2"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Onboarding and templates",
+      "status": "used",
+      "tactic": "Added ad templates and simplified first-session setup; relaunch grew active users from 25 to over 100.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/uphex#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1025,
+        "support_sha256": "b662daf84aeba21530c010d577cb9f7ba41ec8c4be8cbb4979afd48cf0d64151"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 190000,
+      "unit": "money",
+      "period": "Monthly at interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Lower bound; source says over.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/uphex#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 195,
+        "char_end": 208,
+        "support_sha256": "1fb94821ae3adda2568bcbc2f62404134e86fbbfed3b536a34a18fbd6c3fcc11"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-02T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Retained customers after first launch",
+      "value": 10,
+      "unit": "customers",
+      "period": "Initial launch aftermath",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/uphex#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 172,
+        "char_end": 193,
+        "support_sha256": "0873cab60f7ccffbec4abcfe615654b9a2c272d404f28938c9875107017383a3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-09-02T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Active users before relaunch",
+      "value": 25,
+      "unit": "users",
+      "period": "After eight more months",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/uphex#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 798,
+        "char_end": 813,
+        "support_sha256": "4b062938f789cb30776ea3757519e2d64bed658de3af0780f935b76b6e487a3a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-09-02T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,543 @@
+[
+  {
+    "slug": "panintelligence",
+    "business_type": "software_product",
+    "description": "Panintelligence embeds analytics, dashboards, reporting and predictive insights inside other SaaS products.",
+    "customer": "Established SaaS vendors, particularly funded fintech, education, retail and healthcare companies with validated customers.",
+    "problem": "Application teams collect customer data but lack specialist resources to build secure, configurable analytics themselves.",
+    "business_model": "B2B embedded analytics subscriptions, developed from an internal product acquired in a spinout.",
+    "pricing_at_source_date": "No customer subscription price disclosed. The stated minimum £1 million ARR refers to target customers, not a plan price.",
+    "acquisition": [
+      {
+        "channel": "outbound sales",
+        "tactic": "Used purchased prospect data, personalized letters and calls, then an SDR team with funding and intent filters.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "referrals",
+        "tactic": "Customers recommend the product to similar SaaS companies; narrowing the ideal profile helped referrals.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "LinkedIn ads and email",
+        "tactic": "Ran paid LinkedIn campaigns, automated email/social outreach and sector-specific content alongside direct sales.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Reported annual revenue",
+        "value": 3800000,
+        "unit": "annual_revenue",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "ended 2023 on $3.8m",
+        "period": "2023",
+        "qualifier": "Opening retrospective figure; later section still forecasts over £3 million for 2023"
+      },
+      {
+        "metric": "Initial seed funding",
+        "value": 600000,
+        "unit": "funding",
+        "currency": "GBP",
+        "section_index": 2,
+        "support": "raised £600K",
+        "period": "2014 spinout",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "IP acquisition cost",
+        "value": 150000,
+        "unit": "acquisition_cost",
+        "currency": "GBP",
+        "section_index": 2,
+        "support": "IP cost us £150K",
+        "period": "2014 spinout",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Recurring revenue share",
+        "value": 97,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "97% of that now comes from monthly recurring revenues",
+        "period": "2023 discussion",
+        "qualifier": "Share of company revenue, not profit margin"
+      }
+    ],
+    "build": {
+      "summary": "Bought a loss-making internal fintech product in 2014 with seed funding and transferred six staff. The original parent had funded development. Rebuilt Flash into HTML, then used 2019 Series A funding to move toward a multi-tenant cloud product with embedding, authentication and security requirements.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Founders brought fifteen years of SaaS experience, a working product, a first paying customer and an industry network.",
+      "Seed capital and later funding supported IP purchase and architectural changes."
+    ],
+    "replication_notes": [
+      "This was an incubated product spinout, not a low-budget greenfield MVP.",
+      "Choose a customer profile able to integrate and sustain the product; commercial qualification and technical security are both central.",
+      "Reported 70% outbound/30% inbound mix does not establish channel-level CAC or profitability."
+    ],
+    "evidence_gaps": [
+      "Customer counts vary between over 400 and over 500 within the article.",
+      "Annual financial passages mix retrospective dollars and a forward-looking pound figure; do not combine them.",
+      "No subscription pricing, churn rate, ad return or net profit disclosed."
+    ],
+    "tools": [
+      {
+        "name": "Salesforce",
+        "role": "CRM",
+        "context": "Sales operations.",
+        "section_index": 7,
+        "support": "Salesforce",
+        "status": "used"
+      },
+      {
+        "name": "ZoomInfo",
+        "role": "intent data",
+        "context": "Prospect intent and fit.",
+        "section_index": 7,
+        "support": "ZoomInfo",
+        "status": "used"
+      },
+      {
+        "name": "Apollo",
+        "role": "sales data",
+        "context": "Enrichment and outreach.",
+        "section_index": 7,
+        "support": "Apollo",
+        "status": "used"
+      },
+      {
+        "name": "Dripify",
+        "role": "LinkedIn outreach",
+        "context": "LinkedIn workflow.",
+        "section_index": 7,
+        "support": "Dripify",
+        "status": "used"
+      },
+      {
+        "name": "Pardot",
+        "role": "email",
+        "context": "Email campaigns.",
+        "section_index": 7,
+        "support": "Pardot",
+        "status": "used"
+      },
+      {
+        "name": "Instantly",
+        "role": "email",
+        "context": "Email campaigns.",
+        "section_index": 7,
+        "support": "Instantly",
+        "status": "used"
+      },
+      {
+        "name": "Crunchbase",
+        "role": "prospecting",
+        "context": "Funding and company qualification.",
+        "section_index": 7,
+        "support": "Crunchbase",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "infrastructure",
+        "context": "Cloud infrastructure.",
+        "section_index": 7,
+        "support": "AWS",
+        "status": "used"
+      },
+      {
+        "name": "Zendesk",
+        "role": "support",
+        "context": "Ticketing.",
+        "section_index": 7,
+        "support": "Zendesk",
+        "status": "used"
+      },
+      {
+        "name": "GitHub",
+        "role": "deployment",
+        "context": "Container deployment.",
+        "section_index": 7,
+        "support": "GitHub",
+        "status": "used"
+      },
+      {
+        "name": "Docker",
+        "role": "containerization",
+        "context": "Application containers.",
+        "section_index": 7,
+        "support": "Docker",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "DevOps",
+        "context": "Development operations.",
+        "section_index": 7,
+        "support": "Jira",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "bootstrapping-to-1m-arr-by-building-something-i-needed",
+    "business_type": "software_product",
+    "description": "PayKickstart combines checkout, subscription billing and affiliate management for online businesses.",
+    "customer": "Subscription businesses and sellers of digital products, software and training.",
+    "problem": "Existing carts lacked flexible billing, licensing, integrations and conversion features; switching payment systems also worried prospective customers.",
+    "business_model": "Bootstrapped SaaS subscriptions with planned expansion fees for high-volume merchants.",
+    "pricing_at_source_date": "Launched at $99/month Professional and $149 Premium, with a $997 annual webinar offer. Added a limited $29/month plan in 2017. Planned price doubling and processing thresholds were not yet final realized results.",
+    "acquisition": [
+      {
+        "channel": "existing audience and partners",
+        "tactic": "Promoted to an established email list, webinar audience and known vendors; migration concerns limited early adoption.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "cold email and demos",
+        "tactic": "Contacted users of integration partners and offered trials or private calls.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "referrals and educational publicity",
+        "tactic": "Customer referrals, interviews and guest posts built social proof.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "review directories",
+        "tactic": "Encouraged reviews, including a $25 gift-card campaign on Capterra; source reports high-intent traffic without conversion economics.",
+        "section_index": 6,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "ARR milestone",
+        "value": 1000000,
+        "unit": "ARR",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "broke $1MM in ARR",
+        "period": "at June 2019 interview",
+        "qualifier": "Recently exceeded this amount"
+      },
+      {
+        "metric": "Earlier churn",
+        "value": 25,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "Churn originally started around 25%",
+        "period": "earlier period unspecified",
+        "qualifier": "No monthly/annual period or cohort definition"
+      },
+      {
+        "metric": "Later churn",
+        "value": 17,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "reduce churn to around 17%",
+        "period": "at interview",
+        "qualifier": "Founder attributes change to support resources; no controlled comparison or period definition"
+      },
+      {
+        "metric": "Trial-to-paid conversion",
+        "value": 40,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 5,
+        "support": "around 40%",
+        "period": "at interview",
+        "qualifier": "Reported conversion with a credit-card-required trial; 60% was a target"
+      }
+    ],
+    "build": {
+      "summary": "Spent six months on an internal basic cart, about two additional years extending features, and roughly three years using it before external beta testing. A six-month beta preceded public availability around late 2016. Existing digital-product profits and a development team funded the work.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Experienced online seller with an existing audience, profitable products and staff.",
+      "Internal transaction use exposed practical billing and support needs."
+    ],
+    "replication_notes": [
+      "A million ARR still corresponded to roughly breakeven with eight developers and substantial infrastructure/security costs.",
+      "Prioritize onboarding and retention before expanding acquisition: the founder was addressing high churn and confusing navigation.",
+      "Budget for migration, payment reliability and compliance alongside checkout features."
+    ],
+    "evidence_gaps": [
+      "Churn periods and revenue-versus-logo basis unspecified; a 3% goal was not achieved here.",
+      "No CAC, paid ad return or contribution margins.",
+      "Earlier $20 million product sales and claimed 30% uplift concern other products, not PayKickstart subscription revenue."
+    ],
+    "tools": [
+      {
+        "name": "PayKickstart",
+        "role": "checkout",
+        "context": "Own checkout and affiliate management.",
+        "section_index": 7,
+        "support": "PayKickstart",
+        "status": "used"
+      },
+      {
+        "name": "ClickFunnels",
+        "role": "landing pages",
+        "context": "Sales pages.",
+        "section_index": 7,
+        "support": "ClickFunnels",
+        "status": "used"
+      },
+      {
+        "name": "OptimizePress",
+        "role": "landing pages",
+        "context": "Sales pages.",
+        "section_index": 7,
+        "support": "OptimizePress",
+        "status": "used"
+      },
+      {
+        "name": "PayPal",
+        "role": "payments",
+        "context": "Payment processing.",
+        "section_index": 7,
+        "support": "PayPal",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payment processing.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "FreshDesk",
+        "role": "support",
+        "context": "Help desk.",
+        "section_index": 7,
+        "support": "FreshDesk",
+        "status": "used"
+      },
+      {
+        "name": "Intercom",
+        "role": "communication",
+        "context": "Live chat and in-app notices.",
+        "section_index": 7,
+        "support": "Intercom",
+        "status": "used"
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "context": "Development work.",
+        "section_index": 7,
+        "support": "Jira",
+        "status": "used"
+      },
+      {
+        "name": "Hubstaff",
+        "role": "team operations",
+        "context": "Time tracking and employee management.",
+        "section_index": 7,
+        "support": "Hubstaff",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "infrastructure",
+        "context": "Named for code/infrastructure operations.",
+        "section_index": 7,
+        "support": "AWS",
+        "status": "used"
+      },
+      {
+        "name": "Github",
+        "role": "code management",
+        "context": "Code management.",
+        "section_index": 7,
+        "support": "Github",
+        "status": "used"
+      },
+      {
+        "name": "MailShake",
+        "role": "outreach",
+        "context": "Cold email sequences.",
+        "section_index": 4,
+        "support": "MailShake",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "pika",
+    "business_type": "software_product",
+    "description": "Pika offers a screenshot editor, template-based image generation API and an embeddable editor for other applications.",
+    "customer": "Creators, designers, writers, startups and agencies producing visual marketing assets.",
+    "problem": "Manually styling screenshots and repeating template-based image work consumes design time.",
+    "business_model": "Freemium SaaS with paid subscriptions, API/embed offerings and additional advertising monetization shown to free users.",
+    "pricing_at_source_date": "No plan prices disclosed. Free editor features can be used without registration.",
+    "acquisition": [
+      {
+        "channel": "Twitter and building in public",
+        "tactic": "Existing maker network supplied early feedback and ongoing discovery.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Product Hunt",
+        "tactic": "Launch received strong attention; a later feature request with willingness to pay helped validate subscriptions.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "referrals and SEO",
+        "tactic": "Free usage and sharing brought new users; Google supplied most reported pageviews, though conversion performance was only described qualitatively.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 3500,
+        "unit": "MRR",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "monthly recurring revenue at $3,500",
+        "period": "at April 2024 interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Operating cost",
+        "value": {
+          "min": 200,
+          "max": 300
+        },
+        "unit": "running_cost",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "Cost of running Pika right now is around $200 to $300",
+        "period": "current running cost; cadence implied by monthly comparison",
+        "qualifier": "Expense scope and founder labor treatment unclear"
+      },
+      {
+        "metric": "Customers",
+        "value": 250,
+        "unit": "customers",
+        "currency": null,
+        "section_index": 4,
+        "support": "currently at 250+ customers",
+        "period": "at interview",
+        "qualifier": "Over 250; precise active-paying definition not supplied"
+      },
+      {
+        "metric": "Monthly pageviews",
+        "value": {
+          "min": 30000,
+          "max": 50000
+        },
+        "unit": "pageviews",
+        "currency": null,
+        "section_index": 5,
+        "support": "30k to 50k pageviews every month",
+        "period": "monthly at interview",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "A design engineer built the first simple editor in three days with Next.js and TailwindCSS, deployed on Vercel under a personal subdomain and spent no initial cash. It omitted login and billing. Paid features and API capabilities developed later, with backend help eventually added.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder combined design and coding skills and kept a full-time job.",
+      "An existing maker audience and personal use case enabled fast feedback."
+    ],
+    "replication_notes": [
+      "Separate the three-day free editor from the later subscription/API product and its maintenance.",
+      "Treat ads displayed inside the app as revenue, not paid customer acquisition.",
+      "Manual communication kept cash expenses low but still consumed founder time."
+    ],
+    "evidence_gaps": [
+      "Net profit and founder compensation are not quantified despite a profitability claim.",
+      "No CAC, churn, LTV or channel attribution.",
+      "Headline/profile revenue is slightly higher than interview MRR; source says total revenue is usually higher, so these measures need not conflict."
+    ],
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "framework",
+        "context": "Initial application framework.",
+        "section_index": 2,
+        "support": "Next.js",
+        "status": "used"
+      },
+      {
+        "name": "TailwindCSS",
+        "role": "styling",
+        "context": "Initial UI styling.",
+        "section_index": 2,
+        "support": "TailwindCSS",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "context": "Payments and MRR reporting.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "context": "Collaborator and user communication.",
+        "section_index": 7,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Crisp",
+        "role": "support",
+        "context": "Customer chat.",
+        "section_index": 7,
+        "support": "Crisp",
+        "status": "used"
+      },
+      {
+        "name": "Supabase",
+        "role": "database and authentication",
+        "context": "Database and auth.",
+        "section_index": 7,
+        "support": "Supabase",
+        "status": "used"
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "context": "App deployment and hosting.",
+        "section_index": 7,
+        "support": "Vercel",
+        "status": "used"
+      },
+      {
+        "name": "Pirsch",
+        "role": "analytics",
+        "context": "Analytics and event tracking.",
+        "section_index": 7,
+        "support": "Pirsch",
+        "status": "used"
+      }
+    ]
+  }
+]

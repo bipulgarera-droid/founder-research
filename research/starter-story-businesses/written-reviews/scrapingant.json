@@ -1,0 +1,164 @@
+{
+  "id": "story-scrapingant",
+  "business_name": "ScrapingAnt",
+  "business_domain": "scrapingant.com",
+  "source_url": "https://www.starterstory.com/stories/scrapingant",
+  "content_sha256": "7095da11b68e4577dab1052cd87492edb72c677f62317b614657575dc75d09e2",
+  "source_published_at": "2023-04-20T00:00:00+00:00",
+  "source_word_count": 914,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:16:09.536793+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/scrapingant#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1100,
+      "support_sha256": "613da2abbec1856a11437d5c85d0781d858f52364c8f49b9d071acafb712bf93"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/scrapingant",
+    "content_sha256": "7095da11b68e4577dab1052cd87492edb72c677f62317b614657575dc75d09e2",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "ChatGPT",
+        "role": "personal reading",
+        "status": "used",
+        "context": "Personal reading/exploration; not established as production stack.",
+        "evidence": {
+          "section": "What’s the best thing you read in the last year?",
+          "source_url": "https://www.starterstory.com/stories/scrapingant#what-s-the-best-thing-you-read-in-the-last-year",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 0,
+            "char_end": 27,
+            "support_sha256": "5045c1abad602369fc0eb057fc865f3a364c6b415d162e956aa3c497014d5c5e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ScrapingAnt’s update describes a stable extraction API increasingly supporting custom data feeds, software and on-demand datasets.",
+  "customer": "Businesses needing automated web-data collection, from technical API users to customers buying finished datasets.",
+  "problem": "Obtain reliable structured data without operating extraction systems themselves.",
+  "business_model": "API service plus custom data work, with usage growth affecting revenue. Exact recurring versus project split absent.",
+  "pricing_at_source_date": "Free personal use and negotiated larger-workload deals; paid rates not given.",
+  "acquisition": [
+    {
+      "channel": "Data-provider marketplace",
+      "status": "used",
+      "tactic": "Launched a provider profile to source data-work leads, but results were below expectations.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/scrapingant#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1013,
+        "support_sha256": "3645e40fb86df95106e9a974cec790c6ffa448908eb26e5841ce833359076820"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Existing customer expansion",
+      "status": "used",
+      "tactic": "Many clients increased consumption in January, directly increasing revenue; subsequent months returned to expected patterns.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/scrapingant#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1013,
+        "support_sha256": "3645e40fb86df95106e9a974cec790c6ffa448908eb26e5841ce833359076820"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Technical content / open-source collaboration",
+      "status": "planned",
+      "tactic": "Continued seeking contributors and developers to improve informative resources and integrations.",
+      "section": "Are you looking to hire for certain positions right now?",
+      "source_url": "https://www.starterstory.com/stories/scrapingant#are-you-looking-to-hire-for-certain-positions-right-now",
+      "evidence_location": {
+        "section_index": 8,
+        "char_start": 0,
+        "char_end": 378,
+        "support_sha256": "f024d55410cf0c64a5c76e8f9adad295cc292d7db544f3b30882403934905f2c"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average monthly revenue growth multiplier",
+      "value": 2,
+      "unit": "times",
+      "currency": null,
+      "period": "Since previous interview",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/scrapingant#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 33,
+        "char_end": 68,
+        "support_sha256": "ce3dffcfc35abfcaa3da55c0ade512aed0152c68b6a82a928e5eda658bb429a0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-04-20T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customer consumption increase",
+      "value": {
+        "min": 20,
+        "max": 30
+      },
+      "unit": "percent",
+      "currency": null,
+      "period": "Many customers in January before April 2023 update",
+      "qualifier": "Subset of customers; not overall business growth rate",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/scrapingant#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 675,
+        "char_end": 713,
+        "support_sha256": "cf0f111d7c43342dd2c73d1d8a14ffde1bf1a78c86768b3cc9043936c7646ba6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-20T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Stabilized the core API and spent more time on custom solutions. War disrupted sales and customer support, causing delays while a small team maintained communication. Future automation was intended to keep the team small.",
+    "section": "Tell us about what you’ve been up to. Has the business been growing?",
+    "source_url": "https://www.starterstory.com/stories/scrapingant#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1013,
+      "support_sha256": "3645e40fb86df95106e9a974cec790c6ffa448908eb26e5841ce833359076820"
+    }
+  },
+  "advantages": [
+    "Established infrastructure and existing customer relationships enabled more custom work and account expansion."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: growth from increased customer consumption can be useful, but track concentration and compute contribution margin. Custom service demand may raise revenue without improving product scalability."
+  ],
+  "evidence_gaps": [
+    "No absolute revenue, profit, recurring split, prices, CAC, retention or named core stack. Prior article’s exceptional profit must not be doubled into a revenue claim.",
+    "Future two-to-two-and-a-half-fold annual growth is a forecast; ChatGPT discussion is personal exploration, not production integration."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

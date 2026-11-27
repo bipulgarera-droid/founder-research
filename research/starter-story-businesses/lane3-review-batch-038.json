@@ -1,0 +1,436 @@
+[
+  {
+    "slug": "origami",
+    "business_type": "software_product",
+    "description": "Origami combines DAO operating software, organizational frameworks and advisory support for large communities.",
+    "customer": "Communities organizing decentralized ownership and collective decision-making, including venture-investor groups.",
+    "problem": "Early DAO tools and structures were fragmented, making communication, governance and organizational setup difficult.",
+    "business_model": "Tailored software-plus-advisory solution; actual subscription, project fee or ownership economics undisclosed.",
+    "pricing_at_source_date": "No fees or contract terms.",
+    "acquisition": [
+      {
+        "channel": "Reference communities",
+        "tactic": "Work establishing Orange DAO brought introductions and early clients, including Kauffman Fellows.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Word of mouth",
+        "tactic": "Members of supported DAOs and visible community outcomes generated referrals.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Orange DAO assets under management",
+        "value": 80000000,
+        "unit": "dollars of AUM",
+        "currency": "unspecified_dollar",
+        "section_index": 1,
+        "support": "Orange DAO has accumulated over $80M in assets under management",
+        "period": "Less than a year after Orange DAO formation",
+        "qualifier": "Client/community assets, not Origami revenue, funding or profit"
+      }
+    ],
+    "build": {
+      "summary": "Founding team first used its framework in Orange DAO before incorporation, learning governance and communication needs directly. Developed software alongside legal/organizational documents and advice, iterating in small releases. Early funding came from venture DAOs the team helped create.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Experienced YC-alumni founders, prior internet-community leadership and venture relationships.",
+      "Direct participation in customer governance and a prominent reference community."
+    ],
+    "replication_notes": [
+      "This business depends on specialized community, organizational and technical expertise rather than generic chatbot or website delivery.",
+      "The historical legal-framework claims are unverified and cannot establish compliance for a new venture.",
+      "Client assets and ambitious capacity goals are not own financial outcomes."
+    ],
+    "evidence_gaps": [
+      "No company revenue, exact customer count, price, cost, profit, CAC or retention.",
+      "Funding amount, core implementation stack and independent legal/security assessment absent."
+    ],
+    "tools": [
+      {
+        "name": "Discord",
+        "role": "Community",
+        "context": "Uses same communication tools as clients.",
+        "section_index": 7,
+        "support": "Discord",
+        "status": "used"
+      },
+      {
+        "name": "Snapshot",
+        "role": "Governance",
+        "context": "DAO ecosystem tool used directly.",
+        "section_index": 7,
+        "support": "Snapshot.org",
+        "status": "used"
+      },
+      {
+        "name": "Telegram",
+        "role": "Community",
+        "context": "Messaging/community coordination.",
+        "section_index": 7,
+        "support": "Telegram",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "klu-technologies-oy",
+    "business_type": "software_product",
+    "description": "Klu searches information across connected cloud applications and was adding AI question-answering.",
+    "customer": "Professionals and teams using multiple document, messaging and productivity apps.",
+    "problem": "Internal information is scattered across tools and difficult to locate or share.",
+    "business_model": "Monthly and annual software plans, with early annual prepayments and VC funding.",
+    "pricing_at_source_date": "Annual and monthly plans mentioned; prices absent.",
+    "acquisition": [
+      {
+        "channel": "Direct beta sales",
+        "tactic": "Contacted ten companies that reportedly prepaid for a year before private beta.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Build in public",
+        "tactic": "Twitter updates attracted initial users and community feedback.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Product Hunt",
+        "tactic": "April 2023 launch reportedly placed third and attracted roughly a thousand users.",
+        "section_index": 0,
+        "status": "used"
+      },
+      {
+        "channel": "Email/customer feedback",
+        "tactic": "Newsletters, updates and incentives encouraged return use; no measured retention.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial annual-prepay companies",
+        "value": 10,
+        "unit": "companies",
+        "currency": null,
+        "section_index": 2,
+        "support": "ten paying customers onboard",
+        "period": "Private beta period",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Product Hunt users",
+        "value": 1000,
+        "unit": "users",
+        "currency": null,
+        "section_index": 0,
+        "support": "initially gained around 1000 users",
+        "period": "April 18, 2023 launch",
+        "qualifier": "Approximate signups/users, not necessarily paying"
+      },
+      {
+        "metric": "Working prototype time",
+        "value": 2,
+        "unit": "weeks",
+        "currency": null,
+        "section_index": 2,
+        "support": "Within just two weeks, we developed a rough, working prototype",
+        "period": "Initial prototype",
+        "qualifier": "Rough prototype; integration and interface work continued"
+      }
+    ],
+    "build": {
+      "summary": "Experienced startup team built integrated search using Postgres, Typesense, Hasura and Next.js, then expanded integrations after beta feedback. Antler invested before launch. AI functionality is described inconsistently as available and forthcoming, so exact release state is uncertain.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Prior founder exit, technical CTO and team familiarity with the problem.",
+      "VC program resources and a supportive founder/social audience."
+    ],
+    "replication_notes": [
+      "Enterprise search requires integration coverage, access control and reliable retrieval beyond a quick demo.",
+      "Timeline mixes retrospective launch results with earlier future-tense plans; do not infer precise mature usage.",
+      "Earlier startup Tira became open source and is separate from Klu revenue."
+    ],
+    "evidence_gaps": [
+      "No revenue, prices, margin, CAC, churn, funding amount or AI model/provider.",
+      "No data-security assessment, retrieval accuracy or quantified customer time savings."
+    ],
+    "tools": [
+      {
+        "name": "Postgres",
+        "role": "Database",
+        "context": "Application data.",
+        "section_index": 2,
+        "support": "Postgres",
+        "status": "used"
+      },
+      {
+        "name": "Typesense",
+        "role": "Search",
+        "context": "Search indexes.",
+        "section_index": 2,
+        "support": "Typesense",
+        "status": "used"
+      },
+      {
+        "name": "Hasura",
+        "role": "API",
+        "context": "GraphQL.",
+        "section_index": 2,
+        "support": "Hasura",
+        "status": "used"
+      },
+      {
+        "name": "Next.js",
+        "role": "Frontend",
+        "context": "Web frontend.",
+        "section_index": 2,
+        "support": "Next.js",
+        "status": "used"
+      },
+      {
+        "name": "Vercel",
+        "role": "Deployment",
+        "context": "Frontend deployment.",
+        "section_index": 2,
+        "support": "Vercel",
+        "status": "used"
+      },
+      {
+        "name": "GitHub Actions",
+        "role": "CI/CD",
+        "context": "Build pipeline.",
+        "section_index": 2,
+        "support": "GitHub Action",
+        "status": "used"
+      },
+      {
+        "name": "AWS",
+        "role": "Task execution",
+        "context": "Task runner.",
+        "section_index": 2,
+        "support": "AWS",
+        "status": "used"
+      },
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Product design.",
+        "section_index": 2,
+        "support": "Figma",
+        "status": "used"
+      },
+      {
+        "name": "Bugsnag",
+        "role": "Monitoring",
+        "context": "Error reporting.",
+        "section_index": 2,
+        "support": "Bugsnag",
+        "status": "used"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "Email",
+        "context": "Customer marketing.",
+        "section_index": 7,
+        "support": "Mailchimp",
+        "status": "used"
+      },
+      {
+        "name": "Klu",
+        "role": "Internal search",
+        "context": "Uses own product.",
+        "section_index": 7,
+        "support": "Klu.so",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "kovai-co",
+    "business_type": "software_product",
+    "description": "Kovai.co is a multiproduct enterprise SaaS company including BizTalk360, Serverless360, Document360 and Churn360.",
+    "customer": "Enterprise integration/cloud teams and SaaS companies needing documentation or customer-success software.",
+    "problem": "Products address operational monitoring, fragmented documentation and customer-success workflows.",
+    "business_model": "Portfolio of B2B SaaS products, funded through founder earnings and product cash flow.",
+    "pricing_at_source_date": "No product plan or enterprise-contract prices disclosed.",
+    "acquisition": [
+      {
+        "channel": "Technical blog",
+        "tactic": "Longstanding BizTalk blog and founder credibility generated early inbound enterprise customers.",
+        "section_index": 1,
+        "status": "used"
+      },
+      {
+        "channel": "Niche conferences/partners",
+        "tactic": "Demonstrated prototypes at focused events and gained feedback and partner distribution.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Word of mouth",
+        "tactic": "Responsive relationships and honest expectations supported credibility and referrals.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Digital marketing",
+        "tactic": "Now spends heavily on digital marketing; precise paid channels and results unspecified.",
+        "section_index": 2,
+        "status": "unclear"
+      },
+      {
+        "channel": "Outbound/partnerships",
+        "tactic": "Building UK enterprise sales and partner programs for newer products.",
+        "section_index": 5,
+        "status": "planned"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Portfolio ARR milestone",
+        "value": 10000000,
+        "unit": "dollars/year",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "crossed $10 million ARR in 2021",
+        "period": "2021",
+        "qualifier": "Lower-bound historical company total, not Document360 alone"
+      },
+      {
+        "metric": "Document360 customers",
+        "value": 1500,
+        "unit": "customers",
+        "currency": null,
+        "section_index": 0,
+        "support": "more than 1,500 customers",
+        "period": "September 2023",
+        "qualifier": "Lower bound; single product within portfolio"
+      },
+      {
+        "metric": "Group workforce",
+        "value": 280,
+        "unit": "people",
+        "currency": null,
+        "section_index": 0,
+        "support": "280+ people",
+        "period": "At source date",
+        "qualifier": "Lower bound across company"
+      },
+      {
+        "metric": "Reported company growth",
+        "value": 20,
+        "unit": "percent/year",
+        "currency": null,
+        "section_index": 5,
+        "support": "growing at around 20% YOY",
+        "period": "At source date",
+        "qualifier": "Approximate growth; measure not explicitly defined"
+      }
+    ],
+    "build": {
+      "summary": "Founder developed BizTalk360 while reducing consulting to three days weekly, tested at Microsoft events and launched through his blog. Hired after roughly thirty customers, then later introduced distinct products over years. Internal documentation loss and customer-success needs inspired subsequent tools.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Deep BizTalk expertise, Microsoft MVP status and a technical audience built over years.",
+      "Profitable earlier product cash flow financed later products and a larger team."
+    ],
+    "replication_notes": [
+      "Portfolio diversification offsets churn as customers migrate from BizTalk to cloud services.",
+      "Later products benefited from established staff and distribution, not independent zero-to-one conditions.",
+      "The earlier Document360 case and this later account assign the company ARR milestone to different years; retain their source dates rather than silently reconcile."
+    ],
+    "evidence_gaps": [
+      "No exact current ARR, product revenue splits, margin, prices, CAC or churn rates.",
+      "Future tripling and unicorn goals are plans; hypothetical VC-fueled growth is not achieved history."
+    ],
+    "tools": [
+      {
+        "name": "QuickBooks",
+        "role": "Billing",
+        "context": "Used for first invoices.",
+        "section_index": 3,
+        "support": "Quickbooks",
+        "status": "used"
+      },
+      {
+        "name": "Churn360",
+        "role": "Customer success",
+        "context": "Document360 uses the sister product.",
+        "section_index": 1,
+        "support": "Document360 uses Churn360",
+        "status": "used"
+      },
+      {
+        "name": "Microsoft Teams",
+        "role": "Communication",
+        "context": "Internal communications.",
+        "section_index": 7,
+        "support": "Microsoft Teams",
+        "status": "used"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "Marketing analytics",
+        "context": "Traffic and lead analysis.",
+        "section_index": 7,
+        "support": "Google Analytics",
+        "status": "used"
+      },
+      {
+        "name": "Freshdesk",
+        "role": "Support",
+        "context": "Tickets and live chat.",
+        "section_index": 7,
+        "support": "Freshdesk",
+        "status": "used"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "Product analytics",
+        "context": "Product usage.",
+        "section_index": 7,
+        "support": "Mixpanel",
+        "status": "used"
+      },
+      {
+        "name": "Segment",
+        "role": "Customer data",
+        "context": "Customer analytics.",
+        "section_index": 7,
+        "support": "Segment",
+        "status": "used"
+      },
+      {
+        "name": "Pipedrive",
+        "role": "CRM",
+        "context": "Sales/customer management.",
+        "section_index": 7,
+        "support": "Pipedrive",
+        "status": "used"
+      },
+      {
+        "name": "Outlook",
+        "role": "Scheduling",
+        "context": "Founder calendar.",
+        "section_index": 7,
+        "support": "Microsoft Outlook",
+        "status": "used"
+      },
+      {
+        "name": "OneNote",
+        "role": "Notes",
+        "context": "Founder notes.",
+        "section_index": 7,
+        "support": "One Note",
+        "status": "used"
+      }
+    ]
+  }
+]

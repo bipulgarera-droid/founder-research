@@ -1,0 +1,400 @@
+{
+  "id": "story-logopicture-ai",
+  "business_name": "LogoPicture AI",
+  "business_domain": "logopictureai.com",
+  "source_url": "https://www.starterstory.com/stories/logopicture-ai",
+  "content_sha256": "a8086125b7b11d9498ccf9c81fdbfb4e9c52700d49edc42da9ab681366db9710",
+  "source_published_at": "2023-12-16T00:00:00+00:00",
+  "source_word_count": 2655,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:06:07.638893+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/logopicture-ai",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 880,
+      "support_sha256": "f3b00d9ca50321b812adae80c368ded8ce7cf04628806927e412f0ab9ecc91c9"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/logopicture-ai",
+    "content_sha256": "a8086125b7b11d9498ccf9c81fdbfb4e9c52700d49edc42da9ab681366db9710",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "frontend/backend",
+        "status": "used",
+        "context": "Product implementation.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 304,
+            "char_end": 311,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "shadcn UI",
+        "role": "frontend",
+        "status": "used",
+        "context": "Product implementation.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 534,
+            "char_end": 543,
+            "support_sha256": "bffb7d23715657e29f198a6ae4da683cf920b9912187f53592963a2a5964c920"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Supabase",
+        "role": "database/auth/storage",
+        "status": "used",
+        "context": "Product implementation.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 663,
+            "char_end": 671,
+            "support_sha256": "b1e27380108bb9dcc1c287890d072a2b6ea852eea36eb187e1cca1d9d73724f8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LemonSqueezy",
+        "role": "payments",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 158,
+            "char_end": 170,
+            "support_sha256": "a80b2d65082dc815269c4753a73699407fde6783421832346b1d6ca198c14ae1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "hosting",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 461,
+            "char_end": 467,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Resend",
+        "role": "email",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 733,
+            "char_end": 739,
+            "support_sha256": "1f94843777aed85111a1ef102b3c34d911ce10b281cd1cd43bed2be7efc1fe62"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Replicate",
+        "role": "AI inference",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 827,
+            "char_end": 836,
+            "support_sha256": "e014d9622f4de177686faeec5e8034270a908d8a1ffbfdd160f9d7dc4799547f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "TagParrot",
+        "role": "SEO indexing",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 920,
+            "char_end": 929,
+            "support_sha256": "2298a8c04f33f5c5a85cc1a1b025df027bfc82bb1c7b92d977ee4a33b0980ae7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bulkgenerate",
+        "role": "content marketing",
+        "status": "used",
+        "context": "Explicitly listed as used.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 996,
+            "char_end": 1008,
+            "support_sha256": "ff24a1c049755e14c1801d8b1a8236c7204a9918d327f32bcfa6817115d2a171"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DALL-E 3",
+        "role": "AI image generation",
+        "status": "used",
+        "context": "Separate experimental free logo-redesign feature.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 2160,
+            "char_end": 2167,
+            "support_sha256": "00d9b32b81c2800c198b7b62fd898423f7f5f442f3a3e0767b192f742887bdbf"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GPT Vision",
+        "role": "image interpretation",
+        "status": "used",
+        "context": "Separate experimental logo-redesign feature.",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/logopicture-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 2172,
+            "char_end": 2182,
+            "support_sha256": "9185c0f5d69d88172a972f0dca93ef4940a0975240513f75fded62c29c7dadef"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "LogoPicture AI creates artistic images incorporating a customer’s logo. It sells one-time image-credit packs rather than recurring subscriptions.",
+  "customer": "Brand owners and makers wanting logo-based artwork without manually composing images.",
+  "problem": "People liked an earlier open-source-logo experiment and asked to generate similar art with their own logos.",
+  "business_model": "Prepaid image generation credits, with serverless GPU compute and modest additional infrastructure costs. No free tier or trial at the source date.",
+  "pricing_at_source_date": "Starter $9 for 50 images, Growth $19 for 200, and Scale $39 for 500. Credit utilization affects gross margin; unused credits are not proof of recurring demand.",
+  "acquisition": [
+    {
+      "channel": "Hacker News and Product Hunt",
+      "status": "used",
+      "tactic": "Show HN delivered nine initial sales; Product Hunt delivered two more. These were launch bursts, not a repeatable monthly funnel.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1017,
+        "support_sha256": "ad71800f8e49c63f2d143d7d3fbe26d3e9d4dad3f11aeea53ef5bdb869c9ec94"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Free AI directories",
+      "status": "used",
+      "tactic": "Generated some traffic but barely any sales; founder used free listings only.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3345,
+        "support_sha256": "a10140a6dcd9169c7b66b775ff860678ba16e485846c03039317b071bcba7cdb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Newsletter outreach",
+      "status": "used",
+      "tactic": "A personalized sample image earned free placement and about fifteen sales, with secondary newsletter pickup.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3345,
+        "support_sha256": "a10140a6dcd9169c7b66b775ff860678ba16e485846c03039317b071bcba7cdb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "status": "used",
+      "tactic": "Early AI-assisted articles generated only a few daily search visitors; substantial SEO revenue remained a forecast.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3345,
+        "support_sha256": "a10140a6dcd9169c7b66b775ff860678ba16e485846c03039317b071bcba7cdb"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "First-month sales revenue",
+      "value": 621,
+      "unit": "money",
+      "period": "First month after launch",
+      "currency": "unspecified_dollar",
+      "qualifier": "Detailed later figure; introduction rounds this to 600",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1063,
+        "char_end": 1097,
+        "support_sha256": "004f7683fb12d7dc42d2891ea347c8234afe4a792091f289fe6cebb3ac4d7594"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "First-month purchases",
+      "value": 52,
+      "unit": "sales",
+      "period": "First month",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1100,
+        "char_end": 1115,
+        "support_sha256": "da2d7ede0de88a36a8daf7d779b597123bc4b36b1ff5a6230cff0d5facc071ce"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-12-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Approximate gross margin",
+      "value": 90,
+      "unit": "percent",
+      "period": "Early operation",
+      "qualifier": "Varies by plan and credit utilization; excludes labor and other operating expenses",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 500,
+        "char_end": 510,
+        "support_sha256": "680135fb25b2e777a38d867d0710c0fb555d787b0f8a7104db32bf53c3a075c2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Other operational expenses",
+      "value": 40,
+      "unit": "money per month",
+      "period": "At December 2023 source date",
+      "currency": "unspecified_dollar",
+      "qualifier": "Email, hosting and image storage; GPU cost separately described",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 915,
+        "char_end": 933,
+        "support_sha256": "bad6f14f7cac209503dec275de890336faeee922fdbcd3890515e4cbeb1e872e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Site purchase conversion",
+      "value": 0.4,
+      "unit": "percent",
+      "period": "First month",
+      "qualifier": "Founder estimate using 52 sales and about 14,000 visitors",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/logopicture-ai#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 1267,
+        "char_end": 1297,
+        "support_sha256": "3ee1d7628d4cbddaa94f33a242d3f928263088389c40041198d45301977b6d81"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-12-16T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A prior code experiment supplied the generation approach. Two weeks of work added a minimal Next.js application and site, shadcn UI and Supabase. Replicate supplied GPU execution; wife helped design the landing page. Initial mobile usability problems affected a large share of launch visitors.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/logopicture-ai#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1482,
+      "support_sha256": "d82a8b4efde748b64cc461eccbd3791df1cd4c0b7d87c805cf0079f8578ba727"
+    }
+  },
+  "advantages": [
+    "Engineering experience, existing open-source work and a shareable visual demonstration helped launch distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: one month of sales and low reported compute cost do not establish repeat purchases or sustainable traffic.",
+    "Founder attributes profitability to these economics but gives no complete labor-inclusive profit calculation. Claimed hypothetical doubled sales from mobile improvements is not an observed result."
+  ],
+  "evidence_gaps": [
+    "No CAC, LTV, repeat-purchase rate or paid-ad test.",
+    "Opening and detailed traffic/sales counts differ slightly; detailed first-month figures are retained. Growth projections are not actual revenue."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

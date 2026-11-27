@@ -1,0 +1,468 @@
+{
+  "id": "story-kyc-hub",
+  "business_name": "KYC Hub",
+  "business_domain": "kychub.com",
+  "source_url": "https://www.starterstory.com/stories/kyc-hub",
+  "content_sha256": "72a054adb910b185ff6cad517940b93f22741d792fc73d2112c328aa955ffe3f",
+  "source_published_at": "2023-06-27T00:00:00+00:00",
+  "source_word_count": 3812,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:04:53.103319+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/kyc-hub#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2898,
+      "support_sha256": "c48d53d8662f11636f5853ff8f4f01800697d6bcd23fdf1c9ed406e9fd1deff6"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/kyc-hub",
+    "content_sha256": "72a054adb910b185ff6cad517940b93f22741d792fc73d2112c328aa955ffe3f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Spring Boot",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1016,
+            "char_end": 1027,
+            "support_sha256": "8d9a80fb1dc30a46cbbbcc295a3c782587c4c8a40d31b0d1a7606226b3606c82"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Java",
+        "role": "backend",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1016,
+            "char_end": 1036,
+            "support_sha256": "baca2076795235e76bc4a2f21d307412cc2502ef5df240b2b5385ba8bcd3fcf0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Angular",
+        "role": "frontend",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1059,
+            "char_end": 1066,
+            "support_sha256": "e790528b387973d01ebab781a9b2c6417cd16e82ecd06b4e40b9f1508b92a3f7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OCR",
+        "role": "document extraction",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1099,
+            "char_end": 1102,
+            "support_sha256": "5e5bea5354e3f22eb70cc9df456ef31b0f9e9c1b0fc37e9f9826fc6b339fc719"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Elasticsearch",
+        "role": "search and indexing",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1181,
+            "char_end": 1195,
+            "support_sha256": "16d960e3412550e723288264c5c6f8ca6aa046fb774475206bfe5fe85384587f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "database",
+        "status": "used",
+        "context": "Explicitly identified product stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1243,
+            "char_end": 1253,
+            "support_sha256": "cc52d03280b7034c8e3653d2748ebd489a873ef4bbc89cb187fbfcabfbbf6873"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "Public website implementation.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 412,
+            "char_end": 421,
+            "support_sha256": "712297890c221ff0492423f14d5df9faf5f9171813c32428c07c196b335d6fc9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GoDaddy",
+        "role": "website hosting",
+        "status": "used",
+        "context": "Public website implementation.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 427,
+            "char_end": 434,
+            "support_sha256": "95f21714ecbdb47b2b99254b67f82d812d352e0195b46fa41edc8ea209d370e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Asana",
+        "role": "task management",
+        "status": "used",
+        "context": "Explicitly used operational tool.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 687,
+            "char_end": 692,
+            "support_sha256": "ca96ecb62e7bfb333671f467cd2b0f8dccbc211153e41f6aa7c47ac391c62d6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Meet",
+        "role": "meetings",
+        "status": "used",
+        "context": "Explicitly used operational tool.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 811,
+            "char_end": 822,
+            "support_sha256": "78aeb390abbc558f405421c2bf46708d6c4ccf96745cee50e9a4b36dae6f6975"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "zoom",
+        "role": "meetings",
+        "status": "used",
+        "context": "Explicitly used operational tool.",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 824,
+            "char_end": 828,
+            "support_sha256": "d21bb537725d603ee2dbadf9c3d1e291a6b7aed215d36a34e58a1a3b0daa5084"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 116,
+            "char_end": 121,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SEMrush",
+        "role": "marketing",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 410,
+            "char_end": 417,
+            "support_sha256": "832458c812fd654bd45fdbee29acae8ed12975437eea53246dad13ba1d8c2156"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 424,
+            "char_end": 440,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ClickUp",
+        "role": "project management",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 517,
+            "char_end": 524,
+            "support_sha256": "95ce1ec7edce8dc7e69211f2bb0daa35a326683c4cb3ce6cc01c930f1d50be5c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 527,
+            "char_end": 531,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Postman",
+        "role": "API development",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 534,
+            "char_end": 541,
+            "support_sha256": "213985e12832da8db677c8b4efe14a40f06d23892d3bf2db509dd57ea49044cc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "BrowserStack",
+        "role": "testing",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 544,
+            "char_end": 557,
+            "support_sha256": "40100cd15d3fd50b0b803d12f26377cfba20e7bb3a3cd1ac0f579efb1ed2a282"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "development",
+        "status": "used",
+        "context": "Listed as used; exact configuration not supplied.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/kyc-hub#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 560,
+            "char_end": 566,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Python and Flowable occur in hiring requirements, not established current implementation."
+  },
+  "business_type": "software_product",
+  "description": "KYC Hub provides customer onboarding, risk monitoring and financial-crime compliance software. Its modular platform combines customer due diligence, verification, case management and data about high-risk entities.",
+  "customer": "Organizations with customer due-diligence and financial-crime risk-management needs across several regions.",
+  "problem": "Manual compliance workflows and disconnected point solutions create operating costs, fragmented data and missed risks.",
+  "business_model": "B2B compliance software, initially founder-funded and later externally financed. Contract and billing arrangements are not disclosed.",
+  "pricing_at_source_date": "No prices, contract values or usage rates supplied.",
+  "acquisition": [
+    {
+      "channel": "Professional networks and referrals",
+      "status": "used",
+      "tactic": "Initial customers came from founders’ personal and industry relationships; referrals later generated leads and customers.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/kyc-hub#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3470,
+        "support_sha256": "cb3f86984a4f14eeb86b7b16c3cbb35490d3439bb54a8b4e1853cb84cb456005"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Industry events and educational content",
+      "status": "used",
+      "tactic": "Used conferences, blogs, case studies, PR and SEO to explain benefits and establish relationships.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/kyc-hub#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2775,
+        "support_sha256": "24d19db86c6ccb588c272979fb3047f1df471f80fe0010311e5e40338a146b7f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social media advertising",
+      "status": "used",
+      "tactic": "Targeted social advertising formed part of digital marketing; no spend, attributed sales or profitability is supplied.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/kyc-hub#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2775,
+        "support_sha256": "24d19db86c6ccb588c272979fb3047f1df471f80fe0010311e5e40338a146b7f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Institutional/government funding",
+      "value": 1100000,
+      "unit": "money",
+      "period": "After functioning product and initial customers",
+      "currency": "GBP",
+      "qualifier": "Slightly over 1.1m; financing, not revenue",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/kyc-hub#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2161,
+        "char_end": 2198,
+        "support_sha256": "5dee0fe94aa9c7113c1d8117a745536d117c8b3c9a14fb396aba7f9bbb2bf578"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-06-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Additional seed capital",
+      "value": 231000,
+      "unit": "money",
+      "period": "Early seed-investor stage",
+      "currency": "unspecified_dollar",
+      "qualifier": "Presented as additional capital; exact relationship to the GBP funding total unclear, so not summed",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/kyc-hub#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 2814,
+        "char_end": 2841,
+        "support_sha256": "f5a2bc8930e2e4a0b2e255a85e1e7ef87e2efe5182d4fcf349f74c05214552fc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-06-27T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Two founders with banking experience built a broad platform around automated checks and monitoring. The source names Java/Spring Boot, Angular, OCR, Elasticsearch and PostgreSQL. Development initially exceeded time and budget estimates, and managing an international team added coordination work.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/kyc-hub#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 4232,
+      "support_sha256": "aefc78083ea1b93e9e6e8bd6444efc3dca7df559a9a93d77566937824c7be4b8"
+    }
+  },
+  "advantages": [
+    "Domain expertise, existing financial-industry relationships and customer feedback supported product design and credibility."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a comprehensive compliance platform requires reliable data, ongoing maintenance and buyer trust; the founder story does not establish regulatory adequacy or detection accuracy.",
+    "A working product and initial customers preceded external funding, but the missing cost and sales-cycle data prevent estimating a comparable bootstrapped path."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, contract price, customer count, CAC, LTV or retention.",
+    "Claims of cost reduction and compliance benefits have no measured results in this article."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,221 @@
+{
+  "id": "story-trysiteless-com",
+  "business_name": "Siteless",
+  "business_domain": "trysiteless.com",
+  "source_url": "https://www.starterstory.com/stories/trysiteless-com",
+  "content_sha256": "b9cb9f0c0592c1ed7a079fcac43159f79be6f472d9b7ae92a37c1ac147e0e4aa",
+  "source_published_at": "2026-10-19T00:00:00+00:00",
+  "source_word_count": 803,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:48:28.466407+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/trysiteless-com#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 655,
+      "support_sha256": "1485b6a0d2cfc2cea7d2025344c01ecef7a3a38384812fc07e86b1e28c780190"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/trysiteless-com",
+    "content_sha256": "b9cb9f0c0592c1ed7a079fcac43159f79be6f472d9b7ae92a37c1ac147e0e4aa",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Claude",
+        "role": "Main AI development assistant.",
+        "status": "used",
+        "context": "Main AI development assistant.",
+        "evidence": {
+          "section": "How did you build the initial version of Siteless?",
+          "source_url": "https://www.starterstory.com/stories/trysiteless-com#how-did-you-build-the-initial-version-of-siteless",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 59,
+            "char_end": 65,
+            "support_sha256": "0615570f9ea136946c5dc08a250010320707646f57f72cedab1dfb73d95eade6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Places",
+        "role": "Official local-business data source.",
+        "status": "used",
+        "context": "Official local-business data source.",
+        "evidence": {
+          "section": "How did you build the initial version of Siteless?",
+          "source_url": "https://www.starterstory.com/stories/trysiteless-com#how-did-you-build-the-initial-version-of-siteless",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 148,
+            "char_end": 161,
+            "support_sha256": "4a2d3978c70740afa6ab208d81ca3b11bf19775a7f7975701634add667714f54"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Lead finder and AI website generator for pitching local businesses that lack good websites.",
+  "customer": "Freelance web designers, small agencies and new website-selling operators.",
+  "problem": "Finding suitable prospects and preparing credible website pitches takes time.",
+  "business_model": "Paid software with low-price trial; detailed plan structure undisclosed.",
+  "pricing_at_source_date": "$1 for a three-day trial; normal prices not disclosed.",
+  "build": {
+    "summary": "Student founder used Claude and official Google Places data; first paying customer around five weeks after building began.",
+    "section": "How did you build the initial version of Siteless?",
+    "source_url": "https://www.starterstory.com/stories/trysiteless-com#how-did-you-build-the-initial-version-of-siteless",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 552,
+      "support_sha256": "0af1a421774dd295e59f622b12f4e5936458bf98e207fd4907ff96815cedc9fb"
+    }
+  },
+  "advantages": [
+    "Founder had personally performed the prospecting workflow; family introduced AI development tools."
+  ],
+  "replication_notes": [
+    "Combine a prospect list with a concrete deliverable buyers can use in sales.",
+    "Charge a small trial fee only as an experiment; reported improvement lacks conversion denominators."
+  ],
+  "evidence_gaps": [
+    "No full stack, margins, customer count or retention.",
+    "Founder lacks real analytics; AI-search attribution is explicitly uncertain.",
+    "Gross revenue is not profit or necessarily MRR."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Communities",
+      "status": "used",
+      "tactic": "Helpful relevant answers where target buyers congregate.",
+      "section": "What was the growth strategy for Siteless and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#what-was-the-growth-strategy-for-siteless-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1095,
+        "support_sha256": "996d6ebe5aafac1460430b5af9ff529258b8d2a2bbbc8208066a16514d05bf32"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Ordinary launch, not viral; account-access disruption on launch day.",
+      "section": "How did you launch Siteless and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#how-did-you-launch-siteless-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 675,
+        "support_sha256": "ae5469b9b02667ebe25dcf4d607531053febc5fcbb1a6b6a32e5365ac93a883c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid trial",
+      "status": "used",
+      "tactic": "Changed free trial to $1 and reports more engaged buyers.",
+      "section": "How did you launch Siteless and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#how-did-you-launch-siteless-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 675,
+        "support_sha256": "ae5469b9b02667ebe25dcf4d607531053febc5fcbb1a6b6a32e5365ac93a883c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "AI search",
+      "status": "unclear",
+      "tactic": "Observed ChatGPT referrals but no robust attribution.",
+      "section": "What was the growth strategy for Siteless and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#what-was-the-growth-strategy-for-siteless-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1095,
+        "support_sha256": "996d6ebe5aafac1460430b5af9ff529258b8d2a2bbbc8208066a16514d05bf32"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Creator affiliates",
+      "status": "used",
+      "tactic": "Early free-access and revenue-share partnerships.",
+      "section": "What was the growth strategy for Siteless and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#what-was-the-growth-strategy-for-siteless-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1095,
+        "support_sha256": "996d6ebe5aafac1460430b5af9ff529258b8d2a2bbbc8208066a16514d05bf32"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid ads",
+      "status": "not_used",
+      "tactic": "Explicit zero ad spend.",
+      "section": "What was the growth strategy for Siteless and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#what-was-the-growth-strategy-for-siteless-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1095,
+        "support_sha256": "996d6ebe5aafac1460430b5af9ff529258b8d2a2bbbc8208066a16514d05bf32"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly gross revenue",
+      "value": 460,
+      "unit": "money",
+      "period": "monthly at source date",
+      "currency": "unspecified_dollar",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 610,
+        "char_end": 644,
+        "support_sha256": "8e01fdf0a412b248dd1c0224ae77b3a6d3f0628cd0198854593c977ee27c3907"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Time to first customer",
+      "value": 5,
+      "unit": "weeks",
+      "period": "after build began",
+      "section": "How did you launch Siteless and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/trysiteless-com#how-did-you-launch-siteless-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 276,
+        "char_end": 317,
+        "support_sha256": "0dc05958d22c786befa8086d469ea1c4652e1a71edc46151d6137aa9d8db45d4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2026-10-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

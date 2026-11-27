@@ -1,0 +1,442 @@
+[
+  {
+    "slug": "i-grew-my-open-source-software-side-project-to-3k-month-0-spent-on-ads",
+    "business_type": "software_product",
+    "description": "GanttProject is free open-source desktop project-scheduling software maintained by Dmitry Barashev after original creator Alexandre Thomas stepped back. Voluntary paid downloads and website advertising generate side-project income; the newer cloud product was still in beta.",
+    "customer": "Small and medium organizations in construction, engineering and media, plus project-management educators, wanting an affordable offline Gantt-chart tool.",
+    "problem": "Users need conventional project scheduling and compatibility without expensive proprietary software or mandatory online access.",
+    "business_model": "Free desktop software with pay-what-you-want downloads and display-ad monetization. A separate usage-priced GanttProject Cloud adds online storage and collaboration.",
+    "pricing_at_source_date": "Desktop use is free for any purpose; voluntary payments optional. Cloud users pay by actual usage, but rates are absent.",
+    "acquisition": [
+      {
+        "channel": "Organic search",
+        "status": "used",
+        "tactic": "Queries such as free Gantt chart drive new users; early SourceForge distribution and limited free alternatives enabled slow growth over many years.",
+        "section_index": 4
+      },
+      {
+        "channel": "In-product announcements",
+        "status": "used",
+        "tactic": "An RSS-based news channel notifies desktop users about releases and supplies version-usage estimates, producing release traffic spikes.",
+        "section_index": 4
+      },
+      {
+        "channel": "Reviews and social",
+        "status": "unclear",
+        "tactic": "Facebook recommendations and Capterra reviews were encouraged, but founder is unsure of their significance.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid acquisition",
+        "status": "not_used",
+        "tactic": "Founder states no paid traffic spend. Website ad banners generate revenue and are not customer-acquisition ads.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly desktop project revenue",
+        "value": {
+          "min": 3000,
+          "max": 5000
+        },
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "at January 2022 interview; donations/paid downloads plus ads",
+        "section_index": 0,
+        "support": "about $3000-5000 monthly"
+      },
+      {
+        "metric": "Cloud monthly active users",
+        "value": {
+          "min": 2000,
+          "max": 3000
+        },
+        "unit": "users",
+        "currency": null,
+        "period": "beta stage at interview",
+        "section_index": 5,
+        "support": "2-3k monthly active users"
+      }
+    ],
+    "build": {
+      "summary": "Started at a French university in the early 2000s; Dmitry contributed a command-line export needed for Linux at his job, then assumed leadership. Java-based distribution via SourceForge was inexpensive at the time, and frequent releases built the audience. Employment income, including a Google engineering job, supported the long-running side project.",
+      "section_index": 1
+    },
+    "tools": [
+      {
+        "name": "Java",
+        "role": "desktop runtime",
+        "status": "used",
+        "context": "Historical desktop distribution/runtime context.",
+        "section_index": 2,
+        "support": "Java Runtime"
+      },
+      {
+        "name": "SourceForge",
+        "role": "distribution",
+        "status": "former",
+        "context": "Early distribution described.",
+        "section_index": 2,
+        "support": "publish it on SourceForge"
+      },
+      {
+        "name": "Gumroad",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "We use Gumroad"
+      },
+      {
+        "name": "GitHub",
+        "role": "source control",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "uses GitHub"
+      },
+      {
+        "name": "Google Cloud Platform",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "servers are on Google Cloud Platform"
+      },
+      {
+        "name": "Discourse",
+        "role": "support forum",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Discourse for the support portal"
+      },
+      {
+        "name": "Upwork",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "on Upwork or similar platforms"
+      }
+    ],
+    "advantages": [
+      "Deep engineering skill, stable employment income, decades of accumulated users and durable document compatibility supported organic adoption."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: an open-source niche can yield modest side income, but the long history and subsidized founder labor make this different from a rapidly scalable subscription business. Test cloud willingness to pay separately from free desktop demand."
+    ],
+    "evidence_gaps": [
+      "Only a few cloud paying users; no cloud revenue, costs, profit or retention measures.",
+      "The $3k–$5k stream is not MRR, and unpaid development time is not costed."
+    ]
+  },
+  {
+    "slug": "inbox-zero",
+    "business_type": "software_product",
+    "description": "Inbox Zero is Elie Steinbock’s open-source AI email assistant operating alongside users’ existing email clients. Its early growth came through founder communities, launch platforms and search; product shape and onboarding required sustained iteration.",
+    "customer": "Prosumer email users and increasingly business teams with overloaded inboxes.",
+    "problem": "Managing high email volume consumes founder and worker time; a human assistant can be expensive.",
+    "business_model": "Paid AI email-assistance software with open-source code; exact subscription plans and self-hosted/commercial distinctions are not stated.",
+    "pricing_at_source_date": "No actual Inbox Zero plan prices disclosed. The founder’s $10/$50 monthly examples are general pricing lessons, not verified product tiers.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt",
+        "status": "used",
+        "tactic": "A roughly 150-person waitlist expanded to about 2,000 signups, with the first hundred customers attributed to the launch.",
+        "section_index": 3
+      },
+      {
+        "channel": "Open-source communities",
+        "status": "used",
+        "tactic": "GitHub Trending, a code-focused YouTube channel and Hacker News generated awareness. Hacker News reportedly drove more traffic but lower conversion than Product Hunt.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO",
+        "status": "used",
+        "tactic": "Founder reports ranking first for Inbox Zero, a pre-existing search phrase; this is an interview-date claim rather than a current ranking verification.",
+        "section_index": 4
+      },
+      {
+        "channel": "Communities and referrals",
+        "status": "used",
+        "tactic": "Twitter, Reddit, newsletters and founder groups provided feedback and users; one early Facebook buyer encouraged the launch and later referred friends.",
+        "section_index": 3
+      },
+      {
+        "channel": "Sponsorship",
+        "status": "used",
+        "tactic": "A €300 wedding-suit logo sponsorship produced hundreds of signups, without paid conversion or ROI figures.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 10000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "over stated value at November 2025 interview",
+        "section_index": 0,
+        "support": "over $10,000 in revenue every month"
+      },
+      {
+        "metric": "Product Hunt initial customers",
+        "value": 100,
+        "unit": "customers",
+        "currency": null,
+        "period": "initial launch cohort",
+        "section_index": 3,
+        "support": "my first 100 customers"
+      },
+      {
+        "metric": "Wedding-suit sponsorship cost",
+        "value": 300,
+        "unit": "money",
+        "currency": "EUR",
+        "period": "one-off campaign",
+        "section_index": 5,
+        "support": "cost 300 euros"
+      }
+    ],
+    "build": {
+      "summary": "Founder with multiple prior businesses built part-time for months, reaching a launch around month five. He understood email overload but needed many iterations to find the right product shape. Multiple initial features made positioning harder, while simplified onboarding became central. Nearly two years after launch he still emphasized opportunity cost and learning.",
+      "section_index": 2
+    },
+    "tools": [],
+    "advantages": [
+      "Broad prior business/development experience, founder communities, open-source distribution channels and TinySeed participation supplied skills, feedback and commercial guidance."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: open-source discovery and a clear, searched-for problem can reduce early distribution costs, but launch spikes and low-cost sponsorship signups do not prove retained revenue or scalable paid acquisition."
+    ],
+    "evidence_gaps": [
+      "No current pricing, margins, AI costs, churn, CAC or conversion from sponsored signups.",
+      "GPT-3.5 dates the idea rather than proving the production model; Loom/Screen Studio are suggestions, not confirmed tools.",
+      "Founder explicitly says the company has not been sold."
+    ]
+  },
+  {
+    "slug": "savewise",
+    "business_type": "software_product",
+    "description": "Savewise is Avneesh’s solo shopping-rewards comparison product, combining portal and credit-card offers. It reports $25k average monthly revenue, overwhelmingly from lifetime memberships rather than recurring subscriptions.",
+    "customer": "Primarily points-and-miles enthusiasts or travel hackers; general bargain seekers were an initial audience that responded less well.",
+    "problem": "Finding stackable cashback and card offers requires checking many separate sources and remembering applicable promotions.",
+    "business_model": "Free discovery followed by a Pro tier, with subscriptions offered initially and lifetime memberships later dominating receipts.",
+    "pricing_at_source_date": "Exact prices absent. Founder says lifetime buyers were willing to pay approximately two years of subscription value upfront; this is not an ongoing monthly contract.",
+    "acquisition": [
+      {
+        "channel": "Niche communities",
+        "status": "used",
+        "tactic": "Keyword alerts identified relevant Reddit conversations; moderator permissions and useful deal information improved acceptance after earlier bans.",
+        "section_index": 4
+      },
+      {
+        "channel": "Free data resources",
+        "status": "used",
+        "tactic": "Shared public Google Sheets listing stackable discounts in targeted Facebook groups, linking to the product; founder reports thousands of users.",
+        "section_index": 4
+      },
+      {
+        "channel": "Creator outreach",
+        "status": "used",
+        "tactic": "Persistent cold messages gained traction after creators were offered free Pro memberships and data coverage improved.",
+        "section_index": 4
+      },
+      {
+        "channel": "Specialist media",
+        "status": "used",
+        "tactic": "Detailed reviews from trusted travel-rewards publishers such as Frequent Miler sent highly matched visitors.",
+        "section_index": 4
+      },
+      {
+        "channel": "SEO",
+        "status": "unclear",
+        "tactic": "Founder says attempts to gain Google rankings had not worked, so relied on other traffic sources.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly revenue",
+        "value": 25000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "at July 2025 interview",
+        "section_index": 0,
+        "support": "averaging $25k revenue / month"
+      },
+      {
+        "metric": "Revenue from lifetime memberships",
+        "value": 97,
+        "unit": "percent",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 5,
+        "support": "97% of my revenue now comes from lifetime memberships"
+      },
+      {
+        "metric": "Employees including founder",
+        "value": 1,
+        "unit": "person",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 0,
+        "support": "founder and only employee"
+      }
+    ],
+    "build": {
+      "summary": "Founder’s consumer-product experience at major technology firms informed UX. An initial three-portal version drew little interest; traction improved only after fifteen portals and two card sources. Power users requested paid features about eight months in. The founder used infrastructure services, startup credits and AI coding tools; Black Friday demand exposed capacity failures.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Google Sheets",
+        "role": "marketing resource",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "a public Google Sheet"
+      },
+      {
+        "name": "Copilot",
+        "role": "AI coding",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Copilot/Cursor"
+      },
+      {
+        "name": "Cursor",
+        "role": "AI coding",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Copilot/Cursor"
+      }
+    ],
+    "advantages": [
+      "Extensive consumer-product experience, direct rewards knowledge, reusable third-party infrastructure and intensive founder work supported solo operations."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate the narrow high-intent audience and minimum useful data coverage before scaling distribution. Lifetime cash receipts must fund ongoing data, hosting and support, so they should not be compared directly with subscription MRR."
+    ],
+    "evidence_gaps": [
+      "No subscription/lifetime prices, margin, acquisition costs or ongoing data/infrastructure expense after credits expire.",
+      "Founder reports roughly seventy-hour weeks; solo employee count does not mean passive operation.",
+      "Revenue is not profit or recurring MRR; no paid-ad return established."
+    ]
+  },
+  {
+    "slug": "how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Gorilla ROI is Jae’s Google Sheets add-on importing Amazon Seller Central reports into customizable spreadsheets. This August 2021 update describes recurring-revenue growth through SEO, referrals and expansion packages, while several other channels disappointed.",
+    "customer": "Established Amazon sellers needing flexible reporting and automated data access, rather than beginners still learning to sell.",
+    "problem": "Amazon reporting is complex and time-consuming, while sellers want custom analyses in familiar spreadsheets.",
+    "business_model": "SaaS add-on with higher plans and optional feature packages designed to expand revenue as customer needs mature.",
+    "pricing_at_source_date": "No exact prices. Founder moved beyond one-size-fits-all pricing and bundled-free features, contrasting a previous separate business with the new expansion approach.",
+    "acquisition": [
+      {
+        "channel": "SEO and word of mouth",
+        "status": "used",
+        "tactic": "Nearly all growth came through relevant Amazon/spreadsheet searches and referrals; long-tail keyword content remained the strongest channel.",
+        "section_index": 2
+      },
+      {
+        "channel": "Facebook ads",
+        "status": "used_unprofitable",
+        "tactic": "Reached users too early in the seller journey rather than the advanced buyers sought; no campaign numbers disclosed.",
+        "section_index": 2
+      },
+      {
+        "channel": "Interviews and podcasts",
+        "status": "used",
+        "tactic": "Around ten appearances produced occasional sales but poor perceived return on founder time.",
+        "section_index": 2
+      },
+      {
+        "channel": "Affiliates",
+        "status": "used",
+        "tactic": "Low sales; founder believed stronger brand or creator presence was needed.",
+        "section_index": 2
+      },
+      {
+        "channel": "Customer expansion",
+        "status": "used",
+        "tactic": "Added paid upgrades and feature packages for existing users, reporting improved LTV and churn without measurements.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly recurring revenue",
+        "value": 23000,
+        "unit": "money",
+        "currency": null,
+        "period": "at August 2021 update; body denomination unspecified",
+        "section_index": 2,
+        "support": "23K MRR"
+      },
+      {
+        "metric": "Prior monthly recurring revenue",
+        "value": 8000,
+        "unit": "money",
+        "currency": null,
+        "period": "approximately one year earlier; body denomination unspecified",
+        "section_index": 2,
+        "support": "about 8K in MRR"
+      }
+    ],
+    "build": {
+      "summary": "Existing Google Sheets product matured into a feature-rich base with expansion modules. Added a developer while continuing to use a long-standing software agency. Rapid initial development had created server and database performance problems, requiring hosting changes and architectural upgrades.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "Google Sheets",
+        "role": "product platform",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "Google Sheets add-on"
+      },
+      {
+        "name": "Amazon Seller Central",
+        "role": "data integration",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "connects Amazon Seller Central"
+      },
+      {
+        "name": "Google Data Studio",
+        "role": "planned integration",
+        "status": "planned",
+        "context": "",
+        "section_index": 4,
+        "support": "plan to integrate with other Google products like Google Data Studio"
+      },
+      {
+        "name": "Big query",
+        "role": "planned integration",
+        "status": "planned",
+        "context": "Source spelling preserved.",
+        "section_index": 4,
+        "support": "Big query"
+      }
+    ],
+    "advantages": [
+      "Founder had spreadsheet expertise, a prior software business, existing technical contractors and established search rankings in a narrow seller niche."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: product expansion can serve a mature customer journey, but distinguish measured demand from the founder’s competitive confidence. Fit between channel audience and buyer sophistication was more important than broad exposure."
+    ],
+    "evidence_gaps": [
+      "No exact churn, LTV, CAC, margin or plan prices; body monetary units unstated despite dollar headline.",
+      "Seven-percent monthly growth is a goal, not a historical result; future Google integrations and community work were plans."
+    ]
+  }
+]

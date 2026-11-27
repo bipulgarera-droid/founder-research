@@ -1,0 +1,176 @@
+{
+  "id": "story-typefully-twitter-thread-maker-twitter-analytics",
+  "business_name": "Typefully",
+  "business_domain": "typefully.com",
+  "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics",
+  "content_sha256": "6f5b21a20022e6794ec0880e6ba695659b24da62c0a9e838e8c992880f45e2a4",
+  "source_published_at": "2024-12-04T00:00:00+00:00",
+  "source_word_count": 1594,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:39:56.196904+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "What problem does your business solve?",
+    "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#what-problem-does-your-business-solve",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 408,
+      "support_sha256": "d14d88ae448a1de389476995ede42dcb69416de9ddb0b638e48ee23489344d7c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics",
+    "content_sha256": "6f5b21a20022e6794ec0880e6ba695659b24da62c0a9e838e8c992880f45e2a4",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "Application framework",
+        "status": "used",
+        "context": "Application framework",
+        "evidence": {
+          "section": "How did you build the initial version of Typefully?",
+          "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#how-did-you-build-the-initial-version-of-typefully",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 57,
+            "char_end": 64,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Django",
+        "role": "Backend framework",
+        "status": "used",
+        "context": "Backend framework",
+        "evidence": {
+          "section": "How did you build the initial version of Typefully?",
+          "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#how-did-you-build-the-initial-version-of-typefully",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 69,
+            "char_end": 75,
+            "support_sha256": "4445d918dfcf1af804b749eeee4835dccfd27c06b6828533be827473ff63439f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Distraction-free writing, scheduling and analytics tool that began with Twitter threads and expanded to other social platforms.",
+  "customer": "Creators and founders publishing on social media",
+  "problem": "Writing and managing threads across cluttered interfaces and disconnected tools.",
+  "business_model": "Freemium software with paid creator and team features; analytics introduced after the free launch.",
+  "pricing_at_source_date": "Plan names given, but amounts absent.",
+  "build": {
+    "summary": "Two experienced developers created a constrained MVP, initially co-hosted with Mailbrew. Source explicitly names Next.js and Django; user feedback guided analytics and cross-posting.",
+    "section": "How did you build the initial version of Typefully?",
+    "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#how-did-you-build-the-initial-version-of-typefully",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 1400,
+      "support_sha256": "96322790b1b68bc9129f8bc5e8fceeda2d84bd033ca5001cdeca178cc69efd26"
+    }
+  },
+  "advantages": [
+    "Long-standing technical partnership and prior Mailbrew collaboration.",
+    "Existing Twitter audience, platform fluency and founder/maker community fit."
+  ],
+  "replication_notes": [
+    "The side tool had stronger demand than the original product it was meant to promote. A narrow writing workflow preceded wider feature expansion.",
+    "Free launch signups are not paying customers; monetization started about six months later.",
+    "Platform dependence and founder audience are material replication constraints, even when infrastructure is inexpensive initially."
+  ],
+  "evidence_gaps": [
+    "No revenue, prices, paid conversion, profit, churn or ad-return data.",
+    "Build duration conflicts between a few months and a specific three-to-four-week MVP statement.",
+    "Mailbrew’s acquisition is not an exit for Typefully."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Existing Twitter audience",
+      "status": "used",
+      "tactic": "Founders promoted the product to followers from prior public building.",
+      "section": "Leveraging Twitter",
+      "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#leveraging-twitter",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 663,
+        "support_sha256": "07b676b730e8afdf8f02289c94b5369e4017e371b05b9987bff90c05e1966516"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "Partnered with an established community member for launch visibility.",
+      "section": "Product Hunt Launch",
+      "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#product-hunt-launch",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 587,
+        "support_sha256": "d55b2b664fc87eb909f0c02d182008a4aa25ad315f2c4f1ba6f62e481a6f1a35"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Hacker News",
+      "status": "used",
+      "tactic": "Front-page appearances reportedly drove substantial launch signups.",
+      "section": "Hacker News Promotion",
+      "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#hacker-news-promotion",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 589,
+        "support_sha256": "3de1806d971bc8aaa3eda69db1f6c5bd0ceed88f591d6c904f514e4acb3ed020"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Word of mouth",
+      "status": "used",
+      "tactic": "Free utility, creator-community engagement and rapid feedback iteration supported recommendations.",
+      "section": "Word-of-Mouth and Community Engagement",
+      "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#word-of-mouth-and-community-engagement",
+      "evidence_location": {
+        "section_index": 10,
+        "char_start": 0,
+        "char_end": 750,
+        "support_sha256": "7892049eecd095c320f18a47b98fb0a2f1d772971e81b4a6c5f4307e49a1bcb1"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Launch-day signups from Hacker News account",
+      "value": 1400,
+      "unit": "signups",
+      "period": "Launch day",
+      "qualifier": "Lower bound; free signups, not paid customers.",
+      "section": "Hacker News Promotion",
+      "source_url": "https://www.starterstory.com/stories/typefully-twitter-thread-maker-twitter-analytics#hacker-news-promotion",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 305,
+        "char_end": 323,
+        "support_sha256": "50ae05573f3a3390fa39ef6d8a4d385ac87e5d62247c1072fc712b55d142890c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-12-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

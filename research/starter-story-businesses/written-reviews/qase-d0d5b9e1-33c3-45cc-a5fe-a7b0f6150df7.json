@@ -1,0 +1,451 @@
+{
+  "id": "story-qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7",
+  "business_name": "Qase",
+  "business_domain": "qase.io",
+  "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7",
+  "content_sha256": "a882c0cf546f97f20760835cb71df6ca2ab234cc7936b99a0704b1ec72e34d5e",
+  "source_published_at": "2023-03-04T00:00:00+00:00",
+  "source_word_count": 1950,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:14:25.135094+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 873,
+      "support_sha256": "f6877e39a1856b2c8b186a604ff0351de00023b5f47839fbd0e61615bfa14b47"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7",
+    "content_sha256": "a882c0cf546f97f20760835cb71df6ca2ab234cc7936b99a0704b1ec72e34d5e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "HubSpot",
+        "role": "marketing",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 45,
+            "char_end": 52,
+            "support_sha256": "5f5f6ddd5dbf171077a052fe33f2d349f2b3ee91a732c461fb380d801a482d3e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Salesforce",
+        "role": "CRM",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 55,
+            "char_end": 65,
+            "support_sha256": "33a7935db79df2a3bf5ac7ff9f2421015ff61623e005da1cf0cc9e1352c98069"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ActiveCampaign",
+        "role": "marketing",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 72,
+            "char_end": 86,
+            "support_sha256": "497b9f8d7afa9412494d30c02a68751f886b9af736c72dadb065c2adc0ddb32e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amplitude",
+        "role": "analytics",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 101,
+            "char_end": 110,
+            "support_sha256": "af20d3048029ab28a06aa6826c3df53393accb3c57e3ff9c0219b2a9e8696489"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Atlassian Jira",
+        "role": "project management",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 264,
+            "char_end": 278,
+            "support_sha256": "1a4f739a74ba7196fbeb5184ce416c4a0243fa63ccc8fb738d8b0e06f13557f6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "BitBucket",
+        "role": "development",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 281,
+            "char_end": 290,
+            "support_sha256": "776f186d97cf548124078530e773a4045e2531b7f67c556f59267b787015f10b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Github",
+        "role": "development",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 293,
+            "char_end": 299,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "cloud",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 302,
+            "char_end": 305,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Terraform",
+        "role": "infrastructure",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 308,
+            "char_end": 317,
+            "support_sha256": "05b073bd5e46bbede792d1e77a68c71801b7bac2dd8e0236299dede9a3a1909d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zendesk",
+        "role": "support",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 320,
+            "char_end": 327,
+            "support_sha256": "12e5f2025ea19bfe8f8eb2f2219e69af38260f1951f516a35e7390cd81e3f1d9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Intercom",
+        "role": "support",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 330,
+            "char_end": 338,
+            "support_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "operations",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 341,
+            "char_end": 357,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 360,
+            "char_end": 365,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "documentation",
+        "status": "used",
+        "context": "Explicitly used; configurations unspecified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 368,
+            "char_end": 374,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Qase",
+        "role": "testing",
+        "status": "used",
+        "context": "Dogfooding own test platform.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 406,
+            "char_end": 430,
+            "support_sha256": "c9cba18ecc21d0062edec6df1967a21d44e16778baf79aee87a75dbd762ca479"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Qase is a B2B TestOps platform for managing manual and automated software testing in one workflow. It emphasizes test cases, runs, history and integrations.",
+  "customer": "Development and quality-assurance teams dissatisfied with fragmented or outdated test-management systems.",
+  "problem": "The founder could not find a single tool that adequately tracked manual and automated tests.",
+  "business_model": "B2B testing software backed by angel and later fund investment. Commercial pricing is not supplied.",
+  "pricing_at_source_date": "No subscription prices or customer contract values disclosed.",
+  "acquisition": [
+    {
+      "channel": "Developer-community advertising",
+      "status": "used",
+      "tactic": "An initial small community ad purchase brought the first reported hundred clients/users, with paid status unspecified.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 869,
+        "support_sha256": "18c9baadf127d5465cdaf9902743a4c2bc0a3a833f31b0cbcfd002049c9a870d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Search, display, review-site and social ads",
+      "status": "used",
+      "tactic": "Used Google, native ads, paid G2 placement and social promotion, measuring targeted campaigns but disclosing no CAC or ROAS.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "03876b974825811f8baa4ffd199674e45af51228007dbc46a30bbd0366602f79"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Events and content",
+      "status": "used",
+      "tactic": "Sponsored industry events, ran demos and published podcasts, research, case studies and newsletters.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "03876b974825811f8baa4ffd199674e45af51228007dbc46a30bbd0366602f79"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community and feedback outreach",
+      "status": "used",
+      "tactic": "Webinars and periodic communications sought requests and strengthened customer contact.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2389,
+        "support_sha256": "03876b974825811f8baa4ffd199674e45af51228007dbc46a30bbd0366602f79"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Initial community ad spend",
+      "value": 50,
+      "unit": "money",
+      "period": "First acquisition test",
+      "currency": "unspecified_dollar",
+      "qualifier": "Reported first hundred clients/users not identified as paying; not a verified paid-customer CAC",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 540,
+        "char_end": 558,
+        "support_sha256": "c4f8916b57574ce70e53eed605320ade9d62502a413b3c4d7512bc45e0b4a9e2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early angel investment",
+      "value": 50000,
+      "unit": "money",
+      "period": "Initial company formation",
+      "currency": "unspecified_dollar",
+      "qualifier": "Investment proposal prompting legal formation; not sales",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 247,
+        "char_end": 272,
+        "support_sha256": "85629d2bb70ad6a083a91687bb9dca23665611adffb236e12a0f788c8457c6cb"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Later fund investment",
+      "value": 1500000,
+      "unit": "money",
+      "period": "Year before March 2023 interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Funding, not revenue",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 831,
+        "char_end": 862,
+        "support_sha256": "6c70ebb1243a5c31a86b755100eef37c07d8e57bc2e5cada300f49f34eee30a9"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "B2B users",
+      "value": 100000,
+      "unit": "users",
+      "period": "March 2023 interview",
+      "qualifier": "Greater than 100k; not paying organizations",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 21,
+        "char_end": 40,
+        "support_sha256": "ec709c81aa2294727f61f864666baef94f6f0feb170d72318e07d7c884df1aab"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-03-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder developed and redesigned the initial platform while employed, then used early funding to hire. User feedback overturned assumptions about test-run workflows, while dogfooding and weekly iterations exposed bugs. Core programming language is not established by his prior PHP career.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/qase-d0d5b9e1-33c3-45cc-a5fe-a7b0f6150df7#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2065,
+      "support_sha256": "030bdc9c9c4940b216f9e996c6242338a7521d7546316c483f327bc594036dd6"
+    }
+  },
+  "advantages": [
+    "Direct testing experience, developer-community access and a prior professional relationship with an angel investor supported launch."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a low-cost first community campaign does not establish a scalable acquisition curve. Later growth used multiple paid and labor-intensive channels.",
+    "Claimed customer time savings are not independently benchmarked, and adoption does not reveal profitability."
+  ],
+  "evidence_gaps": [
+    "No revenue, profit, prices, churn, LTV or channel-level paid returns.",
+    "Early development chronology repeats and blurs dates; implementation scale and total build costs are absent."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

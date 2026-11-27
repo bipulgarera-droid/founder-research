@@ -1,0 +1,498 @@
+{
+  "id": "story-train-in-blocks",
+  "business_name": "Train In Blocks",
+  "business_domain": "traininblocks.com",
+  "source_url": "https://www.starterstory.com/stories/train-in-blocks",
+  "content_sha256": "9f82cd9ae003b1ac9dc50af6df89c4a5db7483993e5bc5b5afa684d6a3ec2242",
+  "source_published_at": "2022-08-11T00:00:00+00:00",
+  "source_word_count": 3032,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:47:21.570279+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/train-in-blocks",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 650,
+      "support_sha256": "b0e0fea1d5d1de0c3de86f0dbd098b09010c0174fca268ab28f66487aba8409b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/train-in-blocks",
+    "content_sha256": "9f82cd9ae003b1ac9dc50af6df89c4a5db7483993e5bc5b5afa684d6a3ec2242",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Vue.js",
+        "role": "App frontend.",
+        "status": "used",
+        "context": "App frontend.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 446,
+            "char_end": 452,
+            "support_sha256": "274b0f34ea9f3cc6ad2bd4c670b58ab9045a793b9731928554aa00a3c907348e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "TypeScript",
+        "role": "Frontend language.",
+        "status": "used",
+        "context": "Frontend language.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 467,
+            "char_end": 477,
+            "support_sha256": "856d947ef18605c802a311f2233fb44e7462c8076ad862bdc49da5414ce1382e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "Frontend styling.",
+        "status": "used",
+        "context": "Frontend styling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 482,
+            "char_end": 493,
+            "support_sha256": "9baa49a6e655a373875964f9eea9aa5f302131f90734be7645c33af384925c6f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Netlify",
+        "role": "Frontend and website hosting.",
+        "status": "used",
+        "context": "Frontend and website hosting.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 526,
+            "char_end": 533,
+            "support_sha256": "55c13c730350b81e324009035c08076dd9517a74a625eb78e38a84b6c5fe0e4d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PHP",
+        "role": "Backend API.",
+        "status": "used",
+        "context": "Backend API.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 552,
+            "char_end": 555,
+            "support_sha256": "0a6a15345ad0c7e36ed9dc3ec9c8ce843af4bc765d1019eb6d563e0836b962f3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MySQL",
+        "role": "Database.",
+        "status": "used",
+        "context": "Database.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 563,
+            "char_end": 568,
+            "support_sha256": "211906c1c32db77e3082ad28ae2eb3130f83d6e7a6150b6aa6ab6545173c13a7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Nuxt.js",
+        "role": "Marketing website.",
+        "status": "used",
+        "context": "Marketing website.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 603,
+            "char_end": 610,
+            "support_sha256": "d9b553071b1e8e70faa872351dcd7faa4aee09d48ee8362a7eda7a7b10670749"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "Project management.",
+        "status": "used",
+        "context": "Project management.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 7,
+            "char_end": 11,
+            "support_sha256": "4c11caff0b49d3bdd0791c153ba7123421ceda91e016ef1c2dcf2407b14319d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Code repositories.",
+        "status": "used",
+        "context": "Code repositories.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 69,
+            "char_end": 75,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailchimp",
+        "role": "Email marketing.",
+        "status": "used",
+        "context": "Email marketing.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 303,
+            "char_end": 312,
+            "support_sha256": "9ddaab184c1403cce202b648f1acabfc37d6f9919aa9ec36734b1415802b4803"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Documentation.",
+        "status": "used",
+        "context": "Documentation.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 334,
+            "char_end": 340,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Canva",
+        "role": "Design.",
+        "status": "used",
+        "context": "Design.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 360,
+            "char_end": 365,
+            "support_sha256": "2f73335c712c9214b73a4ac18ffa87fd17f0dc53d2f3b84b98cc44abd5dcd00e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Figma",
+        "role": "Design.",
+        "status": "used",
+        "context": "Design.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 370,
+            "char_end": 375,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "Communication.",
+        "status": "used",
+        "context": "Communication.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 393,
+            "char_end": 400,
+            "support_sha256": "053bc65874ad6098e58c41c57b378a2f36b0220e5e0b46722245e6c2f796818c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payment webhooks for account creation.",
+        "status": "used",
+        "context": "Payment webhooks for account creation.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 874,
+            "char_end": 880,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Okta",
+        "role": "Authentication after payment.",
+        "status": "used",
+        "context": "Authentication after payment.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 894,
+            "char_end": 898,
+            "support_sha256": "7006a191ba3a4a863abbe7db05c1a21e476a71bf7cd234df0abe43f06f348d62"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "Experimented with automation; current deployment not specified.",
+        "status": "unclear",
+        "context": "Experimented with automation; current deployment not specified.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 258,
+            "char_end": 264,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Microsoft Excel",
+        "role": "Original automated prototype before app.",
+        "status": "former",
+        "context": "Original automated prototype before app.",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/train-in-blocks#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 1121,
+            "char_end": 1136,
+            "support_sha256": "654a61e7ae7d88bfdde11b7c212030231fd50e6102ace359839ba268bc87f2d0"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Low-price personal-trainer client management and programming web app; only three paying customers and not yet break-even at interview.",
+  "customer": "Personal trainers and fitness professionals, especially those starting out.",
+  "problem": "Administrative and exercise-programming work takes time away from client training.",
+  "business_model": "Monthly software subscription.",
+  "pricing_at_source_date": "£9.99/month unlimited offering.",
+  "build": {
+    "summary": "Excel prototype tested with colleagues; developer co-director and founder built Vue app over four-to-five months, with PHP/MySQL backend and payment-first account flow.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/train-in-blocks#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2059,
+      "support_sha256": "b995ca9411fb7e59dbf921a4889fca0206901d96533a73cde29f1a53237c98ec"
+    }
+  },
+  "advantages": [
+    "Personal-training experience and access to peers; developer cofounder; small university grant."
+  ],
+  "replication_notes": [
+    "A low price and complete stack do not solve distribution; assess search-ad conversion at this price point.",
+    "Part-time capacity and competitor responses materially constrained execution."
+  ],
+  "evidence_gaps": [
+    "No confirmed MRR or profit; three paying customers alone does not establish billing totals.",
+    "Search campaigns brought one Bing signup and no other conversions; signup may not equal paid purchase.",
+    "Social impressions and engagement are not profitable customer evidence."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Word of mouth and organic social",
+      "status": "used",
+      "tactic": "Initial low-budget launch, then educational and lifestyle content.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1382,
+        "support_sha256": "84f46991cbb4ecad91714b77d5682df49b0136cfea4332e6c26eec536a41cfdc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google and Bing search ads",
+      "status": "used_unprofitable",
+      "tactic": "Expensive experiments and competitor-keyword pages yielded one Bing signup and no other conversions.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3578,
+        "support_sha256": "286b35cba192f9b85349ccab7c0a5cae8cff7181a8f6bc1ed62e6c80e39982d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook and Instagram boosts",
+      "status": "used",
+      "tactic": "Awareness and impressions; paying-customer outcome not quantified.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3578,
+        "support_sha256": "286b35cba192f9b85349ccab7c0a5cae8cff7181a8f6bc1ed62e6c80e39982d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and blog content",
+      "status": "used",
+      "tactic": "Guest posts and four monthly blog posts after hiring help.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3578,
+        "support_sha256": "286b35cba192f9b85349ccab7c0a5cae8cff7181a8f6bc1ed62e6c80e39982d0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email onboarding",
+      "status": "used",
+      "tactic": "Mailchimp tips, trial-end surveys and blog distribution.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3578,
+        "support_sha256": "286b35cba192f9b85349ccab7c0a5cae8cff7181a8f6bc1ed62e6c80e39982d0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Paying customers",
+      "value": 3,
+      "unit": "customers",
+      "period": "at source date",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 558,
+        "char_end": 576,
+        "support_sha256": "b7b7a45278ec649e6f99f599b53bb83689a5e9303023972dceab5963d37511d0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial stake",
+      "value": 3000,
+      "unit": "money",
+      "period": "startup",
+      "currency": "GBP",
+      "qualifier": "Approximate",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 22,
+        "char_end": 32,
+        "support_sha256": "e3e11b9a44232d13e9ac2dcf8da3edbd8afe97bd10a4dee89ca9f1937380e621"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-11T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "University grant",
+      "value": 3000,
+      "unit": "money",
+      "period": "later marketing funding",
+      "currency": "GBP",
+      "qualifier": "Funding, not revenue",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/train-in-blocks#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 815,
+        "char_end": 826,
+        "support_sha256": "d0924d2ec5f0233727bea5db46bd4233f0a4f04d26e0f90f5c1f13e781f6bc11"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-11T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

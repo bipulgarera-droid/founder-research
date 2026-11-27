@@ -1,0 +1,268 @@
+{
+  "id": "story-planndu",
+  "business_name": "Planndu",
+  "business_domain": "planndu.com",
+  "source_url": "https://www.starterstory.com/stories/planndu",
+  "content_sha256": "af83f1c486089b149d3c9cdbc8fa5ecb48b1279bb90cd352c446652d2b1ba681",
+  "source_published_at": "2022-09-23T00:00:00+00:00",
+  "source_word_count": 2410,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:11:51.092649+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/planndu#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1124,
+      "support_sha256": "471f249b3c5dfaf541956e5e217e57406b6d942816ec79108e131ed350486bbb"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/planndu",
+    "content_sha256": "af83f1c486089b149d3c9cdbc8fa5ecb48b1279bb90cd352c446652d2b1ba681",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Sketch",
+        "role": "design",
+        "context": "Prototyping and illustrations.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planndu#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 41,
+            "char_end": 47,
+            "support_sha256": "0f9b002dd25fed1b628aeb3f38b64df71f0d7a8d586a6aec527895e23ef7b425"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zeplin",
+        "role": "design handoff",
+        "context": "Exports design resources and implementation measurements.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/planndu#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 52,
+            "char_end": 58,
+            "support_sha256": "4b44ace8b789610300cf4be2681b38b95835baaa9232e2f21be46f6e11289d83"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "context": "Used to locate retention and usage problems.",
+        "status": "used",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/planndu#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 2265,
+            "char_end": 2281,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Planndu",
+        "role": "task management",
+        "context": "Founders use their own app for daily tasks.",
+        "status": "used",
+        "evidence": {
+          "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+          "source_url": "https://www.starterstory.com/stories/planndu#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 972,
+            "char_end": 984,
+            "support_sha256": "73a484e9e428163ae718c1c27b19f096ce8fa8c6dbd34a012fff4c4a4fd06e72"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Planndu is an Android productivity app combining tasks, notes, deadlines and a focus timer.",
+  "customer": "Individuals managing work and personal tasks who want fewer separate productivity tools.",
+  "problem": "Existing tools can be difficult to adopt and force frequent context switching.",
+  "business_model": "Freemium consumer app with monthly and annual subscriptions.",
+  "pricing_at_source_date": "$5.95 monthly, or an advertised $2.95 monthly equivalent when billed annually. Advanced features require payment.",
+  "acquisition": [
+    {
+      "channel": "productivity content and SEO",
+      "tactic": "Weekly educational articles, backlinks and keyword work supplied most traffic and customers.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/planndu#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2370,
+        "support_sha256": "ba660e36c68d143c3cd454e975ff9fd76197e26b35973c2295cb757489790b2d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt and social launch",
+      "tactic": "Launched publicly in May 2022 using social media and free advertising credits after an April beta.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/planndu#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2370,
+        "support_sha256": "ba660e36c68d143c3cd454e975ff9fd76197e26b35973c2295cb757489790b2d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "paid social and email",
+      "tactic": "Tried Facebook, Twitter, LinkedIn and Instagram advertising plus email. Founders say ads were not optimized enough to be worthwhile; no quantified profit or loss.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/planndu#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1264,
+        "support_sha256": "1fffcd24cef3e73da011e7fb7011f32bd98cec39bcb632ea017b7ed35d102283"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "free trial campaigns",
+      "tactic": "Fourteen-day trials reportedly converted many users, but no cohort size or conversion percentage disclosed.",
+      "status": "used",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/planndu#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1179,
+        "support_sha256": "f7839e71cad60ad5a619720cd41a0a3037545daee37b853923895b5979d609c8"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average monthly subscription revenue",
+      "value": 700,
+      "unit": "monthly_revenue",
+      "currency": "unspecified_dollar",
+      "period": "at September 2022 interview",
+      "qualifier": "Most buyers paid annually; normalized MRR treatment unclear",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/planndu#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 730,
+        "char_end": 753,
+        "support_sha256": "4e6ec9e5366dce1635112b1ef989108b86e8c7ccc854742099dbde611cf838e6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "New users",
+      "value": 851,
+      "unit": "users",
+      "currency": null,
+      "period": "month before interview",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/planndu#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 769,
+        "char_end": 800,
+        "support_sha256": "16b8b3a566e7afc61f57743662c7af65598c0043dde32c92efb172f9b4cd181d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Organic-search share of new users",
+      "value": 65,
+      "unit": "percent",
+      "currency": null,
+      "period": "same prior month",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/planndu#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 802,
+        "char_end": 825,
+        "support_sha256": "42357fc47b8f1c39d0336b8f28f02e7c9d10cbc7e6565be7378c288a4d66b404"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-23T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly subscription revenue growth",
+      "value": 24,
+      "unit": "percent",
+      "currency": null,
+      "period": "reported month-over-month",
+      "qualifier": "No underlying monthly values or sustained period provided",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/planndu#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 862,
+        "char_end": 880,
+        "support_sha256": "0e443bebd57719ae0b8eea32df049b6e13bd62a1762cfa01c452eacfaa3a00e6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-23T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Experienced engineer and designer left employment with savings, surveyed users and iterated the interface. Cash development spending was a few hundred dollars for domains and infrastructure, excluding their labor. A location-reminder feature was abandoned after platform restrictions made it unsuitable.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/planndu#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1994,
+      "support_sha256": "3f0100d7fb72d22d095a1f2fe14fd0847c6b1675415931d3dab93099c39b5bfd"
+    }
+  },
+  "advantages": [
+    "Founders had built large apps professionally and brought complementary design/development skills.",
+    "Savings supported full-time work before the app could cover their living costs."
+  ],
+  "replication_notes": [
+    "Low cash build costs do not include opportunity cost or the runway the founders saved.",
+    "Validate platform permissions before investing in location or reminder features.",
+    "Reported early profitability did not mean enough income to support the founders; retention remained a priority."
+  ],
+  "evidence_gaps": [
+    "No paying-user count, CAC, measured retention, net margin or annual-revenue recognition detail.",
+    "The title’s exact 62-day/$300 build claim is more precise than the narrative.",
+    "The source’s security and productivity-effect claims are not independently tested."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

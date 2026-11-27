@@ -1,0 +1,511 @@
+{
+  "id": "story-mylance",
+  "business_name": "Mylance",
+  "business_domain": "mylance.co",
+  "source_url": "https://www.starterstory.com/stories/mylance",
+  "content_sha256": "bf1c2198547076f0dd6d3120a077b8af4a9b0db1e5c783820c4da83bab4b26a4",
+  "source_published_at": "2023-01-27T00:00:00+00:00",
+  "source_word_count": 3338,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:10:09.170422+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/mylance#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 889,
+      "support_sha256": "62988a1d055bd8d9e2068a6f1113766d3d230cb82db0e98b41ce62a890f3fc05"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/mylance",
+    "content_sha256": "bf1c2198547076f0dd6d3120a077b8af4a9b0db1e5c783820c4da83bab4b26a4",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Google Docs",
+        "role": "course delivery",
+        "status": "used",
+        "context": "Initial service delivery stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mylance#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 132,
+            "char_end": 143,
+            "support_sha256": "507e98c562e1ecc7a3326e3d7708ed7cd3933fd1865251d446099edd622c5130"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Quickbooks",
+        "role": "bookkeeping",
+        "status": "used",
+        "context": "Initial service delivery stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mylance#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 329,
+            "char_end": 339,
+            "support_sha256": "44db1c34e10757e61a8f669268bd8c63a34f10fc7f8928d645bf7524718ef57d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Sheets",
+        "role": "bookkeeping",
+        "status": "used",
+        "context": "Initial service delivery stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mylance#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 344,
+            "char_end": 357,
+            "support_sha256": "f109802a741f4aed611f51d7192d0d7675f2ec87701fe2c3303efd365b87d250"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SuperPayIt",
+        "role": "payments",
+        "status": "used",
+        "context": "Initial service delivery stack.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mylance#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 409,
+            "char_end": 419,
+            "support_sha256": "2622b394f8eed8650629f3f36d20078f144a505420ae164a682e72c1d28df1ea"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "website",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 7,
+            "char_end": 14,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MightyNetworks",
+        "role": "course platform",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 36,
+            "char_end": 50,
+            "support_sha256": "9477c2e947d846c8fc76435afadf099ac9ce8a45e322a933cfcae78d513b07f5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 119,
+            "char_end": 125,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "automation",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 150,
+            "char_end": 156,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Klaviyo",
+        "role": "email marketing",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 180,
+            "char_end": 187,
+            "support_sha256": "d5e7e20540c5d6048e4fd0dee1c52ec9e4f60945c4dc1c2c63d4b455e30fbe71"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "operations",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 213,
+            "char_end": 219,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Calendly",
+        "role": "scheduling",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 289,
+            "char_end": 297,
+            "support_sha256": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zoom",
+        "role": "meetings",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 300,
+            "char_end": 304,
+            "support_sha256": "509c517ede79fef060a5f3a109fd1f45951eef2c7970b25c20992011e36a4070"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Typeform",
+        "role": "forms",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 307,
+            "char_end": 315,
+            "support_sha256": "2bcaf210c1ce27b87f7f388b38f0c75581b7e028eec0acaece6a55698676321f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "community",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 318,
+            "char_end": 323,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Expandi",
+        "role": "outreach",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 330,
+            "char_end": 337,
+            "support_sha256": "91794d77593b36bbf832e72025513b305294a96774c1277c511fb718713889f7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sales Navigator",
+        "role": "prospecting",
+        "status": "used",
+        "context": "Current operational tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 411,
+            "char_end": 426,
+            "support_sha256": "edeafab37fcd456e83b3515e056f04a8ae66d3ef47660f8d89ea3ca0b3e99440"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Wordpress",
+        "role": "website",
+        "status": "former",
+        "context": "Replaced by Webflow.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 991,
+            "char_end": 1000,
+            "support_sha256": "c7f095a9daebecabd1b0f81b44e7c7733fad6f7d3700ae53315a0385f91d8f62"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Kajabi",
+        "role": "course platform",
+        "status": "former",
+        "context": "Replaced by Mighty Networks.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mylance#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1141,
+            "char_end": 1147,
+            "support_sha256": "7762c8c7196c6e5c61d90df6add4a61a3b5efc865c14595371e046502c735b73"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Mylance combined consultant coaching, bookkeeping, a vetted community and business software, then planned to focus on software for finding consulting leads. Historical revenue includes substantial education and service sales.",
+  "customer": "Experienced technology professionals moving into independent consulting.",
+  "problem": "New consultants need help establishing a business, finding clients and managing administration outside an employer.",
+  "business_model": "Mixed coaching fees, bookkeeping subscriptions and software. The founder planned to discontinue the revenue-heavy Accelerator while prioritizing scalable lead-generation software.",
+  "pricing_at_source_date": "Early coaching cost $300 plus 7.5% revenue share, then $1,249 upfront; later the founder says prices rose to $10,000. These are coaching prices, not SaaS subscription prices.",
+  "acquisition": [
+    {
+      "channel": "LinkedIn and referrals",
+      "status": "used",
+      "tactic": "Founder’s existing professional network, organic posts and customer recommendations supplied most acquisition.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/mylance#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2543,
+        "support_sha256": "735b454900a7064320f057c5f8048bcdd4a53babe75f5a8481b33ec02a7a0635"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Lead magnets and email",
+      "status": "used",
+      "tactic": "Replaced high-friction program applications with useful free material to capture and nurture email leads.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/mylance#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2543,
+        "support_sha256": "735b454900a7064320f057c5f8048bcdd4a53babe75f5a8481b33ec02a7a0635"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid PR project and SEO",
+      "status": "used",
+      "tactic": "A one-time PR consultant secured a Fortune placement; founder also pursued narrow search topics. No revenue attribution established.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/mylance#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2543,
+        "support_sha256": "735b454900a7064320f057c5f8048bcdd4a53babe75f5a8481b33ec02a7a0635"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average combined monthly revenue",
+      "value": 40000,
+      "unit": "money per month",
+      "period": "Six months before January 2023 publication",
+      "currency": "unspecified_dollar",
+      "qualifier": "Mixed offerings; approximately breakeven, not pure SaaS MRR",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mylance#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 28,
+        "char_end": 61,
+        "support_sha256": "45650ac18af90cdbd067fdff159e0bfed80a6929867093baa5f4ce9d06febd2a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Low-enrollment monthly cash burn",
+      "value": {
+        "min": 10000,
+        "max": 15000
+      },
+      "unit": "money per month",
+      "period": "Months with insufficient Accelerator enrollment",
+      "currency": "unspecified_dollar",
+      "qualifier": "Conditional monthly losses, not average company profit",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mylance#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 198,
+        "char_end": 222,
+        "support_sha256": "fbfda9df73bf2f3c4d1bb5b408c2970b88f764bdf94ec58bce1902ed89ff998a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Expected 2022 gross revenue",
+      "value": 374000,
+      "unit": "money per year",
+      "period": "2022 year-end expectation in body",
+      "currency": "unspecified_dollar",
+      "qualifier": "Forward-looking wording retained despite January publication",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mylance#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 479,
+        "char_end": 526,
+        "support_sha256": "1801b9725ce99778776578e5a80e67caaa40a5b2830592237fab8dd857e886f8"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-01-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial MVP design cost",
+      "value": 10000,
+      "unit": "money",
+      "period": "First software MVP",
+      "currency": "unspecified_dollar",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/mylance#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1121,
+        "char_end": 1143,
+        "support_sha256": "ab344e7b3011aa5277e410d2ddc7703ef6f8e81dd855683e3e23847fad1f79a4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-01-27T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial MVP development cost",
+      "value": 20000,
+      "unit": "money",
+      "period": "Three months of initial development",
+      "currency": "unspecified_dollar",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/mylance#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1161,
+        "char_end": 1185,
+        "support_sha256": "e46dec2c42ea0c3bf3e297f78c4547f3a11d40e48a3ba1494c7bdb0b831a2f71"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2023-01-27T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Sold coaching through documents and calls before software. Bookkeeping used existing accounting tools. Later hired a designer and engineers to build a simple consultant website/lead-capture MVP, then redirected toward lead generation. Founder consulting income financed personal living costs.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/mylance#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1564,
+      "support_sha256": "762f7399c4a1c65e568360b53acc6ded38d9337c9dc1c8d12c499bd76e7dd5ec"
+    }
+  },
+  "advantages": [
+    "Industry credibility, a large existing LinkedIn network and first-hand consulting experience supported initial sales."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: the education business validated willingness to pay for help, but does not by itself validate demand or retention for the software replacement.",
+    "Average customer spending is not a rigorously measured LTV; profit depended on higher-ticket program enrollment."
+  ],
+  "evidence_gaps": [
+    "No software-only revenue, price, churn, CAC or paid-ad outcome.",
+    "Earlier personal consulting income belongs to the founder’s separate service business."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

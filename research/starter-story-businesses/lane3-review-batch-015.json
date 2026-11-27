@@ -1,0 +1,365 @@
+[
+  {
+    "slug": "how-i-launched-and-monetized-a-really-simple-app",
+    "business_type": "software_product",
+    "description": "Really Simple Store offers lightweight ecommerce for people who want to sell through existing websites and social channels.",
+    "customer": "Makers and small sellers who do not want to manage a full online-store business.",
+    "problem": "Adding commerce can require replacing an existing website or adopting a complex platform.",
+    "business_model": "Self-service paid ecommerce software; side-project revenue supported by separate consulting income.",
+    "pricing_at_source_date": "No plan prices disclosed.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt",
+        "tactic": "Launch generated the largest signup wave and continued referral traffic.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Communities and founder content",
+        "tactic": "OST community support, personal profiles and direct engagement generated discovery and feedback.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Personal onboarding",
+        "tactic": "Manually emailed launch-day signups to understand use and perception.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Paid search and social",
+        "tactic": "Abandoned the idea of Google/Facebook acquisition in favor of organic work; no actual campaign result stated.",
+        "section_index": 4,
+        "status": "not_used"
+      },
+      {
+        "channel": "Referrals",
+        "tactic": "Referral program existed but was little promoted or used.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 100,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "less than $100 per month",
+        "period": "At June 2019 interview",
+        "qualifier": "Below this threshold; not profit"
+      }
+    ],
+    "build": {
+      "summary": "Reworked an older agency ecommerce API into a public self-service platform. An OST token-economy proof of concept prompted code improvements, but that feature was not commercially live.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Design, development and marketing background plus prior client ecommerce needs.",
+      "Consulting income funded time for experimentation."
+    ],
+    "replication_notes": [
+      "Many signups never opened a store or entered payment details; attention did not equal monetization.",
+      "Future focus shifted toward embeddable commerce after feedback, rather than a broad storefront.",
+      "Low cash costs excluded substantial founder time."
+    ],
+    "evidence_gaps": [
+      "No active-store count, conversion rate, CAC, churn or pricing.",
+      "Promising feedback is not product-market-fit evidence."
+    ],
+    "tools": [
+      {
+        "name": "Digital Ocean",
+        "role": "Hosting",
+        "context": "Application servers.",
+        "section_index": 7,
+        "support": "Digital Ocean",
+        "status": "used"
+      },
+      {
+        "name": "React",
+        "role": "Frontend",
+        "context": "Coding stack.",
+        "section_index": 7,
+        "support": "React",
+        "status": "used"
+      },
+      {
+        "name": "PHP",
+        "role": "Backend",
+        "context": "Coding stack.",
+        "section_index": 7,
+        "support": "PHP",
+        "status": "used"
+      },
+      {
+        "name": "Sublime Text",
+        "role": "Development",
+        "context": "Code editor.",
+        "section_index": 7,
+        "support": "Sublime Text",
+        "status": "used"
+      },
+      {
+        "name": "Medium",
+        "role": "Content",
+        "context": "Product blog.",
+        "section_index": 7,
+        "support": "Medium",
+        "status": "used"
+      },
+      {
+        "name": "Twitter",
+        "role": "Distribution",
+        "context": "Personal account.",
+        "section_index": 7,
+        "support": "Twitter",
+        "status": "used"
+      },
+      {
+        "name": "Meet Edgar",
+        "role": "Social scheduling",
+        "context": "Content distribution.",
+        "section_index": 7,
+        "support": "Meet Edgar",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Writing",
+        "context": "Drafts and ideas.",
+        "section_index": 7,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Mailchimp",
+        "role": "Email",
+        "context": "Mailing list.",
+        "section_index": 7,
+        "support": "Mailchimp",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Customer payments.",
+        "section_index": 7,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Blisk",
+        "role": "Development",
+        "context": "Responsive browser testing.",
+        "section_index": 7,
+        "support": "Blisk",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "how-i-improved-my-product-by-adding-zapier-integrations",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Really Simple Store narrowed its product to embeddable products, cart and checkout, removing hosted storefronts.",
+    "customer": "Sellers adding lightweight ecommerce to existing systems.",
+    "problem": "Users want simple selling without adopting a full new platform.",
+    "business_model": "Small paid ecommerce side project; no billing terms restated.",
+    "pricing_at_source_date": "No prices disclosed.",
+    "acquisition": [
+      {
+        "channel": "Occasional mentions and content",
+        "tactic": "Founder says posts and interviews help sustain the product, while absence of marketing stalls growth.",
+        "section_index": 3,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [],
+    "build": {
+      "summary": "Removed storefronts and delegated post-purchase workflows to a new Zapier integration. Additional no-code integrations were an aspiration.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing API and product experience; founder personally used the tool."
+    ],
+    "replication_notes": [
+      "Customer and revenue levels were described as essentially unchanged, so simplification did not establish growth.",
+      "Founder explicitly optimized this side project for learning and connections rather than forcing scale.",
+      "Users still needed to paste an embed snippet."
+    ],
+    "evidence_gaps": [
+      "No exact current revenue, prices, customer count, retention or advertising outcome.",
+      "Organic breakout remained unlikely in founder assessment."
+    ],
+    "tools": [
+      {
+        "name": "Zapier",
+        "role": "Integration",
+        "context": "Handles post-purchase workflows.",
+        "section_index": 2,
+        "support": "Zapier",
+        "status": "used"
+      },
+      {
+        "name": "Integromat",
+        "role": "Planned integration",
+        "context": "Potential route to remove manual embed-code steps.",
+        "section_index": 4,
+        "support": "Integromat",
+        "status": "planned"
+      }
+    ]
+  },
+  {
+    "slug": "we-built-launched-monetized-a-slack-bot-in-3-weeks",
+    "business_type": "software_product",
+    "description": "Reviewflowz monitors SaaS reviews and sends Slack notifications; its Snapshots tool assesses review presence across marketplaces.",
+    "customer": "SaaS teams managing online reviews and reputation.",
+    "problem": "Review monitoring and response across sites is difficult to operationalize consistently.",
+    "business_model": "Paid review-monitoring SaaS with a Slack integration and a discovery/assessment tool.",
+    "pricing_at_source_date": "Beta offered tracking of ten business listings for a monthly fee; later standard prices are not supplied.",
+    "acquisition": [
+      {
+        "channel": "Beta outreach and communities",
+        "tactic": "Connections, Reddit, Facebook and beta directories generated little initial traction; assumed testers did not materialize.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Slack marketplace",
+        "tactic": "Listing supplied the most qualified traffic; approval required considerable back-and-forth.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Product Hunt tool launch",
+        "tactic": "Snapshots launch generated feedback, users and leads, but no paid-conversion totals.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Content",
+        "tactic": "Review-management guide engaged prospects but was not yet an acquisition traffic source.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 200,
+        "unit": "USD/month",
+        "currency": "USD",
+        "section_index": 0,
+        "support": "about $200USD per month in revenues",
+        "period": "At November 2021 interview",
+        "qualifier": "Approximate early revenue"
+      },
+      {
+        "metric": "Beta subscription",
+        "value": 10,
+        "unit": "USD/month",
+        "currency": "USD",
+        "section_index": 3,
+        "support": "10 business listings across the internet for only 10 USD per month",
+        "period": "Historical beta offer",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "MVP build time",
+        "value": 3,
+        "unit": "weeks",
+        "currency": null,
+        "section_index": 2,
+        "support": "MVP in about three weeks",
+        "period": "Initial build",
+        "qualifier": "Approximate; not time to product-market fit"
+      }
+    ],
+    "build": {
+      "summary": "Founders built wireframes and code themselves using familiar Ruby on Rails and Google Cloud functions. Worked through database, Stripe and Slack integration issues, then added a Webflow marketing site.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Previous growth, acquisition and review-management experience inside an email-software company.",
+      "Complementary technical familiarity and professional network."
+    ],
+    "replication_notes": [
+      "Marketplace approval and listing quality mattered more than merely publishing a beta offer.",
+      "Founders explicitly had not found scalable acquisition or product-market fit.",
+      "Early feedback and launch leads require follow-through before assuming demand."
+    ],
+    "evidence_gaps": [
+      "No CAC, retention, margin or validated paid-ad results.",
+      "General startup-cost advice is not a documented project budget."
+    ],
+    "tools": [
+      {
+        "name": "Ruby on Rails",
+        "role": "Framework",
+        "context": "Founder familiar backend framework.",
+        "section_index": 2,
+        "support": "Ruby on Rails",
+        "status": "used"
+      },
+      {
+        "name": "Google Cloud",
+        "role": "Infrastructure",
+        "context": "Serverless functions and review monitoring.",
+        "section_index": 6,
+        "support": "Google Cloud",
+        "status": "used"
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments",
+        "context": "Integrated subscriptions.",
+        "section_index": 2,
+        "support": "Stripe",
+        "status": "used"
+      },
+      {
+        "name": "Slack",
+        "role": "Integration and communication",
+        "context": "Notifications and team communication.",
+        "section_index": 6,
+        "support": "Slack",
+        "status": "used"
+      },
+      {
+        "name": "Webflow",
+        "role": "Website",
+        "context": "Corporate site explaining offer.",
+        "section_index": 3,
+        "support": "Webflow",
+        "status": "used"
+      },
+      {
+        "name": "Loom",
+        "role": "Demonstration",
+        "context": "Product walkthrough video.",
+        "section_index": 3,
+        "support": "loom",
+        "status": "used"
+      },
+      {
+        "name": "Notion",
+        "role": "Planning",
+        "context": "Roadmaps and collaboration.",
+        "section_index": 6,
+        "support": "Notion",
+        "status": "used"
+      },
+      {
+        "name": "Gsuite",
+        "role": "Operations",
+        "context": "Named business suite.",
+        "section_index": 6,
+        "support": "Gsuite",
+        "status": "used"
+      }
+    ]
+  }
+]

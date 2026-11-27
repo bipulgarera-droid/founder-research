@@ -1,0 +1,28 @@
+{
+  "scope": "Official metadata-only collection; no media or captions requested",
+  "sandbox_network": "Initial normal-sandbox DNS failure; collection continued through permission-reviewed network escalation",
+  "recovered_timeouts": [
+    {
+      "video_id": "n7Obxh9-Rc8",
+      "error": "The read operation timed out",
+      "resolution": "Subsequent same-source metadata request succeeded"
+    },
+    {
+      "video_id": "oybpXrgmmV4",
+      "error": "Operation timed out",
+      "resolution": "Subsequent same-source metadata request succeeded"
+    },
+    {
+      "video_id": "02XgRcTQOc8",
+      "error": "The read operation timed out",
+      "resolution": "Subsequent same-source metadata request succeeded"
+    },
+    {
+      "video_id": "tRiu5mMlPQs",
+      "error": "Operation timed out",
+      "resolution": "Subsequent same-source metadata request succeeded"
+    }
+  ],
+  "access_or_rate_limit_boundary_encountered": false,
+  "note": "An isolated transport timeout is not classified as a rate-limit or CAPTCHA response. Collector stops without retry on HTTP403/429 or explicit verification."
+}

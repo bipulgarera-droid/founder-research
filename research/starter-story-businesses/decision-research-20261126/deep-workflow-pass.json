@@ -1,0 +1,2588 @@
+{
+  "created_at_local": "2026-11-27 Asia/Kolkata",
+  "scope": {
+    "screened_record_count": 200,
+    "source_file": "research/starter-story-businesses/video-case-analysis.json",
+    "screening_depth": "Read business descriptions and acquisition summaries across all 200 records; deeply reviewed saved full structured records for six shortlisted cases. No claim of freshly rereading 200 raw transcripts.",
+    "deep_review_ids": [
+      "2_lpZ503ZGg",
+      "NPpky92ZfjA",
+      "TCGXT7ySco8",
+      "HBCwzfFbopE",
+      "NvtsM8Nk72c",
+      "LRX8TWC2hTM"
+    ],
+    "excluded_by_brief": [
+      "Instagram",
+      "photo migration",
+      "shift alarms",
+      "dictation",
+      "guitar presets",
+      "generic captions"
+    ],
+    "spend_inr": 0,
+    "accounts_or_outreach": false,
+    "audience": "US",
+    "keyword_volume": "Root agent measuring separately; this file contains no new volume estimates."
+  },
+  "conclusion": "Three concrete competitive-entry scopes are documented, but none has a confirmed unmet premium requirement. Hiro-inspired small-agency reports and a simpler production timer have direct saved paid demand plus current independent workflow/friction evidence. Current competitors substantially narrow both claims. Screenshot API remains a proven paid category without an independently validated specific new wedge in this pass. These are conditional candidates, not a claimed winner.",
+  "candidates": [
+    {
+      "id": "klaviyo_month_end_client_pack",
+      "rank_within_this_pass": 1,
+      "status": "conditional_competitive_emulation_not_verified_gap",
+      "product": "A monthly client-update tool for Klaviyo freelancers with 1–5 brands: separate flow/campaign results, a locked month-end snapshot, visibly recorded attribution/time-zone settings, editable wins/problems/next actions, and a branded one-page PDF plus supporting details.",
+      "buyer": "Independent lifecycle marketers and very small retention agencies.",
+      "job": "Finish recurring client reporting without rebuilding Excel/Slides and then explaining why an external dashboard disagrees with native Klaviyo.",
+      "case_anchor": {
+        "video_id": "NPpky92ZfjA",
+        "source_url": "https://www.youtube.com/watch?v=NPpky92ZfjA",
+        "business_name": "Hero Analytics",
+        "description": "Automated analytics and reporting for email/SMS agencies managing multiple e-commerce brands and platforms.",
+        "customer": "Email and SMS marketing agencies using Klaviyo, Postscript, Attentive or Omnisend for clients.",
+        "problem": "Agencies manually assemble recurring client reports and need cross-client team/goal visibility without hiring proportionally more staff.",
+        "reported_metrics": [
+          {
+            "metric": "Monthly recurring revenue",
+            "value": 96200,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "Monthly",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "about 96.2K in MR. We're currently pacing at adding close to 10K in MR every month. And then you can see churn is like extremely low as well. That is the best churn rate",
+            "start": 127.439,
+            "end": 140.64,
+            "source_url": "https://www.youtube.com/watch?v=NPpky92ZfjA&t=127s"
+          },
+          {
+            "metric": "Annual recurring revenue milestone",
+            "value": 1000000,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "Annual run rate; within 19 months",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "from zero to over a million in ARR over those 19 months. >> This is Zach. He built a million-dollar SAS in just over a year. But here's the crazy part. This is not your typical SAS",
+            "start": 2.8,
+            "end": 17.44,
+            "source_url": "https://www.youtube.com/watch?v=NPpky92ZfjA&t=2s",
+            "qualifier": "Over; launch October 2024"
+          },
+          {
+            "metric": "Recent monthly MRR additions",
+            "value": 10000,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "Monthly increase; recent pace",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "in MR. We're currently pacing at adding close to 10K in MR every month. And then you can see churn is like extremely low as well. That is the best churn rate I've ever seen from anyone who's come on",
+            "start": 130,
+            "end": 142.72,
+            "source_url": "https://www.youtube.com/watch?v=NPpky92ZfjA&t=130s",
+            "qualifier": "Growth pace, not a separate revenue stream"
+          }
+        ],
+        "acquisition": [
+          {
+            "channel": "Agency partner directories",
+            "status": "used",
+            "tactic": "Identifies agencies through Shopify/Klaviyo partner directories; sells one account serving multiple brands and users.",
+            "excerpt": "easy to find. You can go to the Shopify agency partner page directory, the Clavio partner page directory, and they basically give you a force rank list of agencies by like size and influence. And",
+            "start": 369.68,
+            "end": 383.36,
+            "source_url": "https://www.youtube.com/watch?v=NPpky92ZfjA&t=369s"
+          },
+          {
+            "channel": "Existing agency experience & network",
+            "status": "used",
+            "tactic": "Previously ran an email agency for six years with about 30 clients; built around recurring operator pain.",
+            "excerpt": "about 6 years. We had around 30 clients who were kind of like our ICP for this app. And Brendan was so fed up with a lot of kind of the friction points that all of these agencies experience that",
+            "start": 192.239,
+            "end": 204.56,
+            "source_url": "https://www.youtube.com/watch?v=NPpky92ZfjA&t=192s"
+          }
+        ],
+        "build": {
+          "summary": "Founders had ETL/data-visualization and Amazon experience, then ran an agency. Initially used custom tables, AWS/Snowflake and Retool with unexpectedly high cloud bills; later shifted to Claude Code.",
+          "evidence": {
+            "excerpt": "oddly specific old background in ETL. The funny thing is we had no idea about AWS as it relates to like app usage. So like our early day bills on on like AWS and like the first time we set up Snowflake were like crazy high, but we knew how to set up the tables and then retool which is essentially like an internal app building tool and then we were just connecting it to kind of like our own database structure that we had set up and then over the last 6 to 8 months we've actually completely kind of pivoted. It's all cloud code. So the",
+            "start": 268.88,
+            "end": 302.32,
+            "source_url": "https://www.youtube.com/watch?v=NPpky92ZfjA&t=268s"
+          }
+        },
+        "advantages": [
+          "Six years operating a matching agency plus earlier data-engineering background.",
+          "Each agency account exposes many end-brand users and seat expansion opportunities.",
+          "Cross-platform reporting may reduce dependence on any single provider’s native dashboard."
+        ],
+        "evidence_gaps": [
+          "Actual churn percentage, acquisition spend/CAC, profit, API/data costs and precise team size not stated.",
+          "No paid-platform ad results or canonical domain supplied."
+        ]
+      },
+      "current_independent_evidence": [
+        {
+          "url": "https://www.reddit.com/r/Emailmarketing/comments/1wzwsfh/questions_to_email_marketing_agency_owners/",
+          "date": "2026-10-07",
+          "type": "Independent community workflow discussion; identities and US location not verified",
+          "finding": "Respondents describe monthly Klaviyo exports rearranged into Excel and short narrative updates. Establishes ongoing manual workflow, not payment for a new reporting product."
+        },
+        {
+          "url": "https://www.reddit.com/r/digital_marketing/comments/1xsiece/do_your_clients_actually_open_the_dashboards_you/",
+          "date": "2026-11-10",
+          "type": "Independent discussion; identities and US location unverified",
+          "finding": "Users report clients preferring concise summaries/PDFs over dashboards. One Klaviyo practitioner reports external-export dashboard revenue disagreements and says moving the dashboard into native Klaviyo reduced confusion."
+        },
+        {
+          "url": "https://www.reddit.com/r/Klaviyo/comments/1sgulib/how_many_hoursweek_do_you_actually_spend_on/",
+          "date": "2026-04-09",
+          "type": "Independent operator discussion, plus promotional replies excluded",
+          "finding": "A lifecycle operator reports 15–20 hours/week on Klaviyo, principally testing/operating rather than reporting; another recommends Hiro. Do not attribute all that time to reporting."
+        }
+      ],
+      "current_competition": [
+        {
+          "url": "https://www.hiroanalytics.com/",
+          "finding": "Canonical name is Hiro, not captioned Hero. Current site offers branded PDF decks, client dashboards, Slack updates, attribution controls and MCP/API. Current price is quote-based by connected clients. The saved $500/10-client example is historical interview evidence, not a verified current minimum."
+        },
+        {
+          "url": "https://sendlens.io/pricing",
+          "finding": "Explicit freelancer plan: GBP55/month equivalent billed annually for three brands; white-label reporting. Includes monthly reports and deck/export capabilities. This directly invalidates an absent-freelancer-tier claim."
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/42789551068699",
+          "finding": "Current native Report Builder beta supports scheduled weekly/monthly delivery. Generic scheduled reporting is already native."
+        },
+        {
+          "url": "https://www.sendlytics.co/",
+          "finding": "Current vendor targets freelancers and automated reporting. Pricing not reliably extracted in this pass."
+        }
+      ],
+      "buyer_visible_reason_to_choose_proposal": "Potentially less setup and a smaller, transparent subscription for completing one client-facing monthly task. Source-comparison context and a frozen reporting period could reduce disputes. These are proposed execution advantages; no competitor hands-on benchmark or willingness-to-pay evidence establishes superiority.",
+      "explicit_nonclaims": [
+        "Not a new analytics category.",
+        "Not evidence that Hiro or SendLens cannot lock or annotate reports.",
+        "Not independently verified payment for the proposed narrower tool.",
+        "AI-written conclusions alone are not an advantage; native tools and MCP already exist."
+      ],
+      "technical_primary_source": "https://developers.klaviyo.com/en/docs/guide_to_integrating_an_analytics_and_reporting_platform",
+      "technical_scope": "The official Reporting API supports campaign/flow performance with resource read scopes. Start with one provider, explicit settings, period comparisons, PDF and human-authored commentary. Do not build an attribution engine or promise incremental revenue causality.",
+      "budget_plan_inr": {
+        "assumption": "Self-built with assistant; founder labor excluded, no contracted full SaaS build promised. Proposed future allocation, no spend authorized or performed.",
+        "domain_and_three_month_infrastructure_cap": 6000,
+        "test_and_support_contingency": 9000,
+        "optional_ads_after_organic_paid_conversion": 5000,
+        "reserve": 30000,
+        "total_cap": 50000
+      },
+      "free_acquisition": {
+        "observed_case": "Hiro identifies agencies in Shopify/Klaviyo partner directories; six years of agency experience/network are major advantages. This is targeted selling, not proof of scalable organic inbound.",
+        "transferable_from_other_saved_case": "Data Fetcher NvtsM8Nk72c turned real integration requests into search articles and YouTube tutorials.",
+        "proposed_assets": [
+          "Free monthly Klaviyo report template with a demonstrable exported example",
+          "Tutorial: Build a Klaviyo client report that matches the account numbers",
+          "Tutorial: Separate campaigns from flows in your monthly email report"
+        ],
+        "reach_limit": "Search volumes and new-channel conversion are not established here."
+      },
+      "pricing_test_usd": "Illustrative $29–49/month for a small roster; not demand-validated.",
+      "decision": "Worth a narrowly scoped concept test only if root finds reach and a benchmark reveals a measurable improvement. Do not recommend building a generic dashboard."
+    },
+    {
+      "id": "small_production_timer",
+      "rank_within_this_pass": 2,
+      "status": "conditional_competitive_emulation_no_functional_gap_verified",
+      "product": "Simple local-network stage timer and presenter cues for independent video crews: import an agenda, display timer and cue text, control remotely, customize output, reconnect reliably. Sell a modest one-time desktop license; no event-management suite.",
+      "buyer": "Freelance AV/video operators and small event production teams.",
+      "job": "Keep presenters on time across confidence monitors without expensive hardware or a broad annual software plan.",
+      "case_anchor": {
+        "video_id": "HBCwzfFbopE",
+        "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE",
+        "business_name": "Stage Timer",
+        "description": "Remotely controlled shared countdown timers and presenter messages for live events and productions.",
+        "customer": "Event/video-production teams and freelance technicians.",
+        "problem": "One operator needs to coordinate timing/messages across multiple presenters and displays.",
+        "reported_metrics": [
+          {
+            "metric": "Monthly revenue",
+            "value": 25000,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "so we have reached uh 25,000 revenue per month and we have a total of 20,000 users that are using our app 4,400 of those are paying or have paid at any point in time and we're getting 86,000",
+            "start": 63,
+            "end": 76.96,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=63s",
+            "qualifier": "Host calls MRR but founder states revenue and ever-paying counts"
+          },
+          {
+            "metric": "Users",
+            "value": 20000,
+            "currency": null,
+            "unit": "count",
+            "currency_basis": null,
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "month and we have a total of 20,000 users that are using our app 4,400 of those are paying or have paid at any point in time and we're getting 86,000 unique visitors per month cool before we",
+            "start": 66,
+            "end": 79.4,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=66s"
+          },
+          {
+            "metric": "Ever-paying users",
+            "value": 4400,
+            "currency": null,
+            "unit": "count",
+            "currency_basis": null,
+            "period": "Cumulative",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "users that are using our app 4,400 of those are paying or have paid at any point in time and we're getting 86,000 unique visitors per month cool before we get into what your app actually does",
+            "start": 68,
+            "end": 80.52,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=68s"
+          },
+          {
+            "metric": "Unique visitors",
+            "value": 86000,
+            "currency": null,
+            "unit": "count",
+            "currency_basis": null,
+            "period": "Monthly",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "point in time and we're getting 86,000 unique visitors per month cool before we get into what your app actually does let's talk about how you validated this idea and got your first customers for",
+            "start": 74,
+            "end": 84.64,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=74s"
+          },
+          {
+            "metric": "Paid ad expense",
+            "value": 1400,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "Monthly",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "of this together and then we spend $1,400 on paid ads so the profit margin is 80% or or higher like between 80 and 90% nice that's a good business now let's finally talk about what you built",
+            "start": 608,
+            "end": 620.639,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=608s"
+          },
+          {
+            "metric": "Infrastructure expense",
+            "value": 280,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "Monthly",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "have a server and infrastructure cost of 280 a month then we spend 250 on tools and services that is everything from what I mentioned Air Table Postmark all of this together and then we spend",
+            "start": 599,
+            "end": 610.079,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=599s"
+          },
+          {
+            "metric": "Reported margin range",
+            "value": [
+              80,
+              90
+            ],
+            "currency": null,
+            "unit": "percent",
+            "currency_basis": null,
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "is 80% or or higher like between 80 and 90% nice that's a good business now let's finally talk about what you built can you show me what app you built and how it works and what it does yeah so So",
+            "start": 612,
+            "end": 625.56,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=612s",
+            "qualifier": "Founder/family compensation accounting unknown"
+          }
+        ],
+        "acquisition": [
+          {
+            "channel": "Niche Reddit validation",
+            "status": "used",
+            "tactic": "One helpful feedback post per niche production subreddit; initial free MVP then first dollar after 224 days.",
+            "excerpt": "spam it so one post per subreddit that's great all right so you got this Reddit post you validated it let's talk about the MVP and how you built that original free tool what tools did you use and",
+            "start": 127,
+            "end": 138.559,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=127s"
+          },
+          {
+            "channel": "SEO / integration tutorials",
+            "status": "used",
+            "tactic": "Documents concrete workflows such as Stream Deck countdowns; Google provides about half traffic.",
+            "excerpt": "over 25,000 MR we have about 50% of our traffic comes from Google and then a third of our traffic really comes from people recommending our tool to others and we have done a lot of work that this",
+            "start": 405,
+            "end": 416.6,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=405s"
+          },
+          {
+            "channel": "Product-led word of mouth",
+            "status": "used",
+            "tactic": "Visible domain branding on shared links/screens and free freelance users expose tool at events; about a third of traffic referrals.",
+            "excerpt": "stage timer.io in the logo it's like literally written there and it's a name easy enough to remember that people often just see it even tell us oh I saw it on an event and I used it myself",
+            "start": 510,
+            "end": 520.839,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=510s"
+          },
+          {
+            "channel": "Google paid ads",
+            "status": "used",
+            "tactic": "Wife runs Google ads and support; paid budget $1,400/month without isolated results.",
+            "excerpt": "quickly and now she she does uh Google ads she does all the sales emails she does all the customer support emails and we have an amazing support people are really happy with it and I do the the",
+            "start": 213,
+            "end": 224.321,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=213s"
+          }
+        ],
+        "build": {
+          "summary": "Developer since 2007, freelance/startup background. November 2020 three-day MVP using known JavaScript/Vue/Node stack; quit job at $3K/month in 2022, $10K monthly September 2023.",
+          "evidence": {
+            "excerpt": "ship my MVP in 3 days and then build upon it slowly and and comfortably in the 1 hour that I had in the evening instead of building on it for 3 months just to have something that is usable and then because it was a side business a side project it took me 224 days to actually get my first dollar and that's totally okay it grew from there nice what I love about your business is that",
+            "start": 165,
+            "end": 188.161,
+            "source_url": "https://www.youtube.com/watch?v=HBCwzfFbopE&t=165s"
+          }
+        },
+        "advantages": [
+          "Direct observation of friend’s studio workflow and experienced developer skill.",
+          "Family division of development and customer/marketing work."
+        ],
+        "evidence_gaps": [
+          "Pricing, retention, exact recurring mix, labor-inclusive profit and CAC/ROAS absent."
+        ]
+      },
+      "current_independent_evidence": [
+        {
+          "url": "https://www.reddit.com/r/VIDEOENGINEERING/comments/1vi3i9j/how_are_you_guys_solving_stage_rundown_timer_and/",
+          "date": "2026-08-07",
+          "type": "Independent professional discussion; US location not verified",
+          "finding": "Multiple operators recommend StageTimer and describe using iPads, vMix and Companion. One objects to customization split across paid tiers while calling the price justified. Other operators strongly recommend free OnTime. This establishes actual adoption and pricing friction, not an unsolved feature."
+        }
+      ],
+      "current_competition": [
+        {
+          "url": "https://stagetimer.io/pricing/",
+          "finding": "Pro USD210/year, Premium USD420/year, desktop lifetime USD980. Offline desktop access also comes with paid subscriptions; 30-day event licenses exist. Do not claim no offline or one-off option."
+        },
+        {
+          "url": "https://www.getontime.no/",
+          "finding": "Free/open-source alternative repeatedly recommended in the independent thread. Official detailed feature/pricing audit not completed."
+        },
+        {
+          "url": "https://www.simplestreams.io/",
+          "finding": "Thread recommends a combined timer/prompter/graphics/run-of-show tool. Full competitive audit not completed; combined screen alone cannot be called novel."
+        }
+      ],
+      "buyer_visible_reason_to_choose_proposal": "A lower one-time price, particularly clear setup and specific ready-to-use output layouts. This is price/UX competition. Free alternatives and low switching urgency make superiority uncertain.",
+      "explicit_nonclaims": [
+        "No verified missing timer feature.",
+        "Offline operation and lifetime licensing already exist.",
+        "The interview’s 4,400 figure is ever-paid, not current subscribers.",
+        "The saved 3-day MVP followed years of developer experience and 224 days to first revenue."
+      ],
+      "build_feasibility": "Small timer prototype is technically modest; dependable LAN discovery, reconnection, clock consistency and operator setup need real-device/live rehearsal testing. A production-trust advantage cannot be inferred from coding speed.",
+      "budget_plan_inr": {
+        "assumption": "Self-build, labor excluded; proposed future cap, not quoted costs.",
+        "domain_hosting_distribution": 5000,
+        "device_testing_and_support_reserve": 15000,
+        "optional_ads_after_organic_sales": 5000,
+        "reserve": 25000,
+        "total_cap": 50000
+      },
+      "free_acquisition": {
+        "observed_case": "Saved case: around 50% of traffic from Google and a third from recommendations; integration tutorials and domain branding on shared event screens. Paid ads also existed, $1,400/month, without isolated performance.",
+        "proposed_assets": [
+          "Stream Deck presenter timer setup",
+          "Add a stage timer to a vMix confidence monitor",
+          "Run a branded speaker timer without venue internet"
+        ],
+        "reach_limit": "These are promising precise workflows, not measured current US keyword volumes in this file."
+      },
+      "pricing_test_usd": "Illustrative $49–99 one-time, contingent on costs/support; not validated.",
+      "decision": "Weaker than a real vertical-operations gap. Useful example of organic distribution and paid mundane utility, not an asserted market winner."
+    },
+    {
+      "id": "agency_screenshot_batches",
+      "rank_within_this_pass": 3,
+      "status": "not_recommended_without_specific_buyer_workflow",
+      "product": "Potential narrow tool: CSV of client URLs to consistent screenshot packs and an organized client archive, sold as a completed agency workflow rather than a general developer API.",
+      "buyer": "Small web agencies and directory operators.",
+      "case_anchor": {
+        "video_id": "TCGXT7ySco8",
+        "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8",
+        "business_name": "Screenshot One",
+        "description": "API automating website screenshots for businesses and developers.",
+        "customer": "Companies integrating screenshot generation into their workflows; developers and automation users.",
+        "problem": "Reliable automated website rendering is operationally complex.",
+        "reported_metrics": [
+          {
+            "metric": "Monthly recurring revenue",
+            "value": 12000,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "am at 280 customers making around $12,000 mon recovering Revenue this is subscription model you subscribe to a product and pay for example $17 a months",
+            "start": 114,
+            "end": 127.28,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=114s"
+          },
+          {
+            "metric": "Paying customers",
+            "value": 280,
+            "currency": null,
+            "unit": "count",
+            "currency_basis": null,
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "am at 280 customers making around $12,000 mon recovering Revenue this is subscription model you subscribe to a product and pay for example $17 a months",
+            "start": 114,
+            "end": 127.28,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=114s"
+          },
+          {
+            "metric": "Reported margin range",
+            "value": [
+              40,
+              60
+            ],
+            "currency": null,
+            "unit": "percent",
+            "currency_basis": null,
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "40 to 60 person profit margins uh most of my costs are servers it's pretty expensive currently I render around let's say 2 million screenshots and I pay from 3 to 4,000",
+            "start": 647,
+            "end": 660.039,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=647s"
+          },
+          {
+            "metric": "Monthly server costs",
+            "value": [
+              3000,
+              4000
+            ],
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "pay from 3 to 4,000 per month for servers total expenses should be around $4,500 I think like in total that's awesome so we already kind of talked",
+            "start": 657,
+            "end": 669.681,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=657s"
+          },
+          {
+            "metric": "Total monthly expenses",
+            "value": 4500,
+            "currency": "USD",
+            "unit": "money",
+            "currency_basis": "Dollar-denominated in transcript; USD convention, not independently currency-verified",
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "$4,500 I think like in total that's awesome so we already kind of talked about how having competitors is a good sign that you're building something lucrative but once we're in business how",
+            "start": 665,
+            "end": 675.72,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=665s"
+          },
+          {
+            "metric": "Earlier monthly customer churn",
+            "value": 11,
+            "currency": null,
+            "unit": "percent",
+            "currency_basis": null,
+            "period": "Before messaging/support changes",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "for me it was like let's 11% per month now it's uh close to 7 I want to get it down um less than 5% of customers be earning you know per month all right so talking to customers and testing your",
+            "start": 496,
+            "end": 509.96,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=496s"
+          },
+          {
+            "metric": "Current monthly customer churn",
+            "value": 7,
+            "currency": null,
+            "unit": "percent",
+            "currency_basis": null,
+            "period": "At interview",
+            "as_of": "At interview; exact date not established",
+            "excerpt": "now it's uh close to 7 I want to get it down um less than 5% of customers be earning you know per month all right so talking to customers and testing your assumption is how you've reduceed turn",
+            "start": 499,
+            "end": 512.52,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=499s",
+            "qualifier": "Close; below 5% is goal, not achieved"
+          }
+        ],
+        "acquisition": [
+          {
+            "channel": "Twitter / organic search",
+            "status": "used",
+            "tactic": "Major channels after broad experimentation; uses analytics to trace payers.",
+            "excerpt": "and then I saw for me Twitter worked Google worked these are currently major channels for me then you have uh a lot of unobvious channels like zapier make a lot of people are using these tools for",
+            "start": 366,
+            "end": 377.88,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=366s"
+          },
+          {
+            "channel": "Zapier / Make integrations",
+            "status": "used",
+            "tactic": "Users find API in automation-platform ecosystems.",
+            "excerpt": "of unobvious channels like zapier make a lot of people are using these tools for their businesses automating and if you can put your products onto these platforms you know people will find you",
+            "start": 373,
+            "end": 383.241,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=373s"
+          },
+          {
+            "channel": "Product Hunt",
+            "status": "used",
+            "tactic": "Awareness and SEO backlinks, paid conversion not quantified.",
+            "excerpt": "also of course it was product hunt launch it helped me with the awareness and it helped me with the bo in my SEO some an obvious channel for me I probably will invest more in it is",
+            "start": 383,
+            "end": 394,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=383s"
+          },
+          {
+            "channel": "YouTube tutorials",
+            "status": "used",
+            "tactic": "Third-party cold-email tutorial brought a paying customer; own tutorial expansion is planned.",
+            "excerpt": "YouTube Somebody posted tutorial how to send cold emails with my product and I saw like pain customer coming from YouTube and I thought wow I can also publish tutorials on YouTube for this",
+            "start": 394,
+            "end": 407,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=394s"
+          }
+        ],
+        "build": {
+          "summary": "Experienced backend developer, quit job with runway. Initial product took five months; advocates smaller launches after learning. TypeScript/Puppeteer, Go, Cloudflare, PostHog and Crisp.",
+          "evidence": {
+            "excerpt": "this happened with screenshot one it took me 5 month to build it and launch it it was my first time I was launch I wanted to be everything perfect and so on it's mistake because uh you anyway your first version will be anyway not good let's say today I launch much much faster like I tried to launch in in one months or less I quickly build uh",
+            "start": 260,
+            "end": 280.48,
+            "source_url": "https://www.youtube.com/watch?v=TCGXT7ySco8&t=260s"
+          }
+        },
+        "advantages": [
+          "Long backend/API experience and savings runway.",
+          "Customer support and individualized cancellation emails refined positioning for developers."
+        ],
+        "evidence_gaps": [
+          "Exact cost reconciliation, cohort retention, paid-ad results and revenue period alignment absent."
+        ]
+      },
+      "current_independent_evidence": [],
+      "current_related_evidence": [
+        {
+          "url": "https://www.reddit.com/r/SideProject/comments/1vw0bra/launched_my_screenshot_api_last_week_some_upvotes/",
+          "date": "2026-08-23",
+          "type": "Founder launch post, NOT independent buyer evidence",
+          "finding": "New screenshot API founder reports Product Hunt traffic but no paid conversions. Another screenshot vendor comments self-reported revenue and says integrations/support outperform generic OG-image positioning. Treat both as self-reports."
+        }
+      ],
+      "buyer_visible_reason_to_choose_proposal": "Fewer integration steps and organized finished output could help a named workflow. This pass did not establish an independent recent buyer asking for this specific packet or a verified competitor failure.",
+      "free_acquisition": {
+        "observed_case": "Saved ScreenshotOne case reports Google/X, Make/Zapier discovery and an actual payer from a third-party YouTube cold-email tutorial. Own tutorial expansion was still planned.",
+        "proposed": "Only create tutorials after identifying a named paid workflow."
+      },
+      "budget_note": "A low-volume prototype may fit, but full general-purpose API reliability is not a cheap rendering wrapper. Saved case reports USD3–4K/month server costs at roughly two million screenshots and 7% customer churn. These are scale examples, not launch costs.",
+      "decision": "Do not turn proven screenshot category into an invented demand gap."
+    }
+  ],
+  "additional_rejections": [
+    {
+      "case_id": "2_lpZ503ZGg",
+      "name": "Live Tourney",
+      "finding": "Paid vertical proven in saved case ($350K ARR, ~150 courses using, not all proven paying). Current official https://www.livetourney.com/pricing lists $199/event and $2,700/year, Pro $3,900/year. Broader organic acquisition beyond local pilot is absent in saved case. Root is separately exploring pickleball adjacency.",
+      "current_counterevidence": "https://apps.apple.com/us/app/squabbit-golf-tournament-app/id1556538444?platform=iphone&see-all=reviews has positive recent group/tournament reviews; one reports admin learning curve. Cheap scoring itself is not absent."
+    },
+    {
+      "case_id": "LRX8TWC2hTM",
+      "name": "Packager",
+      "finding": "Strong paid specialist workflow and Reddit beta; creator demos likely paid. Tenant deployment/package testing and security expertise make a whole-product clone poor for the small cash/time scope. No verified narrow independent current gap established."
+    },
+    {
+      "case_id": "NvtsM8Nk72c",
+      "name": "Data Fetcher",
+      "finding": "Strong replicable distribution: marketplace plus exact integration tutorials. May2026 Reddit user says they use it for daily Google/Meta ads import; another cautions unnecessary setup. No current integration pair uniquely unmet established.",
+      "current_source": "https://www.reddit.com/r/Airtable/comments/1t2n2yy/anyone_have_airtable_connected_to_google_ads_meta/"
+    },
+    {
+      "name": "Klaviyo QA/approval adjacency",
+      "finding": "Fresh Oct18 2026 approval-pain thread is a builder promoting their own tool, not independent demand. Current Retentive already offers QA/link/code/inbox checks at $39/month plus added brands. Do not present as overlooked gap.",
+      "sources": [
+        "https://www.reddit.com/r/email/comments/1x90p0q/client_says_email_looks_good_in_slack_or_email/",
+        "https://www.retentive.app/pricing",
+        "https://help.klaviyo.com/hc/en-us/articles/37463094051611"
+      ]
+    },
+    {
+      "name": "Tattoo flash-day queue adjacency from Weightley",
+      "finding": "No independent recent demand evidence established in search; NextUp and LVL2 explicitly serve this exact job already. Not recommended from this pass.",
+      "sources": [
+        "https://nextupwalkin.com/industries/tattoo-studios",
+        "https://lvl2.tattoo/features/flash-events"
+      ]
+    }
+  ],
+  "screened_index": [
+    {
+      "video_id": "B7b_2LaWOzs",
+      "business_name": "PeptIQ (caption variants: Peptide IQ / Pept IQ)",
+      "description": "Mobile peptide tracking app with schedules, journaling, calculators, educational content and contextual AI questions.",
+      "used_acquisition_channels": [
+        "SEO"
+      ]
+    },
+    {
+      "video_id": "P3RVeg8YCg0",
+      "business_name": "GetEbook AI",
+      "description": "AI workflow for creating, formatting and packaging ebooks, workbooks, lead magnets and coloring books.",
+      "used_acquisition_channels": [
+        "Meta ads",
+        "Upsells"
+      ]
+    },
+    {
+      "video_id": "X2T92MVx7xs",
+      "business_name": "Sanskar's micro-app portfolio",
+      "description": "Portfolio of small Google Workspace add-ons and Chrome extensions, including Magic Slides, SheetAI, Magic Form, Ask Video, Blur Web App and Talking PDF.",
+      "used_acquisition_channels": [
+        "Facebook groups",
+        "AppSumo",
+        "YouTube",
+        "Instagram"
+      ]
+    },
+    {
+      "video_id": "KgS3hbpxTzE",
+      "business_name": "Canary",
+      "description": "Language-learning app using songs, translated lyrics, vocabulary games and conversations with other learners.",
+      "used_acquisition_channels": [
+        "Instagram",
+        "Meta ads",
+        "Google ads",
+        "Social messaging automation"
+      ]
+    },
+    {
+      "video_id": "hnxn16HtLIk",
+      "business_name": "Brain Rot",
+      "description": "Gamified screen-time app with a digital brain pet that deteriorates with distracting-app usage and introduces friction before opening those apps.",
+      "used_acquisition_channels": [
+        "Founder audience",
+        "Influencer content",
+        "Paid ads"
+      ]
+    },
+    {
+      "video_id": "pwvnH9S4j60",
+      "business_name": "Excel Exercises",
+      "description": "Browser-based Excel lessons, keyboard-shortcut drills and realistic spreadsheet simulations with immediate feedback.",
+      "used_acquisition_channels": [
+        "SEO",
+        "Paid ads",
+        "Product-led team expansion"
+      ]
+    },
+    {
+      "video_id": "g9J_-5w9Nrs",
+      "business_name": "Undisclosed habit-tracker app",
+      "description": "Health-and-fitness habit tracker differentiated through premium interface design; the product name is intentionally withheld.",
+      "used_acquisition_channels": [
+        "Apple Ads",
+        "TikTok ads"
+      ]
+    },
+    {
+      "video_id": "RSlhgyAXsBI",
+      "business_name": "Links (Charlie Clark; caption spelling)",
+      "description": "Customizable link-in-bio and lightweight website builder with multiple pages, forms, QR codes and custom-domain options.",
+      "used_acquisition_channels": [
+        "Direct outreach",
+        "Product Hunt",
+        "Instagram ads",
+        "Google search ads"
+      ]
+    },
+    {
+      "video_id": "NuYO7DWzlaM",
+      "business_name": "Vault Air (caption spelling)",
+      "description": "iPhone utility for on-device encrypted storage of photos and files, with free access and paid advanced features.",
+      "used_acquisition_channels": [
+        "SEO"
+      ]
+    },
+    {
+      "video_id": "LrLDsvbdPr0",
+      "business_name": "Voicy",
+      "description": "Cross-platform speech-to-text using Whisper, with particular adoption among older users and people who find typing painful or difficult.",
+      "used_acquisition_channels": [
+        "Chrome Web Store",
+        "Reddit",
+        "SEO",
+        "YouTube"
+      ]
+    },
+    {
+      "video_id": "QXxESN94Y6s",
+      "business_name": "Vugola (caption variants VGola / Vola)",
+      "description": "AI video editor that turns long-form content into captioned short clips, with an agentic editing interface in beta.",
+      "used_acquisition_channels": [
+        "X / Twitter",
+        "Instagram",
+        "Social messaging automation"
+      ]
+    },
+    {
+      "video_id": "aLidq3_FwW0",
+      "business_name": "Maxed AI",
+      "description": "Fitness app combining lifting programs, workout and nutrition tracking, social features and an AI coach connected to users’ activity data.",
+      "used_acquisition_channels": [
+        "Founder-led social video",
+        "Paid social ads",
+        "X / Twitter"
+      ]
+    },
+    {
+      "video_id": "RypUD_Fuaqw",
+      "business_name": "AbMax",
+      "description": "Fitness app offering personalized abdominal-training plans, premade programs and a visual abs assessment.",
+      "used_acquisition_channels": [
+        "Paid influencers / UGC",
+        "Creator equity partnership",
+        "Meta ads",
+        "TikTok ads"
+      ]
+    },
+    {
+      "video_id": "ICTRNFIdZvc",
+      "business_name": "Generalist World",
+      "description": "Newsletter, membership community, job board and educational events for people with broad, multidisciplinary careers.",
+      "used_acquisition_channels": [
+        "Content & newsletter",
+        "Partnerships"
+      ]
+    },
+    {
+      "video_id": "s9aLA4IOSZE",
+      "business_name": "Geo Games / Geo Sports",
+      "description": "Daily browser-based geography trivia games for sports, history and other niches; players tap a location, get a score and share results.",
+      "used_acquisition_channels": [
+        "Word of mouth / sharing",
+        "X / Twitter",
+        "Guest-host partnerships"
+      ]
+    },
+    {
+      "video_id": "mr4YV-9MY0Q",
+      "business_name": "Avenue",
+      "description": "Branded booking and inquiry widget embedded in trade-service websites and connected to Google booking, with messaging and workflow automation.",
+      "used_acquisition_channels": [
+        "Door-to-door sales",
+        "Customer referrals",
+        "Visible local adoption"
+      ]
+    },
+    {
+      "video_id": "0sO2OSN3jZw",
+      "business_name": "Nomad Table",
+      "description": "Meetup app connecting solo travelers, digital nomads and expats with other people nearby.",
+      "used_acquisition_channels": [
+        "Creator collaboration"
+      ]
+    },
+    {
+      "video_id": "axH1e2cZSrw",
+      "business_name": "Harpagia (caption variants Harpia / Harpagasia)",
+      "description": "Free-to-play idle RPG in which players level skills, collect resources, fight monsters and progress while away.",
+      "used_acquisition_channels": [
+        "Reddit"
+      ]
+    },
+    {
+      "video_id": "OV09yPLf8BI",
+      "business_name": "Symmetry",
+      "description": "Gym-tracking app with workout logging, exercise demonstrations, rankings, streaks and a social feed, focused on Spanish-speaking markets.",
+      "used_acquisition_channels": [
+        "Existing YouTube audience",
+        "Influencer marketing",
+        "Creator / UGC network"
+      ]
+    },
+    {
+      "video_id": "xEoLsAQFnOY",
+      "business_name": "Career Hound",
+      "description": "Paid job board aggregating jobs directly from company websites.",
+      "used_acquisition_channels": [
+        "Creator / UGC network",
+        "Evergreen social content"
+      ]
+    },
+    {
+      "video_id": "TUN8Y8__QGU",
+      "business_name": "AI architectural rendering tool (caption variants Visualize / Vizy)",
+      "description": "AI rendering interface that turns architectural sketches or models into realistic interior and exterior visualizations through a guided chat.",
+      "used_acquisition_channels": []
+    },
+    {
+      "video_id": "BA_fC95p43c",
+      "business_name": "Fastlane",
+      "description": "AI short-form marketing platform that studies niche formats, generates product-specific content and schedules it to social platforms.",
+      "used_acquisition_channels": [
+        "Reddit & direct outreach",
+        "Lead magnets",
+        "Customer discovery"
+      ]
+    },
+    {
+      "video_id": "5-G9WHwQMwQ",
+      "business_name": "Angel Match / Investor Hunt / Journalist Hunt",
+      "description": "Portfolio of searchable contact databases for startup fundraising and press outreach.",
+      "used_acquisition_channels": [
+        "Product Hunt",
+        "SEO & free tools",
+        "Meta ads"
+      ]
+    },
+    {
+      "video_id": "AoE1yX9ogCM",
+      "business_name": "Attention Design / View Magnet",
+      "description": "Content inspiration library plus QR-code, offer and lead-magnet management platform for creators and agencies.",
+      "used_acquisition_channels": [
+        "LinkedIn organic video",
+        "Cold outreach & personalized demos",
+        "X / Reddit / YouTube experiments"
+      ]
+    },
+    {
+      "video_id": "NFWV9wxRuv4",
+      "business_name": "SuperX",
+      "description": "Solopreneur software business named SuperX; this lifestyle episode does not explain the product.",
+      "used_acquisition_channels": []
+    },
+    {
+      "video_id": "sAr9FWEQZAk",
+      "business_name": "Cal AI",
+      "description": "Mobile app discussed through its co-founder team and acquisition story; product functionality is not explained in this transcript.",
+      "used_acquisition_channels": []
+    },
+    {
+      "video_id": "zrsGDDLP7WM",
+      "business_name": "Glowy / Overlow (caption spelling)",
+      "description": "Glowy analyzes facial appearance; Overlow logs workouts and offers body scans for muscle-building feedback.",
+      "used_acquisition_channels": [
+        "TikTok paid ads",
+        "UGC influencers"
+      ]
+    },
+    {
+      "video_id": "GQ27QVp3SzQ",
+      "business_name": "CalBuddy",
+      "description": "Hebrew AI calorie and macronutrient tracker that estimates meal nutrition from photographs.",
+      "used_acquisition_channels": [
+        "Paid ads (platform unspecified)",
+        "Influencer revenue share"
+      ]
+    },
+    {
+      "video_id": "k-aEdS28AH0",
+      "business_name": "Post Ridge (caption spelling) and unnamed mobile apps",
+      "description": "Solo builder portfolio including a social scheduling tool originally made to grow his own mobile app.",
+      "used_acquisition_channels": [
+        "TikTok & landing-page feedback"
+      ]
+    },
+    {
+      "video_id": "n7Obxh9-Rc8",
+      "business_name": "Postiz",
+      "description": "Social publishing scheduler for 30+ platforms, adapted for external AI agents to create and schedule posts through APIs/tool integrations.",
+      "used_acquisition_channels": [
+        "Organic X articles",
+        "Paid influencer reposts",
+        "AI-tool marketplaces"
+      ]
+    },
+    {
+      "video_id": "V_4kiR3R4QU",
+      "business_name": "Cat on Chair",
+      "description": "Playful Pomodoro focus timer with illustrated cats, furniture customization and collectible rewards.",
+      "used_acquisition_channels": [
+        "RedNote community & beta",
+        "Organic influencer app collections",
+        "Word of mouth / Threads"
+      ]
+    },
+    {
+      "video_id": "DPb-M0Vt4uI",
+      "business_name": "Chart Detector AI",
+      "description": "Mobile app that accepts photographs of stock or crypto charts and returns AI-generated chart analysis.",
+      "used_acquisition_channels": [
+        "TikTok paid ads",
+        "TikTok ad creative"
+      ]
+    },
+    {
+      "video_id": "EQfZCe3MkTU",
+      "business_name": "Go Tall",
+      "description": "Height prediction and habit-tracking app with growth-history, sleep and meal logging.",
+      "used_acquisition_channels": [
+        "Organic TikTok",
+        "Paid UGC creators",
+        "Paid ads (platform unspecified)"
+      ]
+    },
+    {
+      "video_id": "2_lpZ503ZGg",
+      "business_name": "Live Tourney / Live Turney (caption variants)",
+      "description": "Web software for golf courses to manage tournament scoring and real-time leaderboards via scorecard QR codes.",
+      "used_acquisition_channels": [
+        "Local golf-course pilot"
+      ]
+    },
+    {
+      "video_id": "Eg93po_DAYo",
+      "business_name": "Stella",
+      "description": "Personalized affirmation and visualization app that creates audio around users’ goals and offers custom daily affirmations.",
+      "used_acquisition_channels": [
+        "Personal-brand TikTok & Instagram",
+        "Instagram comment-to-DM automation",
+        "Organic product demonstrations"
+      ]
+    },
+    {
+      "video_id": "uvIcGuN2iO8",
+      "business_name": "Early",
+      "description": "Alarm app that uses video analysis to require push-ups before dismissing an alarm.",
+      "used_acquisition_channels": [
+        "Paid TikTok / Instagram influencers",
+        "Influencer scaling & attribution"
+      ]
+    },
+    {
+      "video_id": "jjUf7lrb_xQ",
+      "business_name": "Sam Parr company portfolio (not individually identified)",
+      "description": "Serial entrepreneur’s operating routine; newsletter and podcast experience are mentioned without individual current business financials.",
+      "used_acquisition_channels": [
+        "Customer conversations"
+      ]
+    },
+    {
+      "video_id": "DiRxTfnHTaY",
+      "business_name": "3 AK (caption spelling)",
+      "description": "Track-and-field training app with workout plans, video form analysis, meal analysis, progress tracking and community.",
+      "used_acquisition_channels": [
+        "Existing track-and-field social audience",
+        "Prelaunch brand seeding"
+      ]
+    },
+    {
+      "video_id": "d8PdJJcEtE0",
+      "business_name": "Profit AI",
+      "description": "Shopify profit analytics and marketing automation app, turning connected sales, cost and advertising data into profit reports, forecasts and AI actions.",
+      "used_acquisition_channels": [
+        "Existing client beta & word of mouth"
+      ]
+    },
+    {
+      "video_id": "-VlJIgj6gM4",
+      "business_name": "Flame",
+      "description": "Couples app with daily questions, shared memories and bucket lists plus personalized AI relationship-coach modes.",
+      "used_acquisition_channels": [
+        "Organic TikTok account portfolio",
+        "Paid UGC production",
+        "Owned-account comment seeding"
+      ]
+    },
+    {
+      "video_id": "Q4k8JNYKJT0",
+      "business_name": "Tone Adapt",
+      "description": "Web and mobile tool that recommends guitar, amp and pedal settings to approximate a chosen song using the player’s own equipment.",
+      "used_acquisition_channels": [
+        "Organic short-form social",
+        "Community problem research",
+        "Paid ads / UGC scaling"
+      ]
+    },
+    {
+      "video_id": "NPpky92ZfjA",
+      "business_name": "Hero Analytics",
+      "description": "Automated analytics and reporting for email/SMS agencies managing multiple e-commerce brands and platforms.",
+      "used_acquisition_channels": [
+        "Agency partner directories",
+        "Existing agency experience & network"
+      ]
+    },
+    {
+      "video_id": "xWnqY2Mav4s",
+      "business_name": "Cardstock / Scanon (caption spellings)",
+      "description": "Camera-based collectible-card identification, valuation and collection tracking; Cardstock serves sports cards and Scanon serves Pokémon cards.",
+      "used_acquisition_channels": [
+        "Reddit launch updates",
+        "TikTok slideshows"
+      ]
+    },
+    {
+      "video_id": "P4QodeA_lQ0",
+      "business_name": "Snag",
+      "description": "App for finding, filtering and saving free items available nearby.",
+      "used_acquisition_channels": [
+        "Paid UGC creators",
+        "Meta paid ads",
+        "Email reactivation"
+      ]
+    },
+    {
+      "video_id": "Nnpz1wsTjBI",
+      "business_name": "Shipper",
+      "description": "Conversational AI builder for websites, web/mobile apps, extensions and bots, aimed at nontechnical users.",
+      "used_acquisition_channels": [
+        "Product Hunt",
+        "Reddit",
+        "SEO",
+        "X build in public"
+      ]
+    },
+    {
+      "video_id": "vbEKEWtnndU",
+      "business_name": "PepAI",
+      "description": "Peptide-use logging app with dose calculations, injection-site records, reference material and lifestyle tracking.",
+      "used_acquisition_channels": [
+        "Influencer posts",
+        "Reddit & waitlist",
+        "App Store organic search"
+      ]
+    },
+    {
+      "video_id": "BHhg-l9AZpM",
+      "business_name": "Savvy Nomad",
+      "description": "Subscription service with online workflows for US citizens abroad, focused on state-domicile changes and ongoing US infrastructure.",
+      "used_acquisition_channels": [
+        "SEO / content tools"
+      ]
+    },
+    {
+      "video_id": "32vqaJa90kw",
+      "business_name": "GlamUp / Sprout (previously PrepAI)",
+      "description": "GlamUp offers selfie-based makeup/color analysis and recommendations; Sprout matches job listings and automates applications and tailored resumes.",
+      "used_acquisition_channels": [
+        "TikTok / Instagram creator content",
+        "Creator recruitment & training",
+        "Paid platform ads"
+      ]
+    },
+    {
+      "video_id": "r4R_Hlw7sbo",
+      "business_name": "Once",
+      "description": "Digital disposable-camera experience for events, with shared albums, guest limits, limited shots and optional delayed photo reveal.",
+      "used_acquisition_channels": [
+        "Personal-network pilots",
+        "Cold social outreach"
+      ]
+    },
+    {
+      "video_id": "D4fkiQfzw_I",
+      "business_name": "Mark Lou portfolio / Trustm (caption spelling)",
+      "description": "Serial solopreneur portfolio; described products include a verified-revenue marketplace and an unnamed webcam posture app.",
+      "used_acquisition_channels": [
+        "X / LinkedIn / Threads / Reddit launch"
+      ]
+    },
+    {
+      "video_id": "iVy5J7iE-3Q",
+      "business_name": "Taskmagic ecosystem (Mail Lead / Leadquest)",
+      "description": "Browser automation product supported by related outbound-email and lead-finding tools that cross-sell automation.",
+      "used_acquisition_channels": [
+        "Paid adjacent tools & cross-sell",
+        "Specific-tool SEO"
+      ]
+    },
+    {
+      "video_id": "bq3-qH-CpYQ",
+      "business_name": "Parakeet Chat",
+      "description": "Email-accessible AI information and family-communication service for incarcerated people, paid for by families outside.",
+      "used_acquisition_channels": [
+        "Prison-community word of mouth",
+        "Customer referral credits"
+      ]
+    },
+    {
+      "video_id": "PIXXEAfo6MY",
+      "business_name": "Cut Coach",
+      "description": "App for combat-sport athletes that generates weight-cut plans and tracks meals, nutrition and weight before competitions.",
+      "used_acquisition_channels": [
+        "Organic niche social content",
+        "Micro-influencer partnerships",
+        "Paid ads (platform unspecified)"
+      ]
+    },
+    {
+      "video_id": "rGLXc1GmsaI",
+      "business_name": "Monai",
+      "description": "Minimalist expense tracker with voice entry, Apple Pay/Shortcuts automation and AI financial reports.",
+      "used_acquisition_channels": [
+        "Influencer profit-share partnership",
+        "Meta paid ads"
+      ]
+    },
+    {
+      "video_id": "dWeoSKLt_fc",
+      "business_name": "Locked",
+      "description": "Gamified task and fitness-habit tracker with characters, XP, leaderboards, badges and motivational content.",
+      "used_acquisition_channels": [
+        "Paid influencer sponsorships"
+      ]
+    },
+    {
+      "video_id": "DkmStHS8NP0",
+      "business_name": "Floa",
+      "description": "Yoga sequence builder and guided-practice app with pose videos, configurable sequences and suggested next poses.",
+      "used_acquisition_channels": [
+        "Existing customer email list",
+        "Lead generation & launch creatives",
+        "Early-customer community"
+      ]
+    },
+    {
+      "video_id": "0pp4X58q_0s",
+      "business_name": "Journalable",
+      "description": "AI nutrition assistant that logs meals/exercise from text or photos and tracks calories, macros and weight.",
+      "used_acquisition_channels": [
+        "Product Hunt",
+        "Meta paid ads",
+        "Google app campaigns"
+      ]
+    },
+    {
+      "video_id": "spiC5m6AJNs",
+      "business_name": "Jackie Chow portfolio: Indexy / Local Rank / Advise / trackings.ai (caption spellings)",
+      "description": "Portfolio spanning SEO agency services, local/AI SEO software and other internet businesses; earlier content-site portfolio declined sharply.",
+      "used_acquisition_channels": [
+        "YouTube organic",
+        "X launch",
+        "Newsletter lead magnets"
+      ]
+    },
+    {
+      "video_id": "4KfFB-dh71Y",
+      "business_name": "Follow Buddy",
+      "description": "Instagram follower-list comparison tool using user-exported account data to identify unfollowers and nonfollowers.",
+      "used_acquisition_channels": [
+        "YouTube search",
+        "TikTok / Instagram search"
+      ]
+    },
+    {
+      "video_id": "LRX8TWC2hTM",
+      "business_name": "Packager",
+      "description": "Browser tool that packages, tests and deploys catalog or custom applications into Microsoft Intune tenants.",
+      "used_acquisition_channels": [
+        "Reddit free beta",
+        "Microsoft MVP specialist demos"
+      ]
+    },
+    {
+      "video_id": "l4WEqPX52Cg",
+      "business_name": "Super Demo",
+      "description": "Creates guided interactive product demos by capturing application workflows, with editable steps and embedded sharing.",
+      "used_acquisition_channels": [
+        "SEO competitor comparisons",
+        "Ungated free tools",
+        "Programmatic workflow tutorials",
+        "Reddit / Indie Hackers direct help",
+        "Word of mouth & product watermark",
+        "LinkedIn build in public"
+      ]
+    },
+    {
+      "video_id": "LKARRA0MvY4",
+      "business_name": "Lancer",
+      "description": "AI workflow for discovering, qualifying and bidding on Upwork jobs using agency/freelancer profiles and campaign templates.",
+      "used_acquisition_channels": [
+        "Upwork-coach affiliates",
+        "Agency-network beta"
+      ]
+    },
+    {
+      "video_id": "E_rX4JJrYkY",
+      "business_name": "Late",
+      "description": "Unified developer API for social publishing, account connections, inbox activity and webhooks across multiple official platform APIs.",
+      "used_acquisition_channels": [
+        "SEO high-intent content",
+        "Google Search ads"
+      ]
+    },
+    {
+      "video_id": "qIlX7cQ2UdU",
+      "business_name": "DuckMath",
+      "description": "Browser game directory offering embedded playable games, monetized through display advertising.",
+      "used_acquisition_channels": [
+        "Organic short-form multi-platform",
+        "Delegated creator production",
+        "Discord community"
+      ]
+    },
+    {
+      "video_id": "7vz6b_Ohdl0",
+      "business_name": "Chart DB (caption variants Chardb / Charb)",
+      "description": "Open-source database schema visualization with hosted cloud collaboration.",
+      "used_acquisition_channels": [
+        "Hacker News launch",
+        "Open source / GitHub",
+        "Reddit developer communities",
+        "SEO"
+      ]
+    },
+    {
+      "video_id": "v-uhjlMg9L0",
+      "business_name": "Starter Story",
+      "description": "Founder interview media business; this episode documents the founder’s decision to sell to HubSpot.",
+      "used_acquisition_channels": [
+        "Content publishing"
+      ]
+    },
+    {
+      "video_id": "W48emwbUlUE",
+      "business_name": "Bulk Mockup",
+      "description": "Photoshop plug-in batches design files across mockup templates.",
+      "used_acquisition_channels": [
+        "Freelance marketplace first customer",
+        "YouTube search tutorials",
+        "Support-led content",
+        "Google video SEO"
+      ]
+    },
+    {
+      "video_id": "9sJ2R0rM3CA",
+      "business_name": "Barn 2",
+      "description": "Portfolio of 19WordPress plugins plus one Shopify app, including document libraries, product tables, options and protected store categories.",
+      "used_acquisition_channels": [
+        "Organic search tutorials",
+        "Cross-selling / bundles",
+        "Customer feature requests"
+      ]
+    },
+    {
+      "video_id": "hYF4fQYlrso",
+      "business_name": "Block to Pin (caption spelling)",
+      "description": "Generates and schedules Pinterest pins from website pages, with templates and analytics.",
+      "used_acquisition_channels": [
+        "Word of mouth / high-touch support",
+        "Affiliates",
+        "Search / LLM discovery",
+        "Twitter launch"
+      ]
+    },
+    {
+      "video_id": "47QXbPGyzBI",
+      "business_name": "Developer education / software portfolio (individual brands unnamed)",
+      "description": "Developer-focused course, ebook, SaaS, YouTube, freelancing and consulting income portfolio.",
+      "used_acquisition_channels": [
+        "Developer content / audience",
+        "Freelance services"
+      ]
+    },
+    {
+      "video_id": "RPM4ImzcIFc",
+      "business_name": "Posties / Postis (caption variants)",
+      "description": "Open-source social scheduler supporting 25 platforms, AI media tools and automation API; hosted SaaS counterpart.",
+      "used_acquisition_channels": [
+        "Open-source / GitHub distribution",
+        "Reddit self-hosted community",
+        "Developer articles / Google Discover",
+        "Lemmy",
+        "Word of mouth / user content",
+        "Hacker News launch"
+      ]
+    },
+    {
+      "video_id": "pvjalHFNM9Q",
+      "business_name": "Goji Berry AI",
+      "description": "Finds LinkedIn leads using intent signals and automates personalized connection/outreach campaigns.",
+      "used_acquisition_channels": [
+        "Reddit founder stories",
+        "Coordinated Reddit engagement",
+        "LinkedIn influencer promotions",
+        "Cold email",
+        "LinkedIn outreach",
+        "SEO"
+      ]
+    },
+    {
+      "video_id": "R4BS_UiTBPw",
+      "business_name": "Elephas (caption variants LFS / Elephos)",
+      "description": "Native Mac AI assistant indexes local documents and notes into searchable/chat knowledge bases; optional offline models.",
+      "used_acquisition_channels": [
+        "Reddit demo / feedback posts",
+        "SEO support content",
+        "SEO comparison lists / LLM discovery",
+        "App marketplaces / Setapp"
+      ]
+    },
+    {
+      "video_id": "yBjcmMhXSDk",
+      "business_name": "Prayer Lock",
+      "description": "Blocks selected phone apps until user completes a personalized AI prayer, then schedules next block.",
+      "used_acquisition_channels": [
+        "Organic TikTok / Instagram UGC",
+        "Influencer promotion",
+        "Meta ads",
+        "TikTok Spark ads"
+      ]
+    },
+    {
+      "video_id": "9r0qPeSJGog",
+      "business_name": "Algrow (caption variants Algro / Algor)",
+      "description": "Finds trending creator channels/formats and generates AI videos from selected formats.",
+      "used_acquisition_channels": [
+        "Discord niche communities",
+        "Unpaid community-owner YouTube demo",
+        "Waitlist and user referrals"
+      ]
+    },
+    {
+      "video_id": "XifgHi9R5Rc",
+      "business_name": "Cleo",
+      "description": "AI LinkedIn ghostwriting/content product for founders building a personal brand.",
+      "used_acquisition_channels": [
+        "Existing LinkedIn audiences",
+        "Email waitlist launches",
+        "LinkedIn Live / webinars",
+        "High-touch onboarding / referrals"
+      ]
+    },
+    {
+      "video_id": "Adl5_lJfkEE",
+      "business_name": "Site GPT",
+      "description": "Website-trained AI support chatbot for business content.",
+      "used_acquisition_channels": [
+        "Free tools / SEO",
+        "Existing customer insight"
+      ]
+    },
+    {
+      "video_id": "FCGpgPZqmkY",
+      "business_name": "Launch Fast",
+      "description": "AI Amazon product research, validation and sourcing software for private-label sellers.",
+      "used_acquisition_channels": [
+        "Equity distribution partnership",
+        "Existing niche relationship"
+      ]
+    },
+    {
+      "video_id": "VYT-ip21P08",
+      "business_name": "SuperX",
+      "description": "X/Twitter analytics, post inspiration, writing/scheduling and engagement workflow with Chrome extension.",
+      "used_acquisition_channels": [
+        "X build in public",
+        "Personal video / launch storytelling",
+        "Community relationships"
+      ]
+    },
+    {
+      "video_id": "ST2ROUFbdvU",
+      "business_name": "Pushcroll / Push School (caption variants)",
+      "description": "Phone app that trades completed push-ups, squats or planks for access to blocked social apps.",
+      "used_acquisition_channels": [
+        "Concept video validation",
+        "Organic TikTok",
+        "Paid ads"
+      ]
+    },
+    {
+      "video_id": "LYdJ3dfNCVs",
+      "business_name": "Glow Up",
+      "description": "AI virtual makeup looks with suggested products and application routine.",
+      "used_acquisition_channels": [
+        "TikTok comment research / organic content",
+        "TikTok app anchor links",
+        "Referral-code sharing"
+      ]
+    },
+    {
+      "video_id": "8kM-JcKpcDs",
+      "business_name": "Wrestle AI",
+      "description": "AI wrestling match analysis, drills, live-practice feedback, training and nutrition tracking.",
+      "used_acquisition_channels": [
+        "Influencer co-founder / preorder",
+        "Paid influencer videos"
+      ]
+    },
+    {
+      "video_id": "vw2Yc4Y1PsU",
+      "business_name": "28-app portfolio (individual names not given)",
+      "description": "Portfolio of simple mobile utilities selected around App Store keyword demand.",
+      "used_acquisition_channels": [
+        "App Store optimization",
+        "Paid ads on proven apps"
+      ]
+    },
+    {
+      "video_id": "k2jecxFu2as",
+      "business_name": "Audio Pen",
+      "description": "Transcribes spoken thoughts and rewrites them into selected writing styles/languages.",
+      "used_acquisition_channels": [
+        "Twitter build in public",
+        "Hackathon community / waitlist"
+      ]
+    },
+    {
+      "video_id": "xeUhKuJbeWQ",
+      "business_name": "Tibo portfolio: Revit.ai, Outrank, Super X, Postyncer, Feather (caption spellings)",
+      "description": "Portfolio of AI video, SEO, social publishing/audience and Notion blogging tools; previously exited Tweet Hunter and Tapio.",
+      "used_acquisition_channels": [
+        "Social building in public / launches",
+        "Direct user support / advocacy",
+        "Outrank paid ads",
+        "Outrank SEO / affiliates"
+      ]
+    },
+    {
+      "video_id": "SJOFUBNHYqU",
+      "business_name": "The Wellness Company: Go Polar, SunSeek, Posture AI",
+      "description": "Niche health/wellness apps tracking cold/heat sessions, sunlight exposure and posture scans; Tempo health aggregator not yet launched.",
+      "used_acquisition_channels": [
+        "Organic App Store / search",
+        "Cross-selling overlapping audience"
+      ]
+    },
+    {
+      "video_id": "7KqlwjBM_tM",
+      "business_name": "Subscribr (transcript Subscriber)",
+      "description": "AI scriptwriting tool for YouTube creators.",
+      "used_acquisition_channels": [
+        "X useful content / giveaways",
+        "Email presale",
+        "Programmatic SEO",
+        "Word of mouth / social",
+        "Paid ads"
+      ]
+    },
+    {
+      "video_id": "-OPKa8DIzKU",
+      "business_name": "Loick portfolio: Infuspy, Minia / MineA, Drop Magic (caption spellings)",
+      "description": "E-commerce software for influencer discovery, product research and AI-generated online stores.",
+      "used_acquisition_channels": [
+        "YouTube creator partnerships",
+        "Creator co-founder distribution",
+        "Paid ads",
+        "Newsletter / no-code validation"
+      ]
+    },
+    {
+      "video_id": "wvYej-2KWDg",
+      "business_name": "Letterly (caption variants Letily / Lety)",
+      "description": "Records speech and turns it into polished notes, messages, meeting summaries and other writing.",
+      "used_acquisition_channels": [
+        "Paid advertising",
+        "Customer recommendations / UX"
+      ]
+    },
+    {
+      "video_id": "nsn94Ad47GY",
+      "business_name": "Coherence",
+      "description": "Guided breathing app with timers, audio cues and habit tracking.",
+      "used_acquisition_channels": [
+        "Organic X to short-form to YouTube",
+        "Paid content production",
+        "Influencer partnerships",
+        "Paid social amplification"
+      ]
+    },
+    {
+      "video_id": "rCV-TVCnF6Q",
+      "business_name": "Prop GPT / Prop GBT (caption variants)",
+      "description": "Sports-betting analytics app offering pre-analyzed picks and user-bet evaluation.",
+      "used_acquisition_channels": [
+        "Paid influencer marketing",
+        "Viral influencer content"
+      ]
+    },
+    {
+      "video_id": "LWPN-PAhtLA",
+      "business_name": "Cursor Directory (caption variants cursive directory)",
+      "description": "Open-source directory of Cursor rules, MCP tools, community posts and jobs.",
+      "used_acquisition_channels": [
+        "Existing X developer audience",
+        "Hacker News",
+        "Earned YouTube coverage",
+        "MCP resource expansion"
+      ]
+    },
+    {
+      "video_id": "2dfMUtHlQik",
+      "business_name": "Gravl (transcript Gravel; previously Games AI)",
+      "description": "Adaptive strength-training workouts, gym/equipment profiles, tracking and recovery-informed programming.",
+      "used_acquisition_channels": [
+        "Reddit technical launch",
+        "Paid Meta / TikTok ads",
+        "Google / Apple Search ads",
+        "Localized creative / UGC"
+      ]
+    },
+    {
+      "video_id": "PmyXmpkTIdc",
+      "business_name": "Lots portfolio: Bible Buddy, Magic Music, Toxic Traits, Pray Screen",
+      "description": "Build-and-sell consumer apps: Christian AI chat, AI music, chat personality analysis and prayer-based app blocking.",
+      "used_acquisition_channels": [
+        "UGC organic creative tests",
+        "Meta ads",
+        "Existing niche list / cross-promotion",
+        "Acquisition marketplace / founder community"
+      ]
+    },
+    {
+      "video_id": "67zh8_yiPh4",
+      "business_name": "Mike portfolio: Curator.io, Frill.co, Juno.co, Fluke.co, Smile",
+      "description": "Social aggregators, customer feedback/roadmaps, digital signage, product tours and forthcoming group ecards.",
+      "used_acquisition_channels": [
+        "Private lifetime-deal communities",
+        "AppSumo",
+        "SEO content / competitor pages",
+        "Customer reviews / community answers"
+      ]
+    },
+    {
+      "video_id": "orYTlk_BhW8",
+      "business_name": "Stoppr (transcript Stopper)",
+      "description": "Mobile app marketed to French women for managing sugar cravings, adapted from another habit app’s flow.",
+      "used_acquisition_channels": [
+        "French influencers",
+        "Meta ads",
+        "TikTok Spark ads"
+      ]
+    },
+    {
+      "video_id": "9WWvLj-NqEE",
+      "business_name": "Social Wizard and Clean Eats",
+      "description": "AI messaging help for young men and food-barcode guidance app marketed to young women; second app sold.",
+      "used_acquisition_channels": [
+        "Founder organic format testing",
+        "Paid micro-streamer collaborations"
+      ]
+    },
+    {
+      "video_id": "CwHD6Fg-Mjs",
+      "business_name": "Payout (plus unnamed app portfolio)",
+      "description": "Finds class-action settlements, explains eligibility and prepares claim PDFs/tracks claims.",
+      "used_acquisition_channels": [
+        "Niche influencer partnership",
+        "UGC creative reuse",
+        "Paid ads"
+      ]
+    },
+    {
+      "video_id": "T5zMsTw8GWQ",
+      "business_name": "Mumigo (caption spelling)",
+      "description": "Bus/train live tracking and journey assistance across 160+cities, with delay/connection alerts.",
+      "used_acquisition_channels": [
+        "App Store optimization / local keywords",
+        "In-app rating prompts",
+        "Apple Search Ads"
+      ]
+    },
+    {
+      "video_id": "plrni3IBEyI",
+      "business_name": "Dom portfolio: Pitch 2.0, OneTap.ai, Your Cover Letter, Recapg, Quitsbot, Webdesigner, Softgen.ai (caption spellings)",
+      "description": "Build-and-sell small AI tools for pitch decks, spreadsheet formulas, cover letters, summaries, quizzes and websites; later Softgen AI coding business.",
+      "used_acquisition_channels": [
+        "X build in public / waitlist",
+        "Outreach / creator / Reddit / ads tooling"
+      ]
+    },
+    {
+      "video_id": "4BsxnGRbF4k",
+      "business_name": "Scrape Creators",
+      "description": "API for public social-media data and ad libraries, handling scraper infrastructure and proxy rotation.",
+      "used_acquisition_channels": [
+        "X demonstrations / direct outreach",
+        "Existing X audience"
+      ]
+    },
+    {
+      "video_id": "88BbTpbWVpY",
+      "business_name": "Yaphone / Yataphone / Yadafone (caption variants)",
+      "description": "Browser-based international calling to mobile and landline numbers with shared business credit balances.",
+      "used_acquisition_channels": [
+        "Reddit launch",
+        "X / shutdown timing",
+        "SEO / author outreach",
+        "Personal customer follow-up"
+      ]
+    },
+    {
+      "video_id": "YtyJ4reSQY0",
+      "business_name": null,
+      "description": "Design agency producing websites, launch videos, motion work and billboards aimed at attracting attention.",
+      "used_acquisition_channels": [
+        "Free redesigns in public",
+        "X community engagement / giveaways",
+        "Brand relationship outreach"
+      ]
+    },
+    {
+      "video_id": "DV7bBCAABg4",
+      "business_name": "Magi (caption spelling)",
+      "description": "One subscription/dashboard for multiple text, image and video AI models with chat organization and team access.",
+      "used_acquisition_channels": [
+        "Existing personal brand / email",
+        "Recurring affiliates",
+        "Industry relationships"
+      ]
+    },
+    {
+      "video_id": "hYW9YDwHE20",
+      "business_name": "Canvas Mode, formerly Rabbit Holes AI",
+      "description": "Canvas-based desktop workspace that branches conversations across multiple AI models.",
+      "used_acquisition_channels": [
+        "X conversations",
+        "Audience-specific landing page"
+      ]
+    },
+    {
+      "video_id": "VZ1XspToV1E",
+      "business_name": "Arvo / Argo / Arbor (caption variants)",
+      "description": "AI-assisted SEO writing software designed to shorten agencies and business owners content workflows.",
+      "used_acquisition_channels": [
+        "Organic YouTube",
+        "Paid creator production",
+        "YouTube in-feed advertising"
+      ]
+    },
+    {
+      "video_id": "w8oUlfgvcTI",
+      "business_name": "Uplead and Signaturely",
+      "description": "Uplead supplies verified B2B contact data and intent signals; Signaturely simplifies electronic document signatures.",
+      "used_acquisition_channels": [
+        "Uplead cold email",
+        "Signaturely free tools and template SEO"
+      ]
+    },
+    {
+      "video_id": "3eY71OS4MFw",
+      "business_name": "Setter AI (also Setai / Cedari in captions)",
+      "description": "AI appointment setter that instantly follows up, qualifies leads and books sales calls.",
+      "used_acquisition_channels": [
+        "SEO landing page and refundable presale",
+        "SEO free tools / comparisons",
+        "YouTube tutorials",
+        "Paid advertising"
+      ]
+    },
+    {
+      "video_id": "w3zxMrwWrt0",
+      "business_name": "Wish List / Wish Lists",
+      "description": "Shareable gift wish lists with product import and premium customization.",
+      "used_acquisition_channels": [
+        "App-store discovery / reviews",
+        "Product sharing"
+      ]
+    },
+    {
+      "video_id": "hKqLceTPLWM",
+      "business_name": "PuffCount; Posted mentioned as subsequent product",
+      "description": "Quit-vaping mobile app; this follow-up focuses on organic content and paid acquisition before sale.",
+      "used_acquisition_channels": [
+        "Organic TikTok / short video",
+        "TikTok paid ads",
+        "Meta paid ads",
+        "Creator content"
+      ]
+    },
+    {
+      "video_id": "laRliIVNZgU",
+      "business_name": null,
+      "description": "Unnamed subscription software company; episode covers replacing influencer-led income with a team-operated product business.",
+      "used_acquisition_channels": [
+        "Discord community / referrals",
+        "YouTube creators and short content",
+        "Paid ads",
+        "SEO / affiliates / app-store discovery"
+      ]
+    },
+    {
+      "video_id": "a1EXyJlSx9g",
+      "business_name": "Weightley / Weightly (caption variants)",
+      "description": "Wait-list and reservations software that texts guests a browser link to their wait time without forcing account/app signup.",
+      "used_acquisition_channels": [
+        "Apple Search Ads",
+        "Email and assisted onboarding",
+        "Retail expansion"
+      ]
+    },
+    {
+      "video_id": "BNr1JOQdSN0",
+      "business_name": "Supergrow",
+      "description": "LinkedIn content creation and personal-brand software that turns users’ raw thoughts into posts.",
+      "used_acquisition_channels": [
+        "Lifetime-deal marketplace distribution",
+        "Product Hunt / customer advocates",
+        "Marketing and affiliates"
+      ]
+    },
+    {
+      "video_id": "1nfPvJKrYYQ",
+      "business_name": "Natural Write (caption natural right)",
+      "description": "AI text rewriting tool marketed as making generated text appear human-written.",
+      "used_acquisition_channels": [
+        "Paid influencers",
+        "Founder-made TikTok"
+      ]
+    },
+    {
+      "video_id": "VfNRd5Rk0cM",
+      "business_name": "Rooted (caption spelling)",
+      "description": "Mobile app with panic-support prompts, breathing exercises, anxiety education, journaling, sounds and simple games.",
+      "used_acquisition_channels": [
+        "Helpful social replies",
+        "Journalist outreach / earned press",
+        "App store optimization",
+        "Wellness / therapy partnerships"
+      ]
+    },
+    {
+      "video_id": "MLAH5OZ5FO8",
+      "business_name": "Alia",
+      "description": "E-commerce pop-ups capturing customer emails and promotional offers.",
+      "used_acquisition_channels": [
+        "Personal network",
+        "Founder sales calls",
+        "Founder social content / inbound referrals"
+      ]
+    },
+    {
+      "video_id": "rPguT9z6kRQ",
+      "business_name": "Unid / You Need (caption variants)",
+      "description": "Tech-product launch platform that evolved from a frontend-tool directory.",
+      "used_acquisition_channels": [
+        "X / build in public",
+        "Competitor dissatisfaction timing"
+      ]
+    },
+    {
+      "video_id": "F8i0kkrQ8_o",
+      "business_name": "Papermark",
+      "description": "Secure document sharing, document analytics and data rooms; open-source alternative to Docsend.",
+      "used_acquisition_channels": [
+        "X launch / build in public",
+        "Open-source community / Hacktoberfest"
+      ]
+    },
+    {
+      "video_id": "NvtsM8Nk72c",
+      "business_name": "Data Fetcher",
+      "description": "Airtable extension importing data from APIs and scheduling repeat syncs, including no-code integrations.",
+      "used_acquisition_channels": [
+        "Airtable marketplace",
+        "Integration tutorials / SEO / YouTube"
+      ]
+    },
+    {
+      "video_id": "3X4VneEHvig",
+      "business_name": "Save Wise",
+      "description": "Searches and combines shopping offers, card benefits and loyalty opportunities for purchases users already plan.",
+      "used_acquisition_channels": [
+        "Facebook niche communities",
+        "Reddit community participation",
+        "Product Hunt / Hacker News / Indie Hackers",
+        "Influencer outreach"
+      ]
+    },
+    {
+      "video_id": "_KaFS4Dxs5k",
+      "business_name": "EUform / Uform (caption variants)",
+      "description": "Conversational form builder with easy migration from Typeform.",
+      "used_acquisition_channels": [
+        "Prior customer discovery",
+        "Competitor migration tool",
+        "Customer support / referrals"
+      ]
+    },
+    {
+      "video_id": "miEUhwSR2-0",
+      "business_name": "Neural Frames",
+      "description": "AI-generated music videos and visual content tailored to songs.",
+      "used_acquisition_channels": [
+        "Hacker News launch",
+        "SEO landing pages / free tools",
+        "Founder-led outreach / tutorials"
+      ]
+    },
+    {
+      "video_id": "8BtHk-oNlN0",
+      "business_name": "Usimus / Artimis (caption variants); Story Short; Capacity.so",
+      "description": "Portfolio of LinkedIn data automation, AI faceless-video generation and AI app-building software.",
+      "used_acquisition_channels": [
+        "Google / Meta paid ads",
+        "SEO content",
+        "Faceless social content",
+        "Affiliate marketing"
+      ]
+    },
+    {
+      "video_id": "ZGwQoRw7mh8",
+      "business_name": "Tech Lockdown",
+      "description": "Scheduled website/app blocking using content categories, keywords and a filtered VPN connection across devices.",
+      "used_acquisition_channels": [
+        "Helpful SEO / YouTube content",
+        "Reddit educational posts",
+        "Topic-specific email audience"
+      ]
+    },
+    {
+      "video_id": "EF3uyvHHBfM",
+      "business_name": "Bank Statement Converter",
+      "description": "Converts bank-statement PDFs into structured spreadsheet transaction data.",
+      "used_acquisition_channels": [
+        "Google search ads",
+        "Organic discovery",
+        "Blogging / build in public",
+        "Cold email"
+      ]
+    },
+    {
+      "video_id": "BaWUPamqWlA",
+      "business_name": "App Alchemi (caption spelling)",
+      "description": "AI tool for rapidly designing mobile app interfaces.",
+      "used_acquisition_channels": [
+        "Organic Reddit"
+      ]
+    },
+    {
+      "video_id": "E_sPvPHwpuk",
+      "business_name": "Chatbase",
+      "description": "AI chat agents trained on customer documents/data, initially upload a PDF and chat with it.",
+      "used_acquisition_channels": [
+        "X demo launches / vendor amplification",
+        "Reddit / free demonstration agents",
+        "Sponsored posts",
+        "Affiliates"
+      ]
+    },
+    {
+      "video_id": "HBCwzfFbopE",
+      "business_name": "Stage Timer",
+      "description": "Remotely controlled shared countdown timers and presenter messages for live events and productions.",
+      "used_acquisition_channels": [
+        "Niche Reddit validation",
+        "SEO / integration tutorials",
+        "Product-led word of mouth",
+        "Google paid ads"
+      ]
+    },
+    {
+      "video_id": "gpn1jEoWT4A",
+      "business_name": "Habit Kit",
+      "description": "Simple visual habit tracker with tile-grid progress display and local device storage.",
+      "used_acquisition_channels": [
+        "Build in public",
+        "App store optimization",
+        "Apple Search Ads"
+      ]
+    },
+    {
+      "video_id": "CoqAxV6b6j4",
+      "business_name": "Supermeme.ai and Question.ai (caption spellings)",
+      "description": "AI meme generation and automated quiz/question generation from text.",
+      "used_acquisition_channels": [
+        "Founder content / build in public",
+        "Product Hunt"
+      ]
+    },
+    {
+      "video_id": "x9TUDb4sLE0",
+      "business_name": "Faceless Video",
+      "description": "Generates and publishes daily faceless videos from a user’s channel topic.",
+      "used_acquisition_channels": [
+        "Paid sponsored X thread",
+        "Ads / influencers / SEO / organic",
+        "Word of mouth"
+      ]
+    },
+    {
+      "video_id": "npcL7oRZQlI",
+      "business_name": "Sync to Sheets (caption Synto Sheets / Cto Sheets)",
+      "description": "Google Sheets sidebar add-on syncing Notion databases into spreadsheets with useful formatting.",
+      "used_acquisition_channels": [
+        "Google Workspace marketplace",
+        "Reddit / community help",
+        "SEO content",
+        "Product Hunt / Hacker News"
+      ]
+    },
+    {
+      "video_id": "4hMg_CZauJs",
+      "business_name": "Creator Buddy",
+      "description": "AI content coach that imports X posts and learns a creator’s history to guide new content.",
+      "used_acquisition_channels": [
+        "Existing X audience / build in public",
+        "Paid-community beta / personal onboarding",
+        "X Spaces launch"
+      ]
+    },
+    {
+      "video_id": "L_FY6aW9cJ4",
+      "business_name": "Transition Garden (demonstration concept only)",
+      "description": "Demonstration of AI-assisted niche research and a prototype co-parenting landing page; no operating business or revenue shown.",
+      "used_acquisition_channels": [
+        "Proposed waitlist / questionnaire"
+      ]
+    },
+    {
+      "video_id": "En34iY-rQc0",
+      "business_name": "John Rush portfolio: Unicorn Platform, SEO Bot, Listing Bot and other tools",
+      "description": "Related tools for busy founders: website/directory builder, AI SEO agent, directory listing service and supporting free tools.",
+      "used_acquisition_channels": [
+        "Waitlist / presales",
+        "SEO and daily social content",
+        "Directory listings",
+        "Portfolio cross-promotion"
+      ]
+    },
+    {
+      "video_id": "jpSY4MlWX50",
+      "business_name": "Creator Hunter",
+      "description": "Searchable creator/influencer database matching startups to potential promotional partners.",
+      "used_acquisition_channels": [
+        "X / build in public",
+        "Launch to followers"
+      ]
+    },
+    {
+      "video_id": "0T55DRYqeeA",
+      "business_name": "Code Guide",
+      "description": "Creates structured documentation and project knowledge bases for AI coding tools.",
+      "used_acquisition_channels": [
+        "X tutorial marketing",
+        "Waitlist / beta conversations"
+      ]
+    },
+    {
+      "video_id": "PSx0vcUY-sk",
+      "business_name": "V / V.io (caption spelling)",
+      "description": "Browser-based video editing beginning with simple text overlays and trimming.",
+      "used_acquisition_channels": [
+        "Search-intent landing pages",
+        "YouTube tutorials"
+      ]
+    },
+    {
+      "video_id": "tMkpiFIW8Xg",
+      "business_name": "Boot.dev",
+      "description": "Interactive backend programming education using real code in browser and on local machines, with gaming-inspired presentation.",
+      "used_acquisition_channels": [
+        "Founder technical blog",
+        "FreeCodeCamp course collaboration",
+        "Paid YouTube creator integrations"
+      ]
+    },
+    {
+      "video_id": "8xgnm6SynH4",
+      "business_name": "Hide or Die; Bathe the Baby (formerly Bake the Baby); Vector 3",
+      "description": "Two Roblox game businesses plus a separate Roblox brand-content agency.",
+      "used_acquisition_channels": [
+        "Roblox recommendation discovery",
+        "Organic gaming creators",
+        "Vector 3 LinkedIn content",
+        "Vector 3 paid consulting funnel"
+      ]
+    },
+    {
+      "video_id": "vLLBzUZr6-s",
+      "business_name": "Kaching Apps: Bundles, Post Purchase Upsell, Pop-up Upsell, Cart Drawer Upsell",
+      "description": "Shopify discount, bundling and upsell apps helping merchants increase order value.",
+      "used_acquisition_channels": [
+        "Existing clients / communities",
+        "Marketplace search / reviews",
+        "Technical customer support"
+      ]
+    },
+    {
+      "video_id": "KpVPST_P4W8",
+      "business_name": "Rummer; Parakeet AI; Optivase; Parakeet AI Apply Agent (caption spellings)",
+      "description": "Portfolio includes car engine-sound hardware, realtime interview assistance, Webflow A/B testing and automated job applications.",
+      "used_acquisition_channels": [
+        "Rummer organic short videos",
+        "Facebook / Google ads",
+        "Optivase marketplace / search / referrals"
+      ]
+    },
+    {
+      "video_id": "zPijWd9uk-I",
+      "business_name": "Make Logo AI and Talk Notes (caption variants)",
+      "description": "AI logo-pack generator and voice-note-to-formatted-text app; both sold after operating revenue.",
+      "used_acquisition_channels": [
+        "Make Logo organic launch",
+        "Talk Notes Facebook ads",
+        "Business-sale marketplace"
+      ]
+    },
+    {
+      "video_id": "qeY283nBhIA",
+      "business_name": "Curiosity Quench and PostBridge",
+      "description": "Habit/hobby app replacing aimless scrolling, plus cross-platform social publishing software originally built for founder’s own marketing.",
+      "used_acquisition_channels": [
+        "Organic short-video templates",
+        "X build in public"
+      ]
+    },
+    {
+      "video_id": "KcCnqLBhvXY",
+      "business_name": "Jenny AI (caption spelling)",
+      "description": "Collection of AI-assisted research and writing tools; follow-up episode focuses on short-video distribution.",
+      "used_acquisition_channels": [
+        "Sponsored creators",
+        "In-house / contracted UGC",
+        "Multiple accounts / languages",
+        "Paid amplification / repost partnerships",
+        "Paid ad scaling"
+      ]
+    },
+    {
+      "video_id": "gU9FtZIfb_M",
+      "business_name": "Oceans",
+      "description": "Recruits and trains offshore operational staff placed full-time with client businesses.",
+      "used_acquisition_channels": [
+        "Founder network / discounted pilot",
+        "Customer referrals"
+      ]
+    },
+    {
+      "video_id": "h9R6ZeNruuI",
+      "business_name": "Unnamed mobile-app portfolio",
+      "description": "Portfolio of small mobile apps, initially sold to fund runway and later retained for recurring cash flow.",
+      "used_acquisition_channels": []
+    },
+    {
+      "video_id": "BeRKQkU5Ceo",
+      "business_name": "Neuro gum and mints",
+      "description": "Functional gum/mints marketed as accessible alternatives to energy/focus supplement pills.",
+      "used_acquisition_channels": [
+        "Indiegogo / Reddit launch",
+        "Earned press / TV",
+        "Organic celebrity endorsement",
+        "TikTok Shop / repurposed clips"
+      ]
+    },
+    {
+      "video_id": "yue9in5oh64",
+      "business_name": "Sheets Resume (caption sheets res.com)",
+      "description": "AI resume builder/reviewer applying experienced recruiters’ resume guidance.",
+      "used_acquisition_channels": [
+        "Established Reddit advice / search",
+        "Word of mouth",
+        "Affiliate marketing agency",
+        "Google ads"
+      ]
+    },
+    {
+      "video_id": "5u9u8yzPEpA",
+      "business_name": "Riz GPT; Umax; CI / Cal (caption variants, nutrition app)",
+      "description": "AI dating-message assistance, appearance/self-improvement app, and nutrition/calorie app portfolio.",
+      "used_acquisition_channels": [
+        "Paid influencers",
+        "In-house UGC / organic content"
+      ]
+    },
+    {
+      "video_id": "ZEIPj7QbZeI",
+      "business_name": "lemlist",
+      "description": "Sales prospecting and outreach software differentiated initially through campaign personalization and later positioned for sales teams.",
+      "used_acquisition_channels": [
+        "Founder-led outbound / live demos",
+        "Customer success stories / community"
+      ]
+    },
+    {
+      "video_id": "G4nsGvL4Fo0",
+      "business_name": "ResumeMaker.online and AI Carousels",
+      "description": "Simple resume builder and AI-assisted social carousel generator.",
+      "used_acquisition_channels": [
+        "Product Hunt",
+        "SEO / free utility tools",
+        "Build in public / affiliates"
+      ]
+    },
+    {
+      "video_id": "TCGXT7ySco8",
+      "business_name": "Screenshot One",
+      "description": "API automating website screenshots for businesses and developers.",
+      "used_acquisition_channels": [
+        "Twitter / organic search",
+        "Zapier / Make integrations",
+        "Product Hunt",
+        "YouTube tutorials"
+      ]
+    },
+    {
+      "video_id": "WuzxmeUP6ro",
+      "business_name": "Note Forms / Notion Forms",
+      "description": "Form builder collecting data into Notion databases.",
+      "used_acquisition_channels": [
+        "Notion Reddit / Facebook communities",
+        "Product-led sharing",
+        "Product Hunt",
+        "Google ads"
+      ]
+    },
+    {
+      "video_id": "xZDofUHbZHA",
+      "business_name": "Starter Story",
+      "description": "Founder case-study platform and newsletter; personal account of first year building alongside employment.",
+      "used_acquisition_channels": [
+        "Reddit",
+        "Newsletter sponsorship",
+        "Twitter founder network"
+      ]
+    },
+    {
+      "video_id": "GFnBp8lMIf4",
+      "business_name": "Starter Story",
+      "description": "Founder describes operational tools, early audience growth and email monetization for business-research media and education.",
+      "used_acquisition_channels": [
+        "Reddit",
+        "YouTube",
+        "Email flows",
+        "Creator network / paid knowledge product"
+      ]
+    },
+    {
+      "video_id": "mjCa8IFjM2E",
+      "business_name": "AI Crea (caption variants AI career / AI ca)",
+      "description": "AI home renovation visualization: upload room photo, select style and generate redesigned image.",
+      "used_acquisition_channels": [
+        "Personal network / direct agent validation",
+        "Facebook / physical events",
+        "Product Hunt",
+        "Paid advertising"
+      ]
+    },
+    {
+      "video_id": "loXc0Tyi4R4",
+      "business_name": "Puff Count",
+      "description": "Mobile tool supporting people who want to reduce or quit vaping.",
+      "used_acquisition_channels": [
+        "Organic TikTok",
+        "Facebook / TikTok paid acquisition",
+        "Paid creators"
+      ]
+    },
+    {
+      "video_id": "TNZmNIYv050",
+      "business_name": "Baked; earlier Get Baked and Tiny UI",
+      "description": "Subscription design agency plus earlier landing-page design kits and services.",
+      "used_acquisition_channels": [
+        "X design demonstrations / critiques",
+        "Digital-product cross promotion",
+        "Earlier Dribbble referrals"
+      ]
+    },
+    {
+      "video_id": "ty9ZcimL6VE",
+      "business_name": "Superpower ChatGPT",
+      "description": "Browser extension adding organization and other requested features to ChatGPT; associated AI newsletter.",
+      "used_acquisition_channels": [
+        "Reddit / community feature feedback",
+        "Unpaid reviews / word of mouth"
+      ]
+    },
+    {
+      "video_id": "WGVxAmmJUmY",
+      "business_name": "ShipFast; earlier Viral Bot, Habit Garden and other apps",
+      "description": "Reusable startup code boilerplate for developers; earlier portfolio spans escape-room marketing and small consumer/developer apps.",
+      "used_acquisition_channels": [
+        "Cold email / founder sales",
+        "Build in public / launch videos",
+        "Free utility tools",
+        "YouTube interview exposure",
+        "Facebook ads for earlier gloves business"
+      ]
+    },
+    {
+      "video_id": "8yCXyCN_NR0",
+      "business_name": "Stealth GPT",
+      "description": "AI text generation/rewriting marketed to evade AI-content detectors.",
+      "used_acquisition_channels": [
+        "AI directory / unpaid TikTok discovery",
+        "TikTok / Instagram UGC",
+        "Google ads"
+      ]
+    },
+    {
+      "video_id": "WctFUP4w0sc",
+      "business_name": "List Kit",
+      "description": "Verified lead-list data for businesses using cold email, with optional outbound-system setup.",
+      "used_acquisition_channels": [
+        "Existing agency/coaching customers",
+        "Cold email lead magnet",
+        "Paid ads / setup funnel",
+        "Content / affiliates / ecosystem"
+      ]
+    },
+    {
+      "video_id": "OoFqTMPW_3E",
+      "business_name": "Ship30for30; Premium Ghostwriting Academy; Write with AI; Typeshare",
+      "description": "Writing education/coaching, paid AI newsletter and publishing software portfolio.",
+      "used_acquisition_channels": [
+        "Twitter daily writing",
+        "Ghostwriting referrals",
+        "Community challenge / customer interviews"
+      ]
+    },
+    {
+      "video_id": "b5JhfGHafZA",
+      "business_name": "Castmagic",
+      "description": "Repurposes audio/video conversations into contextual show notes and other content.",
+      "used_acquisition_channels": [
+        "AppSumo lifetime launch",
+        "Paid creators / affiliates",
+        "Existing podcast / personal audience"
+      ]
+    },
+    {
+      "video_id": "trNGj1BN1GU",
+      "business_name": "The Birdhouse",
+      "description": "Twitter ghostwriting and content repurposing agency emphasizing client monetization rather than follower counts alone.",
+      "used_acquisition_channels": [
+        "Upwork",
+        "Twitter outbound / warm DMs",
+        "Content / referrals / inbound"
+      ]
+    },
+    {
+      "video_id": "akM6P97_0B8",
+      "business_name": "Late Checkout: LCA, You Probably Need a Robot, Design Scientist, Boring Holdings/Marketing/Ads, Multipreneur",
+      "description": "Holding company of innovation/design/marketing agencies, communities and AI-assisted tools.",
+      "used_acquisition_channels": [
+        "Audience → community → product",
+        "Niche social accounts"
+      ]
+    },
+    {
+      "video_id": "ptT0tfzeu8I",
+      "business_name": "Starter Story",
+      "description": "Retrospective of using founder-case-study posts to build a newsletter audience.",
+      "used_acquisition_channels": [
+        "Reddit full-text posts",
+        "Email audience capture"
+      ]
+    },
+    {
+      "video_id": "dphK9rh2F5U",
+      "business_name": "Sheets and Giggles",
+      "description": "Direct-to-consumer bedding brand with sheets, pillows, covers and later mattresses.",
+      "used_acquisition_channels": [
+        "Prelaunch email / crowdfunding",
+        "Facebook / Instagram / Google / Amazon ads",
+        "Podcast / YouTube sponsorships"
+      ]
+    },
+    {
+      "video_id": "7pCgbhUWW54",
+      "business_name": "Swim University",
+      "description": "Pool/hot-tub maintenance education via articles, videos, courses, newsletter and books.",
+      "used_acquisition_channels": [
+        "SEO educational articles",
+        "YouTube / short videos",
+        "Email marketing",
+        "Paid acquisition"
+      ]
+    },
+    {
+      "video_id": "zTKYJWAEl78",
+      "business_name": "Stazzy Internet Marketing; Recovery Local; Copyblogger and minority investments (caption spellings)",
+      "description": "SEO lead-generation agency and portfolio of healthcare/local media assets, writing education and software investments.",
+      "used_acquisition_channels": [
+        "Personal recovery blog / inbound",
+        "SEO commercial-intent pages"
+      ]
+    },
+    {
+      "video_id": "OKl0C3zg0LU",
+      "business_name": "Thomas Frank Notion templates: Ultimate Brain and Creator’s Companion",
+      "description": "Notion templates for personal productivity and creator/team content production, supported by educational video channel.",
+      "used_acquisition_channels": [
+        "Niche YouTube tutorials",
+        "Free templates / email funnel",
+        "Launch waitlist / long demonstration"
+      ]
+    },
+    {
+      "video_id": "u8sW-NhGfXw",
+      "business_name": "Nfy / Nnfi (caption variants)",
+      "description": "Ethereum-address lookup and notifications for unclaimed token airdrops; later acquired by Bankless.",
+      "used_acquisition_channels": [
+        "Viral Twitter product demo",
+        "Selective value-triggered email",
+        "Public campaigns / conferences"
+      ]
+    },
+    {
+      "video_id": "7LZ0MTkNr34",
+      "business_name": "Finn versus Finn",
+      "description": "Health/wellness product-comparison publishing business, later portfolio of about six niche sites.",
+      "used_acquisition_channels": [
+        "Organic long-tail search",
+        "Direct brand partnerships",
+        "Paid acquisition"
+      ]
+    },
+    {
+      "video_id": "6iqo7lNR_m0",
+      "business_name": "Van Man",
+      "description": "Handmade toothpaste, balms and other personal-care products marketed as animal-based natural alternatives.",
+      "used_acquisition_channels": [
+        "Twitter community / building in public",
+        "Instagram memes / founder engagement",
+        "Email marketing"
+      ]
+    },
+    {
+      "video_id": "uBGbvKScavk",
+      "business_name": "Epic Gardening",
+      "description": "Gardening education and physical gardening products including raised beds and seeds.",
+      "used_acquisition_channels": [
+        "Gardening blog / community traffic",
+        "Educational social content / audience demand"
+      ]
+    },
+    {
+      "video_id": "GGxUH6EXF9I",
+      "business_name": "Kao / Kalo (caption variants)",
+      "description": "Silicone wedding rings for people exercising or doing activities where metal rings are inconvenient.",
+      "used_acquisition_channels": [
+        "Personal connection / athlete seeding",
+        "Email outreach"
+      ]
+    },
+    {
+      "video_id": "G5cbMnFXcj0",
+      "business_name": "Charlie Chang channel portfolio and Paired staffing",
+      "description": "Finance/business educational YouTube channels monetized through affiliates, sponsors and ads; newer overseas recruitment business.",
+      "used_acquisition_channels": [
+        "YouTube search / evergreen education",
+        "Trend-aware video packaging",
+        "Existing media audience for staffing"
+      ]
+    },
+    {
+      "video_id": "IZsQqarWXtY",
+      "business_name": "Formula Bot, formerly Excel Formula Bot",
+      "description": "AI spreadsheet formula generation, in-sheet assistance and data analysis using natural-language questions.",
+      "used_acquisition_channels": [
+        "Coworker feedback",
+        "Reddit free launch"
+      ]
+    },
+    {
+      "video_id": "Gv2fzC96Z40",
+      "business_name": "Jenny AI (caption spelling)",
+      "description": "AI-assisted writing product that evolved from agency content generation toward a friendly writing workflow.",
+      "used_acquisition_channels": [
+        "Cold agency calls",
+        "Third-party viral Twitter thread",
+        "TikTok / Instagram creator content"
+      ]
+    },
+    {
+      "video_id": "vedkm3ZmHIE",
+      "business_name": "Design Joy; Scribbles; Productize Yourself",
+      "description": "Host analysis of solo subscription design service and related digital templates/course.",
+      "used_acquisition_channels": [
+        "Early low-price offer"
+      ]
+    },
+    {
+      "video_id": "T_wEmB5MapE",
+      "business_name": "Starter Story",
+      "description": "Founder recounts building business-case-study publication alongside software employment.",
+      "used_acquisition_channels": [
+        "Reddit story distribution",
+        "Newsletter / public progress"
+      ]
+    },
+    {
+      "video_id": "lWwZ-fsD8gM",
+      "business_name": "The Pathless Path; Strategy U; freelance/workshop activities",
+      "description": "Self-published book about work/life choices plus strategy education, coaching and consulting.",
+      "used_acquisition_channels": [
+        "Quora / blog writing",
+        "Podcast appearances",
+        "Book gifting"
+      ]
+    },
+    {
+      "video_id": "p3xa6mpxvOY",
+      "business_name": null,
+      "description": "Startup investment syndicate organizing deal-specific special-purpose vehicles for investors.",
+      "used_acquisition_channels": [
+        "VC / syndicate partnerships",
+        "Founder / angel / LP referrals"
+      ]
+    },
+    {
+      "video_id": "nzVcbrLl9VU",
+      "business_name": "Story ARB (caption spelling); planned personal holding company",
+      "description": "Ghostwriting agency helping B2B executives publish on Twitter/X and LinkedIn; first operating venture in intended portfolio.",
+      "used_acquisition_channels": [
+        "Founder Twitter audience / presales"
+      ]
+    },
+    {
+      "video_id": "e6COsh5wfNA",
+      "business_name": "Clip.co (caption spelling) and Smart Nonsense",
+      "description": "Animation/editing agency funds founders’ highly animated educational short-video and newsletter projects.",
+      "used_acquisition_channels": [
+        "Speculative sample work for major creators",
+        "Prominent-client association / network"
+      ]
+    },
+    {
+      "video_id": "i6kCkGmJc9M",
+      "business_name": "Draft.dev; unnamed acquired second business",
+      "description": "Technical marketing content created by practicing software engineers, editors and technical reviewers.",
+      "used_acquisition_channels": [
+        "Professional network",
+        "Referrals / customer job moves",
+        "Organic search / social",
+        "Cold outreach / other sources"
+      ]
+    },
+    {
+      "video_id": "IuoscQiQQLg",
+      "business_name": "Hush / Hush Blankets",
+      "description": "Weighted blankets, cooling bedding, pillows and mattresses developed with extensive customer interviews.",
+      "used_acquisition_channels": [
+        "Google search ads / preorders",
+        "Customer calls / email launches",
+        "Kickstarter",
+        "Dragon’s Den / earned publicity"
+      ]
+    },
+    {
+      "video_id": "wqN-gjnpns8",
+      "business_name": "Assembly: Hey Friends, Off Menu, Viral Cuts, Keyframe",
+      "description": "Portfolio of creator-partnered B2B agencies for YouTube, design, short video and animation.",
+      "used_acquisition_channels": [
+        "Creator cofounder distribution",
+        "Existing professional network"
+      ]
+    },
+    {
+      "video_id": "irEi7DVBHdA",
+      "business_name": null,
+      "description": "Unnamed brand selling AI-assisted ebooks via direct landing pages and Pinterest ads.",
+      "used_acquisition_channels": [
+        "Pinterest paid ads"
+      ]
+    },
+    {
+      "video_id": "9pP4qSrt5GU",
+      "business_name": "Copy MBA; unnamed email agency and freelance practice",
+      "description": "Copywriting retainers/email marketing agency that led to copywriting education program.",
+      "used_acquisition_channels": [
+        "Cold email to active advertisers",
+        "Professional relationships",
+        "Personal content / education audience"
+      ]
+    },
+    {
+      "video_id": "5MaPEK-yVVY",
+      "business_name": "Marketing Examine, Content Examine, Social Examine, Landing Page Examine, DTC Examine",
+      "description": "Portfolio of marketing newsletters publishing campaign analysis and practical content research.",
+      "used_acquisition_channels": [
+        "Personal outreach / friends",
+        "Twitter threads",
+        "Paid social acquisition",
+        "Newsletter referral networks",
+        "Sponsor outreach"
+      ]
+    },
+    {
+      "video_id": "Fk2J2U7669o",
+      "business_name": "The Danny Miranda Podcast",
+      "description": "Interview podcast and associated consulting helping others launch shows and connect with guests.",
+      "used_acquisition_channels": [
+        "Twitter guest outreach",
+        "Short clips / topic discovery"
+      ]
+    },
+    {
+      "video_id": "5C3YCTL-36c",
+      "business_name": "Tabs Chocolate",
+      "description": "Branded chocolate containing supplements marketed for sexual experience.",
+      "used_acquisition_channels": [
+        "Paid creator / repost network",
+        "Paid large meme pages",
+        "Google ads",
+        "Email / SMS"
+      ]
+    },
+    {
+      "video_id": "dXKzST0FE-A",
+      "business_name": "Design Joy",
+      "description": "Fixed-price subscription for asynchronous design requests handled personally by the founder.",
+      "used_acquisition_channels": [
+        "Product Hunt launch",
+        "Twitter / communities / building in public"
+      ]
+    },
+    {
+      "video_id": "v6IF-lVuvbs",
+      "business_name": null,
+      "description": "Personal knowledge business selling LinkedIn/content courses, newsletter sponsorships and a paid monthly copywriting email.",
+      "used_acquisition_channels": [
+        "LinkedIn / Twitter organic content",
+        "Newsletter / long-form articles"
+      ]
+    },
+    {
+      "video_id": "Km0FNcBI9CM",
+      "business_name": "M&A advisory firm (caption variants Every International / Happy International)",
+      "description": "Advises owners and buyers on selling established online businesses, after founder began flipping small websites and teaching the process.",
+      "used_acquisition_channels": [
+        "Educational book / course customers",
+        "Past-client referrals",
+        "Direct founder outreach"
+      ]
+    },
+    {
+      "video_id": "CnE_fLDqa7M",
+      "business_name": "Greek House; College Thread; Threadly; Athlete’s Thread",
+      "description": "Custom apparel for Greek organizations, campus departments and businesses, plus licensed college/athlete merchandise sold direct to consumers.",
+      "used_acquisition_channels": [
+        "Campus network / direct pitching",
+        "Cold email / outbound sales",
+        "Affiliates / ambassadors",
+        "Google paid search",
+        "Marketplaces / shopping listings"
+      ]
+    },
+    {
+      "video_id": "DZTApvWzMuY",
+      "business_name": "Sherman Shares (caption name)",
+      "description": "YouTube technology, gadgets and fitness content monetized mainly through product referrals and platform advertising.",
+      "used_acquisition_channels": [
+        "YouTube search / product reviews",
+        "Product-release timing / repeated formats",
+        "Creator network"
+      ]
+    },
+    {
+      "video_id": "BskeAo66er0",
+      "business_name": null,
+      "description": "Productized short animated videos and multi-format creative packages for funded B2B software companies.",
+      "used_acquisition_channels": [
+        "Twitter organic education",
+        "Cold email / direct messages",
+        "Paid ads for agency leads",
+        "Audience-led recruiting"
+      ]
+    }
+  ]
+}

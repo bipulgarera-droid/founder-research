@@ -1,0 +1,261 @@
+{
+  "id": "story-strike-market",
+  "business_name": "Strike.market",
+  "business_domain": "strike.market",
+  "source_url": "https://www.starterstory.com/stories/strike-market",
+  "content_sha256": "589cb23425a46fa80ced087ee07542d400c3587577818ff6a2fbbe2535713bbf",
+  "source_published_at": "2022-08-26T00:00:00+00:00",
+  "source_word_count": 2319,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:54:28.150756+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/strike-market",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1025,
+      "support_sha256": "4de991923c3a178c3d446b256b4bc35d4bfdfdcd6cd4f1ebcb5eee4461af545c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/strike-market",
+    "content_sha256": "589cb23425a46fa80ced087ee07542d400c3587577818ff6a2fbbe2535713bbf",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Nuxt.js",
+        "role": "Frontend/server-rendered site.",
+        "status": "used",
+        "context": "Frontend/server-rendered site.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/strike-market#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 782,
+            "char_end": 789,
+            "support_sha256": "d9b553071b1e8e70faa872351dcd7faa4aee09d48ee8362a7eda7a7b10670749"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Development.",
+        "status": "used",
+        "context": "Development.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/strike-market#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 177,
+            "char_end": 183,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Operations.",
+        "status": "used",
+        "context": "Operations.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/strike-market#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 185,
+            "char_end": 201,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mailgun",
+        "role": "Email.",
+        "status": "used",
+        "context": "Email.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/strike-market#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 207,
+            "char_end": 214,
+            "support_sha256": "521022eba17e14b768c0eb73222ef24486a403e911cc989ee286f8a0028c8274"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "DigitalOcean",
+        "role": "Managed servers.",
+        "status": "used",
+        "context": "Managed servers.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/strike-market#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 245,
+            "char_end": 258,
+            "support_sha256": "c3ecc6773b5c335703b0bc5c0a5bfbde165a852c72640c9825ec1f19a59448d6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon CDN",
+        "role": "Content delivery; specific Amazon product not named.",
+        "status": "used",
+        "context": "Content delivery; specific Amazon product not named.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/strike-market#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 263,
+            "char_end": 278,
+            "support_sha256": "7a74926450af85925d162ed6a538f506d73c75beb78cad555ba4f4e9ffa462d9"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Stock-research site aggregating financial and alternative company data, initially supported by ads.",
+  "customer": "Individual stock researchers seeking company signals in one interface.",
+  "problem": "Alternative data is fragmented and conventional research sites can be slow or hard to use.",
+  "business_model": "Advertising initially; premium data subscription planned.",
+  "pricing_at_source_date": "Core data free; future subscription price undisclosed.",
+  "build": {
+    "summary": "Four-person team built prototype and Nuxt.js frontend with custom backend over about six months; substantial rendering/data-cleaning work.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/strike-market#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1562,
+      "support_sha256": "2810d397158e4d50b7b3c0935e1c2e7fc4f8bd94bec96d8c3746bc677560d8c6"
+    }
+  },
+  "advantages": [
+    "Experienced agency owner funded development from agency profits and recruited senior team."
+  ],
+  "replication_notes": [
+    "Data aggregation requires ongoing cleaning, parser monitoring and licensing, not just a dashboard.",
+    "Ad-supported research needs traffic scale; existing agency revenue subsidized the project."
+  ],
+  "evidence_gaps": [
+    "Not profitable; monthly revenue only vaguely described as hundreds.",
+    "Agency $1m annual revenue is separate from Strike.Market.",
+    "No paid-acquisition return or unit economics; expensive planned data features not yet delivered."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Google organic search",
+      "status": "used",
+      "tactic": "SEO, sitemaps and performance work; early search traffic still small.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/strike-market#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1526,
+        "support_sha256": "35e5c118ebd7cc4a234e1ee32322f214e6b7fbafc667707992e8fc4f6eae8d1f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Twitter ads and content",
+      "status": "used",
+      "tactic": "Shared example company data and promoted posts to investor audiences.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/strike-market#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1008,
+        "support_sha256": "f12eff8e0f469032920fa139f49c2c232259e5507ed489cec2002b238c1f3315"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Hacker News",
+      "status": "used",
+      "tactic": "Feedback and thousands of visits after posting.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/strike-market#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1008,
+        "support_sha256": "f12eff8e0f469032920fa139f49c2c232259e5507ed489cec2002b238c1f3315"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "About 2,000 launch visits, below founder expectations.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/strike-market#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1526,
+        "support_sha256": "35e5c118ebd7cc4a234e1ee32322f214e6b7fbafc667707992e8fc4f6eae8d1f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Development investment",
+      "value": 150000,
+      "unit": "money",
+      "period": "cumulative through interview",
+      "currency": "unspecified_dollar",
+      "qualifier": "Approximate; funded by separate agency",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/strike-market#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1115,
+        "char_end": 1144,
+        "support_sha256": "5345087019efd90423ccc6a0dc3ee1b40ff4b99e66a68c95f6bcc8151d14335e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-08-26T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Daily visits",
+      "value": 1000,
+      "unit": "visits",
+      "period": "per day at source date",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/strike-market#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 79,
+        "char_end": 105,
+        "support_sha256": "60da7560c50b7579059f90dfcebf00d9a0a6711fe2ae9eaafe0fa67d619dbfa6"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-08-26T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

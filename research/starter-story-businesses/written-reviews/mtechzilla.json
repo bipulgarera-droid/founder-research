@@ -1,0 +1,299 @@
+{
+  "id": "story-mtechzilla",
+  "business_name": "MTechZilla",
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/mtechzilla",
+  "content_sha256": "db7729939616b7f2ed1cf1913440428da4de4fe580995093e0c34528c8678401",
+  "source_published_at": "2023-04-03T00:00:00+00:00",
+  "source_word_count": 3494,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:55:58.344710+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/mtechzilla",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 2560,
+      "support_sha256": "35dd522962913ba24307c6fb94cc7aa23f1e09d476da28e61c52692e2e5e8c1c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/mtechzilla",
+    "content_sha256": "db7729939616b7f2ed1cf1913440428da4de4fe580995093e0c34528c8678401",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Next.js",
+        "role": "Agency website",
+        "context": "Initial company site.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mtechzilla#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1450,
+            "char_end": 1457,
+            "support_sha256": "30b7f8482c4f570c063e4dff04b91ddc9b2b5f535ac70fedffb1cf34e0d23ec6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "Website hosting",
+        "context": "Company website hosting.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mtechzilla#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1475,
+            "char_end": 1481,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ghost",
+        "role": "Content",
+        "context": "Company blog.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/mtechzilla#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1748,
+            "char_end": 1753,
+            "support_sha256": "df1bc4984a055e10b2863eb03abf11701cb63a1e2371dc398889e8291812fb80"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Productivity",
+        "context": "Email, storage and communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mtechzilla#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 117,
+            "char_end": 133,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Code management.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mtechzilla#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 399,
+            "char_end": 405,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "Project management",
+        "context": "Development tasks.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mtechzilla#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 695,
+            "char_end": 699,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "Documentation",
+        "context": "Requirements and shared knowledge.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/mtechzilla#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 704,
+            "char_end": 714,
+            "support_sha256": "44582e0db5b0835aeb455646b18712a06999a8d89d8141f78b3ae3b3772f3c27"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "services",
+  "description": "MTechZilla is a remote agency designing and building custom websites and mobile applications for clients.",
+  "customer": "Businesses and individuals outsourcing application development, particularly in Europe and the US.",
+  "problem": "Clients need technical delivery tailored to their requirements without building their own development team.",
+  "business_model": "Custom development services; no owned subscription product established.",
+  "pricing_at_source_date": "Early discounts and incentives offered; rates and contract structure undisclosed.",
+  "acquisition": [
+    {
+      "channel": "Technical content",
+      "tactic": "Founder articles on dev.to and freeCodeCamp attracted an initial client; later own blog and case studies supported search visibility.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/mtechzilla#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2933,
+        "support_sha256": "38c757c292f47e444be7f4e11e66b893d9d529e2094bfd4fffe63cdbf27b732e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Existing clients/referrals",
+      "tactic": "Moved earlier contract clients into the agency; most later leads came from word of mouth.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/mtechzilla#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 3010,
+        "support_sha256": "83e792fb0084efeb4cc88589df705c234f61320e227a03e6448379e41657fa8c"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "tactic": "Explicitly relies on organic content and referrals instead of paid ads.",
+      "status": "not_used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/mtechzilla#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2745,
+        "support_sha256": "5e6528b35315acea8838ecc93729b892cafbb6232e6ff9beb0a41c583adc1c38"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer feedback",
+      "tactic": "Monthly forms and adaptable delivery workflows supported long-term client relationships.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/mtechzilla#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2745,
+        "support_sha256": "5e6528b35315acea8838ecc93729b892cafbb6232e6ff9beb0a41c583adc1c38"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported annual growth",
+      "value": 200,
+      "unit": "percent/year",
+      "currency": null,
+      "period": "First two years to April 2023",
+      "qualifier": "Growth measure and base unspecified; not assumed revenue growth",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/mtechzilla",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1873,
+        "char_end": 1929,
+        "support_sha256": "d3227f5eb24801f22444db7755651c7066f8cc19376d8a034b2959fead2bb558"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 15,
+      "unit": "people",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/mtechzilla#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 75,
+        "char_end": 117,
+        "support_sha256": "0f4b158d41a53d8ebb61c795df57fe1b6e424d7c7c616a3a61c433bcbe0d3d36"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Clients served",
+      "value": 5,
+      "unit": "clients",
+      "currency": null,
+      "period": "First two years",
+      "qualifier": "More than five; active/customer revenue concentration unknown",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/mtechzilla",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1812,
+        "char_end": 1849,
+        "support_sha256": "35d7ef91d0d2c3e909503c88c9e58dd21fe49af3dea02d009157a09c5c822781"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-04-03T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder tested demand through contract work before creating an agency. Built company site in Next.js on Vercel and added Ghost blog. Delivery evolved from Kanban toward a mixed Kanban/sprint workflow; remote hiring replaced unsuccessful local recruiting.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/mtechzilla#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2933,
+      "support_sha256": "38c757c292f47e444be7f4e11e66b893d9d529e2094bfd4fffe63cdbf27b732e"
+    }
+  },
+  "advantages": [
+    "Founder programming experience, existing client work and technical writing ability.",
+    "Remote team broadened hiring access and repeat clients supported continuity."
+  ],
+  "replication_notes": [
+    "Service headcount and client software users are not SaaS subscribers.",
+    "Early content reached prospective clients, but several months were needed to expand beyond initial relationships.",
+    "Hiring advertisements mention technologies not otherwise confirmed in delivered projects; exclude those from actual stack claims."
+  ],
+  "evidence_gaps": [
+    "No revenue amount, profit, hourly/project price, CAC or quantitative retention.",
+    "Claimed growth lacks a denominator and financial reconciliation."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

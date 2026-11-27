@@ -1,0 +1,71 @@
+[
+  {
+    "slug":"talknotes-the-ai-voice-notes-app",
+    "description":"Turns recorded voice notes into structured outputs such as outlines, lists and draft articles using AI transcription and rewriting.",
+    "customer":"Content creators and entrepreneurs who want to turn spoken ideas into usable material",
+    "problem":"Capture thoughts by speaking and organize them without manually typing and restructuring every note.",
+    "business_model":"Consumer/prosumer subscriptions, with discounted annual billing and an earlier one-time annual-access offer",
+    "pricing_at_source_date":"Exact current prices are absent; annual subscriptions were heavily discounted to improve upfront cash flow.",
+    "acquisition":[
+      {"channel":"Paid advertising","status":"used","tactic":"Ads became the main acquisition channel, at roughly $50 per acquired customer. Annual upfront payments reportedly allowed ad break-even and reinvestment; complete profit accounting was not available.","section_index":4,"additional_section_indices":[5]},
+      {"channel":"SEO and free tools","status":"used","tactic":"The founder reports only three blog-driven sales and free tools that generated traffic without conversion, so this did not become a reliable acquisition engine at the time.","section_index":4},
+      {"channel":"Directories, Twitter and Product Hunt","status":"used","tactic":"The first launch generated over 1,000 free users and seven annual purchases; a Product Hunt launch two months later coincided with reaching $1K MRR.","section_index":3}
+    ],
+    "reported_metrics":[
+      {"metric":"Reported MRR component","value":4000,"unit":"money","currency":"USD","period":"At source date","qualifier":"Source separately describes approximately $5K total receipts including annual payments; definitions are not reconciled","section_index":0,"support":"$4000 MRR + Some yearly subscriptions"},
+      {"metric":"Customer acquisition cost","value":50,"unit":"money","currency":"USD","period":"At source date; cohort and attribution window unspecified","qualifier":"Approximately; self-reported","section_index":4,"support":"It costs me $50 or so to get a customer."},
+      {"metric":"Reported churn upper bound","value":10,"unit":"percent","currency":null,"period":"Period not specified in source","qualifier":"Under 10%; customer/revenue churn definition absent","section_index":4,"support":"the churn is under 10%"},
+      {"metric":"Prototype direct API cost","value":10,"unit":"money","currency":"USD","period":"Prototype development only","qualifier":"Under $10; excludes founder labor and later operating costs","section_index":2,"support":"It probably cost me under $10 in total"}
+    ],
+    "build":{"summary":"The founder made the core recording-to-structured-text flow in three or four days, then polished a landing page. This followed learning to code, numerous app launches and an earlier sale that provided runway; the low API bill is not a complete startup cost.","section_index":2,"additional_section_indices":[1]},
+    "advantages":["Prior ecommerce/freelance marketing experience and repeated product-launch practice.","Savings and proceeds from a previous app sale allowed experimentation without immediate income."],
+    "replication_notes":["Analyst interpretation: annual cash collection may finance ads without establishing realized lifetime profit; model future service/API obligations.","Use paid demand as validation while measuring actual cohort retention and total costs, which this account does not fully report."],
+    "evidence_gaps":["The founder explicitly says actual profit and costs are unknown, despite calling the app profitable.","Revenue, annual cash receipts and MRR are presented with overlapping definitions.","Churn lacks a period and denominator; advertised break-even is not a complete net-margin calculation.","The founder warns the initial novelty had faded; the same launch conditions should not be assumed repeatable."]
+  },
+  {
+    "slug":"how-i-turned-my-teenage-hobby-into-a-profitable-static-web-hosting-service",
+    "description":"Simple static-site hosting through file upload, designed for prototypes, demos, small projects and people unfamiliar with conventional hosting.",
+    "customer":"Designers, freelancers, agencies, students and developers needing simple hosting for custom content",
+    "problem":"Conventional hosting or website builders add complexity when someone only wants to upload and share a small web project.",
+    "business_model":"Freemium hosting SaaS with paid limits and features",
+    "pricing_at_source_date":"November 2021: Pro $14/month and Pro Plus $18/month, with annual-payment discounts.",
+    "acquisition":[
+      {"channel":"SEO","status":"used","tactic":"After trying numerous channels, the founder attributes about 80% of traffic to search. Low-competition keyword landing pages took around six months to begin delivering meaningful results.","section_index":4},
+      {"channel":"Communities","status":"used","tactic":"Reddit, Indie Hackers and startup Slack groups brought the first approximately 200 users and informed the paid feature set.","section_index":3},
+      {"channel":"Paid advertising","status":"not_used","tactic":"No ads were running at the source date. This does not mean acquisition was economically free: the article also lists growth contractors, tools and a marketing consultant.","section_index":5}
+    ],
+    "reported_metrics":[
+      {"metric":"Monthly recurring revenue","value":2000,"unit":"money","currency":"USD","period":"At dated source","qualifier":"Approximately; self-reported","section_index":5,"support":"Monthly Recurring Revenue (MRR) is ~$2000"},
+      {"metric":"Revenue remaining after infrastructure only","value":95,"unit":"percent","currency":null,"period":"At source date; excludes other expenses","qualifier":"Approximately; not net profit margin","section_index":5,"support":"~95% is profit if we just take into account only our infrastructure costs"},
+      {"metric":"Average customer lifetime value","value":74,"unit":"money","currency":"USD","period":"At source date; method unspecified","section_index":5,"support":"Average customer lifetime value: $74"},
+      {"metric":"Traffic attributed to SEO","value":80,"unit":"percent","currency":null,"period":"After early channel testing; exact window unspecified","section_index":4,"support":"80% of our traffic ultimately came from just one - SEO"}
+    ],
+    "build":{"summary":"An experienced developer gave himself a one-month part-time deadline for a free, single-page ZIP-upload hosting tool. Login, site management, custom domains and password protection were added after repeated user requests and became premium features.","section_index":2,"additional_section_indices":[3]},
+    "advantages":["Computer-science, web design and hosting experience before the project.","A deliberately narrow upload workflow and later help from a marketing consultant."],
+    "replication_notes":["Analyst interpretation: focus paid tiers on repeatedly requested use cases rather than copying a full hosting platform.","Allow for a long search-discovery period and include content, contractor and founder costs when assessing profitability."],
+    "evidence_gaps":["The stated 95% figure excludes growth tools, services, contractors and founder labor; it is not complete net profit.","The zero-acquisition-cost statement omits the cost of creating and promoting search content.","The first year remained below $100 MRR; later doubling is historical, not a future growth guarantee."]
+  },
+  {
+    "slug":"i-bootstrapped-a-3-6m-year-online-review-software-in-180-days",
+    "description":"Automates customer feedback requests by email/text and aggregates online reviews into a business dashboard. The described historical workflow routes satisfied and dissatisfied customers differently.",
+    "customer":"Local and online businesses seeking more customer feedback and reviews, initially retail healthcare practices",
+    "problem":"Manually requesting, tracking and responding to customer feedback was repetitive and inconsistently completed.",
+    "business_model":"Subscription review-management software",
+    "pricing_at_source_date":null,
+    "acquisition":[
+      {"channel":"Founder network and phone sales","status":"used","tactic":"Existing healthcare relationships supplied the first customers; subsequent cold calls refined the pitch and objections before paid advertising.","section_index":3},
+      {"channel":"Google Ads","status":"used","tactic":"Google became the retained paid channel after the founder funded experiments through early sales. Ads were later described as the largest expense, but CAC/ROAS figures are absent.","section_index":4},
+      {"channel":"Facebook ads","status":"stopped","tactic":"The founder stopped after several months because campaign economics did not work.","section_index":4,"excerpt":"I stopped running Facebook ads after a few months"},
+      {"channel":"SEO and helpful articles","status":"used","tactic":"Search terms from PPC campaigns informed practical review-related articles that continued attracting visitors years later.","section_index":4}
+    ],
+    "reported_metrics":[
+      {"metric":"Monthly top-line revenue","value":300000,"unit":"money","currency":"USD","period":"At October 2021 source, after March 2016 launch","qualifier":"More than; self-reported revenue, not profit","section_index":0,"support":"over $300k/month in topline"},
+      {"metric":"Initial build and business setup spend","value":30000,"unit":"money","currency":"USD","period":"Nearly six-month initial launch process","qualifier":"A little under; excludes the value of founder time","section_index":2,"support":"At this point, I had spent a little under $30k."},
+      {"metric":"Internal team size","value":5,"unit":"people","currency":null,"period":"At source date; additional freelancers/agencies also used","section_index":5,"support":"an in-house team of 5"}
+    ],
+    "build":{"summary":"The first two freelance developer attempts failed or moved too slowly; a third delivered a working app in eight weeks, at the end of nearly six months overall. Twilio handled communications, with a WordPress marketing site and custom application code.","section_index":2},
+    "advantages":["Years of healthcare marketing experience and existing clients who had already tested the manual process.","Sales conversations supplied detailed objections and customer language before ad spending."],
+    "replication_notes":["Analyst interpretation: validate the manual workflow and sales process before outsourcing a full product.","The title should not imply $300K monthly revenue was reached in 180 days: the article distinguishes the roughly six-month build from years of subsequent growth."],
+    "evidence_gaps":["Actual subscription prices, numerical churn, CAC, gross margin and payback are not disclosed.","Manual founder selling had a time cost even when advertising spend was zero.","The historical selective-review workflow is described, but compatibility with review-platform rules and customer-consent requirements is not assessed in this source."]
+  }
+]

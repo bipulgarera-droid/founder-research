@@ -1,0 +1,496 @@
+[
+  {
+    "slug": "seojuice-io",
+    "business_type": "software_product",
+    "description": "SEOJuice is Vadim Kravcenko and Lida Stepul’s automated on-page SEO tool. The 2025 interview reports $8k MRR and profitability while explicitly acknowledging unresolved customer fit and roughly ten-percent churn.",
+    "customer": "Website owners who want internal linking and metadata improvements without manual work or agency retainers; larger sites appear stickier.",
+    "problem": "Maintaining links, image metadata and accessibility details across many pages is repetitive.",
+    "business_model": "Subscription optimization service using a backend and JavaScript snippet.",
+    "pricing_at_source_date": "No plan prices. Messaging and early customer interviews influenced pricing; larger referred clients chose higher plans.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt",
+        "status": "used",
+        "tactic": "Number-two product-of-day launch brought first paying customers after Show HN received a weaker response.",
+        "section_index": 1
+      },
+      {
+        "channel": "Google Ads",
+        "status": "used",
+        "tactic": "Worked during initial six months but also wasted substantial money through poor campaign understanding; no profitable CAC demonstrated.",
+        "section_index": 4
+      },
+      {
+        "channel": "Referrals and newsletters",
+        "status": "used",
+        "tactic": "Later produced more conversions. Founder says referred users retain longer and choose higher plans; affiliate program included.",
+        "section_index": 4
+      },
+      {
+        "channel": "Reddit and social",
+        "status": "used",
+        "tactic": "Co-founder spends significant time engaging; considered second-best current channel after word of mouth.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 8000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "approximately at May2025 interview",
+        "section_index": 0,
+        "support": "around $8K in MRR"
+      },
+      {
+        "metric": "Reported churn",
+        "value": 10,
+        "unit": "percent",
+        "currency": null,
+        "period": "around at interview; interval and logo/revenue definition unstated",
+        "section_index": 5,
+        "support": "around 10% churn"
+      },
+      {
+        "metric": "Optimized pages",
+        "value": 10000000,
+        "unit": "pages",
+        "currency": null,
+        "period": "cumulative milestone, not customers",
+        "section_index": 4,
+        "support": "10 million optimized pages"
+      }
+    ],
+    "build": {
+      "summary": "Developer first solved his own blog maintenance with Python, basic HTML and a JavaScript snippet instead of editing WordPress databases. Added a dashboard/payments and a single landing page. Lida joined roughly seven months later to lead operations and growth; founder still worked a main job.",
+      "section_index": 1
+    },
+    "tools": [
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "python backend"
+      },
+      {
+        "name": "HTML",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "basic HTML"
+      },
+      {
+        "name": "JavaScript snippet",
+        "role": "website integration",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "a JS snippet"
+      },
+      {
+        "name": "Bootstrap CSS",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "bootstrap CSS"
+      },
+      {
+        "name": "Flowbite",
+        "role": "landing page",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "Flowbite"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "former",
+        "context": "",
+        "section_index": 1,
+        "support": "stripe payments"
+      },
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "switching to Paddle"
+      },
+      {
+        "name": "Customer.io",
+        "role": "lifecycle email",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Customer.io campaigns"
+      }
+    ],
+    "advantages": [
+      "Developer’s own site supplied an initial test case; complementary co-founder handled positioning and marketing, with job income supporting continued work."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a one-time optimization need can undermine subscription retention. Validate recurring value for a narrow site size and workflow before scaling paid clicks; user-visible reports do not themselves prove ranking improvements."
+    ],
+    "evidence_gaps": [
+      "No profit amount, CAC, ad spend, churn period, prices or retained-cohort figures. Search-engine rendering and traffic benefits are founder claims. Mentioned React/Angular/NextJS examples are not confirmed stack usage."
+    ]
+  },
+  {
+    "slug": "shader",
+    "business_type": "software_product",
+    "description": "Shader is Darya Sesitskaya’s prompt-based augmented-reality creation app. This April2024 account reports user adoption and funding while paid subscriptions and B2B integration revenue were still being developed.",
+    "customer": "Consumers creating personalized AR effects; future customers could include video/streaming platforms.",
+    "problem": "Conventional AR creation demands design and coding skills that casual creators lack.",
+    "business_model": "Planned consumer PRO subscription and future SDK/API integrations; no established revenue model outcome.",
+    "pricing_at_source_date": "No prices or paid-subscriber counts; monetization was future work.",
+    "acquisition": [
+      {
+        "channel": "Demo videos and community",
+        "status": "used",
+        "tactic": "Discord, Twitter and TikTok demonstrations attracted testers; community polls supplied product feedback.",
+        "section_index": 4
+      },
+      {
+        "channel": "Product Hunt and launch publicity",
+        "status": "used",
+        "tactic": "Product Hunt increased visibility during launch; first two months reportedly brought twenty-five thousand users.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Initial user adoption",
+        "value": 25000,
+        "unit": "users",
+        "currency": null,
+        "period": "within first two months of public launch",
+        "section_index": 3,
+        "support": "Within the first two months, we amassed 25k users"
+      },
+      {
+        "metric": "Initial funding",
+        "value": 610000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "raised through Betaworks program and investors",
+        "section_index": 2,
+        "support": "first $610,000"
+      },
+      {
+        "metric": "Early testers",
+        "value": 1500,
+        "unit": "individuals",
+        "currency": null,
+        "period": "April–December2023 website/community engagement",
+        "section_index": 3,
+        "support": "attracting 1500 eager individuals"
+      }
+    ],
+    "build": {
+      "summary": "Founder had a decade in design/growth and AR experience at WANNABY and Snap. Designed demos herself, recruited previous startup engineers and worked on accurate facial representation across lighting and skin types. Initially self-funded for about half a year with engineers working unpaid until fundraising.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Discord",
+        "role": "team and user community",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Discord"
+      }
+    ],
+    "advantages": [
+      "Specialist AR/computer-vision expertise, prior colleagues, investor access and demonstrated prototypes supported a technically demanding consumer product."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test repeat creation and willingness to pay before large promotion spend. User counts and investor backing are not revenue validation; reliable inclusive camera behavior and collaborative specialist work are substantial execution requirements."
+    ],
+    "evidence_gaps": [
+      "No revenue, price, retention, paid-acquisition cost, model costs or complete stack. Twenty-five-thousand users is repeated for web and overall launch without disjoint cohorts; do not add counts. Prior WANNABY acquisition is not Shader proceeds."
+    ]
+  },
+  {
+    "slug": "acquiring-a-wordpress-plugin-and-growing-its-revenue-50",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Southport Ventures acquired Site Alert from Frank Corso in April2021 and grew a website-monitoring subscription business. The 2022 account is an acquisition case; a later publisher note says the business shut down in2023.",
+    "customer": "Nontechnical owners managing roughly one to fifty ordinary websites.",
+    "problem": "Owners need simple alerts for downtime, broken links/images and performance issues without complex IT monitoring.",
+    "business_model": "Paid monitoring supported by a free WordPress plugin acquisition channel.",
+    "pricing_at_source_date": "No plan or acquisition price; buyers experimented with pricing after purchase.",
+    "acquisition": [
+      {
+        "channel": "WordPress plugin directory",
+        "status": "used",
+        "tactic": "Established free plugin and creator reputation remained strongest channel, supplying steady organic customers.",
+        "section_index": 4
+      },
+      {
+        "channel": "Existing agency clients",
+        "status": "used",
+        "tactic": "Buyers onboarded clients from their software-development company and used the tool themselves.",
+        "section_index": 3
+      },
+      {
+        "channel": "Google PPC",
+        "status": "used",
+        "tactic": "Added paid search to diversify beyond WordPress; described as difficult and secondary, with no channel profitability.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid newsletters",
+        "status": "planned",
+        "tactic": "Newsletter placements and additional advertising/content were future experiments.",
+        "section_index": 5
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Revenue growth",
+        "value": 51,
+        "unit": "percent",
+        "currency": null,
+        "period": "since April2021 acquisition at March2022 interview",
+        "section_index": 5,
+        "support": "grown revenue 51% since buying it in April 2021"
+      },
+      {
+        "metric": "Net profit margin",
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "period": "well over at interview; accounting scope absent",
+        "section_index": 5,
+        "support": "net profit margin of well over 50%"
+      },
+      {
+        "metric": "Plugin downloads",
+        "value": 239000,
+        "unit": "downloads",
+        "currency": null,
+        "period": "over, all-time",
+        "section_index": 5,
+        "support": "over 239K all-time downloads"
+      }
+    ],
+    "build": {
+      "summary": "Bought an existing codebase/customer base through a MicroAcquire connection, then redesigned marketing with a purchased theme. Buyers combined product-design and engineering backgrounds. Services ran on Flask/Python and Amazon Lightsail; acquisition cost and ongoing workload not disclosed.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "Amazon Lightsail",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Amazon Lightsail"
+      },
+      {
+        "name": "Flask",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Flask"
+      },
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Python"
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "WordPress"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Stripe"
+      },
+      {
+        "name": "ProfitWell",
+        "role": "subscription analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "ProfitWell"
+      },
+      {
+        "name": "fullstory",
+        "role": "funnel analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "fullstory"
+      },
+      {
+        "name": "ConvertKit",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "ConvertKit"
+      }
+    ],
+    "advantages": [
+      "Acquired established distribution, a working product and customers; own agency clients supplied another immediate audience."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: buying distribution can reduce launch uncertainty, but verify retention, owner labor, platform concentration and purchase valuation. Historic growth and margin do not explain the subsequent shutdown or prove passive income."
+    ],
+    "evidence_gaps": [
+      "No absolute revenue, acquisition price, CAC, churn, staffing cost or reason for later closure. Platform directory dependence remained material despite paid-channel experimentation."
+    ]
+  },
+  {
+    "slug": "sitegpt",
+    "business_type": "software_product",
+    "description": "SiteGPT is Bhanu Teja’s website-content chatbot platform. The 2023 story combines a strong launch with severe first-cohort churn and ongoing attempts to find durable business customers.",
+    "customer": "Website operators wanting visitors to query their content through a chatbot.",
+    "problem": "Visitors need a conversational route to information already present across a website.",
+    "business_model": "Paid-only SaaS, priced to accommodate OpenAI and vector-database costs; no free plan.",
+    "pricing_at_source_date": "Exact prices absent. Founder avoided free users because he lacked confidence converting them and feared usage bills.",
+    "acquisition": [
+      {
+        "channel": "Existing Twitter audience",
+        "status": "used",
+        "tactic": "Launched March30 to about ten thousand followers built over3.5years. Viral sharing generated first customers within an hour and about15k launch-day visitors.",
+        "section_index": 3
+      },
+      {
+        "channel": "Hacker News and Product Hunt",
+        "status": "used",
+        "tactic": "Show HN reached front page and Product Hunt number-one day/number-four week; subsequent organic sharing sustained discovery.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 15000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "around six months after launch at October2023 interview",
+        "section_index": 0,
+        "support": "around $15k MRR"
+      },
+      {
+        "metric": "Launch-month MRR",
+        "value": 10000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "crossed within first month",
+        "section_index": 5,
+        "support": "crossed $10k MRR"
+      },
+      {
+        "metric": "Following-month churned revenue",
+        "value": 5000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "after initial launch month",
+        "section_index": 5,
+        "support": "$5k churn the next month"
+      },
+      {
+        "metric": "Following-month customer churn",
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "period": "almost after first month; founder describes approximate cohort loss",
+        "section_index": 5,
+        "support": "Almost 50% of customers churned"
+      }
+    ],
+    "build": {
+      "summary": "Built a minimal website-to-chatbot flow in two to three weeks, reusing infrastructure from separate product Feather. Paddle approval added weeks before launch. Traffic exposed attacks and operational issues; a knowledgeable Twitter contact helped. Product-market fit remained unresolved months later.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Remix",
+        "role": "frontend",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Remix"
+      },
+      {
+        "name": "Cloudflare Workers",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Cloudflare Workers"
+      },
+      {
+        "name": "Fauna",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Fauna"
+      },
+      {
+        "name": "Open AI",
+        "role": "AI provider",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Open AI"
+      },
+      {
+        "name": "Pinecone",
+        "role": "vector database",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Pinecone"
+      },
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Paddle"
+      },
+      {
+        "name": "ChartMogul",
+        "role": "subscription analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "ChartMogul"
+      }
+    ],
+    "advantages": [
+      "An existing product, infrastructure and several years of public audience-building supported the short development and launch timeline."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this case warns directly against copying launch tactics as a success guarantee. Identify a persistent paid business need and measure retained cohorts before buying acquisition, especially when AI curiosity initially drives subscriptions."
+    ],
+    "evidence_gaps": [
+      "No profit, API bills, current churn, prices, paid-channel result or customer count. Feather’s separate $4k–$5k MRR must not be combined. Founder explicitly says identical launch tactics would not reliably reproduce the result."
+    ]
+  }
+]

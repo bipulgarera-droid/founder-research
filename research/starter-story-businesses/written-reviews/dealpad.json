@@ -1,0 +1,317 @@
+{
+  "id": "story-dealpad",
+  "business_name": "Dealpad",
+  "business_domain": "dealpad.io",
+  "source_url": "https://www.starterstory.com/stories/dealpad",
+  "content_sha256": "ac52aa39c2b95b58eded1edba4cedca94ac567400397f8309f24a4cfca4e2b0f",
+  "source_published_at": "2022-10-19T00:00:00+00:00",
+  "source_word_count": 2701,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:46:01.105387+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/dealpad#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1560,
+      "support_sha256": "0057be49ba62e99e1e60e7fede57419c5cd31dfb1437841a4b472939e9530ac8"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/dealpad",
+    "content_sha256": "ac52aa39c2b95b58eded1edba4cedca94ac567400397f8309f24a4cfca4e2b0f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dealpad#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 35,
+            "char_end": 68,
+            "support_sha256": "5c5e778c475f9d06ee64a0a5c3e74da03f2f8f9ece8c79b0d0470407d15f00fd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM and support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dealpad#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 70,
+            "char_end": 105,
+            "support_sha256": "b61ec16a1ac9ff4d5123a554d317ab91101dd3ed702a090ee42dd3e9ba15b268"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ClickUp",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dealpad#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 107,
+            "char_end": 141,
+            "support_sha256": "f9bbe13fa3e0c02f5ba85c5921e5aa3421387eb3fa17c64d03d07a91c93f9ebd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "workspace",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dealpad#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 143,
+            "char_end": 187,
+            "support_sha256": "df128259e8e2a7cfc05930ba7eb13daba25e7ecb2c7c25066916439aa60f3908"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Klenty",
+        "role": "email automation",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dealpad#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 245,
+            "char_end": 274,
+            "support_sha256": "52288b69915099146b911e394d9438445abb8d64d723ec5ad54aa1c6787375a8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Dealpad.io",
+        "role": "sales execution",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/dealpad#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 276,
+            "char_end": 308,
+            "support_sha256": "b9d40061b388a91d18273875896eab5362188b650f6007186f7eebb72876cd33"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Dealpad provides shared digital sales rooms where B2B sellers and buying teams coordinate content, stakeholders and action plans. Its early commercial traction followed a pre-revenue pivot away from directly translating an established Excel sales framework.",
+  "customer": "Primarily SaaS organizations with $2m–$200m ARR, selling through multi-stakeholder buying processes.",
+  "problem": "Buyers lack one coordinated evaluation space and sellers struggle to agree actions, engage stakeholders and keep deals moving.",
+  "business_model": "Annual software licenses with automatic renewal and a minimum twelve-month contract.",
+  "pricing_at_source_date": "Per-customer price not disclosed; annual contracts stated. Published ARR is not monthly cash collections.",
+  "acquisition": [
+    {
+      "channel": "Paid advertising",
+      "status": "stopped",
+      "tactic": "LinkedIn ads and PPC tests generated no converted leads according to the founder; paid ads were quickly switched off.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1651,
+        "support_sha256": "e6068384549611b08ac9b1c35a0ef114c5214547c4a781fd96c4c45a5f8f3a05"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personalized outbound",
+      "status": "used",
+      "tactic": "Automated email sequences contained no more than fifty contacts to preserve personalization, supported by LinkedIn outreach and repeated hook testing.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1651,
+        "support_sha256": "e6068384549611b08ac9b1c35a0ef114c5214547c4a781fd96c4c45a5f8f3a05"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn content",
+      "status": "used",
+      "tactic": "Ebooks, graphics and one-page resources grew the audience and generated leads; the team focused only on tightly matched prospects.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1651,
+        "support_sha256": "e6068384549611b08ac9b1c35a0ef114c5214547c4a781fd96c4c45a5f8f3a05"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Podcast relationships",
+      "status": "used",
+      "tactic": "Sales Leaders Series interviews connected the team with target buying personas and extended reach when guests shared episodes.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1651,
+        "support_sha256": "e6068384549611b08ac9b1c35a0ef114c5214547c4a781fd96c4c45a5f8f3a05"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual recurring revenue",
+      "value": 600000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "September 2022",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1526,
+        "char_end": 1559,
+        "support_sha256": "b9cde5625accd418e61f3f62f42f2ab76ee9ad987f4cca5d36d2916d7e80f7ea"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customers",
+      "value": 70,
+      "unit": "customers",
+      "currency": null,
+      "period": "September 2022, more than stated value",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1508,
+        "char_end": 1521,
+        "support_sha256": "8b82750d7144b93056831b11b665f118da257d6c70bd32613b3b012b9d8ccb8e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Marketing and growth spend for first 50 customers",
+      "value": 5000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "less than stated amount, initial customer acquisition",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 1118,
+        "char_end": 1140,
+        "support_sha256": "fa6eafa489f0df442075b7cb8c6c236f8b9c00ca186d51a2c5e9df41f2b0a84a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported fully loaded CAC",
+      "value": 140,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "early stage at interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 715,
+        "char_end": 730,
+        "support_sha256": "982e9a681409ff700b3c0d41964df35f3a6efcf53e085c526e1ae96e6a2ac9fa"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-19T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported LTV to CAC ratio",
+      "value": 6,
+      "unit": "ratio",
+      "currency": null,
+      "period": "early estimate at interview",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/dealpad#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 981,
+        "char_end": 1008,
+        "support_sha256": "b5253908c0326d4c4594373789b5355f35c7879a330f537eaa4b9727026efd40"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-19T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Technical co-founder Kim built the product. A framework previously used by 500+ sellers did not transfer well: ninety percent of pilots did not use its core function. Customer interviews led to a three-month pivot emphasizing UI, CRM integrations and mutual action plans, with a rebuilt product and website that temporarily hurt SEO.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product",
+    "source_url": "https://www.starterstory.com/stories/dealpad#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2102,
+      "support_sha256": "ae7f4605db0ba9999fb5d1e2a77ce14f6cd8f51c4c31a8649fb4c4341abdec10"
+    }
+  },
+  "advantages": [
+    "Founder had senior Intuit/Salesforce sales experience, multiple prior ventures/exits and a sales framework refined over many years; co-founder supplied engineering capability."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: narrow, relationship-led selling and quick pilot feedback are better supported than paid acquisition here. Early CAC and estimated LTV should not be extrapolated to scaled advertising or treated as stable cohort economics."
+  ],
+  "evidence_gaps": [
+    "CAC accounting and LTV assumptions are not disclosed; minimum annual contracts mean renewal history was immature.",
+    "Profit, churn and contract prices absent. Later $2m/$10m ARR figures are forecasts; product close-rate uplift claims lack study methods."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

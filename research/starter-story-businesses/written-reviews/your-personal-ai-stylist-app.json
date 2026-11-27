@@ -1,0 +1,248 @@
+{
+  "id": "story-your-personal-ai-stylist-app",
+  "business_name": "Style DNA",
+  "business_domain": "styledna.ai",
+  "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app",
+  "content_sha256": "d74b85c5439d4dd4727df0c3bf054f2f2290db3294c34e46a7a95f22ee038ebc",
+  "source_published_at": "2024-06-24T00:00:00+00:00",
+  "source_word_count": 1805,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:52:25.513029+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 874,
+      "support_sha256": "46ddd79d3a78e4aece7c568462145af57b935307001df3fc4364fc2529c0307c"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app",
+    "content_sha256": "d74b85c5439d4dd4727df0c3bf054f2f2290db3294c34e46a7a95f22ee038ebc",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AppsFlyer",
+        "role": "Traffic attribution.",
+        "status": "used",
+        "context": "Traffic attribution.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 81,
+            "char_end": 90,
+            "support_sha256": "97c9770cd56ce97548aba0b43797d17118d634f356377c9f461021529bd89550"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amplitude",
+        "role": "Analytics.",
+        "status": "used",
+        "context": "Analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 108,
+            "char_end": 117,
+            "support_sha256": "af20d3048029ab28a06aa6826c3df53393accb3c57e3ff9c0219b2a9e8696489"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Firebase",
+        "role": "A/B testing; do not infer database role.",
+        "status": "used",
+        "context": "A/B testing; do not infer database role.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 159,
+            "char_end": 167,
+            "support_sha256": "4f3a3e91015ed845f6eb5550bc3334001c9501620b1d75299234903fe95f527e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "OneSignal",
+        "role": "Push notifications.",
+        "status": "used",
+        "context": "Push notifications.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 257,
+            "char_end": 266,
+            "support_sha256": "e842cc3aea01b21437ed74628e4d6adc216a66ec308b2089b52df050ce30b757"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Internal communication.",
+        "status": "used",
+        "context": "Internal communication.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 316,
+            "char_end": 321,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "AI styling assistant with color analysis, wardrobe outfit recommendations and retailer shopping integration.",
+  "customer": "Consumers seeking personal styling and more useful wardrobes.",
+  "problem": "Professional styling is expensive or inconsistent; shoppers struggle to match clothes.",
+  "business_model": "Freemium subscription plus marketplace commissions.",
+  "pricing_at_source_date": "Not disclosed.",
+  "build": {
+    "summary": "Customer interviews and message tests preceded selfie-based color analysis and shopping MVP; team labeled extensive data with image consultant, then added wardrobe and retailer integrations.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1609,
+      "support_sha256": "1b7d833aee91ddb7832271495e9c54f055b2ee3812bc65d77ccf48e3b7e69131"
+    }
+  },
+  "advantages": [
+    "Ecommerce strategy/finance experience, image-consulting training, personal funding then angel/fund backing.",
+    "Retailer network required repeated direct negotiations."
+  ],
+  "replication_notes": [
+    "Visual creator content may suit demonstrable style outcomes; include data-labeling and partnership effort.",
+    "A hybrid marketplace/subscription product needs separate revenue and acquisition accounting."
+  ],
+  "evidence_gaps": [
+    "No CAC, ROAS, margin, build duration or model/framework details.",
+    "Three-million annual revenue statement omits currency.",
+    "Styling accuracy, consumer statistics and sustainability effects are unverified claims."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Paid social",
+      "status": "used",
+      "tactic": "Reported strongest channel; visuals tailored to platform and audience.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1125,
+        "support_sha256": "ccc4c4814c25aa929a27f5780543b798d57b6969563fd49f82741d48333e86ce"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Instagram organic content",
+      "status": "used",
+      "tactic": "Celebrity outfit/color analyses and timely event commentary attracted viewers.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1125,
+        "support_sha256": "ccc4c4814c25aa929a27f5780543b798d57b6969563fd49f82741d48333e86ce"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO and App Store optimization",
+      "status": "planned",
+      "tactic": "Developing lower-cost organic distribution.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1514,
+        "support_sha256": "50ba8a7f46eb4e6a6713e9cc2d0b44fd071b03d4100627881a336674369e9a02"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Active users",
+      "value": 300000,
+      "unit": "users",
+      "period": "at source date",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 28,
+        "char_end": 45,
+        "support_sha256": "e92eea91db71b9bdc693d83c8f34650dee770f14e73954be364025ec8158e1c0"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-06-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying subscribers",
+      "value": 70000,
+      "unit": "subscribers",
+      "period": "at source date",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 52,
+        "char_end": 80,
+        "support_sha256": "1c434a6dfecf8a9ad213ab8d27c0afaef2286a8577b5937533fa40b8dd60a0c5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-06-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Annual revenue",
+      "value": 3000000,
+      "unit": "money",
+      "period": "by end of 2023; currency omitted",
+      "qualifier": "Currency unspecified in sentence; not independently verified",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/your-personal-ai-stylist-app#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 297,
+        "char_end": 324,
+        "support_sha256": "664f9f3736cfabcbcde092dd7389d021eedaae6b23ed8507573e6560145eb565"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-06-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

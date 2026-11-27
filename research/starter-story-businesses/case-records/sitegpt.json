@@ -1,0 +1,195 @@
+{
+  "id": "story-sitegpt",
+  "source_url": "https://www.starterstory.com/stories/sitegpt",
+  "retrieved_at": "2026-11-16T21:47:55.280128+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "How My AI Side Project Grew To $15K MRR In Just A Few Months",
+  "business_name": "SiteGPT",
+  "business_url": "https://sitegpt.ai",
+  "business_domain": "sitegpt.ai",
+  "founder": "Bhanu Teja Pachipulusu",
+  "published_at": "2023-10-08T00:00:00+00:00",
+  "modified_at": "2026-11-07T20:04:46+00:00",
+  "displayed_date": "October 8th, 2023",
+  "location": "Nellore, Andhra Pradesh, India",
+  "started": "March 2023",
+  "current_profile_revenue_usd_month": 20833.0,
+  "current_profile_revenue_raw": "$20,833",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 0,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about SiteGPT.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "Hello everyone! I am Bhanu Teja. I am the founder of SiteGPT .\n\nSiteGPT is an AI chatbot platform that allows you to create your personalized chatbots that are trained on your website content. I started SiteGPT about 6 months ago and it’s currently doing around $15k MRR.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "Before starting to work on SiteGPT , I was working on a different product of mine called Feather . Feather is a blogging platform that uses Notion as the CMS. You write your content on Notion and Feather automatically creates and publishes that content on your own SEO-friendly blog.\n\nIn March of this year, my Twitter timeline was filled with a lot of AI content. I keep seeing it everywhere. So I wondered if there is any way I could make use of AI to help my Feather customers. That’s when I thought – every one of my customers has a blog, so why not add a way for people to chat with those blogs? That’s how everything started.\n\nThe tweet that started everything\n\nSiteGPT started as a side project and as one of the features of my other product Feather.\n\nFeather was doing relatively well at that time (around $4k MRR). But as I started working on this feature, I realized that the potential for this is so huge and I didn’t want to limit it to just Feather customers. Anyone who has a website can make use of this. That’s when I decided to launch this feature as an entirely different product and that’s how SiteGPT was born.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "Building an entire chat platform was so much more difficult than I initially thought. Now this use case is very common. But at that time, it was not that popular and there were no resources available (at least I wasn’t aware of it). So I built everything from scratch.\n\nAs I mentioned, this was still a side project at that time. I had zero expectations. Every day I delay the launch, I see a similar product popping up. So I didn’t have any kind of expectations.\n\nBut I knew the problem was there, I had the UX that I wanted the users to experience. So I built a very bare minimum version of it in 2-3 weeks and launched it. The only feature it has is the core feature – you add your website link and then a chatbot will get created and trained on all the content on your website. That’s the only thing the chatbot did at the time of launch. The goal was to improve it later only if necessary. But I just wanted to launch it first and see if anyone would use it.\n\nI built it with Remix and deployed it on Cloudflare Workers using Fauna as the database. The setup was pretty simple and it didn’t cost me anything extra as I was using Fauna and Cloudflare for my other product (Feather) too. So the only huge bill I was anticipating was from Open AI and Pinecone (my vector database for SiteGPT).\n\nI priced the product a little higher so that I wouldn’t be surprised with a huge bill after the launch. I didn’t know how much it was going to cost me. I did not have any free plan – because, from my experience, I know that I do not have the necessary skills to convert free users to paid customers. So the product was a paid-only product right from the start.\n\nOnce I decided on all of these things, I applied to Paddle to get my account activated. It took a few weeks for it to get approved and when it was finally approved, I launched the product within the next few days after approval.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "My launch was pretty simple. I keep saying on Twitter that I will be launching my new AI product in a few days. I had around 10k followers back then. I kept building public all of my products for the past 3.5 years even when I had zero followers. So I did the same even for this mini side project.\n\nembed:tweet\n\nembed:tweet\n\nI had zero expectations about this. I thought getting one customer on the launch day would be a dream.\n\nembed:tweet\n\nFinally, on March 30th, I launched it with a tweet. Again with zero expectations. After all, this was just a side project.\n\nembed:tweet\n\nThe tweet got a lot of traction, so many people retweeted and quote-tweeted it. It got a lot of traction in a very short amount of time.\n\nI got my first few customers within the first hour of launching.\n\nI got around 15k people to my website on the launch day.\n\nembed:tweet\n\nIf I were to launch a product like SiteGPT or a similar one again in the same way as I did before, I can’t be 100% confident that it will turn out similarly. There are so many external factors that play a role that are not in your control.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "The first week after launch was pretty hectic. I have been getting bug reports and feature requests all the time and my new subscriber notifications have been going off every few minutes. That week was the hardest I have ever worked.\n\nOn April 2nd, I decided to just post about SiteGPT on Hacker News’s Show HN section.\n\nI never expected anything to come out of it. But to my surprise, it got to the front page of Hacker News and stayed there for several hours on that day.\n\nAfter this, someone did an attack on both of my product sites (SiteGPT and Feather)\n\nembed:tweet\n\nThe day turned from one of the best days to one of the worst days because that was the first time it happened, and I didn’t know how to stop that attack.\n\nembed:tweet\n\nFortunately, one of my Twitter friends jumped on a call to explain everything and showed me how to detect and stop these attacks in the future. I got attacked multiple times in the next month, but eventually they stopped.\n\nThere are some problems that you face only after launch and only when you reach a certain scale. I had to put out a lot of fires during that first week. I was happy that people were using it and at the same time, it was a lot of stress.\n\nembed:tweet\n\nIn less than a week after launch, my website traffic has already reached 40k visitors.\n\nembed:tweet\n\nThe launch week couldn’t have gone any better. At least that’s what I thought at that time.\n\nThe next day on April 5th, I decided to launch on Product Hunt just out of the blue. I had no planning whatsoever. I just opened Product Hunt, filled out the form, uploaded an image, wrote some description, and clicked on the launch button.\n\nIt crossed more than 100 upvotes within the first 2-3 hours.\n\nembed:tweet\n\nIt quickly got to the #2 position on Product Hunt shortly after that.\n\nembed:tweet\n\nBy the end of the day, it ended up being the #1 product of the day and the #4 product of the week.\n\nAll of these things (launch tweet going viral, being on the front page of Hacker News, being on the #1 product of the day on Product Hunt) indirectly contributed to getting that initial traction to SiteGPT.\n\nAfter that, a lot of people started sharing and talking about SiteGPT on their own and it has been growing organically ever since.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "In less than a month after launch, SiteGPT crossed $10k MRR.\n\nembed:tweet\n\nFor context, I launched my previous product Feather almost a year ago and it’s still at $5k MRR. So getting $10k MRR in less than a month was unbelievable to me at that time.\n\nBut it was not all sunshine and rainbows. The real thing started after the launch month was over. I had to face the inevitable problem of churn. I got to $10k MRR in a month and $5k churn the next month. That’s right. Almost 50% of customers churned after the first month.\n\nI quickly realized that the hype can get you only so far and now it’s time to try and find the real customers. Even though I crossed $10k MRR in the first month, I am still hovering around $15k MRR today after 5 more months.\n\nAfter only the initial launch hype died, I started getting signups from the actual real businesses who have a problem that my product is solving. That’s where I am today. Trying to find product market fit and solving pain points that my customers are facing. I am confident that we will find our place in the market pretty soon. But we are still not 100% there yet. Still trying to figure out where we fit.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "One thing I learned is there is no one right way to do things. We can’t replicate the success of someone else. The conditions are never the same. The skills are never the same. I can’t replicate someone else’s success by just doing things that they are doing. I can’t even replicate my success.\n\nFor example, if I were to launch a product like SiteGPT or a similar one again in the same way as I did before, I can’t be 100% confident that it will turn out similarly. There are so many external factors that play a role that are not in your control.\n\nThis is also the reason why I had zero expectations when I launched SiteGPT. I wanted to just put it out there as fast as I could and see how people would receive it. That’s how I have always done things.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "I use so many tools. The ones that I use most frequently are:\n\nPaddle - for payments and taxes ChartMogul – for subscription analytics\n\nPaddle made it so easy for me to do international transactions while taking the burden of handling all the complicated tax-related things by itself. At the end of the month, I get my payments in the bank and Paddle takes care of everything else for me.\n\nI use ChartMogul almost regularly to see how my business is doing. Without it, I would have no idea how my business is doing.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I am an indie hacker myself. So I listen to podcasts mostly made by my fellow indie founders. That way, I can relate to them better and draw similarities between my journey and their journey.\n\nSome of the podcasts I listened to in the past are (some are discontinued now):\n\nProduct Journey The Weekly Build The Bootstrapped Founder This Indie Life No More Mondays Above Board Default Alive Out of Beta Build Your SaaS MegaMaker Indie Hackers",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "I always believed that everyone’s journey is different. I look at how others are doing it, but in the end, I always try to find my way of doing things. It takes time to get results. But the efforts eventually get compounded.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "I usually spend most of my time on Twitter sharing different things about myself and my business. So that’s where you can find out more about me.\n\nTwitter LinkedIn\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1972,
+  "content_sha256": "f642638a61ac9639cd7c946c9dec48819f7e4a261f1e2a36f33339ac8807a04f",
+  "raw_text_path": "articles/sitegpt.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "SiteGPT is an AI chatbot platform that allows you to create your personalized chatbots that are trained on your website content. I started SiteGPT about 6 months ago and it’s currently doing around $15k MRR.",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#hello-who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "Feather was doing relatively well at that time (around $4k MRR). But as I started working on this feature, I realized that the potential for this is so huge and I didn’t want to limit it to just Feather customers. Anyone who has a website can make use of this. That’s when I decided to launch this feature as an entirely different product and that’s how SiteGPT was born.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "In less than a month after launch, SiteGPT crossed $10k MRR.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "For context, I launched my previous product Feather almost a year ago and it’s still at $5k MRR. So getting $10k MRR in less than a month was unbelievable to me at that time.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "But it was not all sunshine and rainbows. The real thing started after the launch month was over. I had to face the inevitable problem of churn. I got to $10k MRR in a month and $5k churn the next month. That’s right. Almost 50% of customers churned after the first month.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "I quickly realized that the hype can get you only so far and now it’s time to try and find the real customers. Even though I crossed $10k MRR in the first month, I am still hovering around $15k MRR today after 5 more months.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Twitter",
+      "excerpt": "I keep saying on Twitter that I will be launching my new AI product in a few days.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#describe-the-process-of-launching-the-business",
+      "match_start": 46,
+      "match_end": 53
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "Hacker News",
+      "excerpt": "That week was the hardest I have ever worked.\n\nOn April 2nd, I decided to just post about SiteGPT on Hacker News’s Show HN section.\n\nI never expected anything to come out of it.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 289,
+      "match_end": 300
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Product Hunt",
+      "excerpt": "At least that’s what I thought at that time.\n\nThe next day on April 5th, I decided to launch on Product Hunt just out of the blue.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 1459,
+      "match_end": 1471
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "My launch was pretty simple. I keep saying on Twitter that I will be launching my new AI product in a few days. I",
+    "source_url": "https://www.starterstory.com/stories/sitegpt#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/sitegpt#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "business_url_raw": "https://sitegpt.ai",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

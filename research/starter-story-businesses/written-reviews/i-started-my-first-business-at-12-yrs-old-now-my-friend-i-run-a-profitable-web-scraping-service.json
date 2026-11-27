@@ -1,0 +1,294 @@
+{
+  "id": "story-i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service",
+  "business_name": "ScrapingAnt",
+  "business_domain": "scrapingant.com",
+  "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service",
+  "content_sha256": "f5bcc21d986f2c83d7e760387d78f87f3c96192c16e071b8d771e6e8ec696a1b",
+  "source_published_at": "2022-03-28T00:00:00+00:00",
+  "source_word_count": 2241,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:16:09.535161+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1065,
+      "support_sha256": "6258876754ad6a16aa43a6d6c388a2f1bec52af08fbf970cfba80429c5ce0f80"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service",
+    "content_sha256": "f5bcc21d986f2c83d7e760387d78f87f3c96192c16e071b8d771e6e8ec696a1b",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "AWS Lambda",
+        "role": "initial compute",
+        "status": "former",
+        "context": "Initial MVP architecture; later Kubernetes described.",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1120,
+            "char_end": 1130,
+            "support_sha256": "37e22690b304316b7b9e37185c6b69522dd6ec4587db445858f198b3f5e922e8"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 674,
+            "char_end": 683,
+            "support_sha256": "712297890c221ff0492423f14d5df9faf5f9171813c32428c07c196b335d6fc9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "RapidAPI",
+        "role": "API marketplace / billing",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 349,
+            "char_end": 357,
+            "support_sha256": "79d560b281e699b27290b0081bf74871f1ee09f66dc60a2a0abfb0f3884ffda7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Kubernetes",
+        "role": "orchestration",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 101,
+            "char_end": 111,
+            "support_sha256": "a37d07fe30048d3ae9db9a02c8c16da029bb44a586c5adaea2a1ce7be2c9d904"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 147,
+            "char_end": 160,
+            "support_sha256": "0befb0647a8030f58d183153faa15f9bcf8a86bc8e7c0705daa14ac7c2a2e73b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tapfiliate",
+        "role": "affiliates",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 503,
+            "char_end": 513,
+            "support_sha256": "94c532d4744dfd03670952f2337611d58ed00a5226eae1020bdf75c43bd346ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 582,
+            "char_end": 588,
+            "support_sha256": "5994e96176393822785b3d26a9917b75655d3bd0c643be0573c96d6a53e858b0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sendgrid",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 616,
+            "char_end": 624,
+            "support_sha256": "f66af83f099932ff969bb20e1586f2d1860ed8b697b0fbb4447e12cc0dbb5f7e"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "ScrapingAnt offers a hosted web-data extraction API, with custom datasets and extraction work for clients who need more than infrastructure.",
+  "customer": "Developers, technical businesses and entrepreneurs integrating data feeds into their own systems.",
+  "problem": "Maintaining reliable extraction infrastructure takes engineering effort and distracts from using the resulting data.",
+  "business_model": "API SaaS subscriptions plus custom one-time extraction services. Profit and service windfalls should be separated from recurring revenue.",
+  "pricing_at_source_date": "Free access and subscriptions mentioned; exact prices absent.",
+  "acquisition": [
+    {
+      "channel": "RapidAPI",
+      "status": "used",
+      "tactic": "Initial marketplace handled API billing but founders waited too long for customers instead of developing their own distribution.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1449,
+        "support_sha256": "c4b8b0f2f8f7b1b0d79887a425e1f30fdea6bfa8db9841b673f57df6283b6a97"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Developer content / open source / SEO",
+      "status": "used",
+      "tactic": "Technical articles, free tools and a public proxy list attracted developers and search visitors.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2297,
+        "support_sha256": "894a37573088be954bb750f9d03838917a4019e9cfed5965bc7643680923dded"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google / social ads",
+      "status": "used_unprofitable",
+      "tactic": "Early paid experiments did not work properly; no spend or measured acquisition cost.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2297,
+        "support_sha256": "894a37573088be954bb750f9d03838917a4019e9cfed5965bc7643680923dded"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Customer support",
+      "status": "used",
+      "tactic": "Founders responded quickly even to free users and investigated data quality when customers left; actual retention change not measured.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2297,
+        "support_sha256": "894a37573088be954bb750f9d03838917a4019e9cfed5965bc7643680923dded"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly profit",
+      "value": 7100,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "December 2021",
+      "qualifier": "Unusually strong month due to a one-time data extraction job; dollar denomination unspecified",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 917,
+        "char_end": 930,
+        "support_sha256": "55ae499e306fbb099f18420c6fbbc31a7c0adf2d1f530f2e2b6114dac8903ee2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-28T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial cash outlay",
+      "value": 100,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "MVP website builder and hosting",
+      "qualifier": "Approximate; excludes founder engineering labor",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 847,
+        "char_end": 902,
+        "support_sha256": "6297aa5dc0d7c8d652ec590f6e898b9780faf1f8bf908a8199307427359b9820"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-28T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Two developers with over twenty combined years of experience produced an initial AWS Lambda service in about a month. Early free proxies were unreliable; later infrastructure used Kubernetes on AWS. Profit was reinvested in proxies and writers, while a development-company partnership offered capacity.",
+    "section": "What platform/tools do you use for your business?",
+    "source_url": "https://www.starterstory.com/stories/i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service#what-platform-tools-do-you-use-for-your-business",
+    "evidence_location": {
+      "section_index": 7,
+      "char_start": 0,
+      "char_end": 748,
+      "support_sha256": "0cffe5bf69dc5b8934b418fcb2998f5f2e87eda1e88061c350fb119f4a77675e"
+    }
+  },
+  "advantages": [
+    "Cofounder had specialized scalable-data infrastructure experience; self-building reduced cash costs while consuming substantial skilled labor."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: validate a lawful, specific data workflow and its reliability requirements before offering a generic API. Include proxy, compute, support and maintenance costs in subscription pricing."
+  ],
+  "evidence_gaps": [
+    "Typical profit described only as roughly half the exceptional month; no normalized MRR, margin, CAC, churn or paid-user count.",
+    "Bare-metal migration was a technical goal, not completed infrastructure. Low setup spend does not represent full build cost."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

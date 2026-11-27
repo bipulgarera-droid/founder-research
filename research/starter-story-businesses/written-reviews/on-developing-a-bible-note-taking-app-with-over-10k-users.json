@@ -1,0 +1,352 @@
+{
+  "id": "story-on-developing-a-bible-note-taking-app-with-over-10k-users",
+  "business_name": "Church Notes",
+  "business_domain": "churchnotesapp.com",
+  "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users",
+  "content_sha256": "3b8e7a24924e9642687afed5746fe2785c2a007962692c003cd08f62c0daeccb",
+  "source_published_at": "2022-03-15T00:00:00+00:00",
+  "source_word_count": 1496,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:43:07.701159+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1161,
+      "support_sha256": "6d7b8128aa50e1995d8f374bfabe1404f41ace487616872ced62f4c59abaa422"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users",
+    "content_sha256": "3b8e7a24924e9642687afed5746fe2785c2a007962692c003cd08f62c0daeccb",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Swift",
+        "role": "Development",
+        "context": "Initial iOS app language.",
+        "status": "former",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 910,
+            "char_end": 930,
+            "support_sha256": "fe015268e61c8ca8545abd6ec43a75d724f67aab6ee30db8a4183dc9a4d66014"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Flutter/Dart",
+        "role": "Development",
+        "context": "Rebuilt cross-platform application.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1070,
+            "char_end": 1084,
+            "support_sha256": "5b9a738ee6773f8f1d8dbfe0e38902674420a87516d914c2d2828d9c876f0548"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Adobe XD",
+        "role": "Design",
+        "context": "UI and experience prototypes.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 310,
+            "char_end": 318,
+            "support_sha256": "7710edb5c2c69b0b723696ab5106f1a5b671a6dfdb0ed2460e33f5303abd2365"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Xcode",
+        "role": "Development",
+        "context": "Initial iOS learning/build environment.",
+        "status": "former",
+        "evidence": {
+          "section": "What's your backstory and how did you come up with the idea?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+          "evidence_location": {
+            "section_index": 1,
+            "char_start": 413,
+            "char_end": 418,
+            "support_sha256": "ad25cadd4a12ec65747061498f2ed1eecafec1868df9e25e5523644a8178ace0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Visual Studio Code",
+        "role": "Development",
+        "context": "Engineering editor.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 27,
+            "char_end": 45,
+            "support_sha256": "bf90b52b774f4802a79b02962da055d6ad04531fe125a6eaf0b17d4aca237220"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Development",
+        "context": "Engineering collaboration.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 50,
+            "char_end": 56,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Team chat.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 73,
+            "char_end": 78,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "Project management",
+        "context": "Task management.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 95,
+            "char_end": 101,
+            "support_sha256": "bd81ba4ee85c292a859d34d4ba3dd864a57cd7932e956d0646c8dd04be42b821"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Semrush",
+        "role": "Marketing",
+        "context": "Organic search tooling.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 145,
+            "char_end": 152,
+            "support_sha256": "54a11cd6462911483485f44678ffa994147f8fb28eebd0eacdc631e597fb5c52"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Later",
+        "role": "Marketing",
+        "context": "Organic marketing tooling.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 157,
+            "char_end": 162,
+            "support_sha256": "1d9283d848ea941ace1fe0d2378ef8b70056a0d4d1648b95a322d90163e78285"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Freshchat",
+        "role": "Support",
+        "context": "Customer success messaging.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 212,
+            "char_end": 222,
+            "support_sha256": "1ae0c5f7dc5bcc7464c6a6933a81e336f0eac48056bff83245473789dccb7fe0"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Church Notes is a Bible note-taking app with verse insertion, reading and devotional templates on mobile and web.",
+  "customer": "Churchgoers taking sermon notes and pastors who can introduce congregations to the product.",
+  "problem": "Manual scripture lookup and distracting note-taking workflows make sermon notes difficult to capture and revisit.",
+  "business_model": "Free application with a recently introduced premium offering for additional Bible translations.",
+  "pricing_at_source_date": "Premium launched in February 2022; price and billing cadence not stated. A free component is intended to remain.",
+  "acquisition": [
+    {
+      "channel": "Communities",
+      "tactic": "Christian Facebook-group launch received strong engagement and downloads; word of mouth and groups remained important.",
+      "status": "used",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1876,
+        "support_sha256": "7fee055b5b9573c3e6747843b7c32f3a6878ee26a69a44a82440513a31b14200"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn outreach",
+      "tactic": "Connected with pastors worldwide through posts, groups and comments.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 654,
+        "support_sha256": "2870427d0e162bc52de675df6efb7d3cbb31581ae04c5198bfbb0d2a10e18a4f"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO",
+      "tactic": "FAQs, content and product pages attracted search users; no spend or conversion metrics.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 654,
+        "support_sha256": "2870427d0e162bc52de675df6efb7d3cbb31581ae04c5198bfbb0d2a10e18a4f"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "User count",
+      "value": 10000,
+      "unit": "users",
+      "currency": null,
+      "period": "February 2022",
+      "qualifier": "Lower bound; not paid subscribers or active-user cohort",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 990,
+        "char_end": 1007,
+        "support_sha256": "b0cae36e1342f01d6885f396f552480dd9bed6b583c683c23b0031a637c33d9e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Average engagement time",
+      "value": 75,
+      "unit": "minutes",
+      "currency": null,
+      "period": "February 2022",
+      "qualifier": "Founder-reported duration with no session/window or methodology definition",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1016,
+        "char_end": 1060,
+        "support_sha256": "44b72e08532d4254be5de61abf730fcd8f6312e9d7cc5acd41e147790d3388b2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial launch development period",
+      "value": 7,
+      "unit": "months",
+      "currency": null,
+      "period": "March–October 2020",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 770,
+        "char_end": 833,
+        "support_sha256": "b58a05d0fef6e41bea541a55ff5805a37b28f34e84e5f7b4cfe35f5cea39238d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-03-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Designer learned Swift during lockdown, spent weeks mapping UI in Adobe XD and about four months coding before friend/family beta tests. Initial iOS release was followed by learning Flutter/Dart for the cross-platform product.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/on-developing-a-bible-note-taking-app-with-over-10k-users#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1120,
+      "support_sha256": "194e89ca5adf2ee966edc7f820fd843d10411fbc042ce2a472c9bfdb2db3dd1a"
+    }
+  },
+  "advantages": [
+    "Founder personally understood church note-taking needs and already had graphic/web design skills.",
+    "A specific community and pastor relationships offered concentrated organic distribution."
+  ],
+  "replication_notes": [
+    "This was an early monetization case, explicitly not yet profitable; free adoption should not be treated as proven subscription demand.",
+    "Learning and design time was a large unpaid founder investment. Growth goals and future product expansion were plans."
+  ],
+  "evidence_gaps": [
+    "No revenue, paid subscriber count, conversion, premium price, churn or acquisition cost.",
+    "Paid advertising is not discussed; engagement duration cannot establish retention or financial success."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

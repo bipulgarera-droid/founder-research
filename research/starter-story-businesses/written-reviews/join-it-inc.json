@@ -1,0 +1,176 @@
+{
+  "id": "story-join-it-inc",
+  "business_name": "Join It",
+  "business_domain": "joinit.com",
+  "source_url": "https://www.starterstory.com/stories/join-it-inc",
+  "content_sha256": "625d7fade5649bb1562ce239e4b7d14c49fed7feb168c6cc868725214f1ac763",
+  "source_published_at": "2020-06-04T00:00:00+00:00",
+  "source_word_count": 1083,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.663877+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/join-it-inc#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 504,
+      "support_sha256": "0188f5b8e24e89469496c09ff250ce2dc98037853f0dace602e114d65b31c40b"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/join-it-inc",
+    "content_sha256": "625d7fade5649bb1562ce239e4b7d14c49fed7feb168c6cc868725214f1ac763",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Intercom",
+        "role": "prospect support",
+        "status": "used",
+        "context": "Website chat used in early customer discovery; retrospective usage.",
+        "evidence": {
+          "section": "Advice for other entrepreneurs who might be struggling to grow their business?",
+          "source_url": "https://www.starterstory.com/stories/join-it-inc#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+          "evidence_location": {
+            "section_index": 6,
+            "char_start": 726,
+            "char_end": 754,
+            "support_sha256": "5dea50f837279ec5887ea82d7f69fdb074679dc34d3d8fe97a864d8d06e042ab"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Internal Slack/chat explicitly not used. Earlier code and payment stack not restated here."
+  },
+  "business_type": "software_product",
+  "description": "The June 2020 Join It update reports a larger membership-management SaaS with a small remote team. It explains why focused category pages outperformed an early general blog and how partner marketing compounded slowly.",
+  "customer": "Membership-based organizations such as fitness trainers, libraries and interest groups.",
+  "problem": "Organizations need to collect dues and manage memberships without assembling disconnected administrative tools.",
+  "business_model": "Membership-management SaaS. The founder emphasizes a sustainable remote company rather than a fixed long-term feature roadmap.",
+  "pricing_at_source_date": "No new plan prices are provided; the earlier $29 figure is not verified as current in this update.",
+  "acquisition": [
+    {
+      "channel": "Organic search/category landing pages",
+      "status": "used",
+      "tactic": "Pages for specific organization categories, such as sports clubs, outperformed the first blog posts. Search success came from information architecture, not simply publishing a blog.",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/join-it-inc#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1410,
+        "support_sha256": "a90de4b5f01c3f89049306cd1914fa8168e49e3335c26f415633e5518afd3337"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Partner marketing",
+      "status": "used",
+      "tactic": "One of the best consistent channels, but founder says growth requires sustained effort rather than immediate scaling.",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/join-it-inc#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1410,
+        "support_sha256": "a90de4b5f01c3f89049306cd1914fa8168e49e3335c26f415633e5518afd3337"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Direct customer conversations",
+      "status": "used",
+      "tactic": "Retrospective early-stage phone calls with website-chat prospects revealed needed changes and helped close first buyers.",
+      "section": "Advice for other entrepreneurs who might be struggling to grow their business?",
+      "source_url": "https://www.starterstory.com/stories/join-it-inc#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 933,
+        "support_sha256": "34522aa1b651b08afe2a7484356f86c7bce8aa85773e1b8ba0d4c4ceb894889d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "New channels",
+      "status": "planned",
+      "tactic": "Testing additional distribution was planned after hiring a marketing lead; no fresh paid-ad result is supplied.",
+      "section": "Tell us about what you’ve been up to! Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/join-it-inc#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1410,
+        "support_sha256": "a90de4b5f01c3f89049306cd1914fa8168e49e3335c26f415633e5518afd3337"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly revenue",
+      "value": 40000,
+      "unit": "money",
+      "period": "At June 2020 source",
+      "currency": "unspecified_dollar",
+      "qualifier": "Company revenue, not profit",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/join-it-inc#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 437,
+        "char_end": 456,
+        "support_sha256": "727af622980ee4971334aeff0f95f857b0239cd90d54f501e8edd845c8ce8e52"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2020-06-04T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Full-time team",
+      "value": 3,
+      "unit": "people",
+      "period": "At source date",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/join-it-inc#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 461,
+        "char_end": 486,
+        "support_sha256": "bc3061454c9489a0f66c6541fbc54b01f9151c67f0fa9cd433af93522259fdba"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2020-06-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A small remote team worked asynchronously and intentionally avoided internal chat. The founder prioritized current product work and high-impact tasks; shorter weeks and profit-sharing remained future organizational experiments.",
+    "section": "What’s in the plans for the upcoming year, and the next 5 years?",
+    "source_url": "https://www.starterstory.com/stories/join-it-inc#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+    "evidence_location": {
+      "section_index": 4,
+      "char_start": 0,
+      "char_end": 964,
+      "support_sha256": "161d7378d69eb982e3f7e45d7c73bdfb01f25f93ae6c567b77d386bcc3737bbb"
+    }
+  },
+  "advantages": [
+    "Category-specific pages match buyer intent with less initial content effort than broad blogging.",
+    "Existing partner/search channels provide continuity while new acquisition methods are tested."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: map narrowly defined buyer categories to useful pages before assuming long-form content is the best first SEO investment.",
+    "The source provides a specific channel lesson, but does not quantify how many paying customers those pages produced."
+  ],
+  "evidence_gaps": [
+    "No current price, profit, CAC, LTV, churn or paid-ad profitability.",
+    "The founder explicitly says internal Slack/chat is not used; a brand mention must not become a used-tool record."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

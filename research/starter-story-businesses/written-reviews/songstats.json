@@ -1,0 +1,335 @@
+{
+  "id": "story-songstats",
+  "business_name": "Songstats",
+  "business_domain": "songstats.com",
+  "source_url": "https://www.starterstory.com/stories/songstats",
+  "content_sha256": "759a042aed49d315daa975c539ac4d9b9bacdb74054dbfe53aa096131b26bbac",
+  "source_published_at": "2023-02-09T00:00:00+00:00",
+  "source_word_count": 2429,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:17:22.298803+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/songstats#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 850,
+      "support_sha256": "82c4bd6566c65e82a1dd2333d86549c29a16e57d5bd8e95ab52e8dbd0cf89748"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/songstats",
+    "content_sha256": "759a042aed49d315daa975c539ac4d9b9bacdb74054dbfe53aa096131b26bbac",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "WhatsApp",
+        "role": "Communication",
+        "context": "Team communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 26,
+            "char_end": 34,
+            "support_sha256": "6a40edf1fc87a29f243a7eefdbed57d19bfe16ab2e039d7ae1a44c097297e2f3"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "Communication",
+        "context": "Team communication.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 39,
+            "char_end": 44,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "Operations",
+        "context": "Task management and CRM.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 213,
+            "char_end": 219,
+            "support_sha256": "bd81ba4ee85c292a859d34d4ba3dd864a57cd7932e956d0646c8dd04be42b821"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React",
+        "role": "Web frontend",
+        "context": "Application interface.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 247,
+            "char_end": 252,
+            "support_sha256": "01fad993ff61aca9a1f2f07100c95eb1559d8b6440a00cb974a92810a6b5a2dc"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "React Native",
+        "role": "Mobile frontend",
+        "context": "Shared mobile implementation.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 255,
+            "char_end": 267,
+            "support_sha256": "1cd07be18aed5105b1a78df8344ca494a327e6e5548dfba72b9d72f298b1bee9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Rails",
+        "role": "Backend",
+        "context": "Application backend.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 303,
+            "char_end": 308,
+            "support_sha256": "5a5cbc0f60a8f0f9982271c6d472ef9ee4c1b5249b4bd246f97c5e94465b1119"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "Database",
+        "context": "Core data store.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 323,
+            "char_end": 333,
+            "support_sha256": "cc52d03280b7034c8e3653d2748ebd489a873ef4bbc89cb187fbfcabfbbf6873"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ferdium",
+        "role": "Messaging hub",
+        "context": "Recommended tool; direct deployment not explicitly stated.",
+        "status": "mentioned",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/songstats#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 87,
+            "char_end": 94,
+            "support_sha256": "58838c98c65ed33c5dcab26a4d938e9b182b6dad2a318524ac156a24374301d7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Songstats aggregates music performance data across streaming, social and download platforms for artists and labels.",
+  "customer": "Artists, record labels and enterprise users of music data.",
+  "problem": "Fragmented performance data makes it difficult to notice career opportunities and evaluate releases.",
+  "business_model": "Analytics SaaS subscriptions plus an enterprise data API.",
+  "pricing_at_source_date": "No plan or API prices disclosed.",
+  "acquisition": [
+    {
+      "channel": "Existing industry networks",
+      "tactic": "Initial customers came through founders music-business relationships.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/songstats#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3248,
+        "support_sha256": "0dd769ed11d95ec72939d6c8b36a802a55197df73a2cc6311635b0f4a212b159"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email and social outreach",
+      "tactic": "Automated marketing and release-specific outreach introduced prospects to their own performance highlights.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/songstats#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1588,
+        "support_sha256": "88cc1f2e64a2211858291c0ae86f87f404ca8d5b8f3ed84fdf3b0a265eb2cec9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and SEO",
+      "tactic": "Songstats Lab guides, including a Spotify metric explanation, attracted search discovery.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/songstats#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1588,
+        "support_sha256": "88cc1f2e64a2211858291c0ae86f87f404ca8d5b8f3ed84fdf3b0a265eb2cec9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personal onboarding",
+      "tactic": "Individual welcomes and automated/manual profile checks supported activation and service quality.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/songstats#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1588,
+        "support_sha256": "88cc1f2e64a2211858291c0ae86f87f404ca8d5b8f3ed84fdf3b0a265eb2cec9"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Subscribed customers",
+      "value": 6000,
+      "unit": "customers",
+      "currency": null,
+      "period": "At February 2023 interview",
+      "qualifier": "More than; plan mix not provided",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/songstats#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 673,
+        "char_end": 718,
+        "support_sha256": "d36a4ddcfd81ce397e36b12961370adea0c55a123c03c3a791bd799b558148db"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "ARR milestone being approached",
+      "value": 1000000,
+      "unit": "dollars/year",
+      "currency": "unspecified_dollar",
+      "period": "At interview",
+      "qualifier": "Approaching, not confirmed achieved",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/songstats#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 799,
+        "char_end": 849,
+        "support_sha256": "85eca84d9bc7c570ca10c5a3b74416b824b132f0014d4fe7883ffbdc0f306ae3"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Development spend before relaunch",
+      "value": 400000,
+      "unit": "dollars",
+      "currency": "unspecified_dollar",
+      "period": "By end of 2019",
+      "qualifier": "Nearly; retrospective cumulative spend",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/songstats#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2835,
+        "char_end": 2864,
+        "support_sha256": "a73f240e814923b1ee039e018c1cd93710a85ec93715f390e1009fda0c1f5704"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-09T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Customers before relaunch",
+      "value": 200,
+      "unit": "customers",
+      "currency": null,
+      "period": "End of 2019",
+      "qualifier": "Approximate",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/songstats#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 2869,
+        "char_end": 2897,
+        "support_sha256": "29a39bc7ab23d474dbe62f829bfa2f6c4c539b44c4cfdb47ea0eb90f6c11a368"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-02-09T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Replaced slow outsourced development with an in-house team, rewrote the frontend for shared web/mobile code and built a cross-source track identity pipeline to remove dependence on electronic-music-only data.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/songstats#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3248,
+      "support_sha256": "0dd769ed11d95ec72939d6c8b36a802a55197df73a2cc6311635b0f4a212b159"
+    }
+  },
+  "advantages": [
+    "Music-industry experience, prior business exit, capital and existing 1001Tracklists relationships.",
+    "Trusted technical collaborators and data-domain knowledge."
+  ],
+  "replication_notes": [
+    "Years of development and substantial cash preceded break-even after the relaunch.",
+    "Self-hosting and custom delivery systems traded vendor expense for technical responsibility.",
+    "Pandemic timing increased relevance, which cannot be assumed for a new entrant."
+  ],
+  "evidence_gaps": [
+    "No CAC, churn, prices or margin figures.",
+    "Technical reliability and attribution are founder claims, not independent benchmarks."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

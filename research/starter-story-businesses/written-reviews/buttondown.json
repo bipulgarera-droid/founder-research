@@ -1,0 +1,284 @@
+{
+  "id": "story-buttondown",
+  "business_name": "Buttondown",
+  "business_domain": "buttondown.email",
+  "source_url": "https://www.starterstory.com/stories/buttondown",
+  "content_sha256": "5ba85c8e872ebcec464582083cad9f5224f0f70007226bf2ccd0de66e483a856",
+  "source_published_at": "2023-05-25T00:00:00+00:00",
+  "source_word_count": 1860,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:06:19.667276+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/buttondown#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1301,
+      "support_sha256": "b67c232dbee92d396c41968143a2545a77cf7f86ff3fcf0da008c4cf66520e49"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/buttondown",
+    "content_sha256": "5ba85c8e872ebcec464582083cad9f5224f0f70007226bf2ccd0de66e483a856",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Heroku",
+        "role": "Hosting",
+        "context": "Familiar initial platform.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/buttondown#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 987,
+            "char_end": 993,
+            "support_sha256": "daa4f9df1d6110db4a3241843b0e03773e623cb6c9f470b1d334a6ebe404e47b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Django",
+        "role": "Backend framework",
+        "context": "Initial application framework.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/buttondown#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 995,
+            "char_end": 1001,
+            "support_sha256": "4445d918dfcf1af804b749eeee4835dccfd27c06b6828533be827473ff63439f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vue",
+        "role": "Frontend framework",
+        "context": "Initial interface framework.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/buttondown#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1003,
+            "char_end": 1006,
+            "support_sha256": "b111a2a2185caed785909f1d526207fa2f56160ca1b9f84c82c9bbf49310d05d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sass",
+        "role": "Styles",
+        "context": "Initial styling tool.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/buttondown#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1008,
+            "char_end": 1012,
+            "support_sha256": "5744ccb98232cff10815569c36d2560bdbca8caa191b2caf10b76e63d1d0c414"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Ads",
+        "role": "Acquisition test",
+        "context": "Experiment underway; results unknown.",
+        "status": "used",
+        "evidence": {
+          "section": "How are you doing today and what does the future look like?",
+          "source_url": "https://www.starterstory.com/stories/buttondown#how-are-you-doing-today-and-what-does-the-future-look-like",
+          "evidence_location": {
+            "section_index": 5,
+            "char_start": 722,
+            "char_end": 732,
+            "support_sha256": "746b549f50629a502447ccacb8ccb6d5b9d98306e9ce4b9d6eeb559f16d8659d"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Buttondown is a lightweight newsletter service for bloggers and businesses that want email publishing without a heavy marketing suite.",
+  "customer": "Independent newsletter authors, niche bloggers and startups.",
+  "problem": "Existing platforms felt complex or controlled too much of the publishing workflow.",
+  "business_model": "Paid newsletter SaaS; simplified an initially mixed usage- and feature-based model.",
+  "pricing_at_source_date": "Actual plan prices absent; founder moved to a more conventional SaaS structure after pricing confused customers.",
+  "acquisition": [
+    {
+      "channel": "Launch communities",
+      "tactic": "Front-page Hacker News and Product Hunt launches validated demand but converted only a small part of traffic.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1252,
+        "support_sha256": "c89651bdabe1edc3e07204577318f585409c5a25b3fc9710b4210f282a110f3d"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product referrals",
+      "tactic": "Powered-by footers in emails and archives exposed the service to readers.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/buttondown#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 849,
+        "support_sha256": "819950dcd9aaaba47b870e97ae946169289122a2e3dadeffb1d5e71baa3b206e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content and email",
+      "tactic": "Twitter, blogging and drip emails were the established marketing channels.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/buttondown#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 849,
+        "support_sha256": "819950dcd9aaaba47b870e97ae946169289122a2e3dadeffb1d5e71baa3b206e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Google Ads",
+      "tactic": "A current experiment aimed to reinvest cash; outcome not yet known.",
+      "status": "used",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/buttondown#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1192,
+        "support_sha256": "5089f193e3f2f1ef10d7b21e07ebbdb2ac4b5252a06380498024dcf7e598d6a8"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Launch registered users",
+      "value": 500,
+      "unit": "users",
+      "currency": null,
+      "period": "Launch period",
+      "qualifier": "Approximate; not paying users",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 379,
+        "char_end": 415,
+        "support_sha256": "9c74c853ceca5376b8efe52fd3fb2fda22cb76ab041082117aaaf0f66413f397"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Launch paying customers",
+      "value": 10,
+      "unit": "customers",
+      "currency": null,
+      "period": "Launch period",
+      "qualifier": "Approximate recalled count",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/buttondown#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 420,
+        "char_end": 446,
+        "support_sha256": "566fc825272539a0110e1a3ce556716b5d290fdcebc61f4b73977822d479c17f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Monthly growth",
+      "value": 5,
+      "unit": "percent/month",
+      "currency": null,
+      "period": "Historical five-year period",
+      "qualifier": "Approximate; metric wording broad, surrounding context references MRR",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/buttondown#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 281,
+        "char_end": 337,
+        "support_sha256": "d1743f92cef8381fe7a5186aabe41b5ba8080998d671ed2ad73670fd8c17ae4a"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Recent MRR addition",
+      "value": 1000,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "A good recent month at interview",
+      "qualifier": "Approximate increment, not total MRR",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/buttondown#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 469,
+        "char_end": 499,
+        "support_sha256": "1ef66dd1e053a7cdd8d9cd2e9aeddcd56be8ee72b2e0771b034edb01eda4f814"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-05-25T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Built nights and weekends using familiar Heroku, Django, Vue and Sass. Minimal initial features focused on speed, Markdown and a simple publishing workflow; continuing email edge cases required engineering.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/buttondown#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1461,
+      "support_sha256": "828692c26e0693bf8243400a703c77b7a7f6003239a99014219967c3179015af"
+    }
+  },
+  "advantages": [
+    "Experienced Stripe engineer with direct need for the product and the ability to self-build.",
+    "Newsletter output itself created distribution through attribution links."
+  ],
+  "replication_notes": [
+    "A narrow product position can coexist with large competitors, but deliverability and support still require ongoing work.",
+    "Growth accumulated over years; a successful launch did not create immediate scale.",
+    "Ad-funded repeatability is unproven while the experiment remains unresolved."
+  ],
+  "evidence_gaps": [
+    "No total current MRR, prices, CAC, churn or margin.",
+    "Customer totals include users without a paying-status breakdown."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

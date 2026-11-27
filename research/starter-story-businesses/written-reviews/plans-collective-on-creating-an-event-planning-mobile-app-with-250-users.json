@@ -1,0 +1,416 @@
+{
+  "id": "story-plans-collective-on-creating-an-event-planning-mobile-app-with-250-users",
+  "business_name": "Plans Collective LLC",
+  "business_domain": "plansapp.io",
+  "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users",
+  "content_sha256": "bd03089bdfcfeac0ca7c23eb08de584852b54f1327f85cda0d4869633d1a3506",
+  "source_published_at": "2022-01-17T00:00:00+00:00",
+  "source_word_count": 2988,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:11:20.270548+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Introduction",
+    "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 990,
+      "support_sha256": "9a96a6a5c39e455acc34ca72d315116489d21d131b19d409c62a004f9ceb3db5"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users",
+    "content_sha256": "bd03089bdfcfeac0ca7c23eb08de584852b54f1327f85cda0d4869633d1a3506",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Figma",
+        "role": "design",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 20,
+            "char_end": 25,
+            "support_sha256": "ce46041005a8aa0d3b0c9ab36dd4d08cf7bf4c2d913e6ba1b19bf59a7eb424fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Asana",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 61,
+            "char_end": 66,
+            "support_sha256": "ca96ecb62e7bfb333671f467cd2b0f8dccbc211153e41f6aa7c47ac391c62d6e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Airtable",
+        "role": "marketing operations",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 89,
+            "char_end": 97,
+            "support_sha256": "61a463ae2530e7960c35f1ac06b8bf310d3b587de79ef9da386289ed3782089d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "issue tracking",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 125,
+            "char_end": 129,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Bitbucket",
+        "role": "code hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 173,
+            "char_end": 182,
+            "support_sha256": "9ac8d6aa49ea71e4ca4c81d2d3ce3d81956bd69ebfa2440cb40c4642fe479029"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 200,
+            "char_end": 203,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Wix",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 214,
+            "char_end": 217,
+            "support_sha256": "5157f45d83c81fd3197062f9f2d8363c3eb74ca71e3f93cb02f059c6ca7e80ae"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 234,
+            "char_end": 250,
+            "support_sha256": "a64976f1c471dd690cb839e90ef8cf6a6408c53887df42a02c15920dba1a4ca2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Firebase",
+        "role": "mobile platform",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 269,
+            "char_end": 284,
+            "support_sha256": "bf14d3155f663dfd3910f495179de41d1dce19e5de7c12718175d30202238bf2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Twilio",
+        "role": "SMS",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 310,
+            "char_end": 316,
+            "support_sha256": "d722b1244c0090edac1ed58f5d8cd4807484a1924ce17e944a5ca895f6995981"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 338,
+            "char_end": 343,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 369,
+            "char_end": 377,
+            "support_sha256": "b889d0027874d63e4685c3a67e8dc1631d4c9533e66687fbbb66109562c4414f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AppTweak",
+        "role": "ASO",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 389,
+            "char_end": 397,
+            "support_sha256": "0c7e118a5016f402105410a67c2c37e730ca76b0fdb42c05bd9f00c7c9fb9ef5"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Plans Collective is Adnan Kharuf’s free event-organizing social app. This early launch story shows adoption and founder-funded spending rather than a proven revenue model.",
+  "customer": "Friends, families, sports groups and clubs organizing social events.",
+  "problem": "Existing social platforms do not provide the desired focused communication before, during and after events.",
+  "business_model": "Free app at interview; monetization was not established, and founder hoped to raise investment.",
+  "pricing_at_source_date": "Free download and use. A new US promotion offered $50 to organizers inviting at least twenty-five friends; outcome unreported.",
+  "acquisition": [
+    {
+      "channel": "Personal network and flyers",
+      "status": "used",
+      "tactic": "Friends, family and flyers at campuses, cafes and shops produced the initial user base of about one hundred fifty.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3820,
+        "support_sha256": "f99c1f018f410505372d2d8e3343deafb9060c8f636f75a327e2960313415493"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Facebook and Google ads",
+      "status": "used",
+      "tactic": "Combined campaigns reportedly produced one hundred fifty downloads; small budgets stated but not quantified.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3820,
+        "support_sha256": "f99c1f018f410505372d2d8e3343deafb9060c8f636f75a327e2960313415493"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Prelaunch social and content",
+      "status": "used",
+      "tactic": "Built social pages about a year before launch, then used previews, a landing page, blog content and media outreach.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3820,
+        "support_sha256": "f99c1f018f410505372d2d8e3343deafb9060c8f636f75a327e2960313415493"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "App-store optimization",
+      "status": "used",
+      "tactic": "Used AppTweak and keyword experiments, with a category-ranking claim but no attributed retained users.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 3820,
+        "support_sha256": "f99c1f018f410505372d2d8e3343deafb9060c8f636f75a327e2960313415493"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Users",
+      "value": 500,
+      "unit": "users",
+      "currency": null,
+      "period": "over, almost two months after October 2021 launch",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 68,
+        "char_end": 82,
+        "support_sha256": "20353d8f2e25723cbcdbda0d45d3d689cfe127543c9505ed6d1bd94df41373a4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Events created",
+      "value": 150,
+      "unit": "events",
+      "currency": null,
+      "period": "over, same early-launch period",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 88,
+        "char_end": 111,
+        "support_sha256": "34a6bdc1ee376f7884553745fca5ab0b66bbfe7c12fe38b0d3f5d5c7da10a57b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP development estimate",
+      "value": 30000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "initial estimate, not final audited spend",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1276,
+        "char_end": 1291,
+        "support_sha256": "75e64efbe520551701a4d0df44ceef69bcb5a0ebbf9372f1e2cc90acdfb03127"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-17T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Development duration",
+      "value": 1,
+      "unit": "years",
+      "currency": null,
+      "period": "backend plus iOS and Android initial release",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 1372,
+        "char_end": 1384,
+        "support_sha256": "397c9ddcd806e886436ee1ced06c6b416ac13c21fa488ec8403d0a3757532997"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-01-17T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Founder retained a senior engineering day job and managed product, research, QA and design. An initial agency contract failed and lost money; freelancers then completed the product. Five full/part-time contractors covered design, development and marketing, with ongoing infrastructure and salary costs paid personally.",
+    "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+    "source_url": "https://www.starterstory.com/stories/plans-collective-on-creating-an-event-planning-mobile-app-with-250-users#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+    "evidence_location": {
+      "section_index": 6,
+      "char_start": 0,
+      "char_end": 1559,
+      "support_sha256": "ae02b001031c431b59fa9ea1d698c08f3264aab648639a06ec0dd7e00bf6f164"
+    }
+  },
+  "advantages": [
+    "Seven years of technical/product experience and employment income enabled funding and coordinating contractors."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: test repeat event creation and willingness to pay before scaling app-install spend. Network effects require engaged groups, and a paid download is not evidence of profitable revenue acquisition."
+  ],
+  "evidence_gaps": [
+    "No revenue, actual retention, CAC, monthly burn or final build cost. One thousand users and twenty-five-percent retention were goals, not achieved results."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

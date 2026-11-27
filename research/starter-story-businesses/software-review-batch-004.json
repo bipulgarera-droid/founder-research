@@ -1,0 +1,69 @@
+[
+  {
+    "slug":"craftmypdf",
+    "description":"Template-based PDF and image generation APIs. CraftMyPDF provides a visual editor for less-technical users, while the related APITemplate.io product also supports HTML-to-PDF workflows.",
+    "customer":"Businesses and no-code/low-code builders automating document and image generation",
+    "problem":"Generate repeatable documents inside automated workflows without rebuilding layouts manually or requiring every user to write HTML.",
+    "business_model":"B2B API subscriptions across two related products",
+    "pricing_at_source_date":null,
+    "acquisition":[
+      {"channel":"SEO","status":"used","tactic":"Search became the main traffic source through regular posts, backlinks, guest articles and updates; the initial three-to-six-month period produced little traffic.","section_index":4,"additional_section_indices":[3]},
+      {"channel":"Google Ads","status":"stopped","tactic":"An initial one-month ad trial did not increase signups; the founder shifted effort toward SEO and explicitly allows that the campaign may have been poorly executed.","section_index":4},
+      {"channel":"Directories and Product Hunt","status":"used","tactic":"Listings supplied visibility/backlinks and a later Product Hunt launch generated exposure; attributable paid conversions are not supplied.","section_index":3}
+    ],
+    "reported_metrics":[
+      {"metric":"Combined MRR: CraftMyPDF and APITemplate.io","value":15000,"unit":"money","currency":"USD","period":"At dated source; both products combined","currency_basis":"USD explicitly stated","section_index":0,"support":"USD 15,000 in monthly recurring revenue (MRR) for both products combined"},
+      {"metric":"Reported churn","value":5,"unit":"percent","currency":null,"period":"Described over the prior six months; rate interval and denominator unclear","qualifier":"Approximately; do not reinterpret as a verified monthly rate","section_index":4,"support":"Our churn rate has been approximately 5% over the past 6 months."},
+      {"metric":"SaaS boilerplate purchase","value":300,"unit":"money","currency":"USD","period":"Initial development; not total project cost","section_index":2,"support":"I purchased a SaaS boilerplate at $300"}
+    ],
+    "build":{"summary":"An experienced technical founder bought reusable billing/user-management code, built initial PDF functionality in one or two weeks, then spent about three months on integrations and AWS deployment. The visual editor and reusable-template workflow are meaningful product work beyond connecting an API.","section_index":2},
+    "advantages":["The founder encountered document-generation problems in paid freelance work and had cloud/RPA experience.","No-code integrations addressed an existing automation workflow, with two products aimed at different technical audiences."],
+    "replication_notes":["Analyst interpretation: validate document fidelity, editor usability and automation integration with real business workflows.","Use the failed ad trial as a case-specific observation; it does not prove search advertising cannot work for this category."],
+    "evidence_gaps":["The $15K MRR belongs to two products and cannot be assigned entirely to CraftMyPDF.","Launch-age statements in the introduction conflict, so a precise product-age comparison is unreliable.","Prices, margins, acquisition costs and paid-customer counts are absent; churn interval is ambiguous."]
+  },
+  {
+    "slug":"how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year",
+    "description":"Turns PDFs and other uploaded materials into shareable or embeddable digital catalogs, magazines and other page-flip publications.",
+    "customer":"Marketers, businesses, designers and educators publishing digital materials",
+    "problem":"Create an interactive publication without technical knowledge or a complex publishing workflow.",
+    "business_model":"Subscription software; evolved from a bundled app suite toward a standalone B2B-focused offering",
+    "pricing_at_source_date":null,
+    "acquisition":[
+      {"channel":"Existing product audience","status":"used","tactic":"The first launch primarily reached the existing Snacktools user database rather than starting with no distribution.","section_index":3},
+      {"channel":"SEO","status":"used","tactic":"Expanded from blog content to more than 100 targeted landing pages and external guest content.","section_index":4},
+      {"channel":"Paid search","status":"used","tactic":"Google Adwords was an important channel and spending later grew substantially; the source does not isolate ad-specific CAC or marginal returns.","section_index":4},
+      {"channel":"Lifecycle email","status":"used","tactic":"Messaging evolved from basic subscription/timezone segments to behavior-triggered emails and richer user attributes.","section_index":4}
+    ],
+    "reported_metrics":[
+      {"metric":"Company LTV:CAC ratio","value":4,"unit":"LTV per CAC unit","currency":null,"period":"At 2022 source; cohort/method unspecified","qualifier":"Approximately; not an ad-only ratio","section_index":5,"support":"Our LTV: CAC ratio is about 4:1."},
+      {"metric":"Revenue growth","value":50,"unit":"percent","currency":null,"period":"2020 to 2021","section_index":5,"support":"increased our revenue by 50% from 2020 to 2021"},
+      {"metric":"Monthly site visits after launch","value":50000,"unit":"visits","currency":null,"period":"About six months after April 2011 launch","qualifier":"Approximately; traffic is not paying customers","section_index":3,"support":"About 6 months after the launch, the site was getting about 50k visits/month"}
+    ],
+    "build":{"summary":"Flipsnack reused design patterns, technical resources and an existing 15–17-person Snacktools team. The simple upload/customize/publish flow was not built from a lone founder starting without assets.","section_index":2},
+    "advantages":["An established related-product audience and reusable engineering/design resources.","Years of accumulated publishing expertise and later behavior-based customer messaging."],
+    "replication_notes":["Analyst interpretation: account for inherited distribution and engineering when comparing launch speed or early profitability.","Separate the company-wide LTV:CAC claim from the efficiency of any individual paid campaign."],
+    "evidence_gaps":["The interview is a CMO account, not a founder's direct build history.","Absolute revenue in the title is not substantiated by a dated main-body financial statement.","Prices, CAC amounts, churn, margins and the cost of the original shared team are not supplied."]
+  },
+  {
+    "slug":"i-built-a-smart-ad-creator-that-generates-1-14m-year",
+    "description":"A unified interface for creating and managing campaigns across major ad networks, aimed at reducing ad-manager complexity for smaller businesses.",
+    "customer":"Small businesses, startups, agencies and advertising professionals",
+    "problem":"Fragmented and complex ad platforms consume time or require costly specialist help.",
+    "business_model":"Monthly software subscription; customers' ad spend goes directly to the ad platforms",
+    "pricing_at_source_date":"A subscription fee is stated, but exact plan prices are not given.",
+    "acquisition":[
+      {"channel":"Paid advertising","status":"used","tactic":"The experienced advertising team optimized campaigns for paid subscriptions and scaled those it considered first-month profitable. Claimed CAC varies by channel, without platform-specific cohorts.","section_index":3,"additional_section_indices":[4]},
+      {"channel":"Referral incentives","status":"used","tactic":"Users could invite colleagues/friends in exchange for free subscription months; incentive cost and paid conversion are not quantified.","section_index":3},
+      {"channel":"YouTube and customer community","status":"used","tactic":"Educational videos and a Facebook group were intended to improve retention, but no measured causal effect is supplied.","section_index":3}
+    ],
+    "reported_metrics":[
+      {"metric":"Monthly recurring revenue","value":95000,"unit":"money","currency":"USD","period":"Monthly","as_of":"August 2021 explicitly stated in source","qualifier":"A little over; self-reported","section_index":0,"support":"in August 2021 we are making a bit over $95,000 monthly recurring revenue"},
+      {"metric":"Reported CAC range","value":"14–50","unit":"money","currency":"USD","period":"At source date; varies by channel","section_index":4,"support":"our CAC (customer acquisition cost) is around $14 to $50 depending on the channel"},
+      {"metric":"Seed funding","value":585000,"unit":"money","currency":"EUR","currency_basis":"Euros explicitly stated; no currency conversion","period":"2020 funding round","section_index":2,"support":"a seed at 585,000 Euros in 2020"}
+    ],
+    "build":{"summary":"The team describes about nine months of intensive work on version two, integrating changing third-party ad APIs and optimization models. A 12-plus-person team, a €50K pre-seed round and a €585K seed round materially shaped the build.","section_index":2},
+    "advantages":["Founder and team already had advertising and agency experience.","External capital supported specialized hiring across countries and a prolonged development cycle."],
+    "replication_notes":["Analyst interpretation: distinguish subscription revenue from customers' pass-through ad budgets.","Assess API access, maintenance and advertising expertise before treating a unified ad interface as a simple low-cost build."],
+    "evidence_gaps":["First-acquisition profitability is asserted without prices, cohort retention, gross margin or complete CAC accounting.","The future Series A and new-product plans are forecasts, not achieved results.","Claims that inexperienced advertisers can obtain strong results are promotional, not independently demonstrated."]
+  }
+]

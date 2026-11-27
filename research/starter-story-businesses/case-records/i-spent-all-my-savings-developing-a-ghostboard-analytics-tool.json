@@ -1,0 +1,191 @@
+{
+  "id": "story-i-spent-all-my-savings-developing-a-ghostboard-analytics-tool",
+  "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool",
+  "retrieved_at": "2026-11-17T05:49:42.895449+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "I Spent All My Savings Developing A Ghostboard Analytics Tool",
+  "business_name": "Ghostboard",
+  "business_url": "https://ghostboard.io",
+  "business_domain": "ghostboard.io",
+  "founder": "David Burgos",
+  "published_at": "2021-11-17T00:00:00+00:00",
+  "modified_at": "2026-10-20T09:52:58+00:00",
+  "displayed_date": "November 17th, 2021",
+  "location": "Madrid, España",
+  "started": "July 2018",
+  "current_profile_revenue_usd_month": 450.0,
+  "current_profile_revenue_raw": "$450",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 0,
+  "category": "writing",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Ghostboard.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "Hi! My name is David Burgos, I’m a full-stack developer from Spain and founder of Ghostboard , the GDPR-ready, exclusive analytics for Ghost blogs. From new bloggers to some medium-size companies uses Ghostboard\n\nGhostboard was launched in mid-2018 and currently, the MRR is about $450, only with organic growth (no $ in ads or similar).",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "After migrating my blog from WordPress to Ghost due to performance and writing experience, I realized that I had no stats. I have never been a fan of Google Analytics due to privacy and UX. On the other hand, I think general-purpose analytics tools are great for statics websites but not for blogs or apps.\n\nThen I double-checked if Ghost had any stats but I found the API. What if I build something just for myself?\n\nDon’t spend your savings. Keep your job, build and launch your startup as an experiment. Learn and have fun. If you make enough money, then take risks.\n\nWhen I co-founded startups in the past, we started building whatever from just ideas and then tried to sell it to users or companies. In my past experiences, this never really worked. With Ghostboard, it was different: I needed this service, I didn’t find any alternative and I was willing to pay some money.\n\nTo be honest, I didn’t research about market size, audience, and that kind of stuff. I searched for an analytics tool for Ghost and I didn’t find anything that solves specifically as I wished. I was going to build something for myself in the first moment, I wasn’t starting it as a startup or business in mind.\n\nI was working remotely in a company. After some months with the prototype running for myself, I was developing Ghostboard full-time for about 9 months using my savings. When it ran out, I looked for a job and continued working on Ghostboard some nights and weekends.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "anchor": "take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "text": "Ghostboard started as an ExpressJS monolith in a $5 server on Digitalocean as a prototype for my blog: simple, low-cost, and with a few features.\n\nI used frameworks and tools I already knew and I started with the basic features I needed. Then, based on the first customers, I added more features and improved every component. And behind the scenes, refactoring and scaling.\n\nSince I’m based in Spain (EU) and it was the first time charging customers, it was funny when I had to charge a different VAT based on each EU country. I got the VAT per country list from my accountant and applied it dynamically in the app. Probably there is a better option but it was fast for me and it works.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "To be honest, on those dates I did not have any strategy for launching. I think as a developer I don’t like spending time on marketing but I should do it.\n\nWhat I did was: first, I posted Ghostboard to BetaList . After going live, I posted on Hacker News and Product Hunt . Then a couple of sites linked the website. Ghostboard got a few hundred visits and only a couple of subscriptions. I was expecting 10X more but that is what I got. Don’t struggle with it, the key here is to get at least 1 subscription, maintain it and get more later.\n\nI was more focused on building a better product than promoting it. But I was wrong, since I was using my savings, I should have focused much more on marketing.\n\nWhat I would do differently now is to split my resources and time into 2 budgets: one for the product (development, optimizations, scaling, etc) and the other for marketing (SEO, content marketing, sales, etc.) to allocate time to do it and don’t postpone them forever. In other words, a bit of long-term vision and time management.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "To attract customers, I used the blog to make tutorials , product updates, frequently asked questions like How to find posts without featured image , and interesting content for potential customers like fix some errors or how to enable AMP tracking .\n\nAlso, Ghostboard has some open source projects on Github that bring traffic to the app, for instance, ghost-purge-images a free command-line interface (CLI) to remove unused images on the blog to free disk space.\n\nThe big source of traffic is the search engines with almost 80%. In the second place, social sites like Twitter and Github with less than 10%.\n\nNo, I didn’t use ads or similar, zero budget for ads. I truly believe in organic growth, I’m ok with no hockey sticks in my charts.\n\nAbout retaining customers, yes I applied discounts to users on free trials or customers that discovered and reported a bug. Also extended free trial if the user contacts with special circumstances. Nothing magic, just common sense.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "Ghostboard is not profitable yet. About the monthly costs: infrastructure costs about $200-250 plus the fee in my country is about $300 and the current MRR is $450. Yes, I’m crazy.\n\nSome metrics on Stripe (year to date vs prev year);\n\nPlans for the future are: more open-source, a couple of big features more and do the homework: spend time on marketing.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "I think it’s important to know who you are and accept it, know your resources, take your time, and go at your speed. It's important to avoid bad feelings. Eat healthily, do some exercise, meditate, be with your family & friends, etc take care to avoid burnout.\n\nA happy customer that cancels, could return or refer to other people.\n\nTo have some friends outside the startup but related to technology or marketing may help you, to acquire another perspective and feed your brain\n\nDon’t stress if any contact from a company or any deal with a company goes down before going live. This is common in business, it’s ok.\n\nAlso on the other side, don’t fear contacting people and businesses for the first time.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "AWS MongoDB Atlas Stripe Mixpanel GSuite : Gmail + drive only\n\nI recently moved from DigitalOcean to AWS due to performance, high availability, and pricing (if set upright).",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "Sure, I love books. Some of them:\n\nStart small, stay small (by Rob Walling ): my fav, I can’t recommend it enough Bootstrapping your business (by Marcus Gibson & Greg Gianforte ) it’s a pretty, panoramic guide for bootstrappers The Accidental Billionaires : The founding of Facebook (by Ben Mezrich) I learned that what we saw in minutes in the movie took years, avoid frustration and burnout Hello, startup (by Yevgeniy Brikman) it’s a complete guide from zero to CTO wanna-be MAKE (by Pieter Levels ) it’s a practical guide and easy to read, probably you already read it\n\nembed:instagram",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "Don’t spend your savings. Keep your job, build and launch your startup as an experiment. Learn and have fun. If you make enough money, then take risks.\n\nSpend time on marketing, even if you build the best product in history, people should know about it, discover it, etc.\n\nMonitor errors and services. Send automatic alerts.\n\nTalk and listen to your customers. You will be able to improve your product (bugs & features) and remember, people first. A happy customer that cancels, could return or refer to other people.\n\nIf you are a Ghost blogger, use Ghostboard to improve your blog SEO, tags , links , and so on.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Blog Github Twitter Demo\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1349,
+  "content_sha256": "05bb9b09b81efae3f40850275aff1dd00b8c8415feb3f25de7ffd63b88d4339c",
+  "raw_text_path": "articles/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "Ghostboard was launched in mid-2018 and currently, the MRR is about $450, only with organic growth (no $ in ads or similar).",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#hello-who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "Ghostboard is not profitable yet. About the monthly costs: infrastructure costs about $200-250 plus the fee in my country is about $300 and the current MRR is $450. Yes, I’m crazy.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "SEO",
+      "classification": "mention_only",
+      "matched_text": "SEO",
+      "excerpt": "But I was wrong, since I was using my savings, I should have focused much more on marketing.\n\nWhat I would do differently now is to split my resources and time into 2 budgets: one for the product (development, optimizations, scaling, etc) and the other for marketing (SEO, content marketing, sales, etc.) to allocate time to do it and don’t postpone them forever.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#describe-the-process-of-launching-the-business",
+      "match_start": 878,
+      "match_end": 881
+    },
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "content marketing",
+      "excerpt": "But I was wrong, since I was using my savings, I should have focused much more on marketing.\n\nWhat I would do differently now is to split my resources and time into 2 budgets: one for the product (development, optimizations, scaling, etc) and the other for marketing (SEO, content marketing, sales, etc.) to allocate time to do it and don’t postpone them forever.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#describe-the-process-of-launching-the-business",
+      "match_start": 883,
+      "match_end": 900
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Twitter",
+      "excerpt": "In the second place, social sites like Twitter and Github with less than 10%.\n\nNo, I didn’t use ads or similar, zero budget for ads.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 570,
+      "match_end": 577
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "Hacker News",
+      "excerpt": "After going live, I posted on Hacker News and Product Hunt .",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#describe-the-process-of-launching-the-business",
+      "match_start": 243,
+      "match_end": 254
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Product Hunt",
+      "excerpt": "After going live, I posted on Hacker News and Product Hunt .",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#describe-the-process-of-launching-the-business",
+      "match_start": 259,
+      "match_end": 271
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "To be honest, on those dates I did not have any strategy for launching. I think as a developer I don’t like spending time",
+    "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-spent-all-my-savings-developing-a-ghostboard-analytics-tool#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "is_follow_up_update": false,
+  "business_url_raw": "https://ghostboard.io",
+  "business_link_status": "unverified_source_link"
+}

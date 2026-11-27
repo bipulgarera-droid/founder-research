@@ -1,0 +1,278 @@
+{
+  "id": "story-i-built-a-1-5m-year-data-leak-deterrence-saas",
+  "business_name": "G-71",
+  "business_domain": "g-71.com",
+  "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas",
+  "content_sha256": "0724f87b33390817a7af560387c66b569724e9880055c6024fc1ab628a5ffed8",
+  "source_published_at": "2022-04-01T00:00:00+00:00",
+  "source_word_count": 3306,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:15:56.658673+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1683,
+      "support_sha256": "dde992921bf475a03ca32bc86d3be08304a324ebc920ca20c028d1e556e05030"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas",
+    "content_sha256": "0724f87b33390817a7af560387c66b569724e9880055c6024fc1ab628a5ffed8",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Salesforce",
+        "role": "CRM",
+        "status": "used",
+        "context": "Listed among company operating tools.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 45,
+            "support_sha256": "e124dc30c006f369a241497f09d10e68223d2b3fc19158779f5a618e5bb090e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "development management",
+        "status": "used",
+        "context": "Listed operating tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 45,
+            "support_sha256": "e124dc30c006f369a241497f09d10e68223d2b3fc19158779f5a618e5bb090e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Confluence",
+        "role": "documentation",
+        "status": "used",
+        "context": "Listed operating tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 45,
+            "support_sha256": "e124dc30c006f369a241497f09d10e68223d2b3fc19158779f5a618e5bb090e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communications",
+        "status": "used",
+        "context": "Listed operating tool.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 45,
+            "support_sha256": "e124dc30c006f369a241497f09d10e68223d2b3fc19158779f5a618e5bb090e9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO research",
+        "status": "former",
+        "context": "Used initially for competitor/keyword analysis.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 4343,
+            "char_end": 4363,
+            "support_sha256": "7365cf0c823d12cd8d42727a46bcd75a97915a0a77c2d6c5261bf5cd1803b3fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Semrush",
+        "role": "SEO monitoring",
+        "status": "used",
+        "context": "Current rank and competitor monitoring.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 4402,
+            "char_end": 4429,
+            "support_sha256": "2a79750f1a6c2591593e301e44cc72fa45db136c742bc19bff9e3d85594dbaf3"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "G-71’s LeaksID marks document copies so a leaked photograph or printout can be traced to the recipient. The company moved from systems integration toward a specialized document-security product and later a cloud offering.",
+  "customer": "Organizations handling confidential documents and security teams needing accountability beyond conventional data-loss-prevention systems; a lighter cloud tool also serves individuals.",
+  "problem": "A user can photograph or print authorized confidential material, bypassing controls that only track digital file transfer.",
+  "business_model": "Security software sold directly and through distributors/partners, plus cloud document protection. Pricing and the revenue split between deployment types are not disclosed.",
+  "pricing_at_source_date": "A free document-conversion/protection entry point is described; paid contract or subscription prices are absent.",
+  "acquisition": [
+    {
+      "channel": "Direct sales and industry referrals",
+      "status": "used",
+      "tactic": "Cold calls, email, conferences and satisfied security customers produced buyers. Founder emphasizes educating prospects who did not know the technology existed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 5041,
+        "support_sha256": "ab2bda6f07db68217a5adef18b6152bee59c980e92b1148a8cdf7dc30589cddc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Partner distribution",
+      "status": "used",
+      "tactic": "Distributors added the product to their portfolios after the company focused on being a vendor.",
+      "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2649,
+        "support_sha256": "5b0a69bfb0b4064a7db60a0268ff13d1b65f7b1b573fadee06a3a191bad4b335"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt",
+      "status": "used",
+      "tactic": "A lighter cloud tool broadened reach and generated new users; user registrations are not paid-contract conversions.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 5041,
+        "support_sha256": "ab2bda6f07db68217a5adef18b6152bee59c980e92b1148a8cdf7dc30589cddc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "PR, SEO and communities",
+      "status": "used",
+      "tactic": "Expert articles, referral content and community activity support awareness. Adjacent terms such as watermarks help reach searchers unfamiliar with invisible marking.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 5041,
+        "support_sha256": "ab2bda6f07db68217a5adef18b6152bee59c980e92b1148a8cdf7dc30589cddc"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Annual revenue",
+      "value": 1600000,
+      "unit": "money",
+      "period": "Calendar 2021",
+      "currency": "unspecified_dollar",
+      "qualifier": "Revenue explicitly named; nearby loose profit/proceeds wording is not a verified profit total",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 125,
+        "char_end": 181,
+        "support_sha256": "41a39d4d1930d7e9baa06d5cf04b356c9ad2063fbdba2ae5c6060632fcf13a22"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Product Hunt new users",
+      "value": 1900,
+      "unit": "users",
+      "period": "Days after launch",
+      "qualifier": "More than; paid status and activation unknown",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 3259,
+        "char_end": 3309,
+        "support_sha256": "349404452be75a35f6d6d513e593bb7bb615496edd5b1d7fb532e00ed0ea6ae5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Projected revenue growth factor",
+      "value": 6,
+      "unit": "multiple",
+      "period": "2022 estimate",
+      "qualifier": "Forecast only; later update describes a business reset",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 259,
+        "char_end": 331,
+        "support_sha256": "b3bc54e6dd0c6e7b9f25b0c89d3e18fd46e85289de830a0c44826d6353d2fe30"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-04-01T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "The founder joined an existing technology team after using its solution, then acquired a stake and focused the company on a patented marking method. Development added formats and integrations; cloud repackaging enabled a broader launch.",
+    "section": "Take us through the process of designing, prototyping, and manufacturing your first product.",
+    "source_url": "https://www.starterstory.com/stories/i-built-a-1-5m-year-data-leak-deterrence-saas#take-us-through-the-process-of-designing-prototyping-and-manufacturing-your-first-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2649,
+      "support_sha256": "5b0a69bfb0b4064a7db60a0268ff13d1b65f7b1b573fadee06a3a191bad4b335"
+    }
+  },
+  "advantages": [
+    "Domain experience, an established technical asset and security-community referrals supported sales."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: validate the recipient-tracing need and enterprise integration process before treating this as a generic file-sharing app.",
+    "Reported deterrence and patent uniqueness remain source claims; this review does not independently validate security performance."
+  ],
+  "evidence_gaps": [
+    "No price, actual profit margin, CAC, LTV, churn or paid-ad ROI.",
+    "The later business reset means the earlier revenue cannot be treated as a current ongoing baseline."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

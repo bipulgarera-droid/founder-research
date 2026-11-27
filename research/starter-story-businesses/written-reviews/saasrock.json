@@ -1,0 +1,466 @@
+{
+  "id": "story-saasrock",
+  "business_name": "SaasRock",
+  "business_domain": "saasrock.com",
+  "source_url": "https://www.starterstory.com/stories/saasrock",
+  "content_sha256": "ff2c5e7db87c02e17165a4fa39cc37dd261402c9ece54aeda7f5698e6b4c3029",
+  "source_published_at": "2022-10-05T00:00:00+00:00",
+  "source_word_count": 1835,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:09:45.330645+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 738,
+      "support_sha256": "f6d9bc0f64d0e001069ee19d0bb04138200b774ac12b658604bf1258d5451b4a"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/saasrock",
+    "content_sha256": "ff2c5e7db87c02e17165a4fa39cc37dd261402c9ece54aeda7f5698e6b4c3029",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Remix",
+        "role": "Application framework.",
+        "status": "used",
+        "context": "Application framework.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 56,
+            "char_end": 61,
+            "support_sha256": "f84ed4375595ff56536a50d853f9efa4897ac6e815aad3b94a8ac263e92736ef"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Tailwind CSS",
+        "role": "UI styling.",
+        "status": "used",
+        "context": "UI styling.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 267,
+            "char_end": 279,
+            "support_sha256": "6fec5b215920e00b36398666c76ba0e438cea0a05c04e8e2b269caa66d174e2a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Prisma",
+        "role": "Data layer.",
+        "status": "used",
+        "context": "Data layer.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 284,
+            "char_end": 290,
+            "support_sha256": "e4b88de23274e99ca98b822e9f304564c85d96333a5d35bb218b95654a03c7ab"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Payments.",
+        "status": "used",
+        "context": "Payments.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 320,
+            "char_end": 326,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Postmark",
+        "role": "Email.",
+        "status": "used",
+        "context": "Email.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 341,
+            "char_end": 349,
+            "support_sha256": "7639684417e34fb4f84db9cc855cd8ef7918d1ad321117548cf152d33eb0005f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zapier",
+        "role": "Webhook integration.",
+        "status": "used",
+        "context": "Webhook integration.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 365,
+            "char_end": 371,
+            "support_sha256": "e39202c32277f548a2c4bbe69c8a6c484618d8f76dfd0ab11271d7463b5bbd6b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Vercel",
+        "role": "Demo hosting.",
+        "status": "used",
+        "context": "Demo hosting.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 433,
+            "char_end": 439,
+            "support_sha256": "68edc75c015e2e10f7fef2ac7849c583dffff28e183dcc61ceb53d7ecabdc62f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Supabase",
+        "role": "Postgres provider.",
+        "status": "used",
+        "context": "Postgres provider.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 446,
+            "char_end": 454,
+            "support_sha256": "fe7ceb7816ed0e35c7a7378211f1c99e95aaa12536e8bc50be9ae22aaaf95845"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "PostgreSQL",
+        "role": "Database.",
+        "status": "used",
+        "context": "Database.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 462,
+            "char_end": 470,
+            "support_sha256": "a942b37ccfaf5a813b1432caa209a43b9d144e47ad0de1549c289c253e556cd5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Cloudflare",
+        "role": "Domain setup.",
+        "status": "used",
+        "context": "Domain setup.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 519,
+            "char_end": 529,
+            "support_sha256": "f9191531404c401686ab9b96e57d6a30825f3487b3375c8b90a2245b65f40551"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "Source repository.",
+        "status": "used",
+        "context": "Source repository.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 558,
+            "char_end": 564,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Business email.",
+        "status": "used",
+        "context": "Business email.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 361,
+            "char_end": 377,
+            "support_sha256": "e12154eb4ca9741168c51a0302695dd2cd545a82cf70d591589cf805cee0a23a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gumroad",
+        "role": "Sales/subscriptions.",
+        "status": "used",
+        "context": "Sales/subscriptions.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 0,
+            "char_end": 7,
+            "support_sha256": "3b438997c6ad4981856d96464962ceff1704e93cc63a6a1ed777cef76a18eef0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Loom",
+        "role": "Support/tutorial videos.",
+        "status": "used",
+        "context": "Support/tutorial videos.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 112,
+            "char_end": 116,
+            "support_sha256": "33d0fa882c35523c6b87229e26a9de74dc6447a71a34219c6945182d09654ceb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Canva",
+        "role": "Graphics.",
+        "status": "used",
+        "context": "Graphics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 204,
+            "char_end": 209,
+            "support_sha256": "2f73335c712c9214b73a4ac18ffa87fd17f0dc53d2f3b84b98cc44abd5dcd00e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Simple Analytics",
+        "role": "Traffic analytics.",
+        "status": "used",
+        "context": "Traffic analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 284,
+            "char_end": 299,
+            "support_sha256": "f9a632549bc9eec734bd6a70f87a7507f4c5e8149b7060f61962616c6206e237"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ConvertKit",
+        "role": "Newsletter.",
+        "status": "used",
+        "context": "Newsletter.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 420,
+            "char_end": 430,
+            "support_sha256": "b805713b394ca98948859cabf6054dc3c30b60451d4491b35a1c63c125d2349a"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Discord",
+        "role": "User community.",
+        "status": "used",
+        "context": "User community.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/saasrock#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 13,
+            "char_end": 20,
+            "support_sha256": "053bc65874ad6098e58c41c57b378a2f36b0220e5e0b46722245e6c2f796818c"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Remix starter codebase with authentication, billing, permissions, entity builder and other SaaS features.",
+  "customer": "Full-stack developers and low-code engineers.",
+  "problem": "Repeatedly rebuilding common application infrastructure.",
+  "business_model": "Developer codebase subscriptions; planned switch to perpetual licenses.",
+  "pricing_at_source_date": "Core $99/month and Enterprise $149/month at prelaunch; proposed $1399/$2099 perpetual plans were future terms.",
+  "build": {
+    "summary": "Initial kit built in seven days; Remix, Tailwind CSS, Prisma, Stripe, Postmark, Zapier; demo on Vercel with Supabase Postgres.",
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 738,
+      "support_sha256": "f6d9bc0f64d0e001069ee19d0bb04138200b774ac12b658604bf1258d5451b4a"
+    }
+  },
+  "advantages": [
+    "Eight years of software experience, prior boilerplates and Remix-team amplification."
+  ],
+  "replication_notes": [
+    "Turn each feature into documentation, tutorials and community discussion.",
+    "Model update/support workload before choosing recurring versus perpetual pricing."
+  ],
+  "evidence_gaps": [
+    "69 subscribers and $8k revenue timing/paid-active definition unclear; not interchangeable with stated $4380MRR.",
+    "No CAC, churn or paid-ad results.",
+    "Earlier .NET/Vue/Svelte kits are different products."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Developer communities and free launch",
+      "status": "used",
+      "tactic": "Free first-day kit reached1066 prospects after Remix-team retweet; later charged.",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/saasrock#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 1210,
+        "support_sha256": "b1cacf48d61d576c73ecc2966d50983cd313693082c598feb006591fa88c9d1a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content marketing",
+      "status": "used",
+      "tactic": "Feature updates become blog posts, tweets and YouTube tutorials across developer channels.",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/saasrock#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 0,
+        "char_end": 699,
+        "support_sha256": "789faeb67fb589f68ea1c38f2cc7ede90fd406ab7c840b7a7b77612930b3e1d9"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Discord community",
+      "status": "used",
+      "tactic": "Feedback, support and roadmap discussions sustain customer contact.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/saasrock#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 762,
+        "support_sha256": "2e2261282f496e20f755efbb1dd758d06437a50cd76bd0612e696ebb19795b7a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Email newsletter",
+      "status": "used",
+      "tactic": "Distributed launch/content posts to existing subscribers.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2541,
+        "support_sha256": "77291cf77d460ab88294e4dc5cc7d65c45b94a4543cf507b9a398a905e228dc1"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 4380,
+      "unit": "money",
+      "period": "at source date",
+      "currency": "unspecified_dollar",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/saasrock#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 662,
+        "char_end": 668,
+        "support_sha256": "5998830eb6f3adde6b62ac5d8b008af03f4d925f38fc3c73cf3192f6bafe0c68"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-05T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Hosting and database cost",
+      "value": 70,
+      "unit": "money",
+      "period": "monthly at launch",
+      "currency": "unspecified_dollar",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saasrock#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 112,
+        "char_end": 121,
+        "support_sha256": "70b656d61e640baad3d122e55a692b0ecf6d0af5144d3dd33813576c1cbefc98"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2022-10-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

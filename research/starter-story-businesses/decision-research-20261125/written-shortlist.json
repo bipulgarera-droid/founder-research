@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "prepared_at": "2026-11-25",
+  "research_mode": "Offline saved-corpus screening plus explicitly attributed live competitor findings supplied by the parent; no network or spend by this worker.",
+  "constraints": {
+    "total_three_month_cash_cap_inr": 50000,
+    "cap_includes_ads": true,
+    "builder": "User will self-build with AI; prior production engineering proficiency is not established.",
+    "distribution_allowed": [
+      "direct outreach",
+      "paid ads",
+      "self-serve"
+    ],
+    "research_spend_inr": 0,
+    "assumptions": [
+      "Existing computer and internet; cash cap is not established as including personal living costs.",
+      "No revenue or employment-replacement deadline was established beyond the three-month budget window."
+    ]
+  },
+  "recommendation": {
+    "plain_answer": "The best immediate move is a paid, repeatable spreadsheet-workflow pilot for a clearly identified B 2 B buyer, not spending the full ₹50,000 building a generic utility. If forced to choose a discovery target from this archive, start with small Amazon agencies producing recurring client reports. Build the common software only after payment and repeated use establish demand.",
+    "not_a_guarantee": "No numeric success probability is supportable. These successful-founder cases have survivorship and selection bias, and they do not reveal failure rates for comparable new entrants.",
+    "ranking_basis": "Order of low-cost validation targets, balancing repeated work, buyer reach, narrow build scope and visible contradictions; not a ranking of expected returns or proven market gaps.",
+    "first_cash_vs_saas": "Paid workflow setup is service revenue. It can finance discovery but must remain separate from recurring software revenue; do not call bespoke work SaaS.",
+    "key_revision": "The initial CCTV own-rate quote/revision idea was downgraded after parent verified that NexVolt and free Zoho already cover it. No willingness to pay for a narrower clone is established."
+  },
+  "screening": {
+    "business_metadata_scanned": 2637,
+    "saved_written_analyses_scanned": 657,
+    "method": "Programmatic index screening across all metadata and 657 saved written analyses, manual review of the software-business roster, then focused reading of existing analyses for relevant B 2 B utilities. This is not a fresh full read of every source.",
+    "fresh_complete_source_reads": 5,
+    "fresh_complete_source_words": 8080,
+    "previous_complete_source_reconsulted": [
+      "bankstatementconverter"
+    ],
+    "other_reviewed_comparators": [
+      "Data Fetcher",
+      "Barn2 Plugins",
+      "HelpKit",
+      "Swift App",
+      "Planyard",
+      "WeWorked",
+      "Studio Ninja",
+      "TitleCapture",
+      "HelloQuery",
+      "ScreenshotOne",
+      "ISMS Policy Generator",
+      "Chaser"
+    ],
+    "metadata_only_caution": "Unreviewed matching records were not promoted to success evidence. Chaser in this archive is a Slack delegation product, not an accounts-receivable product with the same name."
+  },
+  "best_three_validation_targets": [
+    {
+      "validation_rank": 1,
+      "label": "Recurring spreadsheet reporting for small Amazon agencies",
+      "decision": "Best first paid-discovery target; not yet a validated product recommendation.",
+      "icp": "A 2–10-person Amazon account-management agency that manually produces the same weekly sales and inventory exception report for at least five active seller accounts. This exact agency segment is a hypothesis; the source establishes experienced Amazon sellers, not this specific agency slice.",
+      "product_wedge": "A saved mapping from the agency’s existing Seller Central CSV exports into its own Google Sheets client-report template, with missing-file/column checks and a reviewable exception list. Start with one report and two CSV formats. Do not begin with live API synchronization, tax calculation, advertising attribution or an all-in-one dashboard.",
+      "recurring_job": "Repeat the same multi-client report every week without rebuilding formulas and copying data. Validate the actual recurrence from four recent report sets.",
+      "why_this_might_fit_budget": "CSV inputs and deterministic transforms can avoid ongoing AI inference and broad API infrastructure. A founder can deliver the first report as a paid implementation service, then automate only the repeated common work. Those are design choices, not verified development-cost estimates.",
+      "evidence_claim_ids": [
+        "gorilla_recurrence",
+        "gorilla_growth",
+        "gorilla_acquisition",
+        "gorilla_ads",
+        "gorilla_hidden_resources",
+        "gorilla_maintenance",
+        "file_first_installs",
+        "file_pricing"
+      ],
+      "founder_advantages_not_inherited": [
+        "Gorilla ROI’s founder had prior spreadsheet-business experience, established search rankings and a software agency.",
+        "FileDrop had exit proceeds and hired development/marketing."
+      ],
+      "competition_and_contradictions": [
+        "Gorilla ROI already automates this category; other connectors and native reports may solve it. A CSV-only app can be less valuable than those products.",
+        "The exact small-agency report format and willingness to pay have not been established.",
+        "A reporting business can turn into bespoke consulting if every client requires different formulas or data definitions.",
+        "Search ranking and paid-ad economics from2021 do not establish acquisition conditions today."
+      ],
+      "why_pay_instead_of_existing_tools": "No evidence yet. The service must eliminate a specific repeated manual step left after their current tools; convenience or AI branding alone is insufficient. Compare the exact report against native exports, Gorilla ROI and current alternatives with the buyer.",
+      "first_customers_plan": [
+        "Build a list of30 relevant agencies and contact them personally with a request to see how their last weekly report was made. No mass blasting.",
+        "Run10–15 substantive workflow interviews. Ask for anonymized sample exports and the actual finished report; record time spent, mistakes and existing tool costs.",
+        "Offer a fixed-scope paid setup only after demonstrating their output on their sample data. A planning price experiment is₹2,000–₹5,000 setup plus₹1,000–₹3,000/month per agency; these are hypotheses, not market quotes or established willingness to pay.",
+        "Use no ads before repeated paid use. If a common workflow emerges, publish one precise tutorial for that task; do not depend on SEO revenue inside90days."
+      ],
+      "build_gate": "At least two unrelated agencies pay or sign a concrete paid pilot for substantially the same report; both use it in two successive reporting cycles.",
+      "kill_or_service_only_gate": "Existing products solve the problem adequately, buyers will not pay, or every implementation needs custom business logic. Keep honestly priced services separate rather than claiming scalable SaaS.",
+      "minimum_build_scope": [
+        "CSV upload with size/type checks",
+        "Saved column mappings for two known formats",
+        "Deterministic transforms with reconciliation checks",
+        "Preview and explicit human approval",
+        "Google Sheets or downloadableCSV output",
+        "Basic access controls and deletion"
+      ],
+      "capital_risk": "Low cash exposure for a prototype, potentially high support/integration time. New privacy/security obligations and customer-data access require care even without bank statements.",
+      "paid_ads_status": "Not established. Historical Facebook targeting disappointed Gorilla ROI; no current profitable ad cohort is supplied."
+    },
+    {
+      "validation_rank": 2,
+      "label": "CCTV installer quoting workflow setup; product only if a repeatable unresolved step emerges",
+      "decision": "Reject a generic quoting-software build now. Consider a paid setup/automation service as a demand test, with any future product conditional.",
+      "icp": "A 1–10-person CCTV/low-voltage installation firm repeatedly quoting cameras, network drops and access-control jobs from Word/Excel. Choose firms whose owner still prepares the quotes and can show recent versions.",
+      "product_wedge": "Possible but unvalidated: normalize a supplier price sheet into the firm’s own bill-of-materials/rate-card process, then carry approved scope changes into its chosen existing quoting tool. The original idea—own rates, revisions, signatures, deposits and reminders—is already covered by incumbents and is not a sufficient wedge.",
+      "recurring_job": "Prepare and revise quotes for real jobs using accurate own rates, while reducing duplicate data entry. A recurring product is justified only if the same extra step remains after NexVolt/Zoho or another existing system.",
+      "why_this_might_fit_budget": "A demo using anonymized spreadsheets and existing software costs less than creating a full CRM, payment system or field-service platform. Hands-on setup could generate first cash as a service before committing development budget.",
+      "evidence_claim_ids": [
+        "nex_own_problem",
+        "nex_icp",
+        "nex_revenue",
+        "nex_first_buyer",
+        "nex_discovery"
+      ],
+      "founder_advantages_not_inherited": [
+        "NexVolt’s founder regularly requested contractor quotes in his day job and had an existing contractor friend who became the first payer.",
+        "A local installer relationship and familiarity with rate units are not supplied by AI coding."
+      ],
+      "competition_and_contradictions": [
+        "Parent live check: NexVolt Solo costs$29/month and includes own-rate quotes, service categories/kits, request widget, invoices/deposits/tax, change orders, margins, schedule, follow-ups and e-signatures.",
+        "Parent live check: Zoho Invoice provides free quotes, portal and payment reminders within its stated limits.",
+        "There is no evidence an Indian installer would pay₹1,499–₹2,499 for a narrower product.",
+        "The source’s roughly$1,000/month is early revenue, not retention, profit or scalable acquisition proof."
+      ],
+      "why_pay_instead_of_existing_tools": "Currently unproven. The only plausible initial paid offer is implementation, data cleanup or a genuinely missing workflow demonstrated on real jobs—not fewer quoting features behind another subscription.",
+      "first_customers_plan": [
+        "Observe five installers preparing a real quote; compare the same job in their current process and existing products.",
+        "Offer a fixed deliverable: import their rate card, configure an existing tool and produce one checked quote. Charge only for agreed setup work, not an unproven SaaS promise.",
+        "Investigate whether supplier-price updates and scope-change propagation remain repetitive across several firms.",
+        "Only prototype a common missing step after two firms agree to pay for that step; do not buy ads for a generic quote-app landing page."
+      ],
+      "build_gate": "Two unrelated firms demonstrate the same unresolved recurring step after an incumbent comparison and agree to a paid pilot at an explicit price.",
+      "kill_or_service_only_gate": "NexVolt/Zoho setup solves the need, the remaining pain is sporadic, or the buyer only wants a one-time spreadsheet. Sell setup if worthwhile; do not invent recurring subscription demand.",
+      "minimum_build_scope": [
+        "Manual data cleanup and existing-tool configuration first",
+        "If justified later: one supplier-file import and a reviewed rate-card export",
+        "No payments, signatures, tax engine, scheduling orCRM rebuild"
+      ],
+      "capital_risk": "Low setup-service cash cost; product differentiation and recurring willingness to pay are presently unresolved.",
+      "paid_ads_status": "NexVolt reports personal outreach/content, not profitable paid acquisition. No ad economics support a new entrant."
+    },
+    {
+      "validation_rank": 3,
+      "label": "One WooCommerce order-window workflow, sold through store-building agencies",
+      "decision": "Conditional plugin experiment, lower confidence for90-day income; no generic plugin clone recommendation.",
+      "icp": "Small WordPress agencies maintaining WooCommerce sites for pre-order bakeries or similar merchants that need explicit order cutoffs and closure exceptions. The bakery slice is proposed; the source explicitly mentions restaurant order blocking.",
+      "product_wedge": "One requested, demonstrably missing rule around order cutoffs/closure exceptions, packaged with agency setup and compatibility support. First compare existing Business Hours Indicator and WooCommerce scheduling extensions. The source supports this category but does not establish a current feature gap.",
+      "recurring_job": "Keep ordering availability aligned with the merchant’s actual operating windows without staff manually disabling checkout. Updates and compatibility can support annual licensing, but are ongoing service obligations.",
+      "why_this_might_fit_budget": "A single plugin can run on the customer’s hosting without paid AI inference. An agency can aggregate several stores, though checkout compatibility and security still require technical competence.",
+      "evidence_claim_ids": [
+        "wombat_origin",
+        "wombat_first_premium",
+        "wombat_time",
+        "wombat_price",
+        "wombat_support"
+      ],
+      "founder_advantages_not_inherited": [
+        "Experienced web developer learned WooCommerce over years and had an established free plugin/support reputation.",
+        "A portfolio, repository ranking and outsourced support are not available on day one."
+      ],
+      "competition_and_contradictions": [
+        "The source itself describes a saturated market with free alternatives.",
+        "The historical price was aboutUSD49/year; low annual value constrains paid acquisition.",
+        "It took about five years to replace freelance income, and support once consumed60% of founder time.",
+        "The proposed bakery/agency need has not been independently validated and existing scheduling plugins may already satisfy it."
+      ],
+      "why_pay_instead_of_existing_tools": "Only if agencies show a repeatable rule or compatibility need their current tools cannot reasonably handle and pay for reliable setup/support. A different UI is not sufficient evidence.",
+      "first_customers_plan": [
+        "Talk to ten WooCommerce agencies, asking for their last three relevant client requests rather than pitching another plugin.",
+        "Reproduce a real unmet rule on a staging store and compare existing extensions first.",
+        "Seek two paid agency pilots with the same requirement; do not modify live checkout before staging verification and customer authorization.",
+        "If demand repeats, make a narrow free demonstration/listing and detailed use-case tutorial. Avoid lifetime support promises and delay ads."
+      ],
+      "build_gate": "Two agencies each identify multiple stores with the same unresolved requirement and agree to a paid pilot or annual license.",
+      "kill_or_service_only_gate": "Existing extensions solve it, demand is one-off customization, or support time makes annual pricing unattractive.",
+      "minimum_build_scope": [
+        "One rule type",
+        "Clear compatibility boundaries",
+        "Staging tests for checkout and time-zone behavior",
+        "Exportable settings and rollback",
+        "No full booking, inventory, POS ortheme builder"
+      ],
+      "capital_risk": "Low hosting cash requirement but material compatibility, security and support exposure; AI-generated code alone does not remove those risks.",
+      "paid_ads_status": "No ad performance is established by Studio Wombat; low annual pricing makes acquisition testing especially constrained."
+    }
+  ],
+  "rejected_or_deprioritized": [
+    {
+      "category": "Generic bank-statement converter or client-document chasing",
+      "reason": "Paid ads failed historically for Bank Statement Converter. Accuracy required bank-specific work, and parent’s current DocuClipper check found conversion, missing-month/client-request features and trust credentials already offered. The accountant recurrence is real, but a current differentiating wedge is not established.",
+      "evidence_claim_ids": [
+        "bank_ads",
+        "bank_retention",
+        "bank_accuracy"
+      ]
+    },
+    {
+      "category": "Generic HTML/PDF generation API",
+      "reason": "Parent checked low incumbent prices; CraftMyPDF needed sustained SEO and an experienced technical founder, with failed initial ads and meaningful integration work. A broad clone is poorly matched to a 90-day cash-constrained plan.",
+      "evidence_claim_ids": [
+        "craft_combined",
+        "craft_build",
+        "craft_ads",
+        "craft_seo",
+        "craft_recurrence"
+      ]
+    },
+    {
+      "category": "Cheap generic Google Workspace utility",
+      "reason": "FileDrop’s installs greatly exceeded its paying users, early price was too low and development/marketing had exit funding. Buyer value and conversion must precede acquisition scale.",
+      "evidence_claim_ids": [
+        "file_first_installs",
+        "file_pricing",
+        "file_funding",
+        "file_reach",
+        "file_paid"
+      ]
+    },
+    {
+      "category": "Full vertical CRM/booking/financial management suite",
+      "reason": "Studio Ninja, Swift App and Planyard had substantial domain expertise, teams or financing/runway. A small workflow could be tested; copying the whole suite exceeds the evidence for this user’s capital and skills.",
+      "review_basis": "Existing complete-source analyses consulted; no new full read claimed."
+    },
+    {
+      "category": "Compliance-policy generator or US title-fee calculator",
+      "reason": "Domain expertise and correctness are major founder advantages. ISMS Policy Generator had professional security-documentation experience; TitleCapture had an industry client and partnership channel. AI coding alone does not reproduce them.",
+      "review_basis": "Existing complete-source analyses consulted."
+    }
+  ],
+  "live_competition_context_supplied_by_parent": [
+    {
+      "url": "https://nexvolt.us/",
+      "checked_at": "2026-11-25",
+      "verified_by": "parent",
+      "finding": "Solo $29/month includes own-rate quotes, service categories/kits, request widget, invoices/deposits/tax, change orders, margins, schedule, follow-ups and signatures."
+    },
+    {
+      "url": "https://www.zoho.com/us/invoice/pricing/",
+      "checked_at": "2026-11-25",
+      "verified_by": "parent",
+      "finding": "Free quoting, portal and payment reminders within stated two-user/500-invoice annual limits."
+    },
+    {
+      "service": "DocuClipper",
+      "verified_by": "parent",
+      "finding": "Bank conversion, missing-month/client-request portal features and trust credentials already exist; precise current plan claims require the parent’s retained live citations."
+    },
+    {
+      "service": "PDFShift / Data Fetcher",
+      "verified_by": "parent",
+      "finding": "Parent found low starting prices; current price links and plan qualifications should be cited from the parent’s live checks."
+    }
+  ],
+  "cash_control_plan": {
+    "type": "Planning caps, not vendor quotes, spending authorization or a prediction of required cost.",
+    "first_stage_max_inr": 5000,
+    "first_stage_use": "Buyer discovery, anonymized sample work and one working demo; preserve most cash until a paid pilot.",
+    "three_month_envelope_inr": {
+      "domain_hosting_email": 3000,
+      "optional_ai_coding_tools": 7000,
+      "customer_discovery_demo_costs": 3000,
+      "targeted_independent_quality_review_after_demand": 7000,
+      "ads_contingency_not_initial_spend": 5000,
+      "uncommitted_reserve": 25000
+    },
+    "sum_inr": 50000,
+    "ad_gate": "Do not spend just because the category has successful founders. First establish repeat paid use, delivery cost and an offer. Cap any initial search test; count only paying retained customers, and stop on predetermined economics. No cohort LTV is assumed.",
+    "budget_note": "Reserve can stay unspent. If ₹50,000 includes living costs or substantial income is required inside 90 days, prioritize paid services and retain other income rather than depending on a new SaaS."
+  },
+  "decision_tests": [
+    {
+      "test": "Problem recurrence",
+      "pass": "Several unrelated buyers show the same repeated task in real recent artifacts.",
+      "fail": "Only hypothetical interest or a rare task."
+    },
+    {
+      "test": "Incumbent comparison",
+      "pass": "A valuable unresolved step remains after trying existing tools with the buyer.",
+      "fail": "Free or inexpensive software already solves it sufficiently."
+    },
+    {
+      "test": "Payment",
+      "pass": "At least two unrelated buyers agree to the same defined deliverable and actually pay for a pilot.",
+      "fail": "Compliments, free installs or waitlist emails only."
+    },
+    {
+      "test": "Repeat use",
+      "pass": "The output is used in at least two real work cycles and buyers want continuation.",
+      "fail": "One-time cleanup is mislabeled as a subscription."
+    },
+    {
+      "test": "Productization",
+      "pass": "Most inputs and rules repeat across clients without bespoke consulting.",
+      "fail": "Each customer needs a different app."
+    }
+  ],
+  "source_evidence": [
+    {
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "source_published_at": "2026-11-15",
+      "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+      "record_locator": "research/starter-story-businesses/case-records/nexvolt-us.json",
+      "text_locator": "research/starter-story-businesses/articles/nexvolt-us.txt",
+      "read_status": "complete_source_read_this_decision_pass",
+      "word_count": 847
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "source_published_at": "2024-02-03",
+      "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+      "record_locator": "research/starter-story-businesses/case-records/filedrop.json",
+      "text_locator": "research/starter-story-businesses/articles/filedrop.txt",
+      "read_status": "complete_source_read_this_decision_pass",
+      "word_count": 1954
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "source_published_at": "2023-04-04",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "record_locator": "research/starter-story-businesses/case-records/craftmypdf.json",
+      "text_locator": "research/starter-story-businesses/articles/craftmypdf.txt",
+      "read_status": "complete_source_read_this_decision_pass",
+      "word_count": 2319
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "source_published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "record_locator": "research/starter-story-businesses/case-records/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world.json",
+      "text_locator": "research/starter-story-businesses/articles/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world.txt",
+      "read_status": "complete_source_read_this_decision_pass",
+      "word_count": 1971
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "source_published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "record_locator": "research/starter-story-businesses/case-records/how-we-increased-revenue-from-8k-to-23k-month-in-one-year.json",
+      "text_locator": "research/starter-story-businesses/articles/how-we-increased-revenue-from-8k-to-23k-month-in-one-year.txt",
+      "read_status": "complete_source_read_this_decision_pass",
+      "word_count": 989
+    },
+    {
+      "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+      "source_published_at": "2023-11-23",
+      "content_sha256": "7461ee4ad7746fe56b41cd47ead4c889f3357c41d1bea6d817f24c5eff8949bf",
+      "record_locator": "research/starter-story-businesses/case-records/bankstatementconverter.json",
+      "text_locator": "research/starter-story-businesses/articles/bankstatementconverter.txt",
+      "read_status": "complete_source_read_earlier_in_same_research_task_reconsulted",
+      "word_count": 2593
+    }
+  ],
+  "evidence_claims": [
+    {
+      "id": "nex_own_problem",
+      "claim": "Founder encountered the problem as a buyer of contractor work, rather than discovering it from a revenue headline.",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "source_published_at": "2026-11-15",
+      "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+      "section_index": 1,
+      "section_heading": "How do you come up with the idea for NexVolt?",
+      "char_start": 48,
+      "char_end": 95,
+      "support_sha256": "822f4f3ced5c2a02fd824a771d2e35c05a3b2c34e28d7ef8823438514ab4f8d3"
+    },
+    {
+      "id": "nex_icp",
+      "claim": "The stated buyer is a small low-voltage contracting team replacing Excel/Word quotes.",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "source_published_at": "2026-11-15",
+      "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+      "section_index": 0,
+      "section_heading": "Who are you and what business did you start?",
+      "char_start": 226,
+      "char_end": 310,
+      "support_sha256": "2f85328649da95629a7669d423405cbf9e959a482d6ffa11d6cc9aba0b77720e"
+    },
+    {
+      "id": "nex_revenue",
+      "claim": "About $1,000 monthly revenue reported in November 2026; dollar currency and profit not established. The source does not explicitly label this MRR.",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "source_published_at": "2026-11-15",
+      "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+      "section_index": 0,
+      "section_heading": "Who are you and what business did you start?",
+      "char_start": 540,
+      "char_end": 586,
+      "support_sha256": "bcab6223fd260b54c8f4501e9229a71059a2a79d2fe2d8eb3af87a91929637bb"
+    },
+    {
+      "id": "nex_first_buyer",
+      "claim": "The first known user became a paying customer after roughly three months; it was a pre-existing relationship.",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "source_published_at": "2026-11-15",
+      "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+      "section_index": 3,
+      "section_heading": "How did you launch NexVolt and get initial traction?",
+      "char_start": 237,
+      "char_end": 331,
+      "support_sha256": "7715645156c0cbddfd48e46934d75ef6ac04e87562a3b4a5e965137a9f510481"
+    },
+    {
+      "id": "nex_discovery",
+      "claim": "Founder used personal outreach alongside pricing demonstrations and search content; no campaign costs or conversion measures are supplied.",
+      "source_url": "https://www.starterstory.com/stories/nexvolt-us",
+      "source_published_at": "2026-11-15",
+      "content_sha256": "492a3e6719804592624e25a04885e8b47305e1395e14fd582d69bb42f56964ed",
+      "section_index": 4,
+      "section_heading": "What was the growth strategy for NexVolt and how did you scale?",
+      "char_start": 706,
+      "char_end": 840,
+      "support_sha256": "8a7d67c116ea678cff9ccd7b79dc204a41c800989a1152d454e8b3922b2dc357"
+    },
+    {
+      "id": "file_first_installs",
+      "claim": "Marketplace installs did not automatically create a paying business.",
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "source_published_at": "2024-02-03",
+      "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+      "section_index": 1,
+      "section_heading": "What's your backstory and how did you come up with the idea?",
+      "char_start": 1930,
+      "char_end": 2038,
+      "support_sha256": "3792028e1c238e9f0a9f3117eb700e632e0bbb5b89a2997d0c2504c4840931fd"
+    },
+    {
+      "id": "file_pricing",
+      "claim": "The founder considered the initial low price a mistake; cheap utilities require scale or a higher-value buyer.",
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "source_published_at": "2024-02-03",
+      "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+      "section_index": 2,
+      "section_heading": "Take us through the process of building the first version of your product.",
+      "char_start": 803,
+      "char_end": 857,
+      "support_sha256": "5b843b86ee427cc5a618a338d89ed37fff1d1b240179f099e6d2e35682bb3522"
+    },
+    {
+      "id": "file_funding",
+      "claim": "Prior exit proceeds, hired development and marketing helped finance the business; not a zero-capital novice example.",
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "source_published_at": "2024-02-03",
+      "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+      "section_index": 1,
+      "section_heading": "What's your backstory and how did you come up with the idea?",
+      "char_start": 1647,
+      "char_end": 1789,
+      "support_sha256": "c0f08802a7e2f501ec5f8342a731df90a8ab9571be39df7fd4ce003583bc679c"
+    },
+    {
+      "id": "file_reach",
+      "claim": "The 128,000 figure is installs, not paying users.",
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "source_published_at": "2024-02-03",
+      "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+      "section_index": 5,
+      "section_heading": "How are you doing today and what does the future look like?",
+      "char_start": 100,
+      "char_end": 128,
+      "support_sha256": "de8cdac01d11c57ea8863ffeb7a9c31e288ee297255ae33fc5a14c13943d33f7"
+    },
+    {
+      "id": "file_paid",
+      "claim": "More than 1,000 paying customers ever/unspecified period, not an active subscription count.",
+      "source_url": "https://www.starterstory.com/stories/filedrop",
+      "source_published_at": "2024-02-03",
+      "content_sha256": "902c0cf1b4ad9e8f9cc7df89d462548ee3bb1cce32d12bedcdefd0fa93653876",
+      "section_index": 5,
+      "section_heading": "How are you doing today and what does the future look like?",
+      "char_start": 246,
+      "char_end": 302,
+      "support_sha256": "be2acff0a2813631929b792121a1a8922f9cc6d794ce83ea5066682c7c9224cb"
+    },
+    {
+      "id": "craft_combined",
+      "claim": "USD 15,000 MRR belongs to CraftMyPDF plus APITemplate.io combined, not one product.",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "source_published_at": "2023-04-04",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "section_index": 0,
+      "section_heading": "Hello! Who are you and what business did you start?",
+      "char_start": 1409,
+      "char_end": 1503,
+      "support_sha256": "c94c172eae5f1d17dd093688e9256290dd1957edaf90220e044ef87c2eeb1c99"
+    },
+    {
+      "id": "craft_build",
+      "claim": "One-to-two-week core functionality was followed by approximately three months of integration/deployment work.",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "source_published_at": "2023-04-04",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "section_index": 2,
+      "section_heading": "Take us through the process of building the first version of your product.",
+      "char_start": 1292,
+      "char_end": 1421,
+      "support_sha256": "d8e13be78c1b4defcf7bec00de4481cb2322a370ea8d5efd1ac7cd7c8964e92a"
+    },
+    {
+      "id": "craft_ads",
+      "claim": "The initial one-month Google Ads test did not increase signups; the founder allows poor execution as an alternative explanation.",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "source_published_at": "2023-04-04",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "section_index": 4,
+      "section_heading": "Since launch, what has worked to attract and retain customers?",
+      "char_start": 682,
+      "char_end": 818,
+      "support_sha256": "bc34d6f3214b1e23f0f08608e7410b64b724ef26ba7a321f85eeae8f7d5ec527"
+    },
+    {
+      "id": "craft_seo",
+      "claim": "SEO did not provide immediate customer flow during a three-month runway.",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "source_published_at": "2023-04-04",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "section_index": 3,
+      "section_heading": "Describe the process of launching the business.",
+      "char_start": 1046,
+      "char_end": 1134,
+      "support_sha256": "d2f5365c62df794495fc6f5be720c257257e89a4e8bd8e74a594f00c55b7f6e0"
+    },
+    {
+      "id": "craft_recurrence",
+      "claim": "Customers sometimes churned because their task ended or requirements changed; utility demand is not automatically durable subscription demand.",
+      "source_url": "https://www.starterstory.com/stories/craftmypdf",
+      "source_published_at": "2023-04-04",
+      "content_sha256": "0fbeb582b5e0edbd7640bedfde7f52369d19081c2d853dac5a0d45ae4b36cf49",
+      "section_index": 4,
+      "section_heading": "Since launch, what has worked to attract and retain customers?",
+      "char_start": 1126,
+      "char_end": 1219,
+      "support_sha256": "7fa839defd63961fe9cc7b85fa79bcf868e6fe0e80621a3d1f427a550f6e3112"
+    },
+    {
+      "id": "wombat_origin",
+      "claim": "The original simple plugin displayed opening hours; later capabilities included preventing ecommerce orders while closed.",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "source_published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "section_index": 2,
+      "section_heading": "Take us through the process of building your first plugin.",
+      "char_start": 629,
+      "char_end": 653,
+      "support_sha256": "29f5705448ecdd243167f4e8819dd1b9f32c1d0c8f8acdd451dd4563ae2d46c8"
+    },
+    {
+      "id": "wombat_first_premium",
+      "claim": "Paid scope followed actual user requests from a free plugin.",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "source_published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "section_index": 2,
+      "section_heading": "Take us through the process of building your first plugin.",
+      "char_start": 2484,
+      "char_end": 2583,
+      "support_sha256": "61351354b2b5069db473a12af3420b71e42b4951010ab2d65ccc47fac360dfbe"
+    },
+    {
+      "id": "wombat_time",
+      "claim": "It took approximately five years to replace freelance income; a plugin prototype is not the same as financial independence.",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "source_published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "section_index": 3,
+      "section_heading": "Did you start as a side project, when did you go full time?.",
+      "char_start": 829,
+      "char_end": 867,
+      "support_sha256": "3838971319a1fae5c5e0baa303f32aa87d2db132e8d190889e86403a01208fe9"
+    },
+    {
+      "id": "wombat_price",
+      "claim": "Historical price around USD 49/year; later one-time licenses also contributed revenue.",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "source_published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "section_index": 0,
+      "section_heading": "Hello! Who are you and what business did you start?",
+      "char_start": 603,
+      "char_end": 643,
+      "support_sha256": "c20bc447eb9c6ce3b761e8ac353d18cbd2186be6945fe05d663734fb0955f51f"
+    },
+    {
+      "id": "wombat_support",
+      "claim": "Support consumed substantial founder capacity before outsourcing.",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "source_published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "section_index": 6,
+      "section_heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "char_start": 230,
+      "char_end": 285,
+      "support_sha256": "fd83c40d0c54b052adbcf52090d49d7355c24dffe573dad0ea9c5341707c1947"
+    },
+    {
+      "id": "gorilla_recurrence",
+      "claim": "Recurring report-import and flexible spreadsheet reporting are documented business tasks.",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "source_published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "section_index": 1,
+      "section_heading": "Hello again! Remind us who you are and what business you started.",
+      "char_start": 226,
+      "char_end": 314,
+      "support_sha256": "29dab71901c4f58c17edaf70bce38992010e31cf7973f0267ba2474bb35e3790"
+    },
+    {
+      "id": "gorilla_growth",
+      "claim": "August 2021 update reports MRR growing from 8 K to 23 K; currency is not specified in the body.",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "source_published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "section_index": 2,
+      "section_heading": "Tell us about what you’ve been up to! Has the business been growing?",
+      "char_start": 94,
+      "char_end": 157,
+      "support_sha256": "1983cc06ec03a8999abc3285147ae65381dc857325abaf7e59d93b587048e57b"
+    },
+    {
+      "id": "gorilla_acquisition",
+      "claim": "Growth was attributed mainly to search and referrals, not ads.",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "source_published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "section_index": 2,
+      "section_heading": "Tell us about what you’ve been up to! Has the business been growing?",
+      "char_start": 170,
+      "char_end": 211,
+      "support_sha256": "980361930522ddf3ced928a0808626409e42c725d302ed3400bf0e3017dfd1a8"
+    },
+    {
+      "id": "gorilla_ads",
+      "claim": "Facebook acquisition reached beginners instead of the experienced buyer; the source does not provide campaign ROI numbers.",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "source_published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "section_index": 2,
+      "section_heading": "Tell us about what you’ve been up to! Has the business been growing?",
+      "char_start": 1768,
+      "char_end": 1892,
+      "support_sha256": "647f57b99c4e1906f779650945d15c828f2ed7223824d956acd31c4939a9515f"
+    },
+    {
+      "id": "gorilla_hidden_resources",
+      "claim": "Founder had technical help; later revenue is not evidence of an effortless solo-AI launch.",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "source_published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "section_index": 2,
+      "section_heading": "Tell us about what you’ve been up to! Has the business been growing?",
+      "char_start": 1333,
+      "char_end": 1416,
+      "support_sha256": "45c1dce7bdc0fa6ea9fd83a75459282ec201d580fb2d6715ad714c0421e3f1f6"
+    },
+    {
+      "id": "gorilla_maintenance",
+      "claim": "Integration/reporting infrastructure required substantial maintenance and architectural work.",
+      "source_url": "https://www.starterstory.com/stories/how-we-increased-revenue-from-8k-to-23k-month-in-one-year",
+      "source_published_at": "2021-08-04",
+      "content_sha256": "a138aa3c63e4f6ed95cefe94620490948c346c5a0246c4cfb9a81c717315401a",
+      "section_index": 3,
+      "section_heading": "What have been your biggest lessons learned in the last year?",
+      "char_start": 509,
+      "char_end": 603,
+      "support_sha256": "25d4f59bec49a7e14091cc1c6abc1067b6c6e85b6bcba66c3e724f74a60fa1ac"
+    },
+    {
+      "id": "bank_ads",
+      "claim": "Historical search ads lost money; they were stopped after six months.",
+      "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+      "source_published_at": "2023-11-23",
+      "content_sha256": "7461ee4ad7746fe56b41cd47ead4c889f3357c41d1bea6d817f24c5eff8949bf",
+      "section_index": 4,
+      "section_heading": "Since launch, what has worked to attract and retain customers?",
+      "char_start": 75,
+      "char_end": 211,
+      "support_sha256": "dbb65297265afadc73a3a2dd8119744ae0d1d1d74caa0aeef0b2c36d1c1dc24d"
+    },
+    {
+      "id": "bank_retention",
+      "claim": "Repeated accountant workflows had better recurring logic than one-off consumer statement conversion, according to the founder.",
+      "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+      "source_published_at": "2023-11-23",
+      "content_sha256": "7461ee4ad7746fe56b41cd47ead4c889f3357c41d1bea6d817f24c5eff8949bf",
+      "section_index": 4,
+      "section_heading": "Since launch, what has worked to attract and retain customers?",
+      "char_start": 4146,
+      "char_end": 4272,
+      "support_sha256": "f27783c849aa2c91f6079d4725323f5e86c3fde876beb53b8c68586906fb0106"
+    },
+    {
+      "id": "bank_accuracy",
+      "claim": "A high-volume fintech prospect required months of tailored bank-format work; accuracy could not be guaranteed.",
+      "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+      "source_published_at": "2023-11-23",
+      "content_sha256": "7461ee4ad7746fe56b41cd47ead4c889f3357c41d1bea6d817f24c5eff8949bf",
+      "section_index": 4,
+      "section_heading": "Since launch, what has worked to attract and retain customers?",
+      "char_start": 3340,
+      "char_end": 3384,
+      "support_sha256": "4b5a18406c0efef52359544cc21c1114657194777f5e6b249495418096eff714"
+    },
+    {
+      "id": "wombat_revenue",
+      "claim": "More than $15,000 monthly revenue at September 2021 interview; the portfolio sells annual and lifetime licenses, so this is not pure MRR. Dollar currency unspecified for revenue.",
+      "source_url": "https://www.starterstory.com/stories/i-make-15k-month-developing-wordpress-plugins-while-traveling-the-world",
+      "source_published_at": "2021-09-21",
+      "content_sha256": "7b0faa6c3679472b909da9a6c5b54059bbd9e6fe0dccb69f884bd8b6670e48f8",
+      "section_index": 0,
+      "section_heading": "Hello! Who are you and what business did you start?",
+      "char_start": 814,
+      "char_end": 849,
+      "support_sha256": "9e2a8906cbb898abefe01e46e7663a5c3cae23734f210b0a726199ac74585e98"
+    },
+    {
+      "id": "bank_body_mrr",
+      "claim": "USD 12,500 MRR in the November 2023 body; not the later undated profile revenue.",
+      "source_url": "https://www.starterstory.com/stories/bankstatementconverter",
+      "source_published_at": "2023-11-23",
+      "content_sha256": "7461ee4ad7746fe56b41cd47ead4c889f3357c41d1bea6d817f24c5eff8949bf",
+      "section_index": 0,
+      "section_heading": "Hello! Who are you and what business did you start?",
+      "char_start": 170,
+      "char_end": 238,
+      "support_sha256": "f3e4a9072d064af59d5eda1045c1689a75418cfd875d9fd3d9c217a02faac0f8"
+    }
+  ],
+  "validation": {
+    "claims_with_exact_saved_spans": 31,
+    "source_text_hashes_verified": 6,
+    "quoted_words_in_report": 0,
+    "numeric_success_probabilities": 0,
+    "new_paid_calls": 0,
+    "source_or_existing_review_mutations": 0,
+    "issues": []
+  },
+  "original_body_financial_evidence": [
+    {
+      "business": "NexVolt",
+      "source_date": "2026-11-15",
+      "metric": "monthly revenue",
+      "value": 1000,
+      "currency": "unspecified_dollar",
+      "qualifier": "Around; not explicitly MRR; profit unreported",
+      "claim_ids": [
+        "nex_revenue",
+        "nex_first_buyer"
+      ]
+    },
+    {
+      "business": "Gorilla ROI",
+      "source_date": "2021-08-04",
+      "metric": "MRR",
+      "prior_value": 8000,
+      "value": 23000,
+      "currency": null,
+      "period": "Approximately one year of growth",
+      "qualifier": "Body monetary denomination not stated; not current results",
+      "claim_ids": [
+        "gorilla_growth",
+        "gorilla_acquisition"
+      ]
+    },
+    {
+      "business": "Studio Wombat",
+      "source_date": "2021-09-21",
+      "metric": "monthly revenue",
+      "value": 15000,
+      "currency": "unspecified_dollar",
+      "qualifier": "Well above threshold; mixed annual/lifetime licensing; not pure MRR",
+      "claim_ids": [
+        "wombat_revenue",
+        "wombat_price",
+        "wombat_time"
+      ]
+    },
+    {
+      "business": "CraftMyPDF and APITemplate.io combined",
+      "source_date": "2023-04-04",
+      "metric": "MRR",
+      "value": 15000,
+      "currency": "USD",
+      "qualifier": "Two products combined; cannot allocate all to CraftMyPDF; no net margin disclosed",
+      "claim_ids": [
+        "craft_combined",
+        "craft_ads",
+        "craft_seo"
+      ]
+    },
+    {
+      "business": "FileDrop",
+      "source_date": "2024-02-03",
+      "metric": "active MRR or profit",
+      "value": null,
+      "currency": null,
+      "qualifier": "Not disclosed in prose; cumulative installs and ever-paying customers cannot establish it",
+      "claim_ids": [
+        "file_reach",
+        "file_paid",
+        "file_pricing"
+      ]
+    },
+    {
+      "business": "Bank Statement Converter",
+      "source_date": "2023-11-23",
+      "metric": "MRR",
+      "value": 12500,
+      "currency": "USD",
+      "qualifier": "Historical body snapshot, distinct from later profile/video figures",
+      "claim_ids": [
+        "bank_body_mrr",
+        "bank_ads",
+        "bank_retention"
+      ]
+    }
+  ]
+}

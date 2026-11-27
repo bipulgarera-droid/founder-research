@@ -1,0 +1,181 @@
+{
+  "id": "story-selfarama",
+  "business_name": null,
+  "business_domain": null,
+  "source_url": "https://www.starterstory.com/stories/selfarama",
+  "content_sha256": "4729b2814a88497dc67fc3ce0132ff8811a1a39687f6b85bf1c47c1379dec0b9",
+  "source_published_at": "2024-11-15T00:00:00+00:00",
+  "source_word_count": 1112,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:57:38.941797+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/selfarama#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 477,
+      "support_sha256": "7fcc8984039d3c65b1263dd6144e16b2be57d26d8882269f76916b46cd61ee93"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/selfarama",
+    "content_sha256": "4729b2814a88497dc67fc3ce0132ff8811a1a39687f6b85bf1c47c1379dec0b9",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "How did you build the initial version of Selfarama?",
+          "source_url": "https://www.starterstory.com/stories/selfarama#how-did-you-build-the-initial-version-of-selfarama",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 41,
+            "char_end": 54,
+            "support_sha256": "25d495b1f8770ab02b5d913a6c783ab16da3497af18116ff40d9df7132642835"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "commerce",
+  "description": "Selfarama is Tom Ryan’s personalized printed art-history book business, placing the reader’s face into illustrations using generative AI. Its custom web app supports commerce, while the reported growth depends on Facebook ads and referrals.",
+  "customer": "Primarily American grandparents buying personalized nonfiction picture books for grandchildren.",
+  "problem": "Buyers want a distinctive personal gift beyond a standard name-in-a-story book.",
+  "business_model": "Transactional personalized physical-book sales with upsell, repeat-purchase and referral opportunities; no subscription model stated.",
+  "pricing_at_source_date": "Book price, shipping charges and upsell pricing absent.",
+  "acquisition": [
+    {
+      "channel": "Facebook ads",
+      "status": "used",
+      "tactic": "After losing several thousand dollars during learning, founder says campaigns became profitable. He scales spend when ROAS exceeds roughly three and emphasizes stable testing and profitable customer journeys; this is his operating practice, not a universal benchmark.",
+      "section": "What was the growth strategy for Selfarama and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/selfarama#what-was-the-growth-strategy-for-selfarama-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1497,
+        "support_sha256": "bc6dd6c4113906e31e39278157f4fc62ce455b16ec707e91f86ab850f72243aa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Word of mouth",
+      "status": "used",
+      "tactic": "Conversational brand communication and direct requests for sharing generated unpaid referrals.",
+      "section": "What was the growth strategy for Selfarama and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/selfarama#what-was-the-growth-strategy-for-selfarama-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 1497,
+        "support_sha256": "bc6dd6c4113906e31e39278157f4fc62ce455b16ec707e91f86ab850f72243aa"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Personal outreach",
+      "status": "used",
+      "tactic": "Initial friend purchase came within hours, but the first unknown online buyer took about four months.",
+      "section": "How did you launch Selfarama and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/selfarama#how-did-you-launch-selfarama-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 600,
+        "support_sha256": "979622a3f0325d4111d43d4dc5b6040a0537ef682e5e21d8b201aae08cbefdff"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Prior-month revenue",
+      "value": 12000,
+      "unit": "money",
+      "currency": "USD",
+      "period": "month before November 2024 interview",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/selfarama#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 405,
+        "char_end": 438,
+        "support_sha256": "734e99e12336eadd25410bb6fa0dfe76ed691537f651e91e177463dd5461d3f7"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-11-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Ad ROAS operating threshold",
+      "value": 3,
+      "unit": "ratio",
+      "currency": null,
+      "period": "founder-described scaling rule, not guaranteed realized margin",
+      "section": "What was the growth strategy for Selfarama and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/selfarama#what-was-the-growth-strategy-for-selfarama-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 611,
+        "char_end": 635,
+        "support_sha256": "df9d20e083ce31f3374abff4698355a2836f5bf9231b1c81f75de8137983820b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-11-15T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Investment received",
+      "value": 30000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "later small round, approximate",
+      "section": "How did you build the initial version of Selfarama?",
+      "source_url": "https://www.starterstory.com/stories/selfarama#how-did-you-build-the-initial-version-of-selfarama",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 902,
+        "char_end": 911,
+        "support_sha256": "ad8386ecc937a96d10521edbd0b454f941569c010702e52fa8a0076b4c3b9560"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2024-11-15T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "A December 2022 idea started with a domain and Stripe payment link, but the intended Christmas launch became a ready product in March 2024. Founder had twenty years in tech/DevOps but lacked coding, publishing and marketing experience. Test prints, ad losses and intensive work were funded by employment then small investment. Scope narrowed from unique fiction to one repeatable nonfiction book.",
+    "section": "How did you build the initial version of Selfarama?",
+    "source_url": "https://www.starterstory.com/stories/selfarama#how-did-you-build-the-initial-version-of-selfarama",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1534,
+      "support_sha256": "de86945fe1227980e099c3eb6480c52132af34975004bfc5d57a8651b8a36f7d"
+    }
+  },
+  "advantages": [
+    "Day-job income, technical operations experience and willingness to narrow the customer journey provided runway through a long build and acquisition-learning period."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a focused gift product can support paid acquisition, but reproduce the contribution-margin calculation before adopting the founder’s ROAS rule. Print, shipping, refunds, AI processing and repeat orders determine allowable CPA."
+  ],
+  "evidence_gaps": [
+    "No book price, CPA, ad spend, gross margin, refund rate or lifetime contribution profit disclosed.",
+    "$30k expected monthly revenue was a hope, not achieved performance; first friend sale did not establish broad validation.",
+    "The precise AI/image stack and fulfillment provider are not stated."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

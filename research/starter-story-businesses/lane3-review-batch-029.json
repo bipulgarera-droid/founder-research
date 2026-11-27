@@ -1,0 +1,408 @@
+[
+  {
+    "slug": "faino",
+    "business_type": "software_product",
+    "description": "Faino began as a free Telegram psychological self-help chatbot for people in crisis; a commercial wellbeing product was still being researched.",
+    "customer": "People seeking immediate stress support, with future individual and corporate segments under exploration.",
+    "problem": "People may need accessible self-help when a specialist is unavailable, especially during crisis events.",
+    "business_model": "Volunteer-supported free tool with donated infrastructure; planned social enterprise to fund the free product through future commercial offerings.",
+    "pricing_at_source_date": "Core chatbot free; no commercial price or revenue established.",
+    "acquisition": [
+      {
+        "channel": "Word of mouth",
+        "tactic": "Users, psychologists and people assisting others recommend the bot; strongest reported channel.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Social/PR",
+        "tactic": "Founders, volunteers and influencers shared the launch, and network contacts enabled media interviews.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Notifications",
+        "tactic": "User-requested reminders increased repeat usage in an experiment; measurement details incomplete.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Crisis-driven demand",
+        "tactic": "Large usage spikes followed major crises, limiting generalization to ordinary consumer demand.",
+        "section_index": 4,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Cumulative users",
+        "value": 53000,
+        "unit": "users",
+        "currency": null,
+        "section_index": 0,
+        "support": "More than 53,000 people have used it",
+        "period": "December 2023",
+        "qualifier": "Lower bound, free users rather than paying customers"
+      },
+      {
+        "metric": "Self-reported immediate relief",
+        "value": 74,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 4,
+        "support": "In the second version, that figure rose to 74%.",
+        "period": "Second bot version",
+        "qualifier": "User feedback, not controlled clinical efficacy or a causal treatment estimate"
+      },
+      {
+        "metric": "Daily repeat-user share",
+        "value": 64,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 4,
+        "support": "64% of users who reuse the bot",
+        "period": "Daily usage snapshot",
+        "qualifier": "Repeat-user composition, not cohort retention rate"
+      },
+      {
+        "metric": "Decision to first feedback",
+        "value": 24,
+        "unit": "days",
+        "currency": null,
+        "section_index": 2,
+        "support": "Only 24 days passed between the moment we decided to launch and us receiving our first user",
+        "period": "Initial 2022 launch",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Experienced entrepreneur and crisis psychologist recruited an international volunteer team. Built and localized a structured chatbot, reviewed exercises with independent psychologists and tested with volunteers. A cross-platform app remained in development.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Psychological expertise, prior company exit, established professional networks and donated specialist labor.",
+      "Telegram reduced access friction for users unwilling to install another app."
+    ],
+    "replication_notes": [
+      "Free adoption and crisis response do not demonstrate a paid wellbeing business.",
+      "Reported relief cannot substantiate clinical outcomes; content expertise, testing and safety design were central to development.",
+      "Volunteering and free infrastructure subsidized operations, while founders describe severe burnout after launch."
+    ],
+    "evidence_gaps": [
+      "No revenue, cost base, paid conversion, controlled outcome study or defined longitudinal retention.",
+      "Commercial target segment and funding model were unresolved."
+    ],
+    "tools": [
+      {
+        "name": "Telegram",
+        "role": "Product platform",
+        "context": "Initial chatbot delivery.",
+        "section_index": 7,
+        "support": "Telegram",
+        "status": "used"
+      },
+      {
+        "name": "Google Cloud",
+        "role": "Hosting",
+        "context": "Server hosting with donated support.",
+        "section_index": 7,
+        "support": "Google Cloud",
+        "status": "used"
+      },
+      {
+        "name": "DataGrip",
+        "role": "Analytics",
+        "context": "User-behavior data analysis.",
+        "section_index": 7,
+        "support": "DataGrip",
+        "status": "used"
+      },
+      {
+        "name": "Sentry",
+        "role": "Monitoring",
+        "context": "Error monitoring with donated support.",
+        "section_index": 7,
+        "support": "Sentry",
+        "status": "used"
+      },
+      {
+        "name": "Tilda",
+        "role": "Website",
+        "context": "Website builder.",
+        "section_index": 7,
+        "support": "Tilda",
+        "status": "used"
+      },
+      {
+        "name": "MindMeister",
+        "role": "Prototyping",
+        "context": "Dialogue-tree design.",
+        "section_index": 7,
+        "support": "MindMeister",
+        "status": "used"
+      },
+      {
+        "name": "Dataquest",
+        "role": "Learning",
+        "context": "Founder learned data analysis.",
+        "section_index": 7,
+        "support": "DataQuest",
+        "status": "used"
+      },
+      {
+        "name": "ChatGPT",
+        "role": "Learning assistance",
+        "context": "Used while learning analytics; not stated as bot engine.",
+        "section_index": 7,
+        "support": "ChatGPT",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "i-started-a-2-4m-year-saas-company-that-gathers-people-s-personal-information",
+    "business_type": "software_product",
+    "description": "Find People Fast is a people-search service aggregating personal-profile and public-record information.",
+    "customer": "Broad consumer and business search audience; the source lists family reconnection and background research uses.",
+    "problem": "Public records and profile information are dispersed and existing services allegedly lacked accuracy.",
+    "business_model": "Digital people-search service described as SaaS, but actual charging mechanism is not specified.",
+    "pricing_at_source_date": "No plan prices, transaction fees or billing cadence disclosed.",
+    "acquisition": [
+      {
+        "channel": "Content/guest posts",
+        "tactic": "Early high-traffic guest posts, website improvements and customer attention preceded traffic growth.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Paid/social advertising",
+        "tactic": "Campaigns used after initial budget constraints; targeting a broad audience was difficult and results often disappointed.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "PR/content circulation",
+        "tactic": "Founder considered these more fruitful than ads and developed media relationships.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Email/feedback",
+        "tactic": "Personalized email, testimonials and website changes aimed at trust and retention.",
+        "section_index": 3,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Estimated monthly revenue",
+        "value": 500000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 0,
+        "support": "cross an estimated revenue of $500,000 per month",
+        "period": "December 2021",
+        "qualifier": "Estimated body claim conflicts with headline annual figure; no financial corroboration or recurring-revenue definition"
+      },
+      {
+        "metric": "Reported workforce",
+        "value": 60,
+        "unit": "employees",
+        "currency": null,
+        "section_index": 0,
+        "support": "team of 60 employees",
+        "period": "At source date",
+        "qualifier": "Remote plus office workers"
+      },
+      {
+        "metric": "Time to positive ROI",
+        "value": 6,
+        "unit": "months",
+        "currency": null,
+        "section_index": 2,
+        "support": "it took us 6 months approx to reach positive ROI",
+        "period": "After launch",
+        "qualifier": "Approximate; investment denominator, costs and ROI calculation undefined"
+      }
+    ],
+    "build": {
+      "summary": "Founder researched competing services, assembled a technical team and iterated site design and service accuracy. Source discusses testing checkpoints but supplies no data-acquisition architecture, implementation stack or verifiable accuracy methodology.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Founder business education, family support and savings reportedly financed early work.",
+      "Content and media network developed as initial acquisition channels."
+    ],
+    "replication_notes": [
+      "Revenue, profitability and accuracy statements are unsupported founder reports; headline and body disagree on scale.",
+      "Personal-data sourcing, permitted uses, access rights and compliance requirements are not established by this narrative.",
+      "Broad targeting limited ad effectiveness; no evidence supports guaranteed performance from copying campaigns."
+    ],
+    "evidence_gaps": [
+      "No pricing, paid customers, source licensing, independent accuracy, CAC, retention or profit margin.",
+      "Revenue growth and ROI are not reconciled with audited costs or financial statements."
+    ],
+    "tools": [
+      {
+        "name": "Zoom",
+        "role": "Communication",
+        "context": "Remote internal coordination.",
+        "section_index": 6,
+        "support": "zoom",
+        "status": "used"
+      },
+      {
+        "name": "Microsoft Teams",
+        "role": "Communication",
+        "context": "Remote internal coordination.",
+        "section_index": 6,
+        "support": "Microsoft teams",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "i-created-a-240k-year-marketplace-that-uses-ai-to-improve-hiring",
+    "business_type": "marketplace",
+    "description": "FlexC combines a talent marketplace with software for hiring and managing permanent and flexible workers.",
+    "customer": "Organizations hiring consultants, freelancers and employees, plus recruiting agencies and talent suppliers.",
+    "problem": "Manual resume handling and fragmented hiring workflows make hybrid workforce discovery and management difficult.",
+    "business_model": "B2B talent marketplace with SaaS capabilities; fees, commissions and subscriptions are not detailed.",
+    "pricing_at_source_date": "No pricing or contract terms stated.",
+    "acquisition": [
+      {
+        "channel": "Relationships/referrals",
+        "tactic": "Founder relationships and references bring organizations into pilots.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Recruiter-led onboarding",
+        "tactic": "Small recruiter team manually onboarded consultants and freelancers while early clients shaped the platform.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Market expansion",
+        "tactic": "Started with startups and mid-tier organizations, then approached larger corporations.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Listed consultants",
+        "value": 15000,
+        "unit": "consultants",
+        "currency": null,
+        "section_index": 5,
+        "support": "more than 15,000+ consultants",
+        "period": "March 2022",
+        "qualifier": "Lower bound; registrations/listings, not employed or transacting talent"
+      },
+      {
+        "metric": "Agency network",
+        "value": 200,
+        "unit": "agencies",
+        "currency": null,
+        "section_index": 5,
+        "support": "200+ agencies",
+        "period": "At source date",
+        "qualifier": "Lower bound; not necessarily paying accounts"
+      },
+      {
+        "metric": "Organizations",
+        "value": 500,
+        "unit": "organizations",
+        "currency": null,
+        "section_index": 5,
+        "support": "500+ organizations",
+        "period": "At source date",
+        "qualifier": "Lower bound; payment/activity status unspecified"
+      }
+    ],
+    "build": {
+      "summary": "Concept began in May 2020 and beta launched in October. Converted resumes into machine-readable profiles using Azure, Python, React and .NET. Manual recruiting informed iterative automation; expanded from flexible workers to permanent hiring through agency networks.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Founder had over two decades in Indian IT services and peers willing to invest.",
+      "Savings and connection-based investment funded initial development and relationships supported pilots."
+    ],
+    "replication_notes": [
+      "Marketplace supply-demand balance remained an explicit unresolved operational challenge.",
+      "AI and platform registrations do not establish hiring effectiveness or transaction revenue.",
+      "Marketing and process attempts failed repeatedly; planned tenfold improvements and global expansion are aspirations."
+    ],
+    "evidence_gaps": [
+      "No revenue supported in body, take rate, customers paying, match/placement rate, CAC, margin or retention.",
+      "No measured AI accuracy, hiring quality or paid-acquisition results."
+    ],
+    "tools": [
+      {
+        "name": "Microsoft Azure",
+        "role": "Cloud",
+        "context": "Platform hosting.",
+        "section_index": 2,
+        "support": "Azure as its cloud platform",
+        "status": "used"
+      },
+      {
+        "name": "Python",
+        "role": "AI development",
+        "context": "AI components.",
+        "section_index": 2,
+        "support": "Python for AI",
+        "status": "used"
+      },
+      {
+        "name": "React",
+        "role": "Frontend",
+        "context": "User interface.",
+        "section_index": 2,
+        "support": "React for UI",
+        "status": "used"
+      },
+      {
+        "name": ".NET",
+        "role": "API development",
+        "context": "Application APIs.",
+        "section_index": 2,
+        "support": ".NET for APIs",
+        "status": "used"
+      },
+      {
+        "name": "Razorpay",
+        "role": "HR/payroll",
+        "context": "Employee onboarding and payroll as stated.",
+        "section_index": 7,
+        "support": "Razorpay",
+        "status": "used"
+      },
+      {
+        "name": "Workpuls",
+        "role": "Productivity",
+        "context": "Monitoring work productivity.",
+        "section_index": 7,
+        "support": "Workpuls",
+        "status": "used"
+      },
+      {
+        "name": "HubSpot",
+        "role": "CRM",
+        "context": "CRM platform.",
+        "section_index": 7,
+        "support": "hubspot",
+        "status": "used"
+      },
+      {
+        "name": "Google Workspace",
+        "role": "Communication",
+        "context": "Organizational email and messaging.",
+        "section_index": 7,
+        "support": "GMAIL suite",
+        "status": "used"
+      }
+    ]
+  }
+]

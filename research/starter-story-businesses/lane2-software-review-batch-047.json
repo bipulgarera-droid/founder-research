@@ -1,0 +1,435 @@
+[
+  {
+    "slug": "how-we-increased-our-customer-base-80-over-last-year",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Reflect is Fitz and his co-founder’s no-code browser-testing platform. This 2021 follow-up reports growth from roughly ten to more than eighty customers and a seed raise, without a revenue amount.",
+    "customer": "Software organizations needing repeatable website tests, initially teams of five to fifty people and later larger organizations.",
+    "problem": "Manual regression testing is repetitive, while coded browser tests require creation and maintenance work.",
+    "business_model": "Monthly subscription for recording user actions and replaying automated tests.",
+    "pricing_at_source_date": "No subscription prices or plan limits.",
+    "acquisition": [
+      {
+        "channel": "Outbound email",
+        "status": "used",
+        "tactic": "Pain-focused campaigns drew on the founders’ software-management experience. Automated outreach evolved toward more customized emails.",
+        "section_index": 2
+      },
+      {
+        "channel": "Networks and recommendations",
+        "status": "used",
+        "tactic": "Startup-community connections, including Y Combinator contacts, and personal attention helped close deals.",
+        "section_index": 2
+      },
+      {
+        "channel": "Signup optimization",
+        "status": "used",
+        "tactic": "Adding Google Sign-In reportedly nearly doubled signup rate overnight; no absolute rates or controlled comparison.",
+        "section_index": 2
+      },
+      {
+        "channel": "Content marketing",
+        "status": "planned",
+        "tactic": "Thought-leadership content investment was a goal for the next three months, not yet a proven major channel.",
+        "section_index": 2
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Customers",
+        "value": 80,
+        "unit": "customers",
+        "currency": null,
+        "period": "over, ten months after March 2020 interview",
+        "section_index": 2,
+        "support": "80+ in the ten months"
+      },
+      {
+        "metric": "Seed funding",
+        "value": 1800000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "announced early 2021; not revenue",
+        "section_index": 2,
+        "support": "seed fundraising of $1.8M"
+      }
+    ],
+    "build": {
+      "summary": "Engineer founders used extensive customer/prospect conversations to develop beyond the prototype. Recently hired the first engineers and an account executive to improve product capacity and sales. This follow-up does not provide original development duration or stack.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "Google Sign-In",
+        "role": "authentication",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "Google Sign-In"
+      }
+    ],
+    "advantages": [
+      "Founders’ firsthand software-testing pain and startup networks supported credible outreach and customer access; seed funds supported expansion."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: test whether a specific team will replace its manual or coded process before building a broad testing platform. Low churn is only qualitative here, and fast signup growth does not establish retained paid adoption."
+    ],
+    "evidence_gaps": [
+      "No MRR, profit, prices, paid-channel economics, actual churn rate or engineering stack. Title’s eight-hundred-percent growth is not a precise calculation from approximate ten-to-eighty counts. Claimed test-creation speed advantage is not independently benchmarked."
+    ]
+  },
+  {
+    "slug": "removewise-ai-deepfake-impersonation-removal",
+    "business_type": "services",
+    "description": "RemoveWise is Joseph D’Andre’s deepfake detection and removal service for public figures and organizations. Revenue comes from a service supported by dashboards and monitoring software, rather than clearly established self-serve SaaS.",
+    "customer": "Religious organizations, thought leaders and other public figures impersonated in online videos or scam sites.",
+    "problem": "Targets may not know fake content exists or how to prepare effective platform removal requests.",
+    "business_model": "Managed detection/removal and client operations, run by founder plus one contractor; billing terms unreported.",
+    "pricing_at_source_date": "No per-case price, retainer or contract structure.",
+    "acquisition": [
+      {
+        "channel": "Evidence-led cold outreach",
+        "status": "used",
+        "tactic": "Found specific impersonation videos, documented URLs/view counts and contacted affected people with proof. Five initial emails reportedly received three replies.",
+        "section_index": 1
+      },
+      {
+        "channel": "LinkedIn follow-up and referrals",
+        "status": "used",
+        "tactic": "Followed email with LinkedIn and asked onboarded clients for introductions; founder says referred leads closed with greater trust.",
+        "section_index": 4
+      },
+      {
+        "channel": "Long-tail SEO",
+        "status": "used",
+        "tactic": "Published removal-focused articles for already problem-aware prospects; no attributed lead count.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly revenue",
+        "value": 21000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "around at April 2026 interview; recurring classification unestablished",
+        "section_index": 0,
+        "support": "around $21K/month"
+      },
+      {
+        "metric": "Time to first payment",
+        "value": 6,
+        "unit": "weeks",
+        "currency": null,
+        "period": "from starting building",
+        "section_index": 3,
+        "support": "Six weeks after I sat down and started building"
+      }
+    ],
+    "build": {
+      "summary": "Non-developer founder says Cursor and Lovable helped build client dashboards, automated monitoring and detection workflows. First payment arrived six weeks after starting, which includes selling time rather than a precisely bounded MVP build. Contractor handles operations while founder focuses on sales.",
+      "section_index": 5
+    },
+    "tools": [
+      {
+        "name": "Cursor",
+        "role": "AI coding",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Cursor"
+      },
+      {
+        "name": "Lovable",
+        "role": "AI coding",
+        "status": "used",
+        "context": "",
+        "section_index": 5,
+        "support": "Lovable"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "Stripe payment"
+      }
+    ],
+    "advantages": [
+      "Four years on YouTube legal operations and asserted involvement in its deepfake policy supplied specialized knowledge and credibility that cannot be reproduced by copying the software."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a narrowly documented problem can make outbound specific and useful, but this is a trust- and expertise-dependent service. Model manual case handling and uncertain removal outcomes before treating revenue as scalable software margin."
+    ],
+    "evidence_gaps": [
+      "No margin, prices, client count, churn, contractor cost, takedown success rate or CAC. Insider policy knowledge is founder-reported; no guaranteed removal or legal outcome is established."
+    ]
+  },
+  {
+    "slug": "how-we-built-a-resource-scheduling-app-to-2-1m-arr",
+    "business_type": "software_product",
+    "description": "Resource Guru is Andrew Rogoff and Percy’s team-scheduling software. The 2019 interview reports a profitable twelve-person company with $2.1m annual run rate, after a funded outsourced build and years of development.",
+    "customer": "Agencies and other organizations allocating employees across projects.",
+    "problem": "Spreadsheet scheduling obscures capacity and risks overloading or underusing staff.",
+    "business_model": "Subscription team calendar with free trial and guided onboarding.",
+    "pricing_at_source_date": "No plan prices; average account revenue reported at $112/month.",
+    "acquisition": [
+      {
+        "channel": "Email launch",
+        "status": "used",
+        "tactic": "A teaser site collected addresses with an iPad giveaway; the May 2012 announcement produced a first paying customer within days.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO and organic referrals",
+        "status": "used",
+        "tactic": "Founder used prior SEO experience, keyword research and link building. Search remained important but increasing competition made maintenance difficult.",
+        "section_index": 4
+      },
+      {
+        "channel": "Software-site paid placements",
+        "status": "used",
+        "tactic": "Founder identifies software websites as the primary successful paid channels; no spend or attribution breakdown.",
+        "section_index": 4
+      },
+      {
+        "channel": "Google AdWords",
+        "status": "used_unprofitable",
+        "tactic": "Founder struggled with ROI and described wasted spend.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid referral scheme",
+        "status": "stopped",
+        "tactic": "Referral SaaSquatch cost significant time and money with hardly any results, and was abandoned; ordinary word of mouth still helped.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Annual revenue run rate",
+        "value": 2100000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "at August 2019 interview; source calls ARR annual run rate",
+        "section_index": 5,
+        "support": "ARR (annual run rate) is $2.1m"
+      },
+      {
+        "metric": "ARPA",
+        "value": 112,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "per account per month",
+        "section_index": 5,
+        "support": "$112 pm"
+      },
+      {
+        "metric": "Reported LTV",
+        "value": 3333,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "at interview; calculation method absent",
+        "section_index": 5,
+        "support": "LTV (lifetime value) is $3,333"
+      },
+      {
+        "metric": "Initial funding",
+        "value": 165000,
+        "unit": "money",
+        "currency": "GBP",
+        "period": "friends and family for first release",
+        "section_index": 3,
+        "support": "£165,000 from friends and family"
+      },
+      {
+        "metric": "Team size",
+        "value": 12,
+        "unit": "people",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 5,
+        "support": "12-person team"
+      }
+    ],
+    "build": {
+      "summary": "Non-programmer founders validated an Axure prototype with industry contacts, raised friends/family money and outsourced development to Platform45. Freelancing supported one founder; the other worked unpaid and accumulated debt. Product launched May 2012; ongoing engineering speed remained a growth constraint.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "Clubhouse",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Clubhouse"
+      },
+      {
+        "name": "Recurly",
+        "role": "billing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Recurly"
+      },
+      {
+        "name": "Chartmogul",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Chartmogul"
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Google Gsuite",
+        "role": "operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Gsuite"
+      },
+      {
+        "name": "Workable",
+        "role": "hiring",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Workable"
+      },
+      {
+        "name": "Front",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Front"
+      },
+      {
+        "name": "Axure",
+        "role": "prototyping",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Axure"
+      },
+      {
+        "name": "Capdesk",
+        "role": "equity management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Capdesk"
+      },
+      {
+        "name": "Xero",
+        "role": "accounting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Xero"
+      },
+      {
+        "name": "Intercom",
+        "role": "customer messaging",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Intercom"
+      }
+    ],
+    "advantages": [
+      "Agency workflow experience, validation contacts, earlier SEO success and access to friends/family capital supported launch."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: interview a specific scheduling buyer and test workflow fit before financing a broad calendar. Track acquisition payback independently; this case directly cautions against assuming Google Ads or referral incentives will work for every B2B tool."
+    ],
+    "evidence_gaps": [
+      "No profit amount, CAC, churn rate or exact LTV methodology. Large named customers do not reveal contract sizes. Historical funding and unpaid labor are material startup inputs."
+    ]
+  },
+  {
+    "slug": "resumeup-ai",
+    "business_type": "software_product",
+    "description": "ResumeUp.AI is Hareesh Vemasani and Rohith’s AI resume and job-search toolkit. The 2025 interview reports $4k MRR and separates recurring subscriptions from an AppSumo lifetime-deal acquisition push.",
+    "customer": "Job seekers improving resumes, LinkedIn profiles and application organization.",
+    "problem": "Candidates struggle with resume presentation and understanding automated screening expectations.",
+    "business_model": "SaaS resume editing, suggestions, compatibility checks and job tracking; lifetime deals also sold through AppSumo.",
+    "pricing_at_source_date": "No subscription or lifetime-deal prices.",
+    "acquisition": [
+      {
+        "channel": "Product Hunt launch",
+        "status": "used",
+        "tactic": "Prepared for a month with demos and supporter coordination; reached reported number-one Product of the Day and first sale within about three days.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO content",
+        "status": "used",
+        "tactic": "Hired freelance writers for posts and landing pages that gradually ranked and attracted organic visitors.",
+        "section_index": 4
+      },
+      {
+        "channel": "AppSumo lifetime deal",
+        "status": "used",
+        "tactic": "Sold to hundreds of customers and gathered feedback/reviews. One-time deal revenue is not separately quantified.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 4000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "around at November 2025 interview",
+        "section_index": 0,
+        "support": "around $4,000 MRR"
+      },
+      {
+        "metric": "MVP development time",
+        "value": {
+          "min": 3,
+          "max": 4
+        },
+        "unit": "months",
+        "currency": null,
+        "period": "before internal testing and public launch",
+        "section_index": 3,
+        "support": "3–4 months building the MVP"
+      }
+    ],
+    "build": {
+      "summary": "Founders had about a decade of software-development experience. Built and tested internally before a month of launch preparation; later recognized distribution needed as much attention as feature work. Specific models and infrastructure are not supplied.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "LemonSqueezy",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "LemonSqueezy dashboard"
+      }
+    ],
+    "advantages": [
+      "Technical and SEO experience plus writer support aided building and organic distribution."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: job-search needs can be episodic, so verify paid retention and ongoing value before assuming recurring revenue is durable. Price lifetime commitments against AI usage and distinguish launch attention from repeatable acquisition."
+    ],
+    "evidence_gaps": [
+      "No churn, margins, paid advertising result, acquisition costs, model costs or stack. Resume/ATS effectiveness and claimed first-mover status are unverified. No breakdown establishes how lifetime deals affect reported MRR."
+    ]
+  }
+]

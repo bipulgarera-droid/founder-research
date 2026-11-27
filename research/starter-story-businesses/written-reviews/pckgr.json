@@ -1,0 +1,302 @@
+{
+  "id": "story-pckgr",
+  "business_name": "Pckgr",
+  "business_domain": "intunepckgr.com",
+  "source_url": "https://www.starterstory.com/stories/pckgr",
+  "content_sha256": "0270e3facd243ccc1bb671131d0707622fae38585c879d0361d227dfc317f1cd",
+  "source_published_at": "2025-02-16T00:00:00+00:00",
+  "source_word_count": 914,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:58:24.283796+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/pckgr#who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 529,
+      "support_sha256": "c1d390c930fab101f439079ece4ff9f799e98787edd1cb5e64dd3bde09c895cf"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/pckgr",
+    "content_sha256": "0270e3facd243ccc1bb671131d0707622fae38585c879d0361d227dfc317f1cd",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Bubble",
+        "role": "Frontend",
+        "context": "No-code frontend.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you build the initial version of Pckgr?",
+          "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 177,
+            "char_end": 185,
+            "support_sha256": "9ce8dc9e8c68b46523bb842fcdb5a5631a9047e1fe411c7e7bf0f5c2a56afb36"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Azure",
+        "role": "Backend workflows",
+        "context": "Cloud workflows.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you build the initial version of Pckgr?",
+          "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 257,
+            "char_end": 262,
+            "support_sha256": "3140d22d8cb307e2e7ffbae4a07225e09537ce90c32033582f01d979c0ad8f26"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub Actions",
+        "role": "Automation",
+        "context": "Backend workflow automation.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you build the initial version of Pckgr?",
+          "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 267,
+            "char_end": 281,
+            "support_sha256": "68a9c5bffdf74a08bd40bf333dc0f8ea75e3c0b157ea4efd5f0b51a5b0dc18c5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email",
+        "context": "Named service.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you build the initial version of Pckgr?",
+          "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 320,
+            "char_end": 328,
+            "support_sha256": "b889d0027874d63e4685c3a67e8dc1631d4c9533e66687fbbb66109562c4414f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gleap",
+        "role": "Support",
+        "context": "Chatbot/support.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you build the initial version of Pckgr?",
+          "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 330,
+            "char_end": 335,
+            "support_sha256": "d636d084f6947dd5bf4d8e573e229fecfd58e184b6cdb7fd7804376abc48c586"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Monday",
+        "role": "Operations",
+        "context": "Named SaaS tool.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you build the initial version of Pckgr?",
+          "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 347,
+            "char_end": 353,
+            "support_sha256": "6a00dfc1dc867e8454c2c8856e1512d9bf02a76710e3411c0972aec886c76c61"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GPT Team",
+        "role": "AI assistance",
+        "context": "Named team AI tool; precise plan/provider version unstated.",
+        "status": "used",
+        "evidence": {
+          "section": "How did you build the initial version of Pckgr?",
+          "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 355,
+            "char_end": 363,
+            "support_sha256": "e67e7b2cbb877fbee114962c4f88d1897ee18e684751ec139345bc94dfd6dd51"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Pckgr helps IT administrators deploy and update third-party applications through a web interface.",
+  "customer": "IT administrators managing end-user software deployment.",
+  "problem": "Application packaging and updates are time-consuming; competing approaches required additional server infrastructure.",
+  "business_model": "SaaS with annual and other subscriptions, initially released free for validation.",
+  "pricing_at_source_date": "Exact prices absent; annual billing materially affects reported monthly receipts.",
+  "acquisition": [
+    {
+      "channel": "Reddit",
+      "tactic": "Free MVP announced through a carefully written Reddit post, gathering feedback and initial users.",
+      "status": "used",
+      "section": "How did you launch Pckgr and get initial traction?",
+      "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-launch-pckgr-and-get-initial-traction",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 809,
+        "support_sha256": "1308ae79b7999415a6fd0d3647f8cbd5732aa3e26947ae88eab601b6f13b605b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Expert creators",
+      "tactic": "Microsoft MVPs demonstrated the product through YouTube and blogs, reportedly accelerating customer growth.",
+      "status": "used",
+      "section": "What was the growth strategy for Pckgr and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pckgr#what-was-the-growth-strategy-for-pckgr-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 869,
+        "support_sha256": "af61f80073af4a2f078c23b73e14c323fa34043d53e1c28d9cfbb6e8426b9c76"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Community",
+      "tactic": "Private Facebook group shares updates and gathers feedback.",
+      "status": "used",
+      "section": "What was the growth strategy for Pckgr and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pckgr#what-was-the-growth-strategy-for-pckgr-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 869,
+        "support_sha256": "af61f80073af4a2f078c23b73e14c323fa34043d53e1c28d9cfbb6e8426b9c76"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "tactic": "Campaign budget exists, but founder explicitly struggles to attribute paid subscriptions to ads.",
+      "status": "unclear",
+      "section": "What was the growth strategy for Pckgr and how did you scale?",
+      "source_url": "https://www.starterstory.com/stories/pckgr#what-was-the-growth-strategy-for-pckgr-and-how-did-you-scale",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 0,
+        "char_end": 869,
+        "support_sha256": "af61f80073af4a2f078c23b73e14c323fa34043d53e1c28d9cfbb6e8426b9c76"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Monthly receipts",
+      "value": {
+        "min": 30000,
+        "max": 35000
+      },
+      "unit": "USD/month",
+      "currency": "USD",
+      "period": "February 2025",
+      "qualifier": "Cash/sales vary with annual subscriptions; not established normalized MRR",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pckgr#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 402,
+        "char_end": 458,
+        "support_sha256": "6f9ccd49f2fa964fb16276bd1177d63e71c1c5632a765c857a9ef3f44a905d18"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-02-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Reported year-on-year growth",
+      "value": 135,
+      "unit": "percent",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Measure not explicitly defined",
+      "section": "Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/pckgr#who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 489,
+        "char_end": 518,
+        "support_sha256": "520ee7f2c72e521cc6c0d5b80448c50421512de9791e591c588d25a776a6d3c8"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-02-16T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "MVP development time",
+      "value": 1,
+      "unit": "year",
+      "currency": null,
+      "period": "Initial build",
+      "qualifier": "Approximate, despite low-code tools",
+      "section": "How did you build the initial version of Pckgr?",
+      "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 656,
+        "char_end": 687,
+        "support_sha256": "057dc30e90c38d4fbac2da822c55022c345060cd9463f32e1ca13bda3a94b2bd"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2025-02-16T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Low-code founder used Bubble for frontend and Azure/GitHub Actions for workflows. Free software tiers and a small cofounder advance reduced cash needs; revenue later covered costs. AI-assisted coding helped new features, but early design gaps created launch support problems.",
+    "section": "How did you build the initial version of Pckgr?",
+    "source_url": "https://www.starterstory.com/stories/pckgr#how-did-you-build-the-initial-version-of-pckgr",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1136,
+      "support_sha256": "cf7e43740f159f69705a02b73c9bb353731cec664e617e48b007458df7d0e1a0"
+    }
+  },
+  "advantages": [
+    "Founder IT administration experience and cofounder community communication.",
+    "Free-tier infrastructure and expert-creator distribution."
+  ],
+  "replication_notes": [
+    "Low upfront tool costs did not make development quick or effortless.",
+    "Microsoft competitive announcements delayed launch; platform/ecosystem dependence remains material.",
+    "Advertising attribution is unresolved, so revenue does not validate ads as a reliable channel."
+  ],
+  "evidence_gaps": [
+    "No prices, customer count, profit margin, churn, ad spend or CAC.",
+    "Creator compensation and actual advertising deployment/results unspecified; no sale occurred."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

@@ -1,0 +1,195 @@
+{
+  "id": "story-magic-sales-bot",
+  "business_name": "Magic Sales Bot",
+  "business_domain": "sales.co",
+  "source_url": "https://www.starterstory.com/stories/magic-sales-bot",
+  "content_sha256": "ccebba85d9997e0639c60e159a0408c7c3b7b82e59b279257a39a888ae1adf85",
+  "source_published_at": "2022-09-05T00:00:00+00:00",
+  "source_word_count": 1993,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:09:45.332293+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/magic-sales-bot#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1033,
+      "support_sha256": "c1ae09306b70a2afae26d865c8f598a40c7bc113bf5590f3bd147fd27dbe011f"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/magic-sales-bot",
+    "content_sha256": "ccebba85d9997e0639c60e159a0408c7c3b7b82e59b279257a39a888ae1adf85",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "GummySearch",
+        "role": "Reddit conversation discovery.",
+        "status": "used",
+        "context": "Reddit conversation discovery.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/magic-sales-bot#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 24,
+            "char_end": 35,
+            "support_sha256": "04f2f94c50cbec5bf89f01fe9fadb2a942f3883ab3fafe8f9a105af0db2527f4"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Magic Sales Bot",
+        "role": "Own outbound prospecting workflow.",
+        "status": "used",
+        "context": "Own outbound prospecting workflow.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/magic-sales-bot#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 362,
+            "char_end": 377,
+            "support_sha256": "7c83712036d3c41e025efdc9da9fe4cf615f4a1c7eefe246c10694c90666b5a5"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "Subscription checkout.",
+        "status": "used",
+        "context": "Subscription checkout.",
+        "evidence": {
+          "section": "Since launch, what has worked to attract and retain customers?",
+          "source_url": "https://www.starterstory.com/stories/magic-sales-bot#since-launch-what-has-worked-to-attract-and-retain-customers",
+          "evidence_location": {
+            "section_index": 4,
+            "char_start": 1277,
+            "char_end": 1283,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GPT-3",
+        "role": "Earlier email-generation product before research-tracker pivot.",
+        "status": "former",
+        "context": "Earlier email-generation product before research-tracker pivot.",
+        "evidence": {
+          "section": "Describe the process of launching the business.",
+          "source_url": "https://www.starterstory.com/stories/magic-sales-bot#describe-the-process-of-launching-the-business",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 144,
+            "char_end": 149,
+            "support_sha256": "e2409fefb86d95b6040b473b89c5cd3fb3f6e151b9850ceff47b14671ebcbb7f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "description": "Sales research and signal tracker that prioritizes B2B accounts for outreach.",
+  "customer": "Series A/B B2B software teams with five or fewer salespeople and existing CRMs.",
+  "problem": "Insufficient time to research a large account territory and identify timely opportunities.",
+  "business_model": "Subscription software with assisted trial onboarding.",
+  "pricing_at_source_date": "Price not disclosed.",
+  "build": {
+    "summary": "Founder learned coding while selling software; pivoted GPT-3 email generator into signal tracker after seeing customers extract research rather than use generated copy.",
+    "section": "Describe the process of launching the business.",
+    "source_url": "https://www.starterstory.com/stories/magic-sales-bot#describe-the-process-of-launching-the-business",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1501,
+      "support_sha256": "168926e0fc544ea3474bd9bd67ce15ca52f9510fa318de0b53647136726acbbc"
+    }
+  },
+  "advantages": [
+    "Four years in software sales, industry contacts and ability to build directly."
+  ],
+  "replication_notes": [
+    "Use your own workflow to test whether the product helps the buyer you understand.",
+    "Manually onboard early buyers, then automate demonstrated needs."
+  ],
+  "evidence_gaps": [
+    "Growth percentages approximate and some down months acknowledged.",
+    "No paid-ad economics, margin or churn figures.",
+    "Current application framework, hosting and database not specified."
+  ],
+  "business_type": "software_product",
+  "acquisition": [
+    {
+      "channel": "Targeted outbound",
+      "status": "used",
+      "tactic": "Used own signals to contact small B2B sales teams, demonstrate utility and follow up through trial conversion.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/magic-sales-bot#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1302,
+        "support_sha256": "890e54bb7255818d1ebc9ca53353caf28cefed1fb27031f3862faa5fcf2e3ea3"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Product Hunt and Twitter",
+      "status": "used",
+      "tactic": "Early GPT-3 launch combined newsletter and building in public.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/magic-sales-bot#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1501,
+        "support_sha256": "168926e0fc544ea3474bd9bd67ce15ca52f9510fa318de0b53647136726acbbc"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Reddit community",
+      "status": "used",
+      "tactic": "GummySearch surfaced relevant conversations; some search traffic arrived through Reddit.",
+      "section": "What platform/tools do you use for your business?",
+      "source_url": "https://www.starterstory.com/stories/magic-sales-bot#what-platform-tools-do-you-use-for-your-business",
+      "evidence_location": {
+        "section_index": 7,
+        "char_start": 0,
+        "char_end": 478,
+        "support_sha256": "b4e53477cea0bf861a0814aafdce321c3f2e86f56dbeaab87ce9fff8cfecedf3"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "MRR",
+      "value": 1000,
+      "unit": "money",
+      "period": "recently crossed after November pivot",
+      "currency": "unspecified_dollar",
+      "qualifier": "More than threshold",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/magic-sales-bot#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 101,
+        "char_end": 116,
+        "support_sha256": "cbc1197f7452ed4237702b7832129d7776cdebdfb49edb3df889b71f2c6d1ab2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-09-05T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

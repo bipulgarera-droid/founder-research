@@ -1,0 +1,213 @@
+{
+  "id": "story-sparktoro",
+  "business_name": "SparkToro",
+  "business_domain": "sparktoro.com",
+  "source_url": "https://www.starterstory.com/stories/sparktoro",
+  "content_sha256": "d5eadb67167b366959cd0662ba1322877a54dc1b62f5e211cacd034e7db891f1",
+  "source_published_at": "2022-12-30T00:00:00+00:00",
+  "source_word_count": 1671,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:19:20.808222+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": true,
+  "description_source": {
+    "section": "Hello again! Remind us who you are and what business you started.",
+    "source_url": "https://www.starterstory.com/stories/sparktoro#hello-again-remind-us-who-you-are-and-what-business-you-started",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 1297,
+      "support_sha256": "80bfcaf19a10c5caa00aad2057cfa33915f655adc6dfa9d113e2a6fa38ae9d24"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/sparktoro",
+    "content_sha256": "d5eadb67167b366959cd0662ba1322877a54dc1b62f5e211cacd034e7db891f1",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Twitter",
+        "role": "data source and marketing",
+        "status": "used",
+        "context": "Used as a cross-platform identity connector; redundancy being developed.",
+        "evidence": {
+          "section": "What have been your biggest challenges in the last year?",
+          "source_url": "https://www.starterstory.com/stories/sparktoro#what-have-been-your-biggest-challenges-in-the-last-year",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 104,
+            "char_end": 150,
+            "support_sha256": "c9f9cf519bc84b0f2bc3d1b9a10e02d9dce2d2fb35c13b8d7dbfa8f664beebea"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mastodon",
+        "role": "marketing/community",
+        "status": "used",
+        "context": "Founder moved much activity here.",
+        "evidence": {
+          "section": "What have been your biggest challenges in the last year?",
+          "source_url": "https://www.starterstory.com/stories/sparktoro#what-have-been-your-biggest-challenges-in-the-last-year",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1841,
+            "char_end": 1896,
+            "support_sha256": "af1687d4e6c7c7f7002799a6fda646f7082f4010f861dfb376c9ca9dd1af8aa6"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "LinkedIn",
+        "role": "marketing/community",
+        "status": "used",
+        "context": "Founder distribution and connections.",
+        "evidence": {
+          "section": "What have been your biggest challenges in the last year?",
+          "source_url": "https://www.starterstory.com/stories/sparktoro#what-have-been-your-biggest-challenges-in-the-last-year",
+          "evidence_location": {
+            "section_index": 3,
+            "char_start": 1841,
+            "char_end": 1896,
+            "support_sha256": "af1687d4e6c7c7f7002799a6fda646f7082f4010f861dfb376c9ca9dd1af8aa6"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": "Other named social networks are data sources; no new infrastructure stack is disclosed."
+  },
+  "business_type": "software_product",
+  "description": "The December 2022 SparkToro update reports growth in audience-research subscriptions while exposing two important limits: dependence on public-platform data and a failed attempt to expand into German-language research.",
+  "customer": "Agency and in-house marketers researching audience behavior and sources of influence.",
+  "problem": "Marketers need usable audience insight beyond closed ad-platform dashboards, but many potential users still do not understand how to apply the output.",
+  "business_model": "Subscription software with free users at the top of the funnel. Product education and positioning remain ongoing commercial challenges.",
+  "pricing_at_source_date": "No current subscription prices are given.",
+  "acquisition": [
+    {
+      "channel": "Brand, content and partner audiences",
+      "status": "used",
+      "tactic": "Blogs, newsletters, podcasts, webinars and social accounts recommend the product. Most search traffic is branded or relates to free tools.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/sparktoro#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1552,
+        "support_sha256": "4853bd90e081e2b867da766fe899261fd40a59ea4b4366ba051b1d380b86216a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "not_used",
+      "tactic": "Founder explicitly reports no advertising or paid media because the team does not expect those channels to fit its business.",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/sparktoro#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 1552,
+        "support_sha256": "4853bd90e081e2b867da766fe899261fd40a59ea4b4366ba051b1d380b86216a"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social distribution migration",
+      "status": "used",
+      "tactic": "Founder shifted much activity from Twitter toward Mastodon and LinkedIn as platform conditions changed.",
+      "section": "What have been your biggest challenges in the last year?",
+      "source_url": "https://www.starterstory.com/stories/sparktoro#what-have-been-your-biggest-challenges-in-the-last-year",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1937,
+        "support_sha256": "2a59c2d1c06971d2d4bbdb636d2c045fd9701378777c506ecf1fe4d201d46e1e"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ARR",
+      "value": 1500000,
+      "unit": "money",
+      "period": "At December 2022 update, first two years after launch",
+      "currency": "unspecified_dollar",
+      "qualifier": "More than; recurring-revenue run rate",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/sparktoro#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1253,
+        "char_end": 1263,
+        "support_sha256": "22b762565c2f8e35b353f396f9ec3a43f28bac0d1e8097cfd5e5d66c26825cca"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying subscribers",
+      "value": 1500,
+      "unit": "subscribers",
+      "period": "At source date",
+      "qualifier": "More than",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/sparktoro#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 1223,
+        "char_end": 1248,
+        "support_sha256": "2548e8a4888bd64969f5f6a9675e416987488913bc445cdb3a2e301d0d34821e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-30T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "New free users per day",
+      "value": 200,
+      "unit": "users",
+      "period": "Average at source date",
+      "qualifier": "More than; free registrations, not paid conversions",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/sparktoro#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 28,
+        "char_end": 67,
+        "support_sha256": "4aa0fb2682c723a4bc6802ba2029a27053c5b324a6bca52861baa8348461feb5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2022-12-30T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Twitter helped connect public identities across data sources, so changes to that platform created an urgent redundancy project. German expansion was stopped after collection showed insufficient publicly observable activity; Spanish expansion remained a future attempt.",
+    "section": "What have been your biggest challenges in the last year?",
+    "source_url": "https://www.starterstory.com/stories/sparktoro#what-have-been-your-biggest-challenges-in-the-last-year",
+    "evidence_location": {
+      "section_index": 3,
+      "char_start": 0,
+      "char_end": 1937,
+      "support_sha256": "2a59c2d1c06971d2d4bbdb636d2c045fd9701378777c506ecf1fe4d201d46e1e"
+    }
+  },
+  "advantages": [
+    "A specialist data product and influential brand generate earned distribution."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: validate data availability by geography and language before assuming a successful English product can be localized.",
+    "A small team can run significant SaaS revenue, but platform dependence and education costs remain material."
+  ],
+  "evidence_gaps": [
+    "No prices, margins, numerical churn, CAC, LTV or current retention.",
+    "Public-data sources named in the article are dependencies, not evidence of unrestricted or permanent access."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

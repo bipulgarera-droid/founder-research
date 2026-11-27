@@ -1,0 +1,171 @@
+{
+  "id": "story-sync2sheets-give-notion-the-superpowers-of-google-sheets",
+  "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets",
+  "retrieved_at": "2026-11-16T21:41:43.940674+00:00",
+  "source_type": "written_case_study",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "My Google Sheets Add-On For Notion Hit $9K MRR",
+  "business_name": "Sync2Sheets",
+  "business_url": "https://sync2sheets.com",
+  "business_domain": "sync2sheets.com",
+  "founder": "Leandro Zubrezki",
+  "published_at": "2024-05-07T00:00:00+00:00",
+  "modified_at": "2026-11-14T16:03:17+00:00",
+  "displayed_date": "May 7th, 2024",
+  "location": "Buenos Aires, Argentina",
+  "started": "May 2021",
+  "current_profile_revenue_usd_month": 9000.0,
+  "current_profile_revenue_raw": "$9,000",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 1,
+  "employees": 0,
+  "category": "saas",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Written case study about Sync2Sheets.",
+  "case_study_format": "first_person_qa",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Hello! Who are you and what business did you start?",
+      "anchor": "hello-who-are-you-and-what-business-did-you-start",
+      "text": "My name is Leandro, and I am from Buenos Aires, Argentina. I’m the founder of Sync2Sheets , a Google Workspace Add-On that syncs Notion databases with Google Sheets. While I’ve also built several integrations for Coda and just getting started with Quicktion, a new add-on for saving emails to Notion, Sync2Sheets remains my main focus. I guess you can see a clear trend here!\n\nI used to be a freelance software developer, but 3 years ago, I returned to my original dream of building my own SaaS. It is funny that more than 10 years ago I wanted to learn how to code to be able to create my own products, but freelancing got in the way and took me a while to get back on track.\n\nSync2Sheets is currently at $9k MRR with more than 400 paying customers that range from small businesses to companies like Canva or Wix.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#hello-who-are-you-and-what-business-did-you-start"
+    },
+    {
+      "heading": "What's your backstory and how did you come up with the idea?",
+      "anchor": "what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "text": "As a child, I loved taking apart electronic devices, looking inside, and then obviously having to ask for help because I couldn't put them back together, so I decided to study electronic engineering. Unfortunately, college made me hate electronics instead of sparking my love for them.\n\nI did some low-level programming at school and loved it, therefore I decided to make a change and do software engineering instead of electronics. The problem is that I quickly realized the same thing was gonna happen. College at least in Argentina felt so slow compared to how quickly I was able to learn by myself. One night while having dinner I told my family I was gonna drop out, they weren’t super supportive but I knew it was the right call.\n\nDuring the next months, while selling some stuff I was buying in China and reselling in Argentina, I devoted most of my time to learning JavaScript. I read blog posts, books, and tutorials and got my hands dirty while experimenting with some ideas. The whole point of this journey was to learn how to code so I could build my own tools, I was in love with the idea of owning a SaaS.\n\nI thought it was good to first become a great developer before starting my own thing, but I guess I waited too long. Anyway, in 2020, just before the pandemic and with enough savings to last for a couple of years, I quit freelancing altogether and went all in. I was building a tool to sync the sales from Mercado Libre (the Latin American version of Amazon) with Google Sheets when Notion released their public API, and I thought: “With the huge userbase Notion has, maybe is better to ride the Notion wave…”\n\nThen I used most of the code I was writing for Mercado Libre and applied it to sync Notion databases instead. In 2 weeks I had an MVP deployed in the Marketplace and the installs started right away. Being one of the first to release a Notion-related product with the API certainly helped me get quick exposure.\n\nStop waiting for the perfect moment, the perfect idea, the perfect UI and just put something out. Start small and build upon the learnings, code, and resources you accumulate.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#what-s-your-backstory-and-how-did-you-come-up-with-the-idea"
+    },
+    {
+      "heading": "Take us through the process of building the first version of your product.",
+      "anchor": "take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "text": "I wanted the data in Sheets to look as much as possible like it was in Notion, so I spent a lot of time mapping font styles, making sure each property from the Notion databases was transferred to Sheets in the best possible way.\n\nFor example, I use conditional formatting and data validation in Sheets to mimic how a select property looks in Notion and the same for the rest of the types.\n\nIt was important for me that the sheet was editable, and that users would reorder columns, add new columns in between, and move things around without breaking the sync between both tools. Once I had those things nailed, I prepared a quick landing page using Hugo and submitted the add-on first for OAuth review and then to the marketplace. The process of releasing an add-on to the Google Workspace Marketplace deserves its own post!\n\nIt took me 2 weeks between getting started and submitting to the store. The funny thing is that the first version had a huge bug, where the last row in Sheets was always overwritten when new data came from Notion, something I quickly realized when doing my final test on the production environment.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#take-us-through-the-process-of-building-the-first-version-of-your-product"
+    },
+    {
+      "heading": "Describe the process of launching the business.",
+      "anchor": "describe-the-process-of-launching-the-business",
+      "text": "My strategy was simple: post on Twitter, and Facebook groups related to Notion, and in the r/Notion subreddit, videos and images on how Sync2Sheets (Notion2Sheets at the time) worked. I found that videos worked quite well on Reddit and got me some good upvotes, visibility, and traffic. In the beginning, I was getting around 15 installs per day.\n\nOne other thing I did and am still doing is using a tool called F5Bot to monitor words related to my product, for example, Google Sheets, CSV, and charts in the Notion subreddit and reply with a comment mentioning my product when it makes sense. Reddit is usually the first place a person goes while searching and in many cases, my comments appear first in the place.\n\nIt is important to try many things while launching for the first time, you never know what’s gonna work, and in the era of virality a single tweet, post, or video can completely change your growth. Don’t forget to talk with users, get feedback, and improve based on that, but always follow your gut.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "anchor": "since-launch-what-has-worked-to-attract-and-retain-customers",
+      "text": "As I mentioned before, Reddit and social in general have been super important in the beginning. You are desperate for installs and traffic and you do anything to get the word out. For me particularly the first couple of years I didn’t take marketing quite seriously as I should, but it is something I am changing now.\n\nI started doing keyword research and putting more effort into content as 72% of Sync2Sheets traffic from Google is from branded keywords, meaning users are just searching the name directly and not finding the tool based on blog posts, something I want to improve during this year.\n\nIt is important to check SERP for your keywords and see what types of results Google gives. Is it a video? Is it an article? In my case searching for “Notion Google Sheets” displays mostly videos, so 2 years ago I recorded a YouTube video targeting that keyword and got some nice results.\n\nLastly, almost a year ago, I decided to remove the free plan and make the tool pay only. What a great decision it was. I went from around 15 new paying customers per month to more than 40. Churn was also reduced because now if someone cancels their subscription they don’t have the free plan as a backup to continue using the product. Users now think twice before canceling.\n\nMy recommendation is to think about what it would look like to have a paid-only tool and the funnel to convert users to paying customers with a trial instead of free accounts.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#since-launch-what-has-worked-to-attract-and-retain-customers"
+    },
+    {
+      "heading": "How are you doing today and what does the future look like?",
+      "anchor": "how-are-you-doing-today-and-what-does-the-future-look-like",
+      "text": "Sync2Sheets is profitable, I spend around $500 between cloud services, email services, and various other small tools. I am not doing ads at the moment but planning to do so in the future once I make some tweaks to the landing page. To share some stats, the customer lifetime value is around $300, and the churn rate is around 7%.\n\nI am now in the process of starting some outbound strategies on LinkedIn, hiring a copywriter to post a couple of posts per week and we will see how it goes in 3 months.\n\nI committed myself to posting once per week on the blog, generating AI-assisted content with some manual checks and improvements afterward. But SEO is always a long game.\n\nLong term I am starting to think about expanding the sync offering not only for Notion but for other tools. It will require a whole redesign of the add-on, landing page, pricing, and more but I think is the next step if what I am doing now works, so I can replicate it with other services as part of the same offering.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#how-are-you-doing-today-and-what-does-the-future-look-like"
+    },
+    {
+      "heading": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "anchor": "through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "text": "I think that as software developer founders we usually make the same mistake, focusing too much on the product and not thinking enough about marketing and distribution. Just building something is not enough, you need to think about how users are gonna find you and how are you going to convert those users into paying customers.\n\nNow if I start something new, I would give more thought and effort to acquisition channels from the start and less to the product itself. SEO with content, different landing pages, LinkedIn strategies, Facebook groups, Reddit, etc.\n\nOne big decision that changed the MRR chart was removing the free plan, it worked for Sync2Sheets but I know it is not for every tool, but my recommendation is to think about what it would look like to have a paid-only tool and the funnel to convert users to paying customers with a trial instead of free accounts.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous"
+    },
+    {
+      "heading": "What platform/tools do you use for your business?",
+      "anchor": "what-platform-tools-do-you-use-for-your-business",
+      "text": "I use Firebase , including hosting, cloud functions, and Firestore to host Sync2Sheets API and landing page. I have been using Firebase for a long time and it is a stack I feel comfortable with and it plays well with workspace add-ons and Google ecosystem.\n\nSendgrid to send emails but considering a migration to Postmark . Mixpanel to track user behavior and Sentry for error tracking alongside Google's own error reporting tool, all of them in the free tier. Tidio for customer support chat and Paddle as a payment processor and merchant of record.\n\nLastly a mix between Notion and Coda for project management, notes, research, etc.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#what-platform-tools-do-you-use-for-your-business"
+    },
+    {
+      "heading": "What have been the most influential books, podcasts, or other resources?",
+      "anchor": "what-have-been-the-most-influential-books-podcasts-or-other-resources",
+      "text": "I have been subscribed to the Daily Stoic from Ryan Holiday for years now and I love it, try to read it every day to keep myself in good mental shape. I follow and read everything David Heinemeier Hansson, most commonly known as DHH, one of the founders of Basecamp, has to say. Getting Real and Rework were both foundational in my thinking.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#what-have-been-the-most-influential-books-podcasts-or-other-resources"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who want to get started or are just starting out?",
+      "anchor": "advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out",
+      "text": "It is cliché but I feel we need to remind ourselves and others about this all the time, ship it! Stop waiting for the perfect moment, the perfect idea, the perfect UI and just put something out. Start small and build upon the learnings, code, and resources you accumulate.\n\nFocus on marketing and distribution from the start, if you are a developer learn how to wear the marketer and sales hat, I promise it is worth it. Coding is fun, but when no one uses what you built is the worst possible feeling.\n\nWhen you build things and make them available for others to use, good things happen, always.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#advice-for-other-entrepreneurs-who-want-to-get-started-or-are-just-starting-out"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Twitter Sync2Sheets LinkedIn Quicktion\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 1913,
+  "content_sha256": "9e4e37ecbbec8082f4d0a8b4c4e1b53643e3de8662fab18973c752a9f7cdb1d0",
+  "raw_text_path": "articles/sync2sheets-give-notion-the-superpowers-of-google-sheets.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "Sync2Sheets is currently at $9k MRR with more than 400 paying customers that range from small businesses to companies like Canva or Wix.",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#hello-who-are-you-and-what-business-did-you-start",
+      "classification": "unreviewed_amount_context"
+    },
+    {
+      "text": "Sync2Sheets is profitable, I spend around $500 between cloud services, email services, and various other small tools. I am not doing ads at the moment but planning to do so in the future once I make some tweaks to the landing page. To share some stats, the customer lifetime value is around $300, and the churn rate is around 7%.",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "blog posts",
+      "excerpt": "For me particularly the first couple of years I didn’t take marketing quite seriously as I should, but it is something I am changing now.\n\nI started doing keyword research and putting more effort into content as 72% of Sync2Sheets traffic from Google is from branded keywords, meaning users are just searching the name directly and not finding the tool based on blog posts, something I want to improve during this year.\n\nIt is important to check SERP for your keywords and see what types of results Google gives.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "match_start": 542,
+      "match_end": 552
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "Twitter",
+      "excerpt": "y strategy was simple: post on Twitter, and Facebook groups related to Notion, and in the r/Notion subreddit, videos and images on how Sync2Sheets (Notion2Sheets at the time) worked.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#describe-the-process-of-launching-the-business",
+      "match_start": 32,
+      "match_end": 39
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "Reddit",
+      "excerpt": "I found that videos worked quite well on Reddit and got me some good upvotes, visibility, and traffic.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#describe-the-process-of-launching-the-business",
+      "match_start": 225,
+      "match_end": 231
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "My strategy was simple: post on Twitter, and Facebook groups related to Notion, and in the r/Notion subreddit, videos and images on how Sync2Sheets",
+    "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#describe-the-process-of-launching-the-business",
+    "section": "Describe the process of launching the business.",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#describe-the-process-of-launching-the-business"
+    },
+    {
+      "heading": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/sync2sheets-give-notion-the-superpowers-of-google-sheets#since-launch-what-has-worked-to-attract-and-retain-customers"
+    }
+  ],
+  "business_url_raw": "https://sync2sheets.com",
+  "business_link_status": "unverified_source_link",
+  "is_follow_up_update": false
+}

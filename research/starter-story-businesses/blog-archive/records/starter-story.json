@@ -1,0 +1,157 @@
+{
+  "id": "story-starter-story",
+  "source_url": "https://www.starterstory.com/blog/starter-story",
+  "retrieved_at": "2026-11-17T12:34:22.634360+00:00",
+  "source_type": "blog_resource",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "Welcome To The Starter Story Blog",
+  "business_name": null,
+  "business_url": null,
+  "business_domain": null,
+  "founder": "Pat Walls",
+  "published_at": "2017-11-01T00:00:00+00:00",
+  "modified_at": "2025-03-26T12:14:55+00:00",
+  "displayed_date": "Published: November 1st, 2017",
+  "location": null,
+  "started": null,
+  "current_profile_revenue_usd_month": null,
+  "current_profile_revenue_raw": null,
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": null,
+  "employees": null,
+  "category": null,
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Founder update or written story about Welcome To The Starter Story Blog.",
+  "case_study_format": "first_person_qa",
+  "brief_update": false,
+  "is_follow_up_update": false,
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "Hi, I'm Pat. I created this website, Starter Story. I wanted to start this blog to write about my progress.\n\nI'm going to publish a post each month, where I'll set goals for the month, and see if I reached my goals for the previous month. You can find my November goals at the bottom of this post.\n\nSubscribe to Starter Story and I'll send you an email with the next blog post! Also, shoot me an email if you want to connect!",
+      "source_url": "https://www.starterstory.com/blog/starter-story"
+    },
+    {
+      "heading": "What is Starter Story?",
+      "anchor": "what-is-starter-story",
+      "text": "Starter Story interviews entrepreneurs on how they got started.\n\nToday, it's easier than ever to get started on your business idea or side project. With so many resources and tools online, I want to show people how easy it is to just get started.\n\nI hope the interviews are not only inspiring but also provide detailed, specific advice and insight on starting a business. There is a lot of entrepreneur porn (preachy, motivational junk) on the internet, which is not helpful for real people starting businesses.\n\nI interview businesses of all shapes and sizes, whether it is a small side project that brings in a few extra dollars a month or a large company.",
+      "source_url": "https://www.starterstory.com/blog/starter-story#what-is-starter-story"
+    },
+    {
+      "heading": "My High-Level Goals",
+      "anchor": "my-high-level-goals",
+      "text": "I only have one professional goal for myself: to work for myself comfortably anywhere in the world . I'm not sure when that will be (I have a full-time job right now), but the only way I can make that happen is by trying ideas, starting new things, and keeping an eye out for the right opportunity.\n\nFor Starter Story, my goals are:\n\nProduce high-quality interviews Build a community of people with the \"Starter Story mindset\" Network and learn a ton from other entrepreneurs Make money",
+      "source_url": "https://www.starterstory.com/blog/starter-story#my-high-level-goals"
+    },
+    {
+      "heading": "So Why Build Starter Story?",
+      "anchor": "so-why-build-starter-story",
+      "text": "I'm a developer but also think of myself as an entrepreneur.\n\nAbout a year ago, a couple of friends and I poured six months of our lives into building a SaaS startup , which failed .\n\nAlthough it failed, I found it to be a fantastic experience and wanted to get started on a new idea immediately.\n\nIt failed for many reasons, but the one that sticks out to me the most is we didn't have enough time in the day. We worked nights and weekends, but we had a B2B product that we needed to sell during the day when we were preoccupied with our 9 to 5s. Not only did the startup fail, but it took a serious toll on my productivity at my day job.\n\nI wanted to work on something where I could do both: stay focused in the 9-5, and also be able to move the needle on my side project on nights and weekends.\n\nI started reading about people starting content websites and making some good money. At a high level, the strategy is to pick a niche, create a ton of content, and try to get ranked on the first page of Google, and then make money from affiliate marketing.\n\nI started working on that and picked a niche that I thought would be lucrative. However, I quickly realized I had no motivation to work on it. I didn't feel inspired to write content on topics I didn't care about.\n\nI still thought the content site was a great idea, and perfect for my schedule, so I needed to find a subject that I was passionate about. I realized that niche is entrepreneurship.\n\nHeavily inspired by Indie Hackers and all of the success they had , I decided to get started on Starter Story, an entrepreneurship interview site. Indie Hackers mainly focuses on tech and SaaS. To differentiate, I plan to interview all types of businesses, whether its consumer goods, social media influencers, technology, or really anything.",
+      "source_url": "https://www.starterstory.com/blog/starter-story#so-why-build-starter-story"
+    },
+    {
+      "heading": "Building Starter Story (so far)",
+      "anchor": "building-starter-story-so-far",
+      "text": "I started reaching out to friends to find people who I could interview and found a couple people who were interested.\n\nI interviewed them over the phone, where I would record the call, and later transcribe the conversation, and then condense and convert it into an interview style article.\n\nOften the calls would go for over an hour, so turning that into a ~2,000-word article was a task that took a long time.\n\nAt this time I was building the website as well. Although I'm a programmer, I decided to try out Wordpress so I could just focus on interviews and not have to write any code.\n\nI set up the Wordpress, but then I wanted to customize the look and feel, so I reached out to a friend who is a designer who could help me with that. He sent me design mockup, and I attempted to implement that design into Wordpress. That ended up being harder than I thought it would be.\n\nI quickly got frustrated with Wordpress and decided to scrap it and build it on my own. This was probably not a great use of my time, but as a programmer, I enjoyed it and learned some cool stuff. I do not recommend that unless you're a programmer. Wordpress is fine.\n\nI built it on React with the create-react-app , and hosted it on Netlify .\n\nI launched it at the beginning of this November with 3 interviews and a simple \"Subscribe\" call to action link with a MailChimp newsletter.\n\nI originally wanted to launch with 10 interviews but realized that would take too long. I decided to launch early just to get the site out there and start getting feedback. I've been posting the interviews on social media and Reddit, but that's pretty much it right now.\n\nI eventually plan to have a bigger launch on Product Hunt, but first I need to get more interviews, improve the design, and understand my audience better before I'm ready for that.",
+      "source_url": "https://www.starterstory.com/blog/starter-story#building-starter-story-so-far"
+    },
+    {
+      "heading": "November Goals",
+      "anchor": "november-goals",
+      "text": "I want to set monthly goals and share them with you guys. Here are my (modest) goals for the month of November:\n\n1,000 sessions 20 total mailing list subscribers 10 total interviews\n\nI know these goals don't sound like much. I'm still spending most of my time on gathering good interviews. Soon I will be focused on growth. Will be blogging about all of this!\n\nI'll let you know at the end of the month how this went. Subscribe with the button at the bottom of this page!\n\nCheers! Pat\n\nStarter Story × HubSpot\n\nFree tools for every part of your business.\n\nFind customers, win deals, and automate the busywork with HubSpot's free tools.",
+      "source_url": "https://www.starterstory.com/blog/starter-story#november-goals"
+    }
+  ],
+  "word_count": 1085,
+  "content_sha256": "803ac2433cf408d7555176494a54cd8e658e78e0b62e52f041137fb808920224",
+  "raw_text_path": "articles/starter-story.txt",
+  "article_revenue_mentions": [],
+  "channel_mentions": [
+    {
+      "channel": "Content marketing",
+      "classification": "mention_only",
+      "matched_text": "blog post",
+      "excerpt": "You can find my November goals at the bottom of this post.\n\nSubscribe to Starter Story and I'll send you an email with the next blog post! Also, shoot me an email if you want to connect!",
+      "section": "Introduction",
+      "source_url": "https://www.starterstory.com/blog/starter-story",
+      "match_start": 367,
+      "match_end": 376
+    },
+    {
+      "channel": "Email",
+      "classification": "mention_only",
+      "matched_text": "newsletter",
+      "excerpt": "Wordpress is fine.\n\nI built it on React with the create-react-app , and hosted it on Netlify .\n\nI launched it at the beginning of this November with 3 interviews and a simple \"Subscribe\" call to action link with a MailChimp newsletter.\n\nI originally wanted to launch with 10 interviews but realized that would take too long.",
+      "section": "Building Starter Story (so far)",
+      "source_url": "https://www.starterstory.com/blog/starter-story#building-starter-story-so-far",
+      "match_start": 1350,
+      "match_end": 1360
+    },
+    {
+      "channel": "Organic social",
+      "classification": "mention_only",
+      "matched_text": "social media",
+      "excerpt": "To differentiate, I plan to interview all types of businesses, whether its consumer goods, social media influencers, technology, or really anything.",
+      "section": "So Why Build Starter Story?",
+      "source_url": "https://www.starterstory.com/blog/starter-story#so-why-build-starter-story",
+      "match_start": 1740,
+      "match_end": 1752
+    },
+    {
+      "channel": "Community",
+      "classification": "mention_only",
+      "matched_text": "community",
+      "excerpt": "I'm not sure when that will be (I have a full-time job right now), but the only way I can make that happen is by trying ideas, starting new things, and keeping an eye out for the right opportunity.\n\nFor Starter Story, my goals are:\n\nProduce high-quality interviews Build a community of people with the \"Starter Story mindset\" Network and learn a ton from other entrepreneurs Make money",
+      "section": "My High-Level Goals",
+      "source_url": "https://www.starterstory.com/blog/starter-story#my-high-level-goals",
+      "match_start": 374,
+      "match_end": 383
+    },
+    {
+      "channel": "Affiliates",
+      "classification": "mention_only",
+      "matched_text": "affiliate",
+      "excerpt": "At a high level, the strategy is to pick a niche, create a ton of content, and try to get ranked on the first page of Google, and then make money from affiliate marketing.\n\nI started working on that and picked a niche that I thought would be lucrative.",
+      "section": "So Why Build Starter Story?",
+      "source_url": "https://www.starterstory.com/blog/starter-story#so-why-build-starter-story",
+      "match_start": 1035,
+      "match_end": 1044
+    },
+    {
+      "channel": "Marketplaces",
+      "classification": "mention_only",
+      "matched_text": "Product Hunt",
+      "excerpt": "I've been posting the interviews on social media and Reddit, but that's pretty much it right now.\n\nI eventually plan to have a bigger launch on Product Hunt, but first I need to get more interviews, improve the design, and understand my audience better before I'm ready for that.",
+      "section": "Building Starter Story (so far)",
+      "source_url": "https://www.starterstory.com/blog/starter-story#building-starter-story-so-far",
+      "match_start": 1680,
+      "match_end": 1692
+    },
+    {
+      "channel": "Influencers",
+      "classification": "mention_only",
+      "matched_text": "influencers",
+      "excerpt": "To differentiate, I plan to interview all types of businesses, whether its consumer goods, social media influencers, technology, or really anything.",
+      "section": "So Why Build Starter Story?",
+      "source_url": "https://www.starterstory.com/blog/starter-story#so-why-build-starter-story",
+      "match_start": 1753,
+      "match_end": 1764
+    }
+  ],
+  "acquisition_excerpt": null,
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_url_raw": null,
+  "business_link_status": "malformed_or_missing_source_link",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [],
+  "http_status": 200,
+  "response_url": "https://www.starterstory.com/blog/starter-story"
+}

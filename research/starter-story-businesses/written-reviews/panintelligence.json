@@ -1,0 +1,390 @@
+{
+  "id": "story-panintelligence",
+  "business_name": "Panintelligence",
+  "business_domain": "panintelligence.com",
+  "source_url": "https://www.starterstory.com/stories/panintelligence",
+  "content_sha256": "60e2fffd866b48548726d4690b159ef0782152127ee2b566a006730ba1ed638f",
+  "source_published_at": "2024-01-25T00:00:00+00:00",
+  "source_word_count": 2334,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T20:10:52.298478+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/panintelligence#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 967,
+      "support_sha256": "b6019697f983cda543758997602c99a8ef3a6a65c619358f62b0f2e8e03d4c55"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/panintelligence",
+    "content_sha256": "60e2fffd866b48548726d4690b159ef0782152127ee2b566a006730ba1ed638f",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Salesforce",
+        "role": "CRM",
+        "context": "Sales operations.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 95,
+            "char_end": 105,
+            "support_sha256": "33a7935db79df2a3bf5ac7ff9f2421015ff61623e005da1cf0cc9e1352c98069"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "ZoomInfo",
+        "role": "intent data",
+        "context": "Prospect intent and fit.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 257,
+            "char_end": 265,
+            "support_sha256": "04b8dc46bee81abaa377c0176f61b62e6f1c25e5975979168c947fe6d7a3c25b"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Apollo",
+        "role": "sales data",
+        "context": "Enrichment and outreach.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 332,
+            "char_end": 338,
+            "support_sha256": "5cd51939cf68c432557f497537dc9636ce6fc6e9a515db81ebaea064d5f4eb10"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Dripify",
+        "role": "LinkedIn outreach",
+        "context": "LinkedIn workflow.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 518,
+            "char_end": 525,
+            "support_sha256": "cb7b7c7120bf92dd7aa94651d63b59aedac3bc82ebc9bdf42e20137bcdf56c0e"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Pardot",
+        "role": "email",
+        "context": "Email campaigns.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 558,
+            "char_end": 564,
+            "support_sha256": "8bc77df6c50164d1cb58d3cb1b7d1d81b1551e6817795f92cde4416844b7af73"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Instantly",
+        "role": "email",
+        "context": "Email campaigns.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 569,
+            "char_end": 578,
+            "support_sha256": "136f8bedf0a24121e7064e451538d2a6254ff1aec73f2ce54e2d03acbe4b74be"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Crunchbase",
+        "role": "prospecting",
+        "context": "Funding and company qualification.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 591,
+            "char_end": 601,
+            "support_sha256": "e1f0660fd384cbb593fd301f55013346f74039dad3d59fdf416fca34b99e9927"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "AWS",
+        "role": "infrastructure",
+        "context": "Cloud infrastructure.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1003,
+            "char_end": 1006,
+            "support_sha256": "32fd72a0e0746043a1cce59f2e840490df6b9ea49e9bbcade136da5e8173d6c0"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Zendesk",
+        "role": "support",
+        "context": "Ticketing.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1072,
+            "char_end": 1079,
+            "support_sha256": "12e5f2025ea19bfe8f8eb2f2219e69af38260f1951f516a35e7390cd81e3f1d9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "deployment",
+        "context": "Container deployment.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1095,
+            "char_end": 1101,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Docker",
+        "role": "containerization",
+        "context": "Application containers.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1128,
+            "char_end": 1134,
+            "support_sha256": "e6169e958b37ce8662817b0f3e0bf450a174742fafc527800e67f430738b4b63"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "DevOps",
+        "context": "Development operations.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/panintelligence#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 1161,
+            "char_end": 1165,
+            "support_sha256": "8b9b0b3f792de8a6ad54ee531bd8f2efba7a64189029519237d882b3724dbcfd"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Panintelligence embeds analytics, dashboards, reporting and predictive insights inside other SaaS products.",
+  "customer": "Established SaaS vendors, particularly funded fintech, education, retail and healthcare companies with validated customers.",
+  "problem": "Application teams collect customer data but lack specialist resources to build secure, configurable analytics themselves.",
+  "business_model": "B2B embedded analytics subscriptions, developed from an internal product acquired in a spinout.",
+  "pricing_at_source_date": "No customer subscription price disclosed. The stated minimum £1 million ARR refers to target customers, not a plan price.",
+  "acquisition": [
+    {
+      "channel": "outbound sales",
+      "tactic": "Used purchased prospect data, personalized letters and calls, then an SDR team with funding and intent filters.",
+      "status": "used",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/panintelligence#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1016,
+        "support_sha256": "be2ed7d68f58cdff7fe8bb1dd7a5ce91c68277ee79957c04cf9fe363c7079979"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "referrals",
+      "tactic": "Customers recommend the product to similar SaaS companies; narrowing the ideal profile helped referrals.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/panintelligence#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2284,
+        "support_sha256": "2dcaf90ec321145d51ef149360231df65611551aa6206c7c7cea66bc43dc64a5"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "LinkedIn ads and email",
+      "tactic": "Ran paid LinkedIn campaigns, automated email/social outreach and sector-specific content alongside direct sales.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/panintelligence#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 2284,
+        "support_sha256": "2dcaf90ec321145d51ef149360231df65611551aa6206c7c7cea66bc43dc64a5"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Reported annual revenue",
+      "value": 3800000,
+      "unit": "annual_revenue",
+      "currency": "unspecified_dollar",
+      "period": "2023",
+      "qualifier": "Opening retrospective figure; later section still forecasts over £3 million for 2023",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/panintelligence#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 704,
+        "char_end": 723,
+        "support_sha256": "363e9682eaabecc0fdeac4d0aaf144f0399ff98705f7f35367302ef641c7287b"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Initial seed funding",
+      "value": 600000,
+      "unit": "funding",
+      "currency": "GBP",
+      "period": "2014 spinout",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/panintelligence#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 764,
+        "char_end": 776,
+        "support_sha256": "c7384814604decaf3780f99134bdca0343f04441df965755ff700989af3100c2"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "IP acquisition cost",
+      "value": 150000,
+      "unit": "acquisition_cost",
+      "currency": "GBP",
+      "period": "2014 spinout",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/panintelligence#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 949,
+        "char_end": 965,
+        "support_sha256": "fcaff9a565c96e55aa6d0c5b72d116863cdac599d193fbc4387f821d49a36147"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-25T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Recurring revenue share",
+      "value": 97,
+      "unit": "percent",
+      "currency": null,
+      "period": "2023 discussion",
+      "qualifier": "Share of company revenue, not profit margin",
+      "section": "How are you doing today, and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/panintelligence#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 275,
+        "char_end": 328,
+        "support_sha256": "a5690cbd50d711ff6141c0f445b208295b3e2e59ffecfc1349d8e789d84d8852"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-01-25T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Bought a loss-making internal fintech product in 2014 with seed funding and transferred six staff. The original parent had funded development. Rebuilt Flash into HTML, then used 2019 Series A funding to move toward a multi-tenant cloud product with embedding, authentication and security requirements.",
+    "section": "What's your backstory and how did you come up with the idea?",
+    "source_url": "https://www.starterstory.com/stories/panintelligence#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+    "evidence_location": {
+      "section_index": 1,
+      "char_start": 0,
+      "char_end": 3016,
+      "support_sha256": "58e408725ec8228e43e11b462c8c5fe4a5f02254c0036d316315daa51611fb1d"
+    }
+  },
+  "advantages": [
+    "Founders brought fifteen years of SaaS experience, a working product, a first paying customer and an industry network.",
+    "Seed capital and later funding supported IP purchase and architectural changes."
+  ],
+  "replication_notes": [
+    "This was an incubated product spinout, not a low-budget greenfield MVP.",
+    "Choose a customer profile able to integrate and sustain the product; commercial qualification and technical security are both central.",
+    "Reported 70% outbound/30% inbound mix does not establish channel-level CAC or profitability."
+  ],
+  "evidence_gaps": [
+    "Customer counts vary between over 400 and over 500 within the article.",
+    "Annual financial passages mix retrospective dollars and a forward-looking pound figure; do not combine them.",
+    "No subscription pricing, churn rate, ad return or net profit disclosed."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

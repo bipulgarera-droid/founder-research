@@ -1,0 +1,267 @@
+[
+  {
+    "slug": "on-starting-a-cloud-based-restaurant-management-software",
+    "business_type": "software_product",
+    "description": "EagleOwl is Vinodh Rajaraman’s restaurant-management SaaS focused on inventory, costing and back-of-house performance. The 2021 interview describes hands-on sales and recovery from lockdowns that temporarily reduced revenue to zero.",
+    "customer": "Restaurants and chains, initially premium Bangalore breweries and casual-dining brands; 120 locations across four countries reported.",
+    "problem": "Operators lack clear recipe costs, inventory variance and reliable data for menu profitability decisions.",
+    "business_model": "Cloud restaurant software spanning inventory, point of sale and reservations; a parallel services business financed early development.",
+    "pricing_at_source_date": "No prices disclosed. Founder reports low MRR and demanding high-touch sales in his Indian customer segment, including late payments and unenforced contracts.",
+    "acquisition": [
+      {
+        "channel": "Founder outbound",
+        "status": "used",
+        "tactic": "Introductions, calls, emails and walk-ins sought early restaurant users. First paying customers arrived four months after MVP; an intensive free three-month pilot failed to convert.",
+        "section_index": 2
+      },
+      {
+        "channel": "Referrals",
+        "status": "used",
+        "tactic": "An early premium customer introduced the team to other operators, becoming the primary initial acquisition route.",
+        "section_index": 4
+      },
+      {
+        "channel": "Case studies and marketing",
+        "status": "used",
+        "tactic": "Published outcome-focused client stories; only in the recent five months added industry events, SEO and content investment.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Customer locations",
+        "value": 120,
+        "unit": "locations",
+        "currency": null,
+        "period": "at October 2021 interview",
+        "section_index": 0,
+        "support": "across 120 locations"
+      },
+      {
+        "metric": "Countries served",
+        "value": 4,
+        "unit": "countries",
+        "currency": null,
+        "period": "at interview",
+        "section_index": 0,
+        "support": "across 4 countries"
+      }
+    ],
+    "build": {
+      "summary": "Founder had fifteen years of engineering experience, then learned restaurant P&L operations in a cloud kitchen. A two-month consulting engagement validated costing needs before an MVP importing sales, purchases and recipes with variance dashboards. Founders supported themselves from savings and parallel services for roughly eighteen months without salaries; initial demos sometimes crashed.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "pipedrive",
+        "role": "CRM",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "use pipedrive"
+      },
+      {
+        "name": "freshdesk",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "freshdesk for customer support"
+      },
+      {
+        "name": "Zoho Books",
+        "role": "accounting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Zoho Books for invoicing"
+      }
+    ],
+    "advantages": [
+      "Engineering expertise plus hands-on restaurant operations and an introduction to a test customer supplied problem knowledge and early validation."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate paid adoption separately from enthusiastic pilot feedback, and budget for implementation and collections. Restaurant concentration creates exposure to closures and operating shocks even if the software delivers useful cost visibility."
+    ],
+    "evidence_gaps": [
+      "No current revenue, margins, churn, CAC, pricing or paid-ad results.",
+      "Reported food-cost improvements belong to a consulting client, not SaaS revenue or verified cohort ROI.",
+      "A target of 250 locations and US expansion were future plans."
+    ]
+  },
+  {
+    "slug": "selfarama",
+    "business_type": "commerce",
+    "description": "Selfarama is Tom Ryan’s personalized printed art-history book business, placing the reader’s face into illustrations using generative AI. Its custom web app supports commerce, while the reported growth depends on Facebook ads and referrals.",
+    "customer": "Primarily American grandparents buying personalized nonfiction picture books for grandchildren.",
+    "problem": "Buyers want a distinctive personal gift beyond a standard name-in-a-story book.",
+    "business_model": "Transactional personalized physical-book sales with upsell, repeat-purchase and referral opportunities; no subscription model stated.",
+    "pricing_at_source_date": "Book price, shipping charges and upsell pricing absent.",
+    "acquisition": [
+      {
+        "channel": "Facebook ads",
+        "status": "used",
+        "tactic": "After losing several thousand dollars during learning, founder says campaigns became profitable. He scales spend when ROAS exceeds roughly three and emphasizes stable testing and profitable customer journeys; this is his operating practice, not a universal benchmark.",
+        "section_index": 5
+      },
+      {
+        "channel": "Word of mouth",
+        "status": "used",
+        "tactic": "Conversational brand communication and direct requests for sharing generated unpaid referrals.",
+        "section_index": 5
+      },
+      {
+        "channel": "Personal outreach",
+        "status": "used",
+        "tactic": "Initial friend purchase came within hours, but the first unknown online buyer took about four months.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Prior-month revenue",
+        "value": 12000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "month before November 2024 interview",
+        "section_index": 0,
+        "support": "Revenue last month was $12k (usd)"
+      },
+      {
+        "metric": "Ad ROAS operating threshold",
+        "value": 3,
+        "unit": "ratio",
+        "currency": null,
+        "period": "founder-described scaling rule, not guaranteed realized margin",
+        "section_index": 5,
+        "support": "If my ROAS goes above 3x"
+      },
+      {
+        "metric": "Investment received",
+        "value": 30000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "later small round, approximate",
+        "section_index": 3,
+        "support": "like $30k"
+      }
+    ],
+    "build": {
+      "summary": "A December 2022 idea started with a domain and Stripe payment link, but the intended Christmas launch became a ready product in March 2024. Founder had twenty years in tech/DevOps but lacked coding, publishing and marketing experience. Test prints, ad losses and intensive work were funded by employment then small investment. Scope narrowed from unique fiction to one repeatable nonfiction book.",
+      "section_index": 3
+    },
+    "tools": [
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "a stripe link"
+      }
+    ],
+    "advantages": [
+      "Day-job income, technical operations experience and willingness to narrow the customer journey provided runway through a long build and acquisition-learning period."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: a focused gift product can support paid acquisition, but reproduce the contribution-margin calculation before adopting the founder’s ROAS rule. Print, shipping, refunds, AI processing and repeat orders determine allowable CPA."
+    ],
+    "evidence_gaps": [
+      "No book price, CPA, ad spend, gross margin, refund rate or lifetime contribution profit disclosed.",
+      "$30k expected monthly revenue was a hope, not achieved performance; first friend sale did not establish broad validation.",
+      "The precise AI/image stack and fulfillment provider are not stated."
+    ]
+  },
+  {
+    "slug": "how-we-designed-a-200k-month-idea-management-software",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Idea Drop is Charlie de Rusett’s cloud idea-management platform for organizations, combining employee submissions, social interaction and ranked curation. The publisher later annotates acquisition by Wazoku in 2023, which should be distinguished from business failure.",
+    "customer": "Enterprises and public-sector organizations seeking to collect, develop and implement employee or external stakeholder ideas.",
+    "problem": "Useful ideas remain scattered across teams, while existing tools were judged difficult to use and expensive to adopt.",
+    "business_model": "B2B SaaS paired with structured customer-success implementation, supporting internal and public innovation challenges.",
+    "pricing_at_source_date": "Plan and implementation prices absent. The source positions the platform as cost-effective without a quantified pricing comparison.",
+    "acquisition": [
+      {
+        "channel": "Customer discovery and enterprise sales",
+        "status": "used",
+        "tactic": "Seed funding supported extensive meetings with executives and organizations; early wins included Lear Corporation and Kent Police.",
+        "section_index": 3
+      },
+      {
+        "channel": "Relationship events",
+        "status": "used",
+        "tactic": "Hosted discussions around innovation strategy to build partnerships and attract/retain clients, rather than directly pitching sales.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer success and integrations",
+        "status": "used",
+        "tactic": "A twelve-step implementation process supported adoption; Slack and MS Teams integrations brought challenges into employees’ existing workflows.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Seed funding",
+        "value": 50000,
+        "unit": "money",
+        "currency": "GBP",
+        "period": "initial 2014 funding",
+        "section_index": 3,
+        "support": "£50k seed funding"
+      },
+      {
+        "metric": "Further funding",
+        "value": 1000000,
+        "unit": "money",
+        "currency": "GBP",
+        "period": "summer 2016 self-managed round",
+        "section_index": 3,
+        "support": "raised £1 million"
+      },
+      {
+        "metric": "Customer forecast savings",
+        "value": 2500000,
+        "unit": "money",
+        "currency": "GBP",
+        "period": "Covea Insurance projected savings over five years, not company revenue",
+        "section_index": 1,
+        "support": "save them £2.5m over the next 5 years"
+      }
+    ],
+    "build": {
+      "summary": "Founder had previously created and sold stakes in publishing and creative-service businesses. Internal engineers at Yellowball built an idea-collection prototype for its roughly twenty staff; early useful ideas prompted product development. External investment then funded discovery and a larger design, engineering, support and commercial team.",
+      "section_index": 2
+    },
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "product integration",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Slack and MS Teams integration"
+      },
+      {
+        "name": "MS Teams",
+        "role": "product integration",
+        "status": "used",
+        "context": "",
+        "section_index": 4,
+        "support": "Slack and MS Teams integration"
+      }
+    ],
+    "advantages": [
+      "Existing engineering staff, previous exits, customer-discovery access and investor networks preceded the standalone company."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: enterprise collaboration software often needs implementation and organizational change alongside features. Model that service burden and long sales cycles before treating it as a small self-serve app opportunity."
+    ],
+    "evidence_gaps": [
+      "$200k/month headline has no dated supporting body revenue statement; no profit, CAC, churn or pricing.",
+      "Acquisition terms and proceeds undisclosed; publisher records an end date but specifically attributes it to acquisition.",
+      "Customer projected savings do not prove realized or causal ROI."
+    ]
+  }
+]

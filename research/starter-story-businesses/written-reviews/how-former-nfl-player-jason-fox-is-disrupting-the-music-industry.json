@@ -1,0 +1,275 @@
+{
+  "id": "story-how-former-nfl-player-jason-fox-is-disrupting-the-music-industry",
+  "business_name": "EarBuds",
+  "business_domain": "earbudsmusic.com",
+  "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry",
+  "content_sha256": "9819a137d0dd2c1dfbee11a1c5b6913b4baee985ec95fca6d2eecb0378cc3fe7",
+  "source_published_at": "2019-05-04T00:00:00+00:00",
+  "source_word_count": 1976,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:47:36.866022+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1108,
+      "support_sha256": "3e7f36025a2df8c57969ba1fce0219eeaa6d974d3556f443d22c6aee89860bcd"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry",
+    "content_sha256": "9819a137d0dd2c1dfbee11a1c5b6913b4baee985ec95fca6d2eecb0378cc3fe7",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Apple Music",
+        "role": "music integration",
+        "status": "used",
+        "context": "User subscription account connection.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 205,
+            "char_end": 235,
+            "support_sha256": "b8137a9d5dca1a64388ffad278df97cd301f8f34a5df2980a502f18de55654b1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Spotify Premium",
+        "role": "music integration",
+        "status": "used",
+        "context": "User subscription account connection.",
+        "evidence": {
+          "section": "Hello! Who are you and what business did you start?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#hello-who-are-you-and-what-business-did-you-start",
+          "evidence_location": {
+            "section_index": 0,
+            "char_start": 205,
+            "char_end": 235,
+            "support_sha256": "b8137a9d5dca1a64388ffad278df97cd301f8f34a5df2980a502f18de55654b1"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "Project organization.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 38,
+            "char_end": 69,
+            "support_sha256": "21aa98ee56b30460fb9b94dcd4388ad90fd7e957ca86f696c5b93b4b3b23f0b9"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Jira",
+        "role": "development operations",
+        "status": "used",
+        "context": "Product design and implementation.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 74,
+            "char_end": 116,
+            "support_sha256": "5362e73825c543cbe20be25e38b3aac19b35954c050d56ce9e69449e23b27712"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Node.js",
+        "role": "backend",
+        "status": "used",
+        "context": "Autoscaled backend.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 141,
+            "char_end": 159,
+            "support_sha256": "305cfd8edf302b6532fc9f31412743ebc92a4296bd7a4b5cac546a8aac016037"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Socket.IO",
+        "role": "real-time communication",
+        "status": "used",
+        "context": "Backend stack.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 164,
+            "char_end": 173,
+            "support_sha256": "571cd7d209a29e206da7fb76c5429c752a143821535f2c0b42f3117cc4aaae8d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Redis",
+        "role": "database/cache",
+        "status": "used",
+        "context": "Backend stack, exact role not elaborated.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 180,
+            "char_end": 185,
+            "support_sha256": "a7f6415749a3297a04a2a5159d1542811f779562b547367d5e13a30e0ca5fc0f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Amazon Aurora PostgreSQL",
+        "role": "database",
+        "status": "used",
+        "context": "Source specifies Postgres on Aurora.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 190,
+            "char_end": 207,
+            "support_sha256": "82c50ab8e903036cbd6059eee728ef912bdfcfb898d92d2ff46b4f6d82ac9b2f"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "EarBuds lets people listen together in real time using connected Apple Music and Spotify accounts, with chat and playlist sharing. Athlete and musician broadcasts connect fans to what those people are hearing.",
+  "customer": "Social music listeners, initially researched around young adults and college communities, plus fans joining celebrity listening sessions.",
+  "problem": "Music streaming can be isolated, and friends using different subscription platforms cannot easily share the same live listening experience.",
+  "business_model": "Consumer social app focused on engagement and growth. The interview does not establish a monetization model or product revenue; users’ underlying music subscriptions are separate.",
+  "pricing_at_source_date": "No EarBuds fee, subscription plan or advertising model disclosed. Android expansion was still forthcoming.",
+  "acquisition": [
+    {
+      "channel": "Organic social launch",
+      "status": "used",
+      "tactic": "Local Instagram and Facebook activity produced early downloads without paid marketing spend.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 700,
+        "support_sha256": "27d3278a1d9e9ca80285481782d2383ffdb0e48e84d5e5b2a22a3489158caa66"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Athlete and musician activations",
+      "status": "used",
+      "tactic": "Public figures promoted live listening sessions through social stories, bringing fans through a preview and signup flow.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1048,
+        "support_sha256": "5409b97a2e860d79a4b7fb7b49e3a23dbcfe8a469ed50edef9571cd4ca9311cb"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Campus events and ambassadors",
+      "status": "used",
+      "tactic": "Fraternities, sororities and campus events supported beta testing and group onboarding. The founder claims better retention without figures.",
+      "section": "Take us through the process of building the product.",
+      "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#take-us-through-the-process-of-building-the-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2299,
+        "support_sha256": "da287ce09d490fcab2fd8fb475cd150ea32b7d9d3bd2791cac4f1187cbe32bba"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid advertising",
+      "status": "not_used",
+      "tactic": "Soft launch explicitly used no money-backed marketing; later growth tests are unspecified.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 700,
+        "support_sha256": "27d3278a1d9e9ca80285481782d2383ffdb0e48e84d5e5b2a22a3489158caa66"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "First-weekend downloads",
+      "value": 1000,
+      "unit": "downloads",
+      "period": "December 2018 soft launch",
+      "qualifier": "Downloads, not active or paying users",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 177,
+        "char_end": 213,
+        "support_sha256": "2df5acf84647dd2604a8d00990c61c6901c6145c8b256add1369d739846e4e3c"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-05-04T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Outsourced design and development produced a beta with scaling and user-flow problems. After the first year, the founder discarded that implementation and hired an internal team. User research informed prototypes and campus testing. The replacement backend uses autoscaled Node.js, Socket.IO, Redis and Aurora PostgreSQL.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/how-former-nfl-player-jason-fox-is-disrupting-the-music-industry#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2299,
+      "support_sha256": "da287ce09d490fcab2fd8fb475cd150ea32b7d9d3bd2791cac4f1187cbe32bba"
+    }
+  },
+  "advantages": [
+    "The founder’s professional-athlete relationships supported differentiated launch partnerships, while local college access supplied relevant testers."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: celebrity access and group participation are material distribution advantages that a new entrant may not have.",
+    "A social music product depends on platform integrations, reliable synchronized experiences and repeat engagement; download totals do not show monetization or profitable acquisition."
+  ],
+  "evidence_gaps": [
+    "No revenue, funding amount, development budget, prices, CAC, LTV or numeric retention.",
+    "Planned Series A expansion and Android work are not completed milestones in this source."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

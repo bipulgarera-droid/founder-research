@@ -1,0 +1,409 @@
+[
+  {
+    "slug": "my-college-project-inspired-me-to-start-a-240k-year-audio-sharing-platform",
+    "business_type": "software_product",
+    "description": "Blerp lets streamers and viewers share soundbites, including paid sound interactions on Twitch.",
+    "customer": "Live-stream creators and their viewers; a creator-consumer ecosystem.",
+    "problem": "Streamers need engaging fan interactions and ways to monetize distinctive sounds and moments.",
+    "business_model": "Takes a cut of soundpack sales; own revenue amount is not established in the body.",
+    "pricing_at_source_date": "Commission described only as a small cut; exact rate and prices missing.",
+    "acquisition": [
+      {
+        "channel": "Twitch marketplace",
+        "tactic": "Extension-store featuring brought installs but initially weak activation.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Events and referrals",
+        "tactic": "Conversations at Twitch Con built relationships that led to continued referrals.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Discord customer success",
+        "tactic": "Daily support and setup help fed product improvements and retention.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Organic TikTok",
+        "tactic": "Audience-focused stories and demonstrations built awareness after prolonged experimentation.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Paid promotion",
+        "tactic": "Weak initial mobile engagement discouraged paid promotion; later marketing spend remained small.",
+        "section_index": 2,
+        "status": "not_used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Six-week retention",
+        "value": 70,
+        "unit": "percent",
+        "currency": null,
+        "section_index": 3,
+        "support": "over 70% six-week retention",
+        "period": "At 2022 interview",
+        "qualifier": "More than; user definition and cohort method not given"
+      },
+      {
+        "metric": "Creator revenue enabled",
+        "value": 1000000,
+        "unit": "dollars",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "helped our creators make over $1M in revenue",
+        "period": "Cumulative through interview; exact interval unspecified",
+        "qualifier": "More than; creator receipts, not Blerp revenue"
+      },
+      {
+        "metric": "Full-time employees",
+        "value": 12,
+        "unit": "people",
+        "currency": null,
+        "section_index": 5,
+        "support": "12 full-time employees",
+        "period": "At interview",
+        "qualifier": "Self-reported, not independently audited"
+      }
+    ],
+    "build": {
+      "summary": "Founder coded an initial mobile app, then pivoted toward Twitch extensions when activation stalled. Direct support guided iterative releases. Built an internal CRM after finding conventional contact pricing and integration unsuitable.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Computer-science/game-design training, earlier viral app experience and university support.",
+      "Platform featuring, server credits and later investors helped fund development."
+    ],
+    "replication_notes": [
+      "Installs and social reach did not automatically produce active users.",
+      "Creator relationships and support were integral; rights to sound content and platform rules require separate assessment."
+    ],
+    "evidence_gaps": [
+      "No company revenue, take rate, CAC or margin in body.",
+      "Creator counts differ across passages; definitions and dates are unclear."
+    ],
+    "tools": [
+      {
+        "name": "Twitch",
+        "role": "Integration and distribution",
+        "context": "Primary streaming extension.",
+        "section_index": 2,
+        "support": "Twitch",
+        "status": "used"
+      },
+      {
+        "name": "Discord",
+        "role": "Customer success",
+        "context": "Support and product feedback.",
+        "section_index": 2,
+        "support": "discord",
+        "status": "used"
+      },
+      {
+        "name": "Google cloud credits",
+        "role": "Hosting support",
+        "context": "Received server credits; exact service unspecified.",
+        "section_index": 2,
+        "support": "server credits from google",
+        "status": "used"
+      },
+      {
+        "name": "SendGrid",
+        "role": "Email",
+        "context": "Still used for automated messages; marketing use being replaced.",
+        "section_index": 7,
+        "support": "SendGrid",
+        "status": "used"
+      },
+      {
+        "name": "Twilio",
+        "role": "Communications",
+        "context": "Previously used; scope of migration unclear.",
+        "section_index": 7,
+        "support": "Twilio",
+        "status": "former"
+      },
+      {
+        "name": "MailChimp",
+        "role": "Marketing email",
+        "context": "Planned newsletter export workflow.",
+        "section_index": 7,
+        "support": "MailChimp",
+        "status": "planned"
+      },
+      {
+        "name": "Apollo",
+        "role": "Business development",
+        "context": "Used by success and BD team.",
+        "section_index": 7,
+        "support": "apollo",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "blerp",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Blerp expanded its streamer engagement extension across Twitch, Kick and YouTube.",
+    "customer": "Content creators and live-stream viewers.",
+    "problem": "Creators broadcasting on multiple platforms need consistent interactive viewer experiences.",
+    "business_model": "Streamer engagement and monetization platform; specific take rates or subscriptions not restated.",
+    "pricing_at_source_date": "No current pricing disclosed.",
+    "acquisition": [
+      {
+        "channel": "Organic social content",
+        "tactic": "Daily useful creator-focused content and selective promotion; company estimates a substantial install contribution.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "In-person events",
+        "tactic": "Relationship-building at events continued to produce momentum.",
+        "section_index": 2,
+        "status": "used"
+      },
+      {
+        "channel": "Paid advertising",
+        "tactic": "Founder argues ads are becoming less effective, but provides no specific Blerp campaign, spend or conversion result.",
+        "section_index": 2,
+        "status": "unclear"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly active creators",
+        "value": 55000,
+        "unit": "creators/month",
+        "currency": null,
+        "section_index": 1,
+        "support": "over 55K monthly active content creators",
+        "period": "At May 2024 update",
+        "qualifier": "More than; activity definition unspecified"
+      },
+      {
+        "metric": "Team size",
+        "value": 11,
+        "unit": "employees",
+        "currency": null,
+        "section_index": 2,
+        "support": "team of 11 employees",
+        "period": "At interview",
+        "qualifier": "Self-reported, not independently audited"
+      },
+      {
+        "metric": "Organic-content installs",
+        "value": 100000,
+        "unit": "installs",
+        "currency": null,
+        "section_index": 4,
+        "support": "We estimate we’ve generated over 100,000 installs",
+        "period": "Cumulative estimate; measurement window unspecified",
+        "qualifier": "More than; estimated attribution, not paying customers"
+      },
+      {
+        "metric": "Organic impressions",
+        "value": 5000000,
+        "unit": "impressions",
+        "currency": null,
+        "section_index": 4,
+        "support": "over 5 million impressions",
+        "period": "Period unspecified",
+        "qualifier": "More than; impressions are not unique people or revenue"
+      }
+    ],
+    "build": {
+      "summary": "Added multi-platform support and was developing viewer-focused features alongside creator tools. No development language, hosting stack or released viewer-feature outcome is provided.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Existing creator relationships and audience; cross-platform support fit changing streaming behavior.",
+      "Established organic-content process supplied recurring reach."
+    ],
+    "replication_notes": [
+      "Profitability is claimed without an amount or cost definition.",
+      "The stated equivalent advertising value is hypothetical, not actual ad spend or measured savings.",
+      "Client creator earnings must remain separate from platform revenue."
+    ],
+    "evidence_gaps": [
+      "No company revenue, margin, CAC, retention cohort or price schedule.",
+      "Platform-policy explanation and content attribution are founder interpretations.",
+      "Influencer content is recommended broadly, without a specific paid test."
+    ],
+    "tools": [
+      {
+        "name": "Twitch",
+        "role": "Integration",
+        "context": "Supported streaming platform.",
+        "section_index": 1,
+        "support": "Twitch",
+        "status": "used"
+      },
+      {
+        "name": "Kick",
+        "role": "Integration",
+        "context": "Supported streaming platform.",
+        "section_index": 1,
+        "support": "Kick",
+        "status": "used"
+      },
+      {
+        "name": "YouTube",
+        "role": "Integration",
+        "context": "Supported streaming platform.",
+        "section_index": 1,
+        "support": "YouTube",
+        "status": "used"
+      },
+      {
+        "name": "TikTok",
+        "role": "Organic distribution",
+        "context": "Company audience and content channel.",
+        "section_index": 1,
+        "support": "Tiktok",
+        "status": "used"
+      }
+    ]
+  },
+  {
+    "slug": "buttondown",
+    "business_type": "software_product",
+    "description": "Buttondown is a lightweight newsletter service for bloggers and businesses that want email publishing without a heavy marketing suite.",
+    "customer": "Independent newsletter authors, niche bloggers and startups.",
+    "problem": "Existing platforms felt complex or controlled too much of the publishing workflow.",
+    "business_model": "Paid newsletter SaaS; simplified an initially mixed usage- and feature-based model.",
+    "pricing_at_source_date": "Actual plan prices absent; founder moved to a more conventional SaaS structure after pricing confused customers.",
+    "acquisition": [
+      {
+        "channel": "Launch communities",
+        "tactic": "Front-page Hacker News and Product Hunt launches validated demand but converted only a small part of traffic.",
+        "section_index": 3,
+        "status": "used"
+      },
+      {
+        "channel": "Product referrals",
+        "tactic": "Powered-by footers in emails and archives exposed the service to readers.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Content and email",
+        "tactic": "Twitter, blogging and drip emails were the established marketing channels.",
+        "section_index": 4,
+        "status": "used"
+      },
+      {
+        "channel": "Google Ads",
+        "tactic": "A current experiment aimed to reinvest cash; outcome not yet known.",
+        "section_index": 5,
+        "status": "used"
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Launch registered users",
+        "value": 500,
+        "unit": "users",
+        "currency": null,
+        "section_index": 3,
+        "support": "around five hundred registered users",
+        "period": "Launch period",
+        "qualifier": "Approximate; not paying users"
+      },
+      {
+        "metric": "Launch paying customers",
+        "value": 10,
+        "unit": "customers",
+        "currency": null,
+        "section_index": 3,
+        "support": "maybe ten paying customers",
+        "period": "Launch period",
+        "qualifier": "Approximate recalled count"
+      },
+      {
+        "metric": "Monthly growth",
+        "value": 5,
+        "unit": "percent/month",
+        "currency": null,
+        "section_index": 5,
+        "support": "grown ~5% MoM almost every month for the past five years",
+        "period": "Historical five-year period",
+        "qualifier": "Approximate; metric wording broad, surrounding context references MRR"
+      },
+      {
+        "metric": "Recent MRR addition",
+        "value": 1000,
+        "unit": "dollars/month",
+        "currency": "unspecified_dollar",
+        "section_index": 5,
+        "support": "adding a thousand or so in MRR",
+        "period": "A good recent month at interview",
+        "qualifier": "Approximate increment, not total MRR"
+      }
+    ],
+    "build": {
+      "summary": "Built nights and weekends using familiar Heroku, Django, Vue and Sass. Minimal initial features focused on speed, Markdown and a simple publishing workflow; continuing email edge cases required engineering.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Experienced Stripe engineer with direct need for the product and the ability to self-build.",
+      "Newsletter output itself created distribution through attribution links."
+    ],
+    "replication_notes": [
+      "A narrow product position can coexist with large competitors, but deliverability and support still require ongoing work.",
+      "Growth accumulated over years; a successful launch did not create immediate scale.",
+      "Ad-funded repeatability is unproven while the experiment remains unresolved."
+    ],
+    "evidence_gaps": [
+      "No total current MRR, prices, CAC, churn or margin.",
+      "Customer totals include users without a paying-status breakdown."
+    ],
+    "tools": [
+      {
+        "name": "Heroku",
+        "role": "Hosting",
+        "context": "Familiar initial platform.",
+        "section_index": 2,
+        "support": "Heroku",
+        "status": "used"
+      },
+      {
+        "name": "Django",
+        "role": "Backend framework",
+        "context": "Initial application framework.",
+        "section_index": 2,
+        "support": "Django",
+        "status": "used"
+      },
+      {
+        "name": "Vue",
+        "role": "Frontend framework",
+        "context": "Initial interface framework.",
+        "section_index": 2,
+        "support": "Vue",
+        "status": "used"
+      },
+      {
+        "name": "Sass",
+        "role": "Styles",
+        "context": "Initial styling tool.",
+        "section_index": 2,
+        "support": "Sass",
+        "status": "used"
+      },
+      {
+        "name": "Google Ads",
+        "role": "Acquisition test",
+        "context": "Experiment underway; results unknown.",
+        "section_index": 5,
+        "support": "Google Ads",
+        "status": "used"
+      }
+    ]
+  }
+]

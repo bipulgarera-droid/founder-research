@@ -1,0 +1,149 @@
+{
+  "id": "story-selfdecode",
+  "source_url": "https://www.starterstory.com/stories/selfdecode",
+  "retrieved_at": "2026-11-16T22:00:18.242332+00:00",
+  "source_type": "founder_update_or_story",
+  "collection_status": "collected",
+  "extraction_method": "public HTML; deterministic extraction v1",
+  "independent_verification": false,
+  "title": "Update: We Raised $8M From Our Crowdfunding Campaign And Grew Active Subscribers 150%",
+  "business_name": "SelfDecode",
+  "business_url": "https://selfdecode.com",
+  "business_domain": "selfdecode.com",
+  "founder": "Joe Cohen",
+  "published_at": "2023-03-09T00:00:00+00:00",
+  "modified_at": "2025-04-17T17:39:17+00:00",
+  "displayed_date": null,
+  "location": "Miami, FL, USA",
+  "started": "May 2017",
+  "current_profile_revenue_usd_month": 200000.0,
+  "current_profile_revenue_raw": "$200,000",
+  "current_profile_revenue_as_of": null,
+  "revenue_disclosure": "Site-displayed dollar monthly revenue; self-reported, researched or estimated, not independently verified. Retrieval date is not the revenue measurement date.",
+  "founders": 2,
+  "employees": 80,
+  "category": "health",
+  "category_evidence": "unreviewed_site_tag",
+  "model": null,
+  "startup_cost": null,
+  "description": "Founder update or written story about SelfDecode.",
+  "case_study_format": "narrated_or_mixed",
+  "original_interview_origin_verified": false,
+  "sections": [
+    {
+      "heading": "Introduction",
+      "anchor": null,
+      "text": "This is a follow up story for SelfDecode. If you're interested in reading how they got started, published almost 5 years ago, check it out here.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode"
+    },
+    {
+      "heading": "Hello again! Remind us who you are and what business you started.",
+      "anchor": "hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "text": "Hi, my name is Joe Cohen and I’m the founder and CEO of SelfDecode . The company was born out of the journey I went through to decode myself.\n\nSelfDecode provides users with an integrated AI platform that provides personalized health recommendations based on a combination of your DNA, labs, and environmental factors. In addition to providing a direct-to-consumer service, SelfDecode has signed numerous business contracts licensing its technology to a variety of health companies.\n\nI started SelfDecode in 2016 with a mission to make precision medicine standard in the healthcare industry and now we’re providing people and practitioners with all the tools you need to understand risk factors and build a personalized action plan for optimal wellness.\n\nUsers are provided with comprehensive genetic reports about their health predispositions, lab test analysis, and tracking tools, and lifestyle assessments to get the fullest picture of their health. Based on these results, SelfDecode provides personalized diet, supplement, and lifestyle recommendations.\n\nThis is in major contrast to the traditional one-size-fits-all approach to health in traditional medicine, in which healthcare strategies are developed for the average person, with much less consideration for our unique characteristics and risk factors.\n\nIn 2021, we launched a crowdfunding campaign and raised a total of $8M and in 2022, our revenue remained stable at about $2.6M, as we used our extra funds for R&D and building out our tech, which I’ll explain more below.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#hello-again-remind-us-who-you-are-and-what-business-you-started"
+    },
+    {
+      "heading": "Tell us about what you’ve been up to. Has the business been growing?",
+      "anchor": "tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "text": "Since 2021, we’ve grown our active subscribers by more than 150%, and currently have 18,000+ individual members and 500+ health professionals.\n\nIn 2022, SelfDecode averaged a 13:1 return on every dollar spent on marketing.\n\nWe’ve kept our marketing team and efforts fairly small over the past two years so that we were able to utilize the additional funds from revenue and our previous raise to improve our core technology, which allowed us to create the best genetic analysis models currently available.\n\nBefore our launch of SelfDecode version 2.0, cutting edge polygenic risk scoring by looking at millions of variants was simply missing. Companies were using prediction methods only slightly better than a coin toss.\n\nBelow, you can see the results from the tests that compare our models (Orchestra and Selphi) to the leading industry standards.\n\nIt's important to note that most direct to consumer companies are not even using industry standards or legitimate methods.\n\nFig.1: Orchestra vs. state of the art LAI methods. (a) Percent recall and precision for ancestry deconvolution by FLARE (navy), Gnomix (light blue), RFmix (green), and Orchestra (red) across 6 generations of admixture. Each generation is represented with a star shape. The number of points on the star corresponds to the number of generations (0 - 6). Orchestra outperforms other methods in the 1000 Genomes Project (1KGP) dataset with 16 populations (left) and our larger custom data panel with 35 populations (right). Accuracy (%) per population for the 16 populations in the 1KGP dataset (b) and the 35 populations in the larger custom dataset (c). Populations are ordered by mean accuracy across all methods (cross). The overall accuracy for each reference panel is shown on the right.\n\nAs seen above, Orchestra markedly outperforms other leading ancestry methods in both non-admixed (generation 0) and admixed samples (generations 1-6). It has ~15% better overall recall and ~14% better overall precision than the next-best model. It also retains high accuracy across all tested populations, with a remarkable ability to distinguish between closely related ancestries.\n\nOrchestra achieves an accuracy of over 75% for 100% of populations within the 1KGP dataset and 75% of populations within the custom data panel. The other models struggle with about a third of the populations, where their accuracy falls below 50%.\n\nFig. 2: Accuracy of Selphi vs. state of the art Imputation methods. Imputation errors across chromosomes 1-22 for Beagle 5.4 (blue), Impute 5 (magenta), Minimac 4 (Yellow), and Selphi (Green) for different minor allele frequencies (MAFs) (a) and in different superpopulations (b). Target and reference samples are obtained from the 1000 Genomes Project (1KGP) 30x reference panel. Errors are shown as deviations from the average number of errors across all 4 methods. Selphi outperforms all other methods for all minor allele frequencies and all four super populations. Selphi is in particular better at imputing rare variants (MAF < 1%).\n\nWhole‐genome sequencing fully captures genetic variation but remains expensive and commercially unviable for larger datasets. Instead, direct to consumer companies generally rely on cost-effective genotyping arrays which capture a sparser set of variants. Genotype imputation then fills in the gaps, by inferring missing variants from a relevant reference panel. The accuracy of imputation, therefore, is crucial for all downstream applications.\n\nAs seen above, Selfie outperforms leading imputation methods across all allele frequencies, performing exceedingly well for rare variants, where all other models struggle. This is of importance because rare variants are more likely to be of medical significance. Selphi also performs better in all tested super populations: Africans, East and South Asians, and Europeans.\n\nProper ancestry and imputation are important pieces to getting accurate genetic predictions, and companies don't use these in their algorithms.\n\nThey typically will look at a few variants to predict something, but these methods are outdated and scientifically flawed.\n\nAdditionally, we made other significant advancements in our product and technology, as we:\n\nOptimized our AI and machine learning technology to provide clinical-grade Polygenic Risk Scores Combined genetics with conventional labs and self-assessments within SelfDecode health reports Implemented Ancestry-Informed Polygenic Risk Scoring Models Improve our genetic file analysis to impute over 83 million SNPs with 99.7% accuracy, outperforming academic and commercial models by 22%\n\nIt's important to emphasize that we focused on developing the corer technology because we felt this was the bottleneck in getting legitimate genetics into the hands of the consumer and the healthcare market.\n\nBecause of our advancements in our technology and valuable consumer-ready software, SelfDecode has massive B2B potential. Already in 2022, we were able to secure 25+ B2B partnerships with an estimated value of $69M over 5 years.\n\nWe secured these partnerships primarily through outbound marketing efforts, using cold outreach to relevant businesses.\n\nIn addition, we plan to get FDA approval for various tests so that they can be incorporated into mainstream medicine.\n\nThroughout the year, we also worked on improving the product, dialing in our subscription offers, and introducing targeted and relevant upsell to our customers, nearly doubling the average lifetime value from $247 to $447.\n\nSome changes we introduced to increase lifetime value include:\n\nA more premium subscription plan that offers more 1:1 support from a practitioners Offering lab tests for sale, at a discounted price for our current customers The ability for our customers to order personalized supplements based on their DNA results\n\nSince 2021, we’ve grown our active subscribers by more than 150%, and currently have 18,000+ individual members and 500+ health professionals.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing"
+    },
+    {
+      "heading": "What have been your biggest challenges in the last year?",
+      "anchor": "what-have-been-your-biggest-challenges-in-the-last-year",
+      "text": "Educating consumers on the difference between legitimate, scientific, and quality genetics products vs illegitimate products.\n\nMost people think that when you buy something, maybe it's 10% better than something else, depending on the brand.\n\nIn the genetics field, it's the difference between going to a palm reader and getting a legitimate test that has actual value.\n\nAlmost all companies in the direct to consumer health market are using illegitimate methods, and none are using the latest/most cutting-edge methods. This is why direct to consumer genetics gets a bad reputation.\n\nMost consumers don't understand what is legitimate and what isn't in the field, and most companies capitalize on this by building a product with shitty science, and doing their main investing in marketing.\n\nHow does a consumer know what is legitimate and what isn't? Even doctors and scientists who don't have a specialty in population genomics don't know.\n\nIt's also not possible to figure out what is legit before a consumer buys.\n\nSo, educating consumers is a tough process with an inherently new and complex product.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#what-have-been-your-biggest-challenges-in-the-last-year"
+    },
+    {
+      "heading": "What have been your biggest lessons learned in the last year?",
+      "anchor": "what-have-been-your-biggest-lessons-learned-in-the-last-year",
+      "text": "There are very talented, and sometimes more affordable, people out there who would love to work with you. Don’t count them out just because they can’t come to work in your office.\n\nThis year, I’ve learned the importance of me staying involved in promoting brand awareness for my company. While building out our tech, I became very involved in hiring, HR, and product development. I took a step back from being involved in social media, conferences, and podcast.\n\nHowever, in 2022, I jumped back in and we started noticing a significant increase in traffic and sales from organic and brand awareness channels, including social media. I began sharing my personal health story again, along with the strategies I used to achieve optimal health, and got great feedback from our audience.\n\nI even re-launched a new podcast that I’m hosting, The Joe Cohen Show , and have made great connections with industry leaders that have resulted in increased affiliate sales as our guests have started to promote SelfDecode.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#what-have-been-your-biggest-lessons-learned-in-the-last-year"
+    },
+    {
+      "heading": "What’s in the plans for the upcoming year, and the next 5 years?",
+      "anchor": "what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years",
+      "text": "As of Q4 2022, we have signed 25+ partners to license our technology out to other companies in the personalized health space.\n\nIncluding:\n\nDirect to consumer genetics companies Direct to consumer lab testing companies Supplement companies that want to integrate precision health Health apps or devices that want to integrate precision health\n\nThroughout the next several years, we plan to continue building out our B2B and D2C products, ultimately working towards larger health studies and clinical trials. This year, we will be obtaining patents and releasing several more scientific papers. You can see the research we’ve already released on our Media Page .\n\nB2B Subscription Product for integrative Health Practitioners\n\nClient management system (2023) Integrative client reports & health recommendations (2023)\n\nD2C Product Expansion\n\nComprehensive health reports that combine multiple PRS into one report (current) Expansion of our recommendations feature (2023) Precision Health Forum - connects patients with similar conditions, genetics, and labs (2023)\n\nLong term goals (2023-2027)\n\nUtilize our large user database to dramatically improve predictions and recommendations Conduct a health economic study Partner with corporations to reduce healthcare costs via preventative treatments. Provide a clinical decision support system to medical providers - tools that allow doctors to make better decisions Conduct clinical trials for FDA approval for patented diagnostic tests",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#what-s-in-the-plans-for-the-upcoming-year-and-the-next-5-years"
+    },
+    {
+      "heading": "What’s the best thing you read in the last year?",
+      "anchor": "what-s-the-best-thing-you-read-in-the-last-year",
+      "text": "To be honest, I don't read books because of how busy I am.\n\nI found that the best thing that I can do for myself is not gain knowledge, it's to improve how my body functions.\n\nBy improving how my body works, I have more energy, focus, creativity, and calmness - and am not distracted by getting sick or ill health.\n\nIn the past year, our technology got good enough that I was able to spend some time focusing on my health and using the SelfDecode technology to improve all aspects of my life.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#what-s-the-best-thing-you-read-in-the-last-year"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who might be struggling to grow their business?",
+      "anchor": "advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business",
+      "text": "My best advice is almost always the same…hire the right people. When you hire well and surround yourself with a good team, you are almost guaranteed to see success.\n\nI operate a fully remote team with employees all over the world and one reason for that is that I don’t limit myself to people in one city. I can select the best applicants from all over the world. There are very talented, and sometimes more affordable, people out there who would love to work with you. Don’t count them out just because they can’t come to work in your office.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business"
+    },
+    {
+      "heading": "Are you looking to hire for certain positions right now?",
+      "anchor": "are-you-looking-to-hire-for-certain-positions-right-now",
+      "text": "This year, we will be looking to hire a Marketing Partnership & Communications Specialist to help grow our affiliate program and secure more partnerships that promote SelfDecode.\n\nYou can read more about the position and apply here . Plus, you can always keep an eye on our Careers page for other open positions.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#are-you-looking-to-hire-for-certain-positions-right-now"
+    },
+    {
+      "heading": "Where can we go to learn more?",
+      "anchor": "where-can-we-go-to-learn-more",
+      "text": "Website Instagram Personal Instagram @mrbiohacker LinkedIn Youtube\n\nIf you have any questions or comments, drop a comment below!",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#where-can-we-go-to-learn-more"
+    }
+  ],
+  "word_count": 2079,
+  "content_sha256": "3beb24e2582cffc1bbed36f2244352953b41963a07dab0a479a381a08c9dd03d",
+  "raw_text_path": "articles/selfdecode.txt",
+  "article_revenue_mentions": [
+    {
+      "text": "In 2021, we launched a crowdfunding campaign and raised a total of $8M and in 2022, our revenue remained stable at about $2.6M, as we used our extra funds for R&D and building out our tech, which I’ll explain more below.",
+      "section": "Hello again! Remind us who you are and what business you started.",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#hello-again-remind-us-who-you-are-and-what-business-you-started",
+      "classification": "unreviewed_amount_context"
+    }
+  ],
+  "channel_mentions": [
+    {
+      "channel": "Cold outreach",
+      "classification": "mention_only",
+      "matched_text": "cold outreach",
+      "excerpt": "Already in 2022, we were able to secure 25+ B2B partnerships with an estimated value of $69M over 5 years.\n\nWe secured these partnerships primarily through outbound marketing efforts, using cold outreach to relevant businesses.\n\nIn addition, we plan to get FDA approval for various tests so that they can be incorporated into mainstream medicine.\n\nThroughout the year, we also worked on improving the product, dialing in our subscription offer",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "match_start": 5131,
+      "match_end": 5144
+    },
+    {
+      "channel": "Partnerships",
+      "classification": "mention_only",
+      "matched_text": "partnerships",
+      "excerpt": "Already in 2022, we were able to secure 25+ B2B partnerships with an estimated value of $69M over 5 years.\n\nWe secured these partnerships primarily through outbound marketing efforts, using cold outreach to relevant businesses.\n\nIn addition, we plan to get FDA approval for various tests so that they",
+      "section": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+      "match_start": 4989,
+      "match_end": 5001
+    }
+  ],
+  "acquisition_excerpt": {
+    "text": "Since 2021, we’ve grown our active subscribers by more than 150%, and currently have 18,000+ individual members and 500+ health professionals. In 2022, SelfDecode",
+    "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing",
+    "section": "Tell us about what you’ve been up to. Has the business been growing?",
+    "is_exact_excerpt": true
+  },
+  "evidence_note": "Automated metadata extraction and lexical retrieval; no independent verification or causal analysis. Absence of a mention is not evidence of absence.",
+  "business_idea": null,
+  "business_idea_url": null,
+  "acquisition_sections": [
+    {
+      "heading": "Tell us about what you’ve been up to. Has the business been growing?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#tell-us-about-what-you-ve-been-up-to-has-the-business-been-growing"
+    },
+    {
+      "heading": "Advice for other entrepreneurs who might be struggling to grow their business?",
+      "source_url": "https://www.starterstory.com/stories/selfdecode#advice-for-other-entrepreneurs-who-might-be-struggling-to-grow-their-business"
+    }
+  ],
+  "is_follow_up_update": true,
+  "business_url_raw": "https://selfdecode.com",
+  "business_link_status": "unverified_source_link"
+}

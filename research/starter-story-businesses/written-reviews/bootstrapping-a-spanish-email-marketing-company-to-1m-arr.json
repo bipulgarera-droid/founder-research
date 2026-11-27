@@ -1,0 +1,422 @@
+{
+  "id": "story-bootstrapping-a-spanish-email-marketing-company-to-1m-arr",
+  "business_name": "Acumbamail",
+  "business_domain": "acumbamail.com",
+  "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr",
+  "content_sha256": "1f5f15074fea3a28557d6deb2c7f1c6dd22dfbbc71780ff6452bf50421e486b4",
+  "source_published_at": "2019-05-01T00:00:00+00:00",
+  "source_word_count": 1555,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T16:20:35.503945+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1164,
+      "support_sha256": "12fb07b8e0415c683f9d8ffafb9c1b5c5b235319b52402d2a1c7d761dc43eee1"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr",
+    "content_sha256": "1f5f15074fea3a28557d6deb2c7f1c6dd22dfbbc71780ff6452bf50421e486b4",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Python",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1098,
+            "char_end": 1104,
+            "support_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Django",
+        "role": "framework",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1116,
+            "char_end": 1122,
+            "support_sha256": "4445d918dfcf1af804b749eeee4835dccfd27c06b6828533be827473ff63439f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "MySQL",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1146,
+            "char_end": 1151,
+            "support_sha256": "211906c1c32db77e3082ad28ae2eb3130f83d6e7a6150b6aa6ab6545173c13a7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Celery",
+        "role": "task queue",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1153,
+            "char_end": 1159,
+            "support_sha256": "17d78bdb4c7cb3d90f9585bf896b71e3e51cf77acf9764258690cc83a886bdcb"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "RabbitMQ",
+        "role": "message broker",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "Take us through the process of building the product.",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#take-us-through-the-process-of-building-the-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1161,
+            "char_end": 1169,
+            "support_sha256": "694032b7ede90d08b6d0ebba2aa83fa9529ef4a113d0897bb7445984ad4cccbd"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Github",
+        "role": "version control",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 9,
+            "char_end": 15,
+            "support_sha256": "1720d8eaff790da6af4406905ba663d0cc6a6cea2b3e54e7384ac334a037f59d"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 37,
+            "char_end": 42,
+            "support_sha256": "b27fb38ba323745c91fe7fd9021605430d43bdb7d3be765266e29364d103e26f"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "HelpScout",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 61,
+            "char_end": 70,
+            "support_sha256": "1777c3aab1aacd13ca2d42f608b357bd4f31c4efa8d64771c5f8321a883e62a2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Olark",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 75,
+            "char_end": 80,
+            "support_sha256": "3b0edcbeed3faed8affa476dfd7c52239fcddbe41eb07f78e1b679af97f61006"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 104,
+            "char_end": 110,
+            "support_sha256": "961a6062ba1ba2d8608e5eea8be67483d936f2f9f41e312217407198e14f087c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Gocardless",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 115,
+            "char_end": 125,
+            "support_sha256": "399ba194a12c5f4001139bc7c40161e2f96b47946742852fc77b3bfecc8a4688"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Ahrefs",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 155,
+            "char_end": 161,
+            "support_sha256": "9ecf0af4cbc14b1277457c6b5bcdd48558642c1114220250a3dbeea7e42f4654"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Acumbamail is a Spanish-focused email and SMS marketing platform with transactional SMTP and ecommerce integrations.",
+  "customer": "Spanish-speaking small and midsize businesses, with some enterprise customers and expansion into Italy and Latin America.",
+  "problem": "Local merchants needed capable email marketing and accessible support in Spanish.",
+  "business_model": "Freemium SaaS and messaging services; acquired by MailUp Group in 2018 and still operated independently.",
+  "pricing_at_source_date": "Free and paid service mentioned; exact plans absent.",
+  "acquisition": [
+    {
+      "channel": "Existing network / hosting partner",
+      "status": "used",
+      "tactic": "First customers came from prior contacts and a revenue-sharing hosting partnership secured through an internal contact.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 1144,
+        "support_sha256": "e74988b8cce04eb9e41693347ce63beec354ad39f86385defc5ee9ed06d491e8"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO / PPC",
+      "status": "used",
+      "tactic": "Search and mainly Google AdWords jointly produced about sixty percent of paying customers; managed keyword bids toward a CPA target that is not disclosed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1335,
+        "support_sha256": "2d4580f633e7898415e27eb3896ac75ade9378173fe44992a6aeff4add6f49fe"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content / email retention",
+      "status": "used",
+      "tactic": "Spanish evergreen articles educated prospects and existing users; email supported retention.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1335,
+        "support_sha256": "2d4580f633e7898415e27eb3896ac75ade9378173fe44992a6aeff4add6f49fe"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Social media",
+      "status": "used",
+      "tactic": "Less than three percent of customers came from social; potential retargeting is discussed without results.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1335,
+        "support_sha256": "2d4580f633e7898415e27eb3896ac75ade9378173fe44992a6aeff4add6f49fe"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Average monthly revenue",
+      "value": 85000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "At May 2019 source",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 1075,
+        "char_end": 1108,
+        "support_sha256": "55bd7ffb5f9edf872b9396b440bd073213fe2c0c6ed4d9ac1ec9c76d4e1eb9cf"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-05-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Paying companies",
+      "value": 3500,
+      "unit": "companies",
+      "currency": null,
+      "period": "At source",
+      "qualifier": "More than",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 745,
+        "char_end": 779,
+        "support_sha256": "ff684081fd3421ce26361ebeaab43bf3c520cea62ac19ba49c5e9f5ad40e1b5e"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-05-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "New monthly customers",
+      "value": {
+        "min": 100,
+        "max": 120
+      },
+      "unit": "customers per month",
+      "currency": null,
+      "period": "At source",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 685,
+        "char_end": 723,
+        "support_sha256": "f4eb3121dab4bf5c182119a2845614f9445a93e561507123857c775bfb22b11f"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "qualifier": "Self-reported; not independently audited",
+      "source_published_at": "2019-05-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Cumulative sales",
+      "value": 2500000,
+      "unit": "money",
+      "currency": "EUR",
+      "period": "Since inception to source",
+      "qualifier": "More than; cumulative, not ARR",
+      "section": "Through starting the business, have you learned anything particularly helpful or advantageous?",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#through-starting-the-business-have-you-learned-anything-particularly-helpful-or-advantageous",
+      "evidence_location": {
+        "section_index": 6,
+        "char_start": 211,
+        "char_end": 251,
+        "support_sha256": "04c29d5749257ea01c6ac4bd4cc25f244e3d5424d345a7e6cc356107eea8eefc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-05-01T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early marketing spend",
+      "value": 10000,
+      "unit": "money",
+      "currency": "unspecified_dollar",
+      "period": "To reach over one thousand recurring customers",
+      "qualifier": "Less than; not fully loaded CAC",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 996,
+        "char_end": 1036,
+        "support_sha256": "e65fe591f652c9b9ec5200efbf83b146a65268877695da29f4e7fcf1281df2df"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2019-05-01T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Technical founders shipped a usable product in four months, financed living costs from an earlier exit, and used Python/Django, MySQL, Celery and RabbitMQ. Shifted from intuition-led features to customer surveys and automation, serving thousands of paid accounts with eight employees.",
+    "section": "Take us through the process of building the product.",
+    "source_url": "https://www.starterstory.com/stories/bootstrapping-a-spanish-email-marketing-company-to-1m-arr#take-us-through-the-process-of-building-the-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 1249,
+      "support_sha256": "fa2b71f032a4789d9eca338072af021a7f63dba633c57f289a6066f1be5a93ed"
+    }
+  },
+  "advantages": [
+    "Prior startup experience, exit proceeds, coding skills and a warm hosting-partner contact supported early traction; local-language support differentiated the product."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: language and service gaps can create a focused entry point in established markets. Count founder labor and previous-network advantages when interpreting low cash spending."
+  ],
+  "evidence_gaps": [
+    "No profit margin, price schedule, exact CPA, churn or sale price. Cumulative euro sales and monthly dollar-denominated revenue must remain distinct.",
+    "Founder’s belief that no validation was needed is not proof demand is risk-free. Landing-page editor and market expansion were plans."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

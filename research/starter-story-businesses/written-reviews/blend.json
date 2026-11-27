@@ -1,0 +1,246 @@
+{
+  "id": "story-blend",
+  "business_name": "Blend",
+  "business_domain": "blendnow.com",
+  "source_url": "https://www.starterstory.com/stories/blend",
+  "content_sha256": "74018fa9678577ae2cdaf5fd5fe7f7babbf8d61acff18bbbd3be76816d893c2e",
+  "source_published_at": "2023-09-24T00:00:00+00:00",
+  "source_word_count": 2942,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:40:31.421880+00:00",
+  "source_format": "narrated_or_mixed",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/blend#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 1021,
+      "support_sha256": "6861e742c1da8dda0a0a8173c20d66ef1b6fb8672f0cac810740e2f62e362a7a"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/blend",
+    "content_sha256": "74018fa9678577ae2cdaf5fd5fe7f7babbf8d61acff18bbbd3be76816d893c2e",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Flutter",
+        "role": "mobile frontend",
+        "status": "used",
+        "context": "Initial app built by technical founder.",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/blend#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 1950,
+            "char_end": 1991,
+            "support_sha256": "6e55e36e94dfdd90c4bde8674d0b7a9d79bfdd061f0a1da46dda2f5906f83a8c"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Google Docs",
+        "role": "operations",
+        "status": "used",
+        "context": "Routine business documents.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/blend#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 45,
+            "char_end": 56,
+            "support_sha256": "507e98c562e1ecc7a3326e3d7708ed7cd3933fd1865251d446099edd622c5130"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "User analytics.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/blend#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 65,
+            "char_end": 87,
+            "support_sha256": "9bff6c687ad2f1ab93f6df9f5b88c111ffa06eed7b7c52b691df82aa3423e094"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Customer.io",
+        "role": "retention marketing",
+        "status": "used",
+        "context": "Lifecycle retention workflow.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/blend#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 89,
+            "char_end": 114,
+            "support_sha256": "866ddb22127b00fece51647dfdbf8e800de5a9b950074bf51128b209cd7a48e2"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "GitHub",
+        "role": "development operations",
+        "status": "used",
+        "context": "Developer tooling.",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/blend#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 153,
+            "char_end": 159,
+            "support_sha256": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "Blend helps small e-commerce sellers create product photos and promotional designs from an uploaded image. It removes backgrounds, supplies backdrops, copy and templates, and also offers online catalogs.",
+  "customer": "Small online sellers, initially in India and Indonesia, later expanding across Southeast Asia and Latin America.",
+  "problem": "Sellers cannot readily afford professional photography or dedicated design teams and must meet marketplace requirements for usable product images.",
+  "business_model": "Initially free beta software, later reporting revenue without explaining the precise subscription, credit or purchase model. Venture funding followed self-financing.",
+  "pricing_at_source_date": "No paid plan prices or inference costs disclosed. Referral rewards were watermark-free exports rather than a cash commission.",
+  "acquisition": [
+    {
+      "channel": "Seller communities and word of mouth",
+      "status": "used",
+      "tactic": "Facebook and WhatsApp groups supplied beta users and feedback; users subsequently shared the app within their communities.",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/blend#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 3163,
+        "support_sha256": "1368ff444777e1f42a4aec510a5d13faab126a3c7e7445a26121e2afe6f51fc1"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Influencer collaborations",
+      "status": "used",
+      "tactic": "Paid e-commerce, marketing and design influencers to demonstrate the app, with reported collaboration costs but no attributed sales or payback.",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/blend#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 0,
+        "char_end": 2510,
+        "support_sha256": "c8fdfb9ab1b75888f9235d964543b3d22e45db2b14854283e3116582016c6a7e"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "SEO, social and referrals",
+      "status": "used",
+      "tactic": "Multilingual seller-help content, Pinterest, Instagram and TikTok supported discovery; referred signups earned export rewards.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/blend#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1317,
+        "support_sha256": "cd56704acee3fb2aab5628d03710c1d39b448eb54bfc971720d5313625523bf0"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Paid performance campaigns",
+      "status": "used",
+      "tactic": "Ran Facebook, TikTok and Google campaigns. No spend totals, CAC or profitability results disclosed.",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/blend#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1317,
+        "support_sha256": "cd56704acee3fb2aab5628d03710c1d39b448eb54bfc971720d5313625523bf0"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Influencer collaboration cost range",
+      "value": {
+        "min": 50,
+        "max": 500
+      },
+      "unit": "money",
+      "period": "Launch-stage campaigns",
+      "currency": "unspecified_dollar",
+      "qualifier": "Per-collaboration range implied; no sales attribution",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/blend#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 1120,
+        "char_end": 1150,
+        "support_sha256": "e1c65a7f7bf3522137c097a931b1d79e65028e7e33ab609ebe1a831ea588acbc"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-24T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Claimed monthly growth",
+      "value": 30,
+      "unit": "percent",
+      "period": "At September 2023 source date",
+      "qualifier": "Greater than 30%; unspecified underlying metric and measurement period",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/blend#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 101,
+        "char_end": 144,
+        "support_sha256": "4344a25ad724e55bd0ff3dea8dc896a78394ce3a36f399f850437736a5a01f8d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2023-09-24T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Three experienced founders built a simple Flutter mobile application in about a month, focusing first on background removal and white backgrounds. The account calls the initial cash cost zero, excluding founder effort. Free beta feedback preceded public launch; localization consumed meaningful time. No image-model provider or production backend is identified.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/blend#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 3163,
+      "support_sha256": "1368ff444777e1f42a4aec510a5d13faab126a3c7e7445a26121e2afe6f51fc1"
+    }
+  },
+  "advantages": [
+    "Complementary engineering, design and growth experience; access to seller communities; a narrow repeated workflow suited the first version."
+  ],
+  "replication_notes": [
+    "Analyst interpretation: a marketplace-specific photo requirement can provide a clearer starting scope than general design software.",
+    "Free-user growth and frequent use do not establish subscription retention. Test paid conversion, rendering costs and localized acquisition economics before scaling ads."
+  ],
+  "evidence_gaps": [
+    "No actual revenue amount, price, margin, paid-customer count, CAC, LTV or numeric retention.",
+    "App-ranking and broad business-failure claims lack supporting methodology; not treated as verified market evidence."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

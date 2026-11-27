@@ -1,0 +1,303 @@
+{
+  "id": "story-saral",
+  "business_name": "SARAL",
+  "business_domain": "getsaral.com",
+  "source_url": "https://www.starterstory.com/stories/saral",
+  "content_sha256": "7595dcca59379c0b1505142774cb5a2397ade384951add3dfee7ecc5b57bee75",
+  "source_published_at": "2024-02-03T00:00:00+00:00",
+  "source_word_count": 2144,
+  "review_status": "assistant_read_full_source",
+  "reviewed_at": "2026-11-17T19:51:29.872725+00:00",
+  "source_format": "first_person_qa",
+  "source_is_follow_up_update": false,
+  "description_source": {
+    "section": "Hello! Who are you and what business did you start?",
+    "source_url": "https://www.starterstory.com/stories/saral#hello-who-are-you-and-what-business-did-you-start",
+    "evidence_location": {
+      "section_index": 0,
+      "char_start": 0,
+      "char_end": 924,
+      "support_sha256": "18643df8810d1632bca221da746eca05c629cc8525c94ac4ce338b6da3ad64ef"
+    }
+  },
+  "tech_stack_review": {
+    "source_url": "https://www.starterstory.com/stories/saral",
+    "content_sha256": "7595dcca59379c0b1505142774cb5a2397ade384951add3dfee7ecc5b57bee75",
+    "review_status": "stack_passages_reviewed",
+    "tools": [
+      {
+        "name": "Figma",
+        "role": "Design",
+        "context": "Initial product mockups.",
+        "status": "used",
+        "evidence": {
+          "section": "Take us through the process of building the first version of your product.",
+          "source_url": "https://www.starterstory.com/stories/saral#take-us-through-the-process-of-building-the-first-version-of-your-product",
+          "evidence_location": {
+            "section_index": 2,
+            "char_start": 82,
+            "char_end": 94,
+            "support_sha256": "da310a1a5bd255069c5371cb3715d084a81d9be509a09580ee5f0f4919e0d191"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Notion",
+        "role": "Operations",
+        "context": "Central asynchronous workspace.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saral#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 7,
+            "char_end": 13,
+            "support_sha256": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Sunsama",
+        "role": "Productivity",
+        "context": "Founder personal productivity.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saral#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 150,
+            "char_end": 157,
+            "support_sha256": "b9aec928ebaec309dee713625776ebdf1834d8f7188511f16a1b398fa1cfa2a7"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Close",
+        "role": "CRM",
+        "context": "Sales CRM.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saral#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 220,
+            "char_end": 225,
+            "support_sha256": "7d9eb7acb13e24625c404401d8e88b2350e32162455885f18276cf802f7701ed"
+          },
+          "excerpt": null
+        }
+      },
+      {
+        "name": "Webflow",
+        "role": "Website",
+        "context": "Marketing website.",
+        "status": "used",
+        "evidence": {
+          "section": "What platform/tools do you use for your business?",
+          "source_url": "https://www.starterstory.com/stories/saral#what-platform-tools-do-you-use-for-your-business",
+          "evidence_location": {
+            "section_index": 7,
+            "char_start": 254,
+            "char_end": 261,
+            "support_sha256": "e4459b69f687af779ac10496c811667a574cf8901a29afce6db9368032cc56e7"
+          },
+          "excerpt": null
+        }
+      }
+    ],
+    "note": ""
+  },
+  "business_type": "software_product",
+  "description": "SARAL manages influencer discovery, outreach, relationships and performance for ecommerce brands.",
+  "customer": "US-focused ecommerce brands, served by a distributed company founded in Mumbai.",
+  "problem": "Large influencer programs were difficult to manage manually, while existing tools were costly and awkward.",
+  "business_model": "SaaS subscription with an optional done-for-you influencer-marketing service; prior agency earnings financed development.",
+  "pricing_at_source_date": "$299 per month at interview. Initial promotion charged $99 for two months after release plus consulting, distinct from regular pricing.",
+  "acquisition": [
+    {
+      "channel": "Cold outreach/research",
+      "tactic": "Founder emailed roughly 2,500 target prospects, held discovery calls and presold to five adopters before building.",
+      "status": "used",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/saral#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 0,
+        "char_end": 2226,
+        "support_sha256": "7f707a4f0740331f1e08c458a780f439d021290fd0ea7f4b09adef83871abbda"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Content/SEO",
+      "tactic": "Blogging began before code; organic traffic grew slowly and content was redistributed through forums, Reddit and groups.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/saral#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1063,
+        "support_sha256": "333eeda25b24ca1033ce37528fe0d0ed0bd68cf1ee850fb90b19980a2bd3715b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Referrals",
+      "tactic": "Founder attributes about thirty percent of customers to referrals.",
+      "status": "used",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/saral#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 0,
+        "char_end": 1063,
+        "support_sha256": "333eeda25b24ca1033ce37528fe0d0ed0bd68cf1ee850fb90b19980a2bd3715b"
+      },
+      "excerpt": null
+    },
+    {
+      "channel": "Agency transition",
+      "tactic": "Existing services funded early development; later folded into a done-for-you upsell.",
+      "status": "used",
+      "section": "Take us through the process of building the first version of your product.",
+      "source_url": "https://www.starterstory.com/stories/saral#take-us-through-the-process-of-building-the-first-version-of-your-product",
+      "evidence_location": {
+        "section_index": 2,
+        "char_start": 0,
+        "char_end": 2007,
+        "support_sha256": "62b65202967cecdb9206c7037ab8423ec936d5dc15b7d3ffd35967cc9ee7e320"
+      },
+      "excerpt": null
+    }
+  ],
+  "reported_metrics": [
+    {
+      "metric": "Paying brand customers",
+      "value": 200,
+      "unit": "brands",
+      "currency": null,
+      "period": "February 2024",
+      "qualifier": "Lower bound; active usage reported",
+      "section": "Hello! Who are you and what business did you start?",
+      "source_url": "https://www.starterstory.com/stories/saral#hello-who-are-you-and-what-business-did-you-start",
+      "evidence_location": {
+        "section_index": 0,
+        "char_start": 804,
+        "char_end": 826,
+        "support_sha256": "1635f2655f5fe1147a1c2bba9325b6c225caa8790213c0dc9d44cd9d286ba9d5"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Referral customer share",
+      "value": 30,
+      "unit": "percent",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Approximate; not retention",
+      "section": "Since launch, what has worked to attract and retain customers?",
+      "source_url": "https://www.starterstory.com/stories/saral#since-launch-what-has-worked-to-attract-and-retain-customers",
+      "evidence_location": {
+        "section_index": 4,
+        "char_start": 906,
+        "char_end": 952,
+        "support_sha256": "bf82b043bc945795449e66683ec67bb81727d0ca2d4093a67af17345b8acb5c4"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Current monthly price",
+      "value": 299,
+      "unit": "dollars/month",
+      "currency": "unspecified_dollar",
+      "period": "At source date",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "Describe the process of launching the business.",
+      "source_url": "https://www.starterstory.com/stories/saral#describe-the-process-of-launching-the-business",
+      "evidence_location": {
+        "section_index": 3,
+        "char_start": 346,
+        "char_end": 365,
+        "support_sha256": "0a73a215ca76f60b4adf4fd63386fd5884f611ddc956847c2abbecefab8b806d"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Early adopters",
+      "value": 5,
+      "unit": "customers",
+      "currency": null,
+      "period": "Before product build",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "What's your backstory and how did you come up with the idea?",
+      "source_url": "https://www.starterstory.com/stories/saral#what-s-your-backstory-and-how-did-you-come-up-with-the-idea",
+      "evidence_location": {
+        "section_index": 1,
+        "char_start": 2064,
+        "char_end": 2125,
+        "support_sha256": "abcb0d7fd3a224738286b8d467a719d57beb24f767fddcab5953d87a9c5cd6c1"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-03T00:00:00+00:00",
+      "excerpt": null
+    },
+    {
+      "metric": "Team size",
+      "value": 12,
+      "unit": "people",
+      "currency": null,
+      "period": "At source date",
+      "qualifier": "Self-reported, not independently audited",
+      "section": "How are you doing today and what does the future look like?",
+      "source_url": "https://www.starterstory.com/stories/saral#how-are-you-doing-today-and-what-does-the-future-look-like",
+      "evidence_location": {
+        "section_index": 5,
+        "char_start": 314,
+        "char_end": 348,
+        "support_sha256": "4060af20b7dead50137cac0f8b4b81a8dd735208822b7c941aa955d882343d37"
+      },
+      "as_of": "At source date; measurement date not independently established",
+      "source_published_at": "2024-02-03T00:00:00+00:00",
+      "excerpt": null
+    }
+  ],
+  "build": {
+    "summary": "Started with Figma mockups and customer research; hired an agency to meet a promised three-month delivery, but complexity caused delays. Beta in September and satisfactory MVP in December, with calendar year unspecified. Replaced an unsuitable early hire and recruited engineering leadership through LinkedIn.",
+    "section": "Take us through the process of building the first version of your product.",
+    "source_url": "https://www.starterstory.com/stories/saral#take-us-through-the-process-of-building-the-first-version-of-your-product",
+    "evidence_location": {
+      "section_index": 2,
+      "char_start": 0,
+      "char_end": 2007,
+      "support_sha256": "62b65202967cecdb9206c7037ab8423ec936d5dc15b7d3ffd35967cc9ee7e320"
+    }
+  },
+  "advantages": [
+    "Founder had sales and influencer-agency experience and firsthand workflow pain.",
+    "Agency revenue provided financing, and direct customer access supported positioning and product feedback."
+  ],
+  "replication_notes": [
+    "Presales validated limited early willingness to pay, but promised timelines slipped.",
+    "Agency Facebook-ad problems motivated the niche; they are not SARAL’s own paid-acquisition performance.",
+    "Do not multiply headline customers by current list price to invent MRR; early prices and service revenue differ."
+  ],
+  "evidence_gaps": [
+    "No revenue amount, profit margin, CAC, churn, ad spend or implementation budget.",
+    "Customer influencer count measures campaigns managed, not SARAL customers. Backend stack unspecified."
+  ],
+  "quote_word_budget": 0,
+  "display_instruction": "Preserve source date, uncertainty and product scope. Paraphrases are interpretations of founder reports."
+}

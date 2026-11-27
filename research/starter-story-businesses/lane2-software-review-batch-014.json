@@ -1,0 +1,579 @@
+[
+  {
+    "slug": "i-started-my-first-business-at-12-yrs-old-now-my-friend-i-run-a-profitable-web-scraping-service",
+    "business_type": "software_product",
+    "description": "ScrapingAnt offers a hosted web-data extraction API, with custom datasets and extraction work for clients who need more than infrastructure.",
+    "customer": "Developers, technical businesses and entrepreneurs integrating data feeds into their own systems.",
+    "problem": "Maintaining reliable extraction infrastructure takes engineering effort and distracts from using the resulting data.",
+    "business_model": "API SaaS subscriptions plus custom one-time extraction services. Profit and service windfalls should be separated from recurring revenue.",
+    "pricing_at_source_date": "Free access and subscriptions mentioned; exact prices absent.",
+    "acquisition": [
+      {
+        "channel": "RapidAPI",
+        "status": "used",
+        "tactic": "Initial marketplace handled API billing but founders waited too long for customers instead of developing their own distribution.",
+        "section_index": 3
+      },
+      {
+        "channel": "Developer content / open source / SEO",
+        "status": "used",
+        "tactic": "Technical articles, free tools and a public proxy list attracted developers and search visitors.",
+        "section_index": 4
+      },
+      {
+        "channel": "Google / social ads",
+        "status": "used_unprofitable",
+        "tactic": "Early paid experiments did not work properly; no spend or measured acquisition cost.",
+        "section_index": 4
+      },
+      {
+        "channel": "Customer support",
+        "status": "used",
+        "tactic": "Founders responded quickly even to free users and investigated data quality when customers left; actual retention change not measured.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Monthly profit",
+        "value": 7100,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "December 2021",
+        "section_index": 0,
+        "support": "7.1k $ profit",
+        "qualifier": "Unusually strong month due to a one-time data extraction job; dollar denomination unspecified"
+      },
+      {
+        "metric": "Initial cash outlay",
+        "value": 100,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "MVP website builder and hosting",
+        "section_index": 2,
+        "support": "around 100$ on website builder subscription and hosting",
+        "qualifier": "Approximate; excludes founder engineering labor"
+      }
+    ],
+    "build": {
+      "summary": "Two developers with over twenty combined years of experience produced an initial AWS Lambda service in about a month. Early free proxies were unreliable; later infrastructure used Kubernetes on AWS. Profit was reinvested in proxies and writers, while a development-company partnership offered capacity.",
+      "section_index": 7
+    },
+    "advantages": [
+      "Cofounder had specialized scalable-data infrastructure experience; self-building reduced cash costs while consuming substantial skilled labor."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: validate a lawful, specific data workflow and its reliability requirements before offering a generic API. Include proxy, compute, support and maintenance costs in subscription pricing."
+    ],
+    "evidence_gaps": [
+      "Typical profit described only as roughly half the exceptional month; no normalized MRR, margin, CAC, churn or paid-user count.",
+      "Bare-metal migration was a technical goal, not completed infrastructure. Low setup spend does not represent full build cost."
+    ],
+    "tools": [
+      {
+        "name": "AWS Lambda",
+        "role": "initial compute",
+        "status": "former",
+        "context": "Initial MVP architecture; later Kubernetes described.",
+        "section_index": 2,
+        "support": "AWS Lambda"
+      },
+      {
+        "name": "WordPress",
+        "role": "website",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "WordPress"
+      },
+      {
+        "name": "RapidAPI",
+        "role": "API marketplace / billing",
+        "status": "used",
+        "context": "",
+        "section_index": 3,
+        "support": "RapidAPI"
+      },
+      {
+        "name": "Kubernetes",
+        "role": "orchestration",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Kubernetes"
+      },
+      {
+        "name": "AWS",
+        "role": "hosting",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "hosted in AWS"
+      },
+      {
+        "name": "Tapfiliate",
+        "role": "affiliates",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Tapfiliate"
+      },
+      {
+        "name": "Paddle",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Paddle"
+      },
+      {
+        "name": "Sendgrid",
+        "role": "email",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Sendgrid"
+      }
+    ]
+  },
+  {
+    "slug": "scrapingant",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "ScrapingAnt’s update describes a stable extraction API increasingly supporting custom data feeds, software and on-demand datasets.",
+    "customer": "Businesses needing automated web-data collection, from technical API users to customers buying finished datasets.",
+    "problem": "Obtain reliable structured data without operating extraction systems themselves.",
+    "business_model": "API service plus custom data work, with usage growth affecting revenue. Exact recurring versus project split absent.",
+    "pricing_at_source_date": "Free personal use and negotiated larger-workload deals; paid rates not given.",
+    "acquisition": [
+      {
+        "channel": "Data-provider marketplace",
+        "status": "used",
+        "tactic": "Launched a provider profile to source data-work leads, but results were below expectations.",
+        "section_index": 2
+      },
+      {
+        "channel": "Existing customer expansion",
+        "status": "used",
+        "tactic": "Many clients increased consumption in January, directly increasing revenue; subsequent months returned to expected patterns.",
+        "section_index": 2
+      },
+      {
+        "channel": "Technical content / open-source collaboration",
+        "status": "planned",
+        "tactic": "Continued seeking contributors and developers to improve informative resources and integrations.",
+        "section_index": 8
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Average monthly revenue growth multiplier",
+        "value": 2,
+        "unit": "times",
+        "currency": null,
+        "period": "Since previous interview",
+        "section_index": 2,
+        "support": "doubled our average monthly revenue"
+      },
+      {
+        "metric": "Customer consumption increase",
+        "value": {
+          "min": 20,
+          "max": 30
+        },
+        "unit": "percent",
+        "currency": null,
+        "period": "Many customers in January before April 2023 update",
+        "section_index": 2,
+        "support": "increased their consumption by 20%-30%",
+        "qualifier": "Subset of customers; not overall business growth rate"
+      }
+    ],
+    "build": {
+      "summary": "Stabilized the core API and spent more time on custom solutions. War disrupted sales and customer support, causing delays while a small team maintained communication. Future automation was intended to keep the team small.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Established infrastructure and existing customer relationships enabled more custom work and account expansion."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: growth from increased customer consumption can be useful, but track concentration and compute contribution margin. Custom service demand may raise revenue without improving product scalability."
+    ],
+    "evidence_gaps": [
+      "No absolute revenue, profit, recurring split, prices, CAC, retention or named core stack. Prior article’s exceptional profit must not be doubled into a revenue claim.",
+      "Future two-to-two-and-a-half-fold annual growth is a forecast; ChatGPT discussion is personal exploration, not production integration."
+    ],
+    "tools": [
+      {
+        "name": "ChatGPT",
+        "role": "personal reading",
+        "status": "used",
+        "context": "Personal reading/exploration; not established as production stack.",
+        "section_index": 6,
+        "support": "Conversations with ChatGPT!"
+      }
+    ]
+  },
+  {
+    "slug": "how-two-friends-bootstrapped-a-saas-business-to-55k-mrr",
+    "business_type": "software_product",
+    "description": "Snappa is a template-based graphics tool for non-designers creating social, blog and advertising assets. It combines simple editing with predefined dimensions and layouts.",
+    "customer": "Marketers, entrepreneurs and small businesses lacking advanced design skills.",
+    "problem": "Existing design tools felt either complex or too limited for producing everyday marketing images quickly.",
+    "business_model": "Freemium SaaS with paid unlimited access; earlier unrelated businesses financed development and supplied an audience.",
+    "pricing_at_source_date": "Free and Pro tiers; exact monthly price absent. Initial upgrade promotion offered a thirty-three-percent lifetime discount.",
+    "acquisition": [
+      {
+        "channel": "Owned audience / cross-promotion",
+        "status": "used",
+        "tactic": "StockSnap banners and download popups supplied early leads; beta email list reached fifteen thousand before paid launch.",
+        "section_index": 3
+      },
+      {
+        "channel": "Intent-specific SEO / content",
+        "status": "used",
+        "tactic": "Moved from broad articles to image-size and format questions closely tied to product use. Placed relevant calls to action and promoted through outreach and guest posts.",
+        "section_index": 4
+      },
+      {
+        "channel": "Email launch offer",
+        "status": "used",
+        "tactic": "Converted beta users with a time-limited lifetime discount; most initial recurring revenue came around the launch and promotion deadline.",
+        "section_index": 3
+      },
+      {
+        "channel": "Word of mouth / Product Hunt",
+        "status": "used",
+        "tactic": "Word of mouth helped early growth; Product Hunt was delayed until seven months after launch.",
+        "section_index": 3
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "MRR",
+        "value": 55000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "At March 2019 source",
+        "section_index": 0,
+        "support": "over $55k USD in monthly recurring revenue",
+        "qualifier": "Over"
+      },
+      {
+        "metric": "First-week MRR",
+        "value": 2000,
+        "unit": "money",
+        "currency": "USD",
+        "period": "November 2015 launch promotion",
+        "section_index": 3,
+        "support": "generating $2,000 in MRR"
+      },
+      {
+        "metric": "Beta signups",
+        "value": 15000,
+        "unit": "people",
+        "currency": null,
+        "period": "Before November 2015 paid launch",
+        "section_index": 3,
+        "support": "about 15,000 people that had signed up for our beta"
+      }
+    ],
+    "build": {
+      "summary": "Technical cofounder started in March 2015 and moved from evenings to full-time; free beta launched July and paid product November. User feedback made templates essential. Existing business profits paid each founder modestly, and low hosting costs supported freemium.",
+      "section_index": 2
+    },
+    "advantages": [
+      "Prior SEO skills, profitable projects and StockSnap traffic provided both runway and distribution; they did not launch from an empty audience."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: content works best when the search question naturally leads to a product task. Test a focused free workflow, and budget months of promotion rather than treating search rankings as immediate."
+    ],
+    "evidence_gaps": [
+      "Profitable is stated without margin, CAC, churn or free-to-paid conversion. BootstrapBay revenue belongs to another business.",
+      "$1M ARR was still a target; banner ads on their own property are not demonstrated profitable paid acquisition."
+    ],
+    "tools": [
+      {
+        "name": "Slack",
+        "role": "communication",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Slack"
+      },
+      {
+        "name": "Trello",
+        "role": "project management",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Trello"
+      },
+      {
+        "name": "Stripe",
+        "role": "payments",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Stripe"
+      },
+      {
+        "name": "AHREFs",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "AHREFs"
+      },
+      {
+        "name": "Help Scout",
+        "role": "support",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Help Scout"
+      },
+      {
+        "name": "Mixpanel",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Mixpanel"
+      },
+      {
+        "name": "Baremetrics",
+        "role": "subscription metrics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Baremetrics"
+      }
+    ]
+  },
+  {
+    "slug": "how-we-increased-mrr-by-30k-in-one-year",
+    "business_type": "software_product",
+    "description_section": 1,
+    "description": "Snappa’s 2020 update reports continued recurring-revenue growth through search-oriented content while a large code refactor occupied development.",
+    "customer": "Non-designers producing online graphics for marketing and publishing.",
+    "problem": "Create correctly sized and usable graphics without complex design software.",
+    "business_model": "Bootstrapped SaaS; recurring revenue explicitly reported.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [
+      {
+        "channel": "SEO / use-case articles",
+        "status": "used",
+        "tactic": "Continued writing near-purchase content such as image dimensions, prioritizing search volume, competition and relevance.",
+        "section_index": 2
+      },
+      {
+        "channel": "Template landing pages",
+        "status": "used",
+        "tactic": "Added dedicated pages for searches such as YouTube thumbnail templates; described as converting well without rates.",
+        "section_index": 2
+      },
+      {
+        "channel": "Word of mouth",
+        "status": "used",
+        "tactic": "One of the two core growth channels, alongside organic search.",
+        "section_index": 3
+      },
+      {
+        "channel": "YouTube / social content",
+        "status": "planned",
+        "tactic": "Planned a larger video push and more helpful social content; results not yet supplied.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "ARR milestone",
+        "value": 1000000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "Recently before April 2020 update",
+        "section_index": 1,
+        "support": "crossed $1M in annual recurring revenue",
+        "qualifier": "More than; run rate, not annual cash receipts"
+      },
+      {
+        "metric": "Increase in MRR",
+        "value": 30000,
+        "unit": "money",
+        "currency": "unspecified_dollar",
+        "period": "A little over one year since previous interview",
+        "section_index": 2,
+        "support": "added $30k in MRR",
+        "qualifier": "Increment, not total MRR"
+      }
+    ],
+    "build": {
+      "summary": "Nearly a year of backend refactoring limited visible feature releases. Completion and a new version rollout remained priorities rather than completed results.",
+      "section_index": 3
+    },
+    "advantages": [
+      "Existing content performance and a functioning small-team business supported sustained investment in infrastructure."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: repeated useful search pages can compound distribution, but refactoring and maintenance remain real costs even during revenue growth. Assess retained conversions rather than assuming all template visitors buy."
+    ],
+    "evidence_gaps": [
+      "No margins, pricing, churn, customer count, conversion rate or paid ad results. Do not reconstruct exact current MRR from a separate historical article.",
+      "No core language or hosting details; planned YouTube work is not proven acquisition."
+    ],
+    "tools": [
+      {
+        "name": "AHREFs",
+        "role": "SEO research",
+        "status": "used",
+        "context": "",
+        "section_index": 2,
+        "support": "AHREFs"
+      }
+    ]
+  },
+  {
+    "slug": "i-built-an-android-tracking-app-that-makes-300k-year-from-cyprus",
+    "business_type": "software_product",
+    "description": "Spapp Monitoring is an Android device-monitoring application described for parental and employee oversight. It pairs an installed app with a web subscription account.",
+    "customer": "Parents and organizations seeking device oversight; the source does not establish consent practices or suitability for every jurisdiction.",
+    "problem": "Provide remote visibility into device activity, with significant privacy and platform constraints.",
+    "business_model": "Software subscriptions sold through the website, rather than advertising monetization.",
+    "pricing_at_source_date": "Not stated.",
+    "acquisition": [
+      {
+        "channel": "Google Play / app-store optimization",
+        "status": "used",
+        "tactic": "Initial marketplace discovery supported first-year customers; later platform restrictions and alternative-store decline reduced this route.",
+        "section_index": 3
+      },
+      {
+        "channel": "SEO / website content",
+        "status": "used",
+        "tactic": "Most later customers came through the website, with content targeting relevant searches.",
+        "section_index": 4
+      },
+      {
+        "channel": "Reviews / alternative stores",
+        "status": "used",
+        "tactic": "Free user reviews and earlier Samsung/Cnet listings supplied downloads, but those channels weakened.",
+        "section_index": 4
+      },
+      {
+        "channel": "Paid ads",
+        "status": "unclear",
+        "tactic": "Reported little spending and possible future advertising; no profitable campaign or budget established.",
+        "section_index": 4
+      }
+    ],
+    "reported_metrics": [
+      {
+        "metric": "Peak daily downloads",
+        "value": 2000,
+        "unit": "downloads per day",
+        "currency": null,
+        "period": "Historical peak, date unspecified",
+        "section_index": 0,
+        "support": "around 2000 downloads per day",
+        "qualifier": "Approximate; not paid subscriptions"
+      }
+    ],
+    "build": {
+      "summary": "PHP web developer learned Android implementation with Java and spent about eight months reaching reliability while employed. Device and Android-version differences required ongoing testing. An outsourced iOS attempt was discontinued after maintenance and reliability problems.",
+      "section_index": 1
+    },
+    "advantages": [
+      "Existing programming, SEO experience, savings and earlier entry into app marketplaces aided the launch."
+    ],
+    "replication_notes": [
+      "Analyst interpretation: this case mainly illustrates platform dependence and ongoing compatibility work. Any legitimate oversight product requires transparent, authorized use and strong privacy controls; the source does not validate those requirements or justify covert monitoring."
+    ],
+    "evidence_gaps": [
+      "No body revenue figure supports the $300K annual title. Profitable is asserted without margin, CAC, churn or plan prices.",
+      "Historical distribution and payment-policy claims are founder reports, not current verified rules. No evidence supports scalable advertising or safety guarantees."
+    ],
+    "tools": [
+      {
+        "name": "Java",
+        "role": "Android implementation",
+        "status": "used",
+        "context": "",
+        "section_index": 1,
+        "support": "I used Java for the Android app"
+      },
+      {
+        "name": "Android Studio",
+        "role": "IDE",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Android Studio"
+      },
+      {
+        "name": "PHP",
+        "role": "backend",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "PHP"
+      },
+      {
+        "name": "Mysql",
+        "role": "database",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Mysql"
+      },
+      {
+        "name": "Linux command line",
+        "role": "server operations",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Linux command line"
+      },
+      {
+        "name": "Upwork",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Upwork"
+      },
+      {
+        "name": "Fiverr",
+        "role": "contractor sourcing",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Fiverr"
+      },
+      {
+        "name": "Google Analytics",
+        "role": "analytics",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google Analytics"
+      },
+      {
+        "name": "Google webmaster tools",
+        "role": "SEO",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Google webmaster tools"
+      },
+      {
+        "name": "Adwords",
+        "role": "SEO / advertising research",
+        "status": "used",
+        "context": "",
+        "section_index": 7,
+        "support": "Adwords"
+      }
+    ]
+  }
+]
